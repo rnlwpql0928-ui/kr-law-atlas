@@ -1,0 +1,344 @@
+{
+  "schema": 2,
+  "lean_file": "LawSlice/KR/Act_010513/Art_187.lean",
+  "namespace": "KR.Act_010513.Art_187",
+  "sources": [
+    {
+      "law_id": "010513",
+      "mst": "289411",
+      "ef_yd": "20261209",
+      "article": "187",
+      "block_sha256": "f9fdf5618838b3a3b826dfde35d4bd294d66532065923c2b577d285938f2258e"
+    },
+    {
+      "law_id": "010817",
+      "mst": "292487",
+      "ef_yd": "20261209",
+      "article": "214",
+      "block_sha256": "e5ca833cfc1f02d7d5541a6971d0a0e96779a46e63e5e3001cdf7e2ae46a4e95"
+    }
+  ],
+  "slots": [
+    {
+      "node": "KR:act:010513:20261209#187-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_187.recordRetentionDutySatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#187-2",
+      "status": "open_predicate",
+      "lean": [
+        "KR.Act_010513.Art_187.PreservationFacts",
+        "KR.Act_010513.Art_187.preservationDutySatisfied"
+      ],
+      "reason": "멸실·위조·변조 방지에 관한 '적절한 대책'의 기준을 정하지 않고 measuresAppropriateToPreventLossForgeryAndAlteration 입력으로 둠."
+    },
+    {
+      "node": "KR:decree:010817:20261209#214-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_187.decreeRecordRetentionSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#214-1-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_187.tenYearTermSatisfied",
+        "KR.Act_010513.Art_187.tenYearRecordKind",
+        "KR.Act_010513.Art_187.decreeRecordRetentionSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#214-1-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_187.tenYearTermSatisfied",
+        "KR.Act_010513.Art_187.tenYearRecordKind",
+        "KR.Act_010513.Art_187.decreeRecordRetentionSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#214-1-3",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_187.tenYearTermSatisfied",
+        "KR.Act_010513.Art_187.tenYearRecordKind",
+        "KR.Act_010513.Art_187.decreeRecordRetentionSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#214-1-4",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_187.tenYearTermSatisfied",
+        "KR.Act_010513.Art_187.tenYearRecordKind",
+        "KR.Act_010513.Art_187.decreeRecordRetentionSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#214-1-5",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_187.otherRecordPeriodSatisfied",
+        "KR.Act_010513.Art_187.decreeRecordRetentionSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#214-2",
+      "status": "unlinked",
+      "lean": [],
+      "reason": "자료 종류·구분에 관한 금융위원회 고시의 구체 기준이 범위 사본에 없음."
+    }
+  ],
+  "definitions": [
+    {
+      "lean_name": "KR.Act_010513.Art_187.RecordKind",
+      "nodes": [
+        "KR:decree:010817:20261209#214-1-1",
+        "KR:decree:010817:20261209#214-1-2",
+        "KR:decree:010817:20261209#214-1-3",
+        "KR:decree:010817:20261209#214-1-4",
+        "KR:decree:010817:20261209#214-1-5"
+      ],
+      "quote": "1. 집합투자재산 명세서: 10년"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_187.tenYearTermSatisfied",
+      "nodes": [
+        "KR:decree:010817:20261209#214-1-1",
+        "KR:decree:010817:20261209#214-1-2",
+        "KR:decree:010817:20261209#214-1-3",
+        "KR:decree:010817:20261209#214-1-4"
+      ],
+      "quote": "1. 집합투자재산 명세서: 10년"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_187.tenYearRecordKind",
+      "nodes": [
+        "KR:decree:010817:20261209#214-1-1",
+        "KR:decree:010817:20261209#214-1-2",
+        "KR:decree:010817:20261209#214-1-3",
+        "KR:decree:010817:20261209#214-1-4"
+      ],
+      "quote": "1. 집합투자재산 명세서: 10년"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_187.RetentionFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#214-1",
+        "KR:decree:010817:20261209#214-1-5"
+      ],
+      "quote": "① 투자회사등은 법 제187조제1항에 따라 다음 각 호의 자료를 다음 각 호의 기간 동안 기록ㆍ유지하여야 한다. 다만, 금융위원회는 그 기간을 단축하여 고시할 수 있다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_187.otherRecordPeriodSatisfied",
+      "nodes": [
+        "KR:decree:010817:20261209#214-1-5"
+      ],
+      "quote": "5. 그 밖에 법령에서 작성ㆍ비치하도록 되어 있는 장부ㆍ서류: 해당 법령에서 정하는 기간(해당 법령에서 정한 기간이 없는 경우에는 제1호부터 제4호까지의 보존기간을 고려하여 금융위원회가 정하여 고시하는 기간으로 한다)"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_187.decreeRecordRetentionSatisfied",
+      "nodes": [
+        "KR:decree:010817:20261209#214-1",
+        "KR:decree:010817:20261209#214-1-1",
+        "KR:decree:010817:20261209#214-1-2",
+        "KR:decree:010817:20261209#214-1-3",
+        "KR:decree:010817:20261209#214-1-4",
+        "KR:decree:010817:20261209#214-1-5"
+      ],
+      "quote": "① 투자회사등은 법 제187조제1항에 따라 다음 각 호의 자료를 다음 각 호의 기간 동안 기록ㆍ유지하여야 한다. 다만, 금융위원회는 그 기간을 단축하여 고시할 수 있다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_187.recordRetentionDutySatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#187-1"
+      ],
+      "quote": "① 투자회사등은 투자회사등의 업무와 관련한 자료를 대통령령으로 정하는 자료의 종류별로 대통령령으로 정하는 기간 동안 기록ㆍ유지하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_187.PreservationFacts",
+      "nodes": [
+        "KR:act:010513:20261209#187-2"
+      ],
+      "quote": "② 투자회사등은 제1항에 따라 기록ㆍ유지하여야 하는 자료가 멸실되거나 위조 또는 변조되지 아니하도록 적절한 대책을 수립ㆍ시행하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_187.preservationDutySatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#187-2"
+      ],
+      "quote": "② 투자회사등은 제1항에 따라 기록ㆍ유지하여야 하는 자료가 멸실되거나 위조 또는 변조되지 아니하도록 적절한 대책을 수립ㆍ시행하여야 한다."
+    }
+  ],
+  "assumptions": [
+    {
+      "lean_name": "KR.Act_010513.Art_187.tenYearTermSatisfied",
+      "node": "KR:decree:010817:20261209#214-1-1",
+      "what": "기록·유지 기간은 계산한 달력 연수 또는 기간 충족 여부를 입력받음."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_187.decreeRecordRetentionSatisfied",
+      "node": "KR:decree:010817:20261209#214-1",
+      "what": "단서의 기간 단축 고시가 적용되는 자료는 해당 단축기간 충족 여부를 입력받음. 각 호(제5호 포함)에 적용될 수 있는 단서로 둠."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_187.otherRecordPeriodSatisfied",
+      "node": "KR:decree:010817:20261209#214-1-5",
+      "what": "해당 법령 기간 유무 및 기간 충족 여부, 법령 기간이 없는 경우 금융위원회 고시 기간 충족 여부를 외부 입력받음."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_187.recordRetentionDutySatisfied",
+      "node": "KR:act:010513:20261209#187-1",
+      "what": "개별 자료의 종류와 기간 충족을 판정하며, 전체 자료는 해당 판정을 자료마다 적용함."
+    }
+  ],
+  "numbers_not_from_text": [],
+  "review_queue": [
+    {
+      "type": "scope_ambiguity",
+      "status": "검토 대기",
+      "nodes": [
+        "KR:decree:010817:20261209#214-1",
+        "KR:decree:010817:20261209#214-1-5"
+      ],
+      "quotes": [
+        "① 투자회사등은 법 제187조제1항에 따라 다음 각 호의 자료를 다음 각 호의 기간 동안 기록ㆍ유지하여야 한다. 다만, 금융위원회는 그 기간을 단축하여 고시할 수 있다.",
+        "5. 그 밖에 법령에서 작성ㆍ비치하도록 되어 있는 장부ㆍ서류: 해당 법령에서 정하는 기간(해당 법령에서 정한 기간이 없는 경우에는 제1호부터 제4호까지의 보존기간을 고려하여 금융위원회가 정하여 고시하는 기간으로 한다)"
+      ]
+    }
+  ],
+  "test_inputs": [],
+  "field_spans": [
+    {
+      "field": "RetentionFacts.investmentCompanyEtcBusinessRelatedRecordKind",
+      "node": "KR:act:010513:20261209#187-1",
+      "span": "투자회사등의 업무와 관련한 자료를 대통령령으로 정하는 자료의 종류별로"
+    },
+    {
+      "field": "RetentionFacts.investmentCompanyEtcBusinessRelatedRecordKind",
+      "node": "KR:decree:010817:20261209#214-1-1",
+      "span": "집합투자재산 명세서"
+    },
+    {
+      "field": "RetentionFacts.investmentCompanyEtcBusinessRelatedRecordKind",
+      "node": "KR:decree:010817:20261209#214-1-2",
+      "span": "집합투자증권 기준가격대장"
+    },
+    {
+      "field": "RetentionFacts.investmentCompanyEtcBusinessRelatedRecordKind",
+      "node": "KR:decree:010817:20261209#214-1-3",
+      "span": "집합투자재산 운용내역서"
+    },
+    {
+      "field": "RetentionFacts.investmentCompanyEtcBusinessRelatedRecordKind",
+      "node": "KR:decree:010817:20261209#214-1-4",
+      "span": "집합투자자총회 의사록 및 이사회 의사록"
+    },
+    {
+      "field": "RetentionFacts.investmentCompanyEtcBusinessRelatedRecordKind",
+      "node": "KR:decree:010817:20261209#214-1-5",
+      "span": "그 밖에 법령에서 작성ㆍ비치하도록 되어 있는 장부ㆍ서류"
+    },
+    {
+      "field": "RetentionFacts.recordedAndMaintained",
+      "node": "KR:decree:010817:20261209#214-1",
+      "span": "법 제187조제1항에 따라 다음 각 호의 자료를 다음 각 호의 기간 동안 기록ㆍ유지하여야 한다"
+    },
+    {
+      "field": "RetentionFacts.retainedForTenYears",
+      "node": "KR:decree:010817:20261209#214-1",
+      "span": "법 제187조제1항에 따라 다음 각 호의 자료를 다음 각 호의 기간 동안 기록ㆍ유지하여야 한다"
+    },
+    {
+      "field": "RetentionFacts.retainedForTenYears",
+      "node": "KR:decree:010817:20261209#214-1-1",
+      "span": "집합투자재산 명세서: 10년"
+    },
+    {
+      "field": "RetentionFacts.retainedForTenYears",
+      "node": "KR:decree:010817:20261209#214-1-2",
+      "span": "집합투자증권 기준가격대장: 10년"
+    },
+    {
+      "field": "RetentionFacts.retainedForTenYears",
+      "node": "KR:decree:010817:20261209#214-1-3",
+      "span": "집합투자재산 운용내역서: 10년"
+    },
+    {
+      "field": "RetentionFacts.retainedForTenYears",
+      "node": "KR:decree:010817:20261209#214-1-4",
+      "span": "집합투자자총회 의사록 및 이사회 의사록: 10년"
+    },
+    {
+      "field": "RetentionFacts.applicableRecordLegislationSpecifiesPeriod",
+      "node": "KR:decree:010817:20261209#214-1-5",
+      "span": "해당 법령에서 정하는 기간(해당 법령에서 정한 기간이 없는 경우에는 제1호부터 제4호까지의 보존기간을 고려하여 금융위원회가 정하여 고시하는 기간으로 한다)"
+    },
+    {
+      "field": "RetentionFacts.retainedForPeriodSpecifiedByApplicableRecordLegislation",
+      "node": "KR:decree:010817:20261209#214-1",
+      "span": "법 제187조제1항에 따라 다음 각 호의 자료를 다음 각 호의 기간 동안 기록ㆍ유지하여야 한다"
+    },
+    {
+      "field": "RetentionFacts.retainedForPeriodSpecifiedByApplicableRecordLegislation",
+      "node": "KR:decree:010817:20261209#214-1-5",
+      "span": "그 밖에 법령에서 작성ㆍ비치하도록 되어 있는 장부ㆍ서류: 해당 법령에서 정하는 기간(해당 법령에서 정한 기간이 없는 경우에는 제1호부터 제4호까지의 보존기간을 고려하여 금융위원회가 정하여 고시하는 기간으로 한다)"
+    },
+    {
+      "field": "RetentionFacts.retainedForFallbackPeriodNotifiedByFsc",
+      "node": "KR:decree:010817:20261209#214-1",
+      "span": "법 제187조제1항에 따라 다음 각 호의 자료를 다음 각 호의 기간 동안 기록ㆍ유지하여야 한다"
+    },
+    {
+      "field": "RetentionFacts.retainedForFallbackPeriodNotifiedByFsc",
+      "node": "KR:decree:010817:20261209#214-1-5",
+      "span": "그 밖에 법령에서 작성ㆍ비치하도록 되어 있는 장부ㆍ서류: 해당 법령에서 정하는 기간(해당 법령에서 정한 기간이 없는 경우에는 제1호부터 제4호까지의 보존기간을 고려하여 금융위원회가 정하여 고시하는 기간으로 한다)"
+    },
+    {
+      "field": "RetentionFacts.fscNotifiedApplicableShortenedPeriod",
+      "node": "KR:decree:010817:20261209#214-1",
+      "span": "금융위원회는 그 기간을 단축하여 고시할 수 있다"
+    },
+    {
+      "field": "RetentionFacts.retainedForFscNotifiedShortenedPeriod",
+      "node": "KR:decree:010817:20261209#214-1",
+      "span": "법 제187조제1항에 따라 다음 각 호의 자료를 다음 각 호의 기간 동안 기록ㆍ유지하여야 한다. 다만, 금융위원회는 그 기간을 단축하여 고시할 수 있다"
+    },
+    {
+      "field": "PreservationFacts.investmentCompanyEtc",
+      "node": "KR:act:010513:20261209#187-2",
+      "span": "투자회사등"
+    },
+    {
+      "field": "PreservationFacts.materialRequiredToBeRecordedAndMaintainedUnderPara1",
+      "node": "KR:act:010513:20261209#187-2",
+      "span": "제1항에 따라 기록ㆍ유지하여야 하는 자료"
+    },
+    {
+      "field": "PreservationFacts.measuresAgainstLossOrForgeryOrAlterationEstablished",
+      "node": "KR:act:010513:20261209#187-2",
+      "span": "제1항에 따라 기록ㆍ유지하여야 하는 자료가 멸실되거나 위조 또는 변조되지 아니하도록 적절한 대책을 수립ㆍ시행하여야 한다"
+    },
+    {
+      "field": "PreservationFacts.measuresAgainstLossOrForgeryOrAlterationImplemented",
+      "node": "KR:act:010513:20261209#187-2",
+      "span": "제1항에 따라 기록ㆍ유지하여야 하는 자료가 멸실되거나 위조 또는 변조되지 아니하도록 적절한 대책을 수립ㆍ시행하여야 한다"
+    },
+    {
+      "field": "PreservationFacts.measuresAppropriateToPreventLossForgeryAndAlteration",
+      "node": "KR:act:010513:20261209#187-2",
+      "span": "제1항에 따라 기록ㆍ유지하여야 하는 자료가 멸실되거나 위조 또는 변조되지 아니하도록 적절한 대책"
+    }
+  ]
+}

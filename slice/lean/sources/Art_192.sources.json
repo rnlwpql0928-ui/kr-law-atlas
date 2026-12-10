@@ -1,0 +1,1146 @@
+{
+  "schema": 2,
+  "lean_file": "LawSlice/KR/Act_010513/Art_192.lean",
+  "namespace": "KR.Act_010513.Art_192",
+  "sources": [
+    {
+      "law_id": "010513",
+      "mst": "289411",
+      "ef_yd": "20261209",
+      "article": "192",
+      "block_sha256": "d9da78db00f71035eb59fb04dcec4e393a85e13560fc89292d0d7d5f63612971"
+    },
+    {
+      "law_id": "010817",
+      "mst": "292487",
+      "ef_yd": "20261209",
+      "article": "223",
+      "block_sha256": "8ae3a800938f9a53c058494285841c07d9f5751615db752037bac6458263d154"
+    },
+    {
+      "law_id": "010817",
+      "mst": "292487",
+      "ef_yd": "20261209",
+      "article": "224",
+      "block_sha256": "ac182010b7d5dcd91aa2a25b1cc8e7c3f223b2e3e8a4f230bf7c94b83631d3b4"
+    },
+    {
+      "law_id": "010817",
+      "mst": "292487",
+      "ef_yd": "20261209",
+      "article": "224_2",
+      "block_sha256": "ff3ed530de50c04bd38e6999d52ba13e1e7a3b8667096fabd6d9ce8543d2e91c"
+    },
+    {
+      "law_id": "010817",
+      "mst": "292487",
+      "ef_yd": "20261209",
+      "article": "225",
+      "block_sha256": "3209292c3da3848ed3278f2ec070f4595ee4a9713727f23c20a76f44d3d4ec82"
+    }
+  ],
+  "slots": [
+    {
+      "node": "KR:act:010513:20261209#192-1",
+      "status": "open_predicate",
+      "lean": [
+        "KR.Act_010513.Art_192.VoluntaryTerminationFacts",
+        "KR.Act_010513.Art_192.voluntaryTerminationWithoutApprovalPermitted",
+        "KR.Act_010513.Art_192.voluntaryTerminationPermitted",
+        "KR.Act_010513.Art_192.approvalExemptTerminationReportSatisfied"
+      ],
+      "reason": "「수익자의 이익을 해할 우려가 없는 경우」 및 「지체 없이」의 판단 기준이 원문에 없음."
+    },
+    {
+      "node": "KR:act:010513:20261209#192-2",
+      "status": "open_predicate",
+      "lean": [
+        "KR.Act_010513.Art_192.MandatoryTerminationFacts",
+        "KR.Act_010513.Art_192.mandatoryTerminationGround",
+        "KR.Act_010513.Art_192.mandatoryTerminationDutySatisfied"
+      ],
+      "reason": "「지체 없이」 해지ㆍ보고하는 기준이 원문에 없음."
+    },
+    {
+      "node": "KR:act:010513:20261209#192-2-1",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_192.MandatoryTerminationFacts",
+        "KR.Act_010513.Art_192.mandatoryTerminationGround"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#192-2-2",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_192.MandatoryTerminationFacts",
+        "KR.Act_010513.Art_192.mandatoryTerminationGround"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#192-2-3",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_192.MandatoryTerminationFacts",
+        "KR.Act_010513.Art_192.mandatoryTerminationGround"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#192-2-4",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_192.MandatoryTerminationFacts",
+        "KR.Act_010513.Art_192.mandatoryTerminationGround"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#192-2-5",
+      "status": "open_predicate",
+      "lean": [
+        "KR.Act_010513.Art_192.singleBeneficiaryCount",
+        "KR.Act_010513.Art_192.MandatoryTerminationFacts",
+        "KR.Act_010513.Art_192.singleBeneficiaryTerminationGround",
+        "KR.Act_010513.Art_192.mandatoryTerminationGround"
+      ],
+      "reason": "「건전한 거래질서를 해할 우려가 없는 경우」의 판단 기준이 원문에 없음."
+    },
+    {
+      "node": "KR:act:010513:20261209#192-2-6",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_192.MandatoryTerminationFacts",
+        "KR.Act_010513.Art_192.mandatoryTerminationGround"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#192-3",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_192.AssetDistributionFacts",
+        "KR.Act_010513.Art_192.assetDistributionPermitted"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#192-4",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_192.terminationApplicationDutySatisfied",
+        "KR.Act_010513.Art_192.terminationDebtTreatmentSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#192-5",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_192.PartialTerminationFacts",
+        "KR.Act_010513.Art_192.partialTerminationPermitted"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#223-0",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_192.ApprovalExemptionFacts",
+        "KR.Act_010513.Art_192.decreeApprovalExemption",
+        "KR.Act_010513.Art_192.voluntaryTerminationWithoutApprovalPermitted",
+        "KR.Act_010513.Art_192.voluntaryTerminationPermitted"
+      ],
+      "reason": "금융위원회 고시 기준의 내용은 범위 원문에 없으므로 충족 여부 입력."
+    },
+    {
+      "node": "KR:decree:010817:20261209#223-0-1",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_192.ApprovalExemptionFacts",
+        "KR.Act_010513.Art_192.decreeApprovalExemption"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#223-0-2",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_192.ApprovalExemptionFacts",
+        "KR.Act_010513.Art_192.decreeApprovalExemption"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#223-0-3",
+      "status": "computed_input",
+      "lean": [
+        "KR.Act_010513.Art_192.principalBelowFiftyEok",
+        "KR.Act_010513.Art_192.smallTrustAnniversaryYears",
+        "KR.Act_010513.Art_192.SmallTrustFacts",
+        "KR.Act_010513.Art_192.smallTrustAtAnniversary",
+        "KR.Act_010513.Art_192.smallTrustForContinuousMonth",
+        "KR.Act_010513.Art_192.decreeApprovalExemption"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#223-0-4",
+      "status": "computed_input",
+      "lean": [
+        "KR.Act_010513.Art_192.principalBelowFiftyEok",
+        "KR.Act_010513.Art_192.smallTrustAnniversaryYears",
+        "KR.Act_010513.Art_192.SmallTrustFacts",
+        "KR.Act_010513.Art_192.smallTrustForContinuousMonth",
+        "KR.Act_010513.Art_192.decreeApprovalExemption"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#224-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_192.TerminationApplicationFacts",
+        "KR.Act_010513.Art_192.decreeApplicationContentsSatisfied",
+        "KR.Act_010513.Art_192.terminationApplicationDutySatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#224-1-1",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_192.TerminationApplicationFacts",
+        "KR.Act_010513.Art_192.decreeApplicationContentsSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#224-1-2",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_192.TerminationApplicationFacts",
+        "KR.Act_010513.Art_192.decreeApplicationContentsSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#224-1-3",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_192.TerminationApplicationFacts",
+        "KR.Act_010513.Art_192.decreeApplicationContentsSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#224-1-4",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_192.TerminationApplicationFacts",
+        "KR.Act_010513.Art_192.decreeApplicationContentsSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#224-1-5",
+      "status": "unlinked",
+      "lean": [
+        "KR.Act_010513.Art_192.TerminationApplicationFacts",
+        "KR.Act_010513.Art_192.decreeApplicationContentsSatisfied"
+      ],
+      "reason": "수익자 보호를 위해 금융위원회가 정하여 고시하는 신청서 기재사항 원문이 범위 사본에 없음."
+    },
+    {
+      "node": "KR:decree:010817:20261209#224-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_192.decreeApplicationAttachmentsSatisfied",
+        "KR.Act_010513.Art_192.terminationApplicationDutySatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#224-2-1",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_192.TerminationApplicationFacts",
+        "KR.Act_010513.Art_192.decreeApplicationAttachmentsSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#224-2-2",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_192.TerminationApplicationFacts",
+        "KR.Act_010513.Art_192.decreeApplicationAttachmentsSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#224-2-3",
+      "status": "unlinked",
+      "lean": [
+        "KR.Act_010513.Art_192.TerminationApplicationFacts",
+        "KR.Act_010513.Art_192.decreeApplicationAttachmentsSatisfied"
+      ],
+      "reason": "해지승인 심사에 필요한 금융위원회 고시 첨부서류 원문이 범위 사본에 없음."
+    },
+    {
+      "node": "KR:decree:010817:20261209#224-3",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_192.ReceivableTransferFacts",
+        "KR.Act_010513.Art_192.decreeReceivableTransferDutySatisfied",
+        "KR.Act_010513.Art_192.terminationDebtTreatmentSatisfied"
+      ],
+      "reason": "금융위원회 고시 공정가액 및 제87조제1항제3호 거래 충족 여부는 입력 사실로 둠."
+    },
+    {
+      "node": "KR:decree:010817:20261209#224-4",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_192.PayableTransferFacts",
+        "KR.Act_010513.Art_192.decreePayableTransferDutySatisfied",
+        "KR.Act_010513.Art_192.terminationDebtTreatmentSatisfied"
+      ],
+      "reason": "금융위원회 고시 공정가액 및 제87조제1항제3호 거래 충족 여부는 입력 사실로 둠."
+    },
+    {
+      "node": "KR:decree:010817:20261209#224-5",
+      "status": "unlinked",
+      "lean": [],
+      "reason": "투자신탁 해지 승인신청서 서식ㆍ작성방법 등에 관한 금융위원회 고시 원문이 범위 사본에 없음."
+    },
+    {
+      "node": "KR:decree:010817:20261209#224_2-0",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_192.decreeMandatoryTerminationExemption",
+        "KR.Act_010513.Art_192.singleBeneficiaryTerminationGround"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#224_2-0-1",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_192.MandatoryExemptionFacts",
+        "KR.Act_010513.Art_192.decreeMandatoryTerminationExemption"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#224_2-0-1_2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_192.SpecialBeneficiaryFacts",
+        "KR.Act_010513.Art_192.specialBeneficiaryInvestsInQualifiedTrust",
+        "KR.Act_010513.Art_192.decreeMandatoryTerminationExemption"
+      ],
+      "reason": "금융위원회 고시의 투자구조ㆍ관리주체 등 기준 및 외부 법령상 자격은 입력 사실로 둠."
+    },
+    {
+      "node": "KR:decree:010817:20261209#224_2-0-1_2-1",
+      "status": "unlinked",
+      "lean": [
+        "KR.Act_010513.Art_192.SpecialBeneficiaryFacts",
+        "KR.Act_010513.Art_192.specialBeneficiaryInvestsInQualifiedTrust"
+      ],
+      "reason": "「사립학교법」 제2조제2호 원문이 범위 사본에 없음."
+    },
+    {
+      "node": "KR:decree:010817:20261209#224_2-0-1_2-2",
+      "status": "unlinked",
+      "lean": [
+        "KR.Act_010513.Art_192.SpecialBeneficiaryFacts",
+        "KR.Act_010513.Art_192.specialBeneficiaryInvestsInQualifiedTrust"
+      ],
+      "reason": "「공익법인 설립ㆍ운영에 관한 법률」 제2조 원문이 범위 사본에 없음."
+    },
+    {
+      "node": "KR:decree:010817:20261209#224_2-0-1_2-3",
+      "status": "unlinked",
+      "lean": [
+        "KR.Act_010513.Art_192.SpecialBeneficiaryFacts",
+        "KR.Act_010513.Art_192.specialBeneficiaryInvestsInQualifiedTrust"
+      ],
+      "reason": "「근로복지기본법」 제52조제2항 원문이 범위 사본에 없음."
+    },
+    {
+      "node": "KR:decree:010817:20261209#224_2-0-1_2-4",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_192.SpecialBeneficiaryFacts",
+        "KR.Act_010513.Art_192.specialBeneficiaryInvestsInQualifiedTrust"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#224_2-0-1_2-5",
+      "status": "unlinked",
+      "lean": [
+        "KR.Act_010513.Art_192.SpecialBeneficiaryFacts",
+        "KR.Act_010513.Art_192.specialBeneficiaryInvestsInQualifiedTrust"
+      ],
+      "reason": "자금 운용의 공공성 등을 고려한 금융위원회 고시 대상자 원문이 범위 사본에 없음."
+    },
+    {
+      "node": "KR:decree:010817:20261209#224_2-0-1_3",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_192.MandatoryExemptionFacts",
+        "KR.Act_010513.Art_192.decreeMandatoryTerminationExemption"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#224_2-0-1_4",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_192.MandatoryExemptionFacts",
+        "KR.Act_010513.Art_192.decreeMandatoryTerminationExemption"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#224_2-0-2",
+      "status": "deleted",
+      "lean": [],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#224_2-0-3",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_192.initialMonthNotElapsed",
+        "KR.Act_010513.Art_192.MandatoryExemptionFacts",
+        "KR.Act_010513.Art_192.decreeMandatoryTerminationExemption"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#224_2-0-4",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_192.singleBeneficiaryMonthNotElapsed",
+        "KR.Act_010513.Art_192.MandatoryExemptionFacts",
+        "KR.Act_010513.Art_192.decreeMandatoryTerminationExemption"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#225-0",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_192.decreePartialTerminationGround",
+        "KR.Act_010513.Art_192.partialTerminationPermitted"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#225-0-1",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_192.PartialTerminationFacts",
+        "KR.Act_010513.Art_192.decreePartialTerminationGround"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#225-0-2",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_192.PartialTerminationFacts",
+        "KR.Act_010513.Art_192.decreePartialTerminationGround"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#225-0-3",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_192.PartialTerminationFacts",
+        "KR.Act_010513.Art_192.decreePartialTerminationGround"
+      ],
+      "reason": ""
+    }
+  ],
+  "definitions": [
+    {
+      "lean_name": "KR.Act_010513.Art_192.principalBelowFiftyEok",
+      "nodes": [
+        "KR:decree:010817:20261209#223-0-3",
+        "KR:decree:010817:20261209#223-0-4"
+      ],
+      "quote": "3. 사모집합투자기구가 아닌 투자신탁(존속하는 동안 투자금을 추가로 모집할 수 있는 투자신탁으로 한정한다. 이하 이 조에서 같다)으로서 설정한 후 1년(제81조제3항제1호의 집합투자기구의 경우에는 설정 이후 2년)이 되는 날에 원본액이 50억원 미만인 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_192.smallTrustAnniversaryYears",
+      "nodes": [
+        "KR:decree:010817:20261209#223-0-3",
+        "KR:decree:010817:20261209#223-0-4"
+      ],
+      "quote": "3. 사모집합투자기구가 아닌 투자신탁(존속하는 동안 투자금을 추가로 모집할 수 있는 투자신탁으로 한정한다. 이하 이 조에서 같다)으로서 설정한 후 1년(제81조제3항제1호의 집합투자기구의 경우에는 설정 이후 2년)이 되는 날에 원본액이 50억원 미만인 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_192.initialMonthNotElapsed",
+      "nodes": [
+        "KR:decree:010817:20261209#224_2-0-3"
+      ],
+      "quote": "3. 투자신탁이 최초 설정일부터 1개월이 지나지 아니한 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_192.singleBeneficiaryMonthNotElapsed",
+      "nodes": [
+        "KR:decree:010817:20261209#224_2-0-4"
+      ],
+      "quote": "4. 투자신탁의 수익자 총수가 1인이 된 날부터 1개월이 지나지 아니한 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_192.singleBeneficiaryCount",
+      "nodes": [
+        "KR:act:010513:20261209#192-2-5"
+      ],
+      "quote": "5. 수익자의 총수가 1인이 되는 경우. 다만, 제6조제6항에 따라 인정되거나 건전한 거래질서를 해할 우려가 없는 경우로서 대통령령으로 정하는 경우는 제외한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_192.SmallTrustFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#223-0-3",
+        "KR:decree:010817:20261209#223-0-4"
+      ],
+      "quote": "3. 사모집합투자기구가 아닌 투자신탁(존속하는 동안 투자금을 추가로 모집할 수 있는 투자신탁으로 한정한다. 이하 이 조에서 같다)으로서 설정한 후 1년(제81조제3항제1호의 집합투자기구의 경우에는 설정 이후 2년)이 되는 날에 원본액이 50억원 미만인 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_192.smallTrustAtAnniversary",
+      "nodes": [
+        "KR:decree:010817:20261209#223-0-3"
+      ],
+      "quote": "3. 사모집합투자기구가 아닌 투자신탁(존속하는 동안 투자금을 추가로 모집할 수 있는 투자신탁으로 한정한다. 이하 이 조에서 같다)으로서 설정한 후 1년(제81조제3항제1호의 집합투자기구의 경우에는 설정 이후 2년)이 되는 날에 원본액이 50억원 미만인 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_192.smallTrustForContinuousMonth",
+      "nodes": [
+        "KR:decree:010817:20261209#223-0-3",
+        "KR:decree:010817:20261209#223-0-4"
+      ],
+      "quote": "3. 사모집합투자기구가 아닌 투자신탁(존속하는 동안 투자금을 추가로 모집할 수 있는 투자신탁으로 한정한다. 이하 이 조에서 같다)으로서 설정한 후 1년(제81조제3항제1호의 집합투자기구의 경우에는 설정 이후 2년)이 되는 날에 원본액이 50억원 미만인 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_192.ApprovalExemptionFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#223-0-1",
+        "KR:decree:010817:20261209#223-0-2",
+        "KR:decree:010817:20261209#223-0"
+      ],
+      "quote": "1. 수익자 전원이 동의한 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_192.decreeApprovalExemption",
+      "nodes": [
+        "KR:decree:010817:20261209#223-0",
+        "KR:decree:010817:20261209#223-0-1",
+        "KR:decree:010817:20261209#223-0-2",
+        "KR:decree:010817:20261209#223-0-3",
+        "KR:decree:010817:20261209#223-0-4"
+      ],
+      "quote": "법 제192조제1항 단서에서 \"대통령령으로 정하는 경우\"란 다음 각 호의 어느 하나에 해당하는 경우를 말한다. 이 경우 금융위원회가 정하여 고시하는 기준을 충족해야 한다. <개정 2010.6.11, 2022.8.30>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_192.VoluntaryTerminationFacts",
+      "nodes": [
+        "KR:act:010513:20261209#192-1"
+      ],
+      "quote": "① 투자신탁을 설정한 집합투자업자는 금융위원회의 승인을 받아 투자신탁을 해지할 수 있다. 다만, 수익자의 이익을 해할 우려가 없는 경우로서 대통령령으로 정하는 경우에는 금융위원회의 승인을 받지 아니하고 투자신탁을 해지할 수 있으며, 이 경우 집합투자업자는 그 해지사실을 지체 없이 금융위원회에 보고하여야 한다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_192.voluntaryTerminationWithoutApprovalPermitted",
+      "nodes": [
+        "KR:act:010513:20261209#192-1",
+        "KR:decree:010817:20261209#223-0"
+      ],
+      "quote": "① 투자신탁을 설정한 집합투자업자는 금융위원회의 승인을 받아 투자신탁을 해지할 수 있다. 다만, 수익자의 이익을 해할 우려가 없는 경우로서 대통령령으로 정하는 경우에는 금융위원회의 승인을 받지 아니하고 투자신탁을 해지할 수 있으며, 이 경우 집합투자업자는 그 해지사실을 지체 없이 금융위원회에 보고하여야 한다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_192.voluntaryTerminationPermitted",
+      "nodes": [
+        "KR:act:010513:20261209#192-1",
+        "KR:decree:010817:20261209#223-0"
+      ],
+      "quote": "① 투자신탁을 설정한 집합투자업자는 금융위원회의 승인을 받아 투자신탁을 해지할 수 있다. 다만, 수익자의 이익을 해할 우려가 없는 경우로서 대통령령으로 정하는 경우에는 금융위원회의 승인을 받지 아니하고 투자신탁을 해지할 수 있으며, 이 경우 집합투자업자는 그 해지사실을 지체 없이 금융위원회에 보고하여야 한다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_192.approvalExemptTerminationReportSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#192-1"
+      ],
+      "quote": "① 투자신탁을 설정한 집합투자업자는 금융위원회의 승인을 받아 투자신탁을 해지할 수 있다. 다만, 수익자의 이익을 해할 우려가 없는 경우로서 대통령령으로 정하는 경우에는 금융위원회의 승인을 받지 아니하고 투자신탁을 해지할 수 있으며, 이 경우 집합투자업자는 그 해지사실을 지체 없이 금융위원회에 보고하여야 한다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_192.SpecialBeneficiaryFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#224_2-0-1_2-1",
+        "KR:decree:010817:20261209#224_2-0-1_2-2",
+        "KR:decree:010817:20261209#224_2-0-1_2-3",
+        "KR:decree:010817:20261209#224_2-0-1_2-4",
+        "KR:decree:010817:20261209#224_2-0-1_2-5",
+        "KR:decree:010817:20261209#224_2-0-1_2"
+      ],
+      "quote": "가. 「사립학교법」 제2조제2호에 따른 학교법인"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_192.specialBeneficiaryInvestsInQualifiedTrust",
+      "nodes": [
+        "KR:decree:010817:20261209#224_2-0-1_2",
+        "KR:decree:010817:20261209#224_2-0-1_2-1",
+        "KR:decree:010817:20261209#224_2-0-1_2-2",
+        "KR:decree:010817:20261209#224_2-0-1_2-3",
+        "KR:decree:010817:20261209#224_2-0-1_2-4",
+        "KR:decree:010817:20261209#224_2-0-1_2-5"
+      ],
+      "quote": "1의2. 수익자가 다음 각 목의 어느 하나에 해당하는 자로서 자금의 효율적이고 투명한 운용을 위하여 투자구조, 관리주체 등에 관하여 금융위원회가 정하여 고시하는 기준에 따라 설정된 투자신탁에 투자하는 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_192.MandatoryExemptionFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#224_2-0-1",
+        "KR:decree:010817:20261209#224_2-0-1_3",
+        "KR:decree:010817:20261209#224_2-0-1_4",
+        "KR:decree:010817:20261209#224_2-0-3",
+        "KR:decree:010817:20261209#224_2-0-4"
+      ],
+      "quote": "1. 수익자가 법 제6조제6항 각 호의 어느 하나에 해당하는 자인 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_192.decreeMandatoryTerminationExemption",
+      "nodes": [
+        "KR:decree:010817:20261209#224_2-0",
+        "KR:decree:010817:20261209#224_2-0-1",
+        "KR:decree:010817:20261209#224_2-0-1_2",
+        "KR:decree:010817:20261209#224_2-0-1_3",
+        "KR:decree:010817:20261209#224_2-0-1_4",
+        "KR:decree:010817:20261209#224_2-0-3",
+        "KR:decree:010817:20261209#224_2-0-4"
+      ],
+      "quote": "법 제192조제2항제5호 단서에서 \"대통령령으로 정하는 경우\"란 다음 각 호의 어느 하나에 해당하는 경우를 말한다. <개정 2015.10.23, 2016.6.28, 2016.10.25, 2018.9.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_192.MandatoryTerminationFacts",
+      "nodes": [
+        "KR:act:010513:20261209#192-2",
+        "KR:act:010513:20261209#192-2-1",
+        "KR:act:010513:20261209#192-2-2",
+        "KR:act:010513:20261209#192-2-3",
+        "KR:act:010513:20261209#192-2-4",
+        "KR:act:010513:20261209#192-2-5",
+        "KR:act:010513:20261209#192-2-6"
+      ],
+      "quote": "② 투자신탁을 설정한 집합투자업자는 다음 각 호의 어느 하나에 해당하는 경우에는 지체 없이 투자신탁을 해지하여야 한다. 이 경우 집합투자업자는 그 해지사실을 지체 없이 금융위원회에 보고하여야 한다. <개정 2008.2.29, 2013.5.28, 2015.7.24, 2018.3.27, 2021.4.20>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_192.singleBeneficiaryTerminationGround",
+      "nodes": [
+        "KR:act:010513:20261209#192-2-5",
+        "KR:decree:010817:20261209#224_2-0"
+      ],
+      "quote": "5. 수익자의 총수가 1인이 되는 경우. 다만, 제6조제6항에 따라 인정되거나 건전한 거래질서를 해할 우려가 없는 경우로서 대통령령으로 정하는 경우는 제외한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_192.mandatoryTerminationGround",
+      "nodes": [
+        "KR:act:010513:20261209#192-2",
+        "KR:act:010513:20261209#192-2-1",
+        "KR:act:010513:20261209#192-2-2",
+        "KR:act:010513:20261209#192-2-3",
+        "KR:act:010513:20261209#192-2-4",
+        "KR:act:010513:20261209#192-2-5",
+        "KR:act:010513:20261209#192-2-6"
+      ],
+      "quote": "② 투자신탁을 설정한 집합투자업자는 다음 각 호의 어느 하나에 해당하는 경우에는 지체 없이 투자신탁을 해지하여야 한다. 이 경우 집합투자업자는 그 해지사실을 지체 없이 금융위원회에 보고하여야 한다. <개정 2008.2.29, 2013.5.28, 2015.7.24, 2018.3.27, 2021.4.20>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_192.mandatoryTerminationDutySatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#192-2"
+      ],
+      "quote": "② 투자신탁을 설정한 집합투자업자는 다음 각 호의 어느 하나에 해당하는 경우에는 지체 없이 투자신탁을 해지하여야 한다. 이 경우 집합투자업자는 그 해지사실을 지체 없이 금융위원회에 보고하여야 한다. <개정 2008.2.29, 2013.5.28, 2015.7.24, 2018.3.27, 2021.4.20>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_192.AssetDistributionFacts",
+      "nodes": [
+        "KR:act:010513:20261209#192-3"
+      ],
+      "quote": "③ 투자신탁을 설정한 집합투자업자는 제1항 또는 제2항(제3호를 제외한다)에 따라 투자신탁을 해지하는 경우에는 신탁계약이 정하는 바에 따라 투자신탁재산에 속하는 자산을 해당 수익자에게 지급할 수 있다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_192.assetDistributionPermitted",
+      "nodes": [
+        "KR:act:010513:20261209#192-3"
+      ],
+      "quote": "③ 투자신탁을 설정한 집합투자업자는 제1항 또는 제2항(제3호를 제외한다)에 따라 투자신탁을 해지하는 경우에는 신탁계약이 정하는 바에 따라 투자신탁재산에 속하는 자산을 해당 수익자에게 지급할 수 있다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_192.TerminationApplicationFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#224-1",
+        "KR:decree:010817:20261209#224-1-1",
+        "KR:decree:010817:20261209#224-1-2",
+        "KR:decree:010817:20261209#224-1-3",
+        "KR:decree:010817:20261209#224-1-4",
+        "KR:decree:010817:20261209#224-1-5",
+        "KR:decree:010817:20261209#224-2-1",
+        "KR:decree:010817:20261209#224-2-2",
+        "KR:decree:010817:20261209#224-2-3"
+      ],
+      "quote": "① 법 제192조제1항에 따라 투자신탁의 해지 승인을 신청하려는 자는 다음 각 호의 사항을 기재한 해지승인신청서를 금융위원회에 제출하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_192.decreeApplicationContentsSatisfied",
+      "nodes": [
+        "KR:decree:010817:20261209#224-1",
+        "KR:decree:010817:20261209#224-1-1",
+        "KR:decree:010817:20261209#224-1-2",
+        "KR:decree:010817:20261209#224-1-3",
+        "KR:decree:010817:20261209#224-1-4",
+        "KR:decree:010817:20261209#224-1-5"
+      ],
+      "quote": "① 법 제192조제1항에 따라 투자신탁의 해지 승인을 신청하려는 자는 다음 각 호의 사항을 기재한 해지승인신청서를 금융위원회에 제출하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_192.decreeApplicationAttachmentsSatisfied",
+      "nodes": [
+        "KR:decree:010817:20261209#224-2",
+        "KR:decree:010817:20261209#224-2-1",
+        "KR:decree:010817:20261209#224-2-2",
+        "KR:decree:010817:20261209#224-2-3"
+      ],
+      "quote": "② 제1항에 따른 신청서에는 다음 각 호의 서류를 첨부하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_192.terminationApplicationDutySatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#192-4",
+        "KR:decree:010817:20261209#224-1",
+        "KR:decree:010817:20261209#224-2"
+      ],
+      "quote": "④ 제1항에 따라 해지 승인을 신청하는 경우 신청서의 기재사항 및 첨부서류, 제1항ㆍ제2항에 따라 투자신탁이 해지되는 경우 미수금 및 미지급금 등의 처리방법, 그 밖에 투자신탁의 해지에 관하여 필요한 사항은 대통령령으로 정한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_192.ReceivableTransferFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#224-3"
+      ],
+      "quote": "③ 집합투자업자는 법 제192조제1항 또는 제2항에 따라 투자신탁을 해지하는 경우에 미수금 채권이 있는 때에는 금융위원회가 정하여 고시하는 공정가액으로 투자신탁을 해지하는 날에 그 미수금 채권을 양수하여야 한다. 다만, 그 미수금 채권을 제87조제1항제3호에 따라 거래하는 경우에는 그 거래에 의할 수 있다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_192.decreeReceivableTransferDutySatisfied",
+      "nodes": [
+        "KR:decree:010817:20261209#224-3"
+      ],
+      "quote": "③ 집합투자업자는 법 제192조제1항 또는 제2항에 따라 투자신탁을 해지하는 경우에 미수금 채권이 있는 때에는 금융위원회가 정하여 고시하는 공정가액으로 투자신탁을 해지하는 날에 그 미수금 채권을 양수하여야 한다. 다만, 그 미수금 채권을 제87조제1항제3호에 따라 거래하는 경우에는 그 거래에 의할 수 있다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_192.PayableTransferFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#224-4"
+      ],
+      "quote": "④ 집합투자업자는 법 제192조제1항 또는 제2항에 따라 투자신탁을 해지하는 경우에 미지급금 채무가 있는 때에는 금융위원회가 정하여 고시하는 공정가액으로 투자신탁을 해지하는 날에 그 미지급금 채무를 양수하여야 한다. 다만, 그 미지급금 채무가 확정된 경우로서 제87조제1항제3호에 따라 거래하는 경우에는 그 거래에 의할 수 있다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_192.decreePayableTransferDutySatisfied",
+      "nodes": [
+        "KR:decree:010817:20261209#224-4"
+      ],
+      "quote": "④ 집합투자업자는 법 제192조제1항 또는 제2항에 따라 투자신탁을 해지하는 경우에 미지급금 채무가 있는 때에는 금융위원회가 정하여 고시하는 공정가액으로 투자신탁을 해지하는 날에 그 미지급금 채무를 양수하여야 한다. 다만, 그 미지급금 채무가 확정된 경우로서 제87조제1항제3호에 따라 거래하는 경우에는 그 거래에 의할 수 있다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_192.terminationDebtTreatmentSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#192-4",
+        "KR:decree:010817:20261209#224-3",
+        "KR:decree:010817:20261209#224-4"
+      ],
+      "quote": "④ 제1항에 따라 해지 승인을 신청하는 경우 신청서의 기재사항 및 첨부서류, 제1항ㆍ제2항에 따라 투자신탁이 해지되는 경우 미수금 및 미지급금 등의 처리방법, 그 밖에 투자신탁의 해지에 관하여 필요한 사항은 대통령령으로 정한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_192.PartialTerminationFacts",
+      "nodes": [
+        "KR:act:010513:20261209#192-5",
+        "KR:decree:010817:20261209#225-0-1",
+        "KR:decree:010817:20261209#225-0-2",
+        "KR:decree:010817:20261209#225-0-3"
+      ],
+      "quote": "⑤ 투자신탁을 설정한 집합투자업자는 수익자의 환매청구에 응하는 등 대통령령으로 정하는 경우에는 투자신탁의 일부를 해지할 수 있다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_192.decreePartialTerminationGround",
+      "nodes": [
+        "KR:decree:010817:20261209#225-0",
+        "KR:decree:010817:20261209#225-0-1",
+        "KR:decree:010817:20261209#225-0-2",
+        "KR:decree:010817:20261209#225-0-3"
+      ],
+      "quote": "법 제192조제5항에서 \"대통령령으로 정하는 경우\"란 다음 각 호의 어느 하나에 해당하는 경우를 말한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_192.partialTerminationPermitted",
+      "nodes": [
+        "KR:act:010513:20261209#192-5",
+        "KR:decree:010817:20261209#225-0"
+      ],
+      "quote": "⑤ 투자신탁을 설정한 집합투자업자는 수익자의 환매청구에 응하는 등 대통령령으로 정하는 경우에는 투자신탁의 일부를 해지할 수 있다."
+    }
+  ],
+  "assumptions": [
+    {
+      "lean_name": "KR.Act_010513.Art_192.smallTrustAtAnniversary",
+      "node": "KR:decree:010817:20261209#223-0-3",
+      "what": "설정 1년 또는 제81조제3항제1호 집합투자기구의 설정 2년 해당일 계산 결과를 입력. 원본액은 원 단위 비교."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_192.smallTrustForContinuousMonth",
+      "node": "KR:decree:010817:20261209#223-0-4",
+      "what": "제3호의 추가 모집 가능 투자신탁 한정(이하 이 조에서 같다)을 제4호에도 적용. 해당 기념일 경과 후 1개월간 연속 충족 여부를 입력."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_192.singleBeneficiaryTerminationGround",
+      "node": "KR:act:010513:20261209#192-2-5",
+      "what": "제6조제6항 인정과 (건전한 거래질서 위해 우려 없음 및 시행령 해당)을 별도 대안으로 둠."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_192.decreeMandatoryTerminationExemption",
+      "node": "KR:decree:010817:20261209#224_2-0-1_3",
+      "what": "제1호의2 투자신탁 해당 여부는 참조 결과 입력."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_192.decreePartialTerminationGround",
+      "node": "KR:decree:010817:20261209#225-0-3",
+      "what": "다른 조문 모듈에 대한 독립 빌드를 유지하기 위해 제191조제1항 청구 성립 결과를 사실 입력으로 받음."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_192.mandatoryTerminationGround",
+      "node": "KR:act:010513:20261209#192-2",
+      "what": "본문 주체 「투자신탁을 설정한 집합투자업자」를 주체 칸(managerEstablishedInvestmentTrust)으로 사유와 함께 검. 따로 옮겨 비교에서 주체 칸을 빼고 사유만 본 나 쪽과 갈렸고, 오케가 원문과 맞대 이 읽기를 유지함(2026-12-10)."
+    }
+  ],
+  "numbers_not_from_text": [
+    {
+      "lean_name": "KR.Act_010513.Art_192.principalBelowFiftyEok",
+      "value": "5000000000",
+      "why": "원문 50억원을 원 단위로 환산."
+    }
+  ],
+  "review_queue": [],
+  "test_inputs": [],
+  "field_spans": [
+    {
+      "field": "SmallTrustFacts.nonPrivateInvestmentTrust",
+      "node": "KR:decree:010817:20261209#223-0-3",
+      "span": "사모집합투자기구가 아닌 투자신탁"
+    },
+    {
+      "field": "SmallTrustFacts.canAdditionallyRaiseInvestmentWhileExisting",
+      "node": "KR:decree:010817:20261209#223-0-3",
+      "span": "존속하는 동안 투자금을 추가로 모집할 수 있는 투자신탁으로 한정한다"
+    },
+    {
+      "field": "SmallTrustFacts.principalBelowFiftyEokOnApplicableFirstOrSecondAnniversary",
+      "node": "KR:decree:010817:20261209#223-0-3",
+      "span": "설정한 후 1년(제81조제3항제1호의 집합투자기구의 경우에는 설정 이후 2년)이 되는 날에 원본액이 50억원 미만인 경우"
+    },
+    {
+      "field": "SmallTrustFacts.principalContinuouslyBelowFiftyEokForOneMonthAfterApplicableFirstOrSecondAnniversary",
+      "node": "KR:decree:010817:20261209#223-0-4",
+      "span": "사모집합투자기구가 아닌 투자신탁을 설정하고 1년(제81조제3항제1호의 집합투자기구의 경우에는 설정 이후 2년)이 지난 후 1개월간 계속하여 투자신탁의 원본액이 50억원 미만인 경우"
+    },
+    {
+      "field": "ApprovalExemptionFacts.allBeneficiariesConsented",
+      "node": "KR:decree:010817:20261209#223-0-1",
+      "span": "수익자 전원이 동의한 경우"
+    },
+    {
+      "field": "ApprovalExemptionFacts.receivedRedemptionClaimsForAllBeneficiarySecuritiesOfThatTrustAndIntendsToTerminateTrustContract",
+      "node": "KR:decree:010817:20261209#223-0-2",
+      "span": "해당 투자신탁의 수익증권 전부에 대한 환매의 청구를 받아 신탁계약을 해지하려는 경우"
+    },
+    {
+      "field": "ApprovalExemptionFacts.satisfiesFscNotifiedCriteria",
+      "node": "KR:decree:010817:20261209#223-0",
+      "span": "금융위원회가 정하여 고시하는 기준을 충족"
+    },
+    {
+      "field": "VoluntaryTerminationFacts.managerEstablishedInvestmentTrust",
+      "node": "KR:act:010513:20261209#192-1",
+      "span": "투자신탁을 설정한 집합투자업자"
+    },
+    {
+      "field": "VoluntaryTerminationFacts.obtainedFscApprovalToTerminateInvestmentTrust",
+      "node": "KR:act:010513:20261209#192-1",
+      "span": "금융위원회의 승인을 받아 투자신탁을 해지"
+    },
+    {
+      "field": "VoluntaryTerminationFacts.noRiskOfHarmingBeneficiariesInterests",
+      "node": "KR:act:010513:20261209#192-1",
+      "span": "수익자의 이익을 해할 우려가 없는 경우"
+    },
+    {
+      "field": "VoluntaryTerminationFacts.terminatedInvestmentTrustWithoutFscApproval",
+      "node": "KR:act:010513:20261209#192-1",
+      "span": "금융위원회의 승인을 받지 아니하고 투자신탁을 해지"
+    },
+    {
+      "field": "VoluntaryTerminationFacts.reportedThatTerminationToFscWithoutDelay",
+      "node": "KR:act:010513:20261209#192-1",
+      "span": "그 해지사실을 지체 없이 금융위원회에 보고"
+    },
+    {
+      "field": "SpecialBeneficiaryFacts.beneficiaryIsSchoolCorporationUnderPrivateSchoolAct2_2",
+      "node": "KR:decree:010817:20261209#224_2-0-1_2-1",
+      "span": "「사립학교법」 제2조제2호에 따른 학교법인"
+    },
+    {
+      "field": "SpecialBeneficiaryFacts.beneficiaryIsPublicInterestCorporationUnderPublicInterestCorporationAct2",
+      "node": "KR:decree:010817:20261209#224_2-0-1_2-2",
+      "span": "「공익법인 설립ㆍ운영에 관한 법률」 제2조에 따른 공익법인"
+    },
+    {
+      "field": "SpecialBeneficiaryFacts.beneficiaryIsInHouseLaborWelfareFundCorporationUnderLaborWelfareAct52_2",
+      "node": "KR:decree:010817:20261209#224_2-0-1_2-3",
+      "span": "「근로복지기본법」 제52조제2항에 따른 사내근로복지기금법인"
+    },
+    {
+      "field": "SpecialBeneficiaryFacts.beneficiaryIsPersonUnderDecree10_3_13",
+      "node": "KR:decree:010817:20261209#224_2-0-1_2-4",
+      "span": "제10조제3항제13호에 해당하는 자"
+    },
+    {
+      "field": "SpecialBeneficiaryFacts.beneficiaryIsPersonNotifiedByFsc",
+      "node": "KR:decree:010817:20261209#224_2-0-1_2-5",
+      "span": "그 밖에 자금 운용의 공공성 등을 고려하여 금융위원회가 정하여 고시하는 자"
+    },
+    {
+      "field": "SpecialBeneficiaryFacts.beneficiaryInvestsInTrustEstablishedUnderFscNotifiedStandardsOnInvestmentStructureManagementEtc",
+      "node": "KR:decree:010817:20261209#224_2-0-1_2",
+      "span": "자금의 효율적이고 투명한 운용을 위하여 투자구조, 관리주체 등에 관하여 금융위원회가 정하여 고시하는 기준에 따라 설정된 투자신탁에 투자하는 경우"
+    },
+    {
+      "field": "MandatoryExemptionFacts.beneficiaryIsPersonUnderAnyItemOfAct6_6",
+      "node": "KR:decree:010817:20261209#224_2-0-1",
+      "span": "수익자가 법 제6조제6항 각 호의 어느 하나에 해당하는 자인 경우"
+    },
+    {
+      "field": "MandatoryExemptionFacts.beneficiaryIsInvestmentTrustUnderItem1_2",
+      "node": "KR:decree:010817:20261209#224_2-0-1_3",
+      "span": "수익자가 제1호의2에 따른 투자신탁인 경우"
+    },
+    {
+      "field": "MandatoryExemptionFacts.beneficiaryIsInvestmentCompanyEstablishedUnder231_2Item1_2",
+      "node": "KR:decree:010817:20261209#224_2-0-1_4",
+      "span": "수익자가 제231조의2제1호의2에 따라 설립된 투자회사인 경우"
+    },
+    {
+      "field": "MandatoryExemptionFacts.oneMonthNotElapsedSinceInitialInvestmentTrustEstablishment",
+      "node": "KR:decree:010817:20261209#224_2-0-3",
+      "span": "투자신탁이 최초 설정일부터 1개월이 지나지 아니한 경우"
+    },
+    {
+      "field": "MandatoryExemptionFacts.oneMonthNotElapsedSinceInvestmentTrustBeneficiaryCountBecameOne",
+      "node": "KR:decree:010817:20261209#224_2-0-4",
+      "span": "투자신탁의 수익자 총수가 1인이 된 날부터 1개월이 지나지 아니한 경우"
+    },
+    {
+      "field": "MandatoryTerminationFacts.managerEstablishedInvestmentTrust",
+      "node": "KR:act:010513:20261209#192-2",
+      "span": "투자신탁을 설정한 집합투자업자"
+    },
+    {
+      "field": "MandatoryTerminationFacts.trustContractPeriodSpecifiedInTrustContractEnded",
+      "node": "KR:act:010513:20261209#192-2-1",
+      "span": "신탁계약에서 정한 신탁계약기간의 종료"
+    },
+    {
+      "field": "MandatoryTerminationFacts.beneficiaryMeetingResolvedInvestmentTrustTermination",
+      "node": "KR:act:010513:20261209#192-2-2",
+      "span": "수익자총회의 투자신탁 해지 결의"
+    },
+    {
+      "field": "MandatoryTerminationFacts.investmentTrustAbsorbedByMerger",
+      "node": "KR:act:010513:20261209#192-2-3",
+      "span": "투자신탁의 피흡수합병"
+    },
+    {
+      "field": "MandatoryTerminationFacts.investmentTrustRegistrationRevoked",
+      "node": "KR:act:010513:20261209#192-2-4",
+      "span": "투자신탁의 등록 취소"
+    },
+    {
+      "field": "MandatoryTerminationFacts.beneficiaryCountBecameOne",
+      "node": "KR:act:010513:20261209#192-2-5",
+      "span": "수익자의 총수가 1인이 되는 경우"
+    },
+    {
+      "field": "MandatoryTerminationFacts.recognizedUnderAct6_6",
+      "node": "KR:act:010513:20261209#192-2-5",
+      "span": "제6조제6항에 따라 인정"
+    },
+    {
+      "field": "MandatoryTerminationFacts.noRiskOfHarmingSoundTradingOrder",
+      "node": "KR:act:010513:20261209#192-2-5",
+      "span": "건전한 거래질서를 해할 우려가 없는 경우"
+    },
+    {
+      "field": "MandatoryTerminationFacts.receivedTerminationOrderUnder249_9_1ForGeneralPrivateFundThatIsInvestmentTrust",
+      "node": "KR:act:010513:20261209#192-2-6",
+      "span": "제249조의9제1항에 따라 투자신탁인 일반 사모집합투자기구의 해지 명령을 받은 경우"
+    },
+    {
+      "field": "MandatoryTerminationFacts.terminatedInvestmentTrustWithoutDelay",
+      "node": "KR:act:010513:20261209#192-2",
+      "span": "지체 없이 투자신탁을 해지"
+    },
+    {
+      "field": "MandatoryTerminationFacts.reportedThatTerminationToFscWithoutDelay",
+      "node": "KR:act:010513:20261209#192-2",
+      "span": "그 해지사실을 지체 없이 금융위원회에 보고"
+    },
+    {
+      "field": "AssetDistributionFacts.managerEstablishedInvestmentTrust",
+      "node": "KR:act:010513:20261209#192-3",
+      "span": "투자신탁을 설정한 집합투자업자"
+    },
+    {
+      "field": "AssetDistributionFacts.terminatesUnderParagraph1",
+      "node": "KR:act:010513:20261209#192-3",
+      "span": "제1항 또는 제2항(제3호를 제외한다)에 따라 투자신탁을 해지하는 경우"
+    },
+    {
+      "field": "AssetDistributionFacts.terminatesUnderParagraph2OtherThanItem3",
+      "node": "KR:act:010513:20261209#192-3",
+      "span": "제2항(제3호를 제외한다)에 따라 투자신탁을 해지하는 경우"
+    },
+    {
+      "field": "AssetDistributionFacts.paysInvestmentTrustPropertyAssetsToRelevantBeneficiaryAccordingToTrustContract",
+      "node": "KR:act:010513:20261209#192-3",
+      "span": "신탁계약이 정하는 바에 따라 투자신탁재산에 속하는 자산을 해당 수익자에게 지급"
+    },
+    {
+      "field": "TerminationApplicationFacts.applicantSeekingInvestmentTrustTerminationApprovalUnder192_1",
+      "node": "KR:decree:010817:20261209#224-1",
+      "span": "법 제192조제1항에 따라 투자신탁의 해지 승인을 신청하려는 자"
+    },
+    {
+      "field": "TerminationApplicationFacts.submittedTerminationApprovalApplicationToFsc",
+      "node": "KR:decree:010817:20261209#224-1",
+      "span": "해지승인신청서를 금융위원회에 제출"
+    },
+    {
+      "field": "TerminationApplicationFacts.statesTargetInvestmentTrustDetails",
+      "node": "KR:decree:010817:20261209#224-1-1",
+      "span": "해지대상 투자신탁에 관한 사항"
+    },
+    {
+      "field": "TerminationApplicationFacts.statesInvestmentTrustTerminationReason",
+      "node": "KR:decree:010817:20261209#224-1-2",
+      "span": "투자신탁의 해지사유"
+    },
+    {
+      "field": "TerminationApplicationFacts.statesTargetTrustManagerAndTrusteeAndInvestmentTraderAndBrokerDetails",
+      "node": "KR:decree:010817:20261209#224-1-3",
+      "span": "해지대상 투자신탁의 집합투자업자, 신탁업자, 투자매매업자 및 투자중개업자에 관한 사항"
+    },
+    {
+      "field": "TerminationApplicationFacts.statesBeneficiaryDetails",
+      "node": "KR:decree:010817:20261209#224-1-4",
+      "span": "수익자에 관한 사항"
+    },
+    {
+      "field": "TerminationApplicationFacts.statesOtherFscNotifiedMatters",
+      "node": "KR:decree:010817:20261209#224-1-5",
+      "span": "그 밖에 수익자를 보호하기 위하여 필요한 사항으로서 금융위원회가 정하여 고시하는 사항"
+    },
+    {
+      "field": "TerminationApplicationFacts.attachedDocumentsProvingManagersTerminationDecision",
+      "node": "KR:decree:010817:20261209#224-2-1",
+      "span": "집합투자업자의 해지결정을 증명할 수 있는 서류"
+    },
+    {
+      "field": "TerminationApplicationFacts.attachedFundPropertyStatementAsOfDayBeforeApprovalApplication",
+      "node": "KR:decree:010817:20261209#224-2-2",
+      "span": "승인신청일 전날의 집합투자재산명세서"
+    },
+    {
+      "field": "TerminationApplicationFacts.attachedOtherFscNotifiedDocuments",
+      "node": "KR:decree:010817:20261209#224-2-3",
+      "span": "그 밖에 해지승인의 심사에 필요한 서류로서 금융위원회가 정하여 고시하는 서류"
+    },
+    {
+      "field": "ReceivableTransferFacts.managerTerminatesTrustUnder192_1Or2",
+      "node": "KR:decree:010817:20261209#224-3",
+      "span": "집합투자업자는 법 제192조제1항 또는 제2항에 따라 투자신탁을 해지하는 경우"
+    },
+    {
+      "field": "ReceivableTransferFacts.hasReceivableClaim",
+      "node": "KR:decree:010817:20261209#224-3",
+      "span": "미수금 채권이 있는 때"
+    },
+    {
+      "field": "ReceivableTransferFacts.acquiredThatReceivableClaimOnTrustTerminationDayAtFscNotifiedFairValue",
+      "node": "KR:decree:010817:20261209#224-3",
+      "span": "금융위원회가 정하여 고시하는 공정가액으로 투자신탁을 해지하는 날에 그 미수금 채권을 양수"
+    },
+    {
+      "field": "ReceivableTransferFacts.tradesThatReceivableClaimUnder87_1_3",
+      "node": "KR:decree:010817:20261209#224-3",
+      "span": "그 미수금 채권을 제87조제1항제3호에 따라 거래하는 경우"
+    },
+    {
+      "field": "PayableTransferFacts.managerTerminatesTrustUnder192_1Or2",
+      "node": "KR:decree:010817:20261209#224-4",
+      "span": "집합투자업자는 법 제192조제1항 또는 제2항에 따라 투자신탁을 해지하는 경우"
+    },
+    {
+      "field": "PayableTransferFacts.hasPayableDebt",
+      "node": "KR:decree:010817:20261209#224-4",
+      "span": "미지급금 채무가 있는 때"
+    },
+    {
+      "field": "PayableTransferFacts.assumedThatPayableDebtOnTrustTerminationDayAtFscNotifiedFairValue",
+      "node": "KR:decree:010817:20261209#224-4",
+      "span": "금융위원회가 정하여 고시하는 공정가액으로 투자신탁을 해지하는 날에 그 미지급금 채무를 양수"
+    },
+    {
+      "field": "PayableTransferFacts.thatPayableDebtIsFinalized",
+      "node": "KR:decree:010817:20261209#224-4",
+      "span": "그 미지급금 채무가 확정된 경우"
+    },
+    {
+      "field": "PayableTransferFacts.tradesThatPayableDebtUnder87_1_3",
+      "node": "KR:decree:010817:20261209#224-4",
+      "span": "제87조제1항제3호에 따라 거래하는 경우"
+    },
+    {
+      "field": "PartialTerminationFacts.managerEstablishedInvestmentTrust",
+      "node": "KR:act:010513:20261209#192-5",
+      "span": "투자신탁을 설정한 집합투자업자"
+    },
+    {
+      "field": "PartialTerminationFacts.issuedBeneficiarySecuritiesRemainUnsold",
+      "node": "KR:decree:010817:20261209#225-0-1",
+      "span": "발행한 수익증권이 판매되지 아니한 경우"
+    },
+    {
+      "field": "PartialTerminationFacts.beneficiaryRequestedRedemptionOfBeneficiarySecurities",
+      "node": "KR:decree:010817:20261209#225-0-2",
+      "span": "수익자가 수익증권의 환매를 청구한 경우"
+    },
+    {
+      "field": "PartialTerminationFacts.beneficiaryClaimedPurchaseOfBeneficiarySecuritiesUnder191_1",
+      "node": "KR:decree:010817:20261209#225-0-3",
+      "span": "법 제191조제1항에 따라 수익자가 수익증권의 매수를 청구한 경우"
+    }
+  ]
+}

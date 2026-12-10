@@ -1,0 +1,38 @@
+field	node	span
+CorporationSubjectFacts.isCorporation	KR:act:010513:20261209#180_6-1	대통령령으로 정하는 상장증권을 차입공매도하려는 법인
+CorporationSubjectFacts.intendsBorrowedShortSale	KR:act:010513:20261209#180_6-1	대통령령으로 정하는 상장증권을 차입공매도하려는 법인
+CorporationSubjectFacts.listedShareCertificate	KR:act:010513:20261209#180_6-1	대통령령으로 정하는 상장증권
+CorporationSubjectFacts.listedShareCertificate	KR:decree:010817:20261209#208_7-1	상장주권
+CategoryFacts.netPositionReportingCorporation	KR:decree:010817:20261209#208_7-2-1	차입공매도를 하려는 법인 중 법 제180조의2제1항에 따라 순보유잔고의 보고를 해야 하는 법인(이하 "순보유잔고보고법인"이라 한다)
+CategoryFacts.doesDecree208_2Para1Item2Trade	KR:decree:010817:20261209#208_7-2-1	제208조의2제1항제2호ㆍ제3호에 해당하는 거래를 하는 법인
+CategoryFacts.doesDecree208_2Para1Item3Trade	KR:decree:010817:20261209#208_7-2-1	제208조의2제1항제2호ㆍ제3호에 해당하는 거래를 하는 법인
+CategoryFacts.listedSharesIntendedForBorrowedShortSaleTransferredToAccountBeforeBorrowedShortSale	KR:decree:010817:20261209#208_7-2-1	차입공매도를 하기 전 또는 차입공매도를 위탁하기 전에 차입공매도를 하려는 상장주권을 계좌에 대체한 법인
+CategoryFacts.listedSharesIntendedForBorrowedShortSaleTransferredToAccountBeforeEntrustingBorrowedShortSale	KR:decree:010817:20261209#208_7-2-1	차입공매도를 하기 전 또는 차입공매도를 위탁하기 전에 차입공매도를 하려는 상장주권을 계좌에 대체한 법인
+ProcedureFacts.personnelStandardsAndProceduresEstablished	KR:decree:010817:20261209#208_7-2-1-1	다음의 사항을 포함하여 임직원이 공매도 관련 직무를 수행할 때 준수해야 할 기준 및 절차를 마련할 것
+ProcedureFacts.rolesAndResponsibilitiesCovered	KR:decree:010817:20261209#208_7-2-1-1	공매도 관련 직무를 수행하는 임직원의 역할과 책임에 관한 사항
+ProcedureFacts.balancesByIssueManagementCovered	KR:decree:010817:20261209#208_7-2-1-1	종목별 잔고의 관리에 관한 사항
+ProcedureFacts.shortSaleTransactionsRecordingAndRetentionCovered	KR:decree:010817:20261209#208_7-2-1-1	공매도 거래내역, 대차거래정보(제208조의5제1항 각 호의 거래정보를 말한다. 이하 이 조에서 같다) 및 그 밖에 금융위원회가 정하여 고시하는 사항의 기록 및 보관에 관한 사항
+ProcedureFacts.lendingInfoRecordingAndRetentionCovered	KR:decree:010817:20261209#208_7-2-1-1	공매도 거래내역, 대차거래정보(제208조의5제1항 각 호의 거래정보를 말한다. 이하 이 조에서 같다) 및 그 밖에 금융위원회가 정하여 고시하는 사항의 기록 및 보관에 관한 사항
+ProcedureFacts.otherFscNotifiedMattersRecordingAndRetentionCovered	KR:decree:010817:20261209#208_7-2-1-1	공매도 거래내역, 대차거래정보(제208조의5제1항 각 호의 거래정보를 말한다. 이하 이 조에서 같다) 및 그 밖에 금융위원회가 정하여 고시하는 사항의 기록 및 보관에 관한 사항
+ProcedureFacts.shortSaleRecordTermAtLeastFiveYears	KR:decree:010817:20261209#208_7-2-1-1	공매도 거래내역의 보관기간은 5년 이상으로 해야 한다
+ProcedureFacts.systemEstablishmentAndOperationCovered	KR:decree:010817:20261209#208_7-2-1-1	나목에 따른 전산설비의 구축ㆍ운영에 관한 사항
+SystemFacts.computerSystemEstablished	KR:decree:010817:20261209#208_7-2-1-2	종목별로 잔고를 관리하고 차입공매도에 해당하지 않는 공매도(이하 "무차입공매도"라 한다)를 차단할 수 있는 전산설비를 구축ㆍ운영할 것
+SystemFacts.computerSystemOperated	KR:decree:010817:20261209#208_7-2-1-2	종목별로 잔고를 관리하고 차입공매도에 해당하지 않는 공매도(이하 "무차입공매도"라 한다)를 차단할 수 있는 전산설비를 구축ㆍ운영할 것
+SystemFacts.managesBalancesByIssue	KR:decree:010817:20261209#208_7-2-1-2	종목별로 잔고를 관리하고
+SystemFacts.canBlockNakedShortSales	KR:decree:010817:20261209#208_7-2-1-2	차입공매도에 해당하지 않는 공매도(이하 "무차입공매도"라 한다)를 차단할 수 있는 전산설비
+VerificationRequestFacts.investmentBrokerEntrustedWithBorrowedShortSaleRequestedForParagraphThreeVerification	KR:decree:010817:20261209#208_7-2-1-3	차입공매도를 위탁받은 투자중개업자가 제3항에 따른 확인을 위하여 요청한 경우
+VerificationRequestFacts.requestedMaterialsSubmitted	KR:decree:010817:20261209#208_7-2-1-3	차입공매도를 위탁받은 투자중개업자가 제3항에 따른 확인을 위하여 요청한 경우 해당 자료를 제출할 것
+DailySubmissionFacts.balancesByIssueInfoSubmitted	KR:decree:010817:20261209#208_7-2-1-4	매 영업일의 종목별 잔고 정보
+DailySubmissionFacts.lendingInfoSubmitted	KR:decree:010817:20261209#208_7-2-1-4	매 영업일의 종목별 잔고 정보, 대차거래정보 및 그 밖에 한국거래소가 요구하는 정보를 해당 영업일의 다음 2영업일까지 한국거래소에 제출할 것
+DailySubmissionFacts.otherKrxRequestedInfoSubmitted	KR:decree:010817:20261209#208_7-2-1-4	그 밖에 한국거래소가 요구하는 정보
+DailySubmissionFacts.submittedToKrx	KR:decree:010817:20261209#208_7-2-1-4	매 영업일의 종목별 잔고 정보, 대차거래정보 및 그 밖에 한국거래소가 요구하는 정보를 해당 영업일의 다음 2영업일까지 한국거래소에 제출할 것
+DailySubmissionFacts.bySecondNextBusinessDay	KR:decree:010817:20261209#208_7-2-1-4	해당 영업일의 다음 2영업일까지
+ReporterNotificationFacts.becameNetPositionReportingCorporation	KR:decree:010817:20261209#208_7-2-1-5	순보유잔고의 변동 등으로 순보유잔고보고법인에 해당하게 된 때
+ReporterNotificationFacts.investmentBrokerNotifiedOfBecomingNetPositionReportingCorporation	KR:decree:010817:20261209#208_7-2-1-5	순보유잔고의 변동 등으로 순보유잔고보고법인에 해당하게 된 때에는 그 사실을 투자중개업자에게 알릴 것
+BrokerSubjectFacts.isInvestmentBroker	KR:act:010513:20261209#180_6-2	투자중개업자
+BrokerSubjectFacts.entrustedShortSaleByCorporation	KR:act:010513:20261209#180_6-2	법인으로부터 공매도의 위탁을 받는 경우
+BrokerSubjectFacts.entrustedBorrowedShortSaleByCorporation	KR:decree:010817:20261209#208_7-3	법인으로부터 차입공매도의 위탁을 받은 투자중개업자
+BrokerVerificationFacts.checkedWhetherCorporationImplementedDecreeMeasures	KR:decree:010817:20261209#208_7-3	해당 법인이 제2항에 따른 조치를 하였는지 확인해야 하며
+BrokerVerificationFacts.verifiedEveryTwelveMonths	KR:decree:010817:20261209#208_7-3	12개월마다 해당 법인이 제2항에 따른 조치를 하였는지 확인해야 하며
+BrokerVerificationFacts.verificationResultSubmittedToFssGovernor	KR:decree:010817:20261209#208_7-3	이를 확인한 날부터 1개월 이내에 그 결과를 금융감독원장에게 제출해야 한다
+BrokerVerificationFacts.resultSubmittedWithinOneMonthAfterVerification	KR:decree:010817:20261209#208_7-3	이를 확인한 날부터 1개월 이내에 그 결과를 금융감독원장에게 제출해야 한다

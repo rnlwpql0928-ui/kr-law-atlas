@@ -1,0 +1,39 @@
+CMP excludedLiquidityMarketMakingTrade inputs=128 diff=0 exhaustive=true
+CMP excludedHedgingTrade inputs=128 diff=0 exhaustive=true
+CMP excludedOtherTrade inputs=128 diff=0 exhaustive=true
+CMP excludedTrade inputs=128 diff=0 exhaustive=true
+CMP sellerEligible inputs=256 diff=0 exhaustive=true
+CMP retentionPeriodMet inputs=10 diff=0 exhaustive=false
+CMP ownAccountCountable inputs=4 diff=0 exhaustive=true
+CMP unrepaidBorrowingCountable inputs=4 diff=0 exhaustive=true
+CMP negativeRatio inputs=496 diff=0 exhaustive=false
+CMP ratioMagnitudeAtLeastOneTenThousandth inputs=153 diff=0 exhaustive=false
+CMP dailyNetBalanceValuationUnderFscNotifiedMethodAtLeastOneHundredMillion inputs=17 diff=0 exhaustive=false
+CMP dailyNetBalanceValuationUnderFscNotifiedMethodAtLeastOneBillion inputs=19 diff=0 exhaustive=false
+CMP reportThresholdItemOne inputs=16 diff=0 exhaustive=true
+CMP reportThresholdItemTwo inputs=16 diff=0 exhaustive=true
+CMP reportThreshold inputs=16 diff=0 exhaustive=true
+CMP reportRequired inputs=4096 diff=0 exhaustive=true
+CMP reportDeliveryComplete inputs=16 diff=0 exhaustive=true
+CMP correctionOrderGrounds inputs=32 diff=14 exhaustive=true
+DIFF correctionOrderGrounds A=false B=true input=f.reportSubmittedUnderParagraphOne=false, f.falseEntry=true, f.falseDisplay=true, f.omittedRequiredEntry=true, f.correctionReasonPresented=true
+DIFF correctionOrderGrounds A=false B=true input=f.reportSubmittedUnderParagraphOne=false, f.falseEntry=true, f.falseDisplay=true, f.omittedRequiredEntry=true, f.correctionReasonPresented=false
+DIFF correctionOrderGrounds A=false B=true input=f.reportSubmittedUnderParagraphOne=false, f.falseEntry=true, f.falseDisplay=true, f.omittedRequiredEntry=false, f.correctionReasonPresented=true
+DIFF correctionOrderGrounds A=false B=true input=f.reportSubmittedUnderParagraphOne=false, f.falseEntry=true, f.falseDisplay=true, f.omittedRequiredEntry=false, f.correctionReasonPresented=false
+DIFF correctionOrderGrounds A=false B=true input=f.reportSubmittedUnderParagraphOne=false, f.falseEntry=true, f.falseDisplay=false, f.omittedRequiredEntry=true, f.correctionReasonPresented=true
+CMP correctionOrderConditions inputs=32 diff=0 exhaustive=true
+CMP retentionRequired inputs=32 diff=0 exhaustive=true
+CMP retentionCompleted inputs=32 diff=24 exhaustive=true
+DIFF retentionCompleted A=true B=false input=f.professionalInvestor=true, f.reportDutyUnderParagraphOne=false, f.calculationRecordsRetainedForPrescribedPeriod=true, f.fscRequestedCalculationRecords=true, f.submittedCalculationRecordsWithoutDelay=true
+DIFF retentionCompleted A=true B=false input=f.professionalInvestor=true, f.reportDutyUnderParagraphOne=false, f.calculationRecordsRetainedForPrescribedPeriod=true, f.fscRequestedCalculationRecords=true, f.submittedCalculationRecordsWithoutDelay=false
+DIFF retentionCompleted A=true B=false input=f.professionalInvestor=true, f.reportDutyUnderParagraphOne=false, f.calculationRecordsRetainedForPrescribedPeriod=true, f.fscRequestedCalculationRecords=false, f.submittedCalculationRecordsWithoutDelay=true
+DIFF retentionCompleted A=true B=false input=f.professionalInvestor=true, f.reportDutyUnderParagraphOne=false, f.calculationRecordsRetainedForPrescribedPeriod=true, f.fscRequestedCalculationRecords=false, f.submittedCalculationRecordsWithoutDelay=false
+DIFF retentionCompleted A=true B=false input=f.professionalInvestor=true, f.reportDutyUnderParagraphOne=false, f.calculationRecordsRetainedForPrescribedPeriod=false, f.fscRequestedCalculationRecords=true, f.submittedCalculationRecordsWithoutDelay=true
+CMP recordSubmissionRequired inputs=32 diff=0 exhaustive=true
+CMP promptRecordSubmission inputs=32 diff=28 exhaustive=true
+DIFF promptRecordSubmission A=true B=false input=f.professionalInvestor=true, f.reportDutyUnderParagraphOne=true, f.calculationRecordsRetainedForPrescribedPeriod=true, f.fscRequestedCalculationRecords=false, f.submittedCalculationRecordsWithoutDelay=true
+DIFF promptRecordSubmission A=true B=false input=f.professionalInvestor=true, f.reportDutyUnderParagraphOne=true, f.calculationRecordsRetainedForPrescribedPeriod=true, f.fscRequestedCalculationRecords=false, f.submittedCalculationRecordsWithoutDelay=false
+DIFF promptRecordSubmission A=true B=false input=f.professionalInvestor=true, f.reportDutyUnderParagraphOne=true, f.calculationRecordsRetainedForPrescribedPeriod=false, f.fscRequestedCalculationRecords=false, f.submittedCalculationRecordsWithoutDelay=true
+DIFF promptRecordSubmission A=true B=false input=f.professionalInvestor=true, f.reportDutyUnderParagraphOne=true, f.calculationRecordsRetainedForPrescribedPeriod=false, f.fscRequestedCalculationRecords=false, f.submittedCalculationRecordsWithoutDelay=false
+DIFF promptRecordSubmission A=true B=false input=f.professionalInvestor=true, f.reportDutyUnderParagraphOne=false, f.calculationRecordsRetainedForPrescribedPeriod=true, f.fscRequestedCalculationRecords=true, f.submittedCalculationRecordsWithoutDelay=true
+CMP_TOTAL functions=23 compared=23 skipped=0 with_diff=3

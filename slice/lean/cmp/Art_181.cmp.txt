@@ -1,0 +1,2 @@
+CMP commercialAndCivilActsApply inputs=4 diff=0 exhaustive=true
+CMP_TOTAL functions=1 compared=1 skipped=0 with_diff=0

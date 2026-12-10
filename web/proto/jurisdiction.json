@@ -1,0 +1,15 @@
+{
+  "schema": "law-atlas.jurisdiction.v0",
+  "country": "KR",
+  "name": "대한민국",
+  "source_note": "열 이름은 국가법령정보센터 법령통계 화면(https://www.law.go.kr/lawStatistics.do?menuId=13&subMenuId=557)과 법령 체계도 응답의 「종류」 값에서 가져왔다. 열 순서는 초안 3절의 가정이다.",
+  "columns": [
+    { "key": "constitution", "label": "헌법", "tiers": ["constitution"], "kind_names": ["헌법"] },
+    { "key": "act", "label": "법률", "tiers": ["act"], "kind_names": ["법률"] },
+    { "key": "decree", "label": "대통령령", "tiers": ["decree"], "kind_names": ["대통령령"] },
+    { "key": "rule", "label": "총리령·부령", "tiers": ["rule"], "kind_names": ["총리령", "부령"] },
+    { "key": "admin_rule", "label": "행정규칙", "tiers": ["admin_rule"], "kind_names": ["고시", "훈령", "예규", "세칙"] },
+    { "key": "ordinance", "label": "자치법규", "tiers": ["ordinance"], "kind_names": ["조례", "규칙"] }
+  ],
+  "level_names": ["조", "항", "호", "목"]
+}

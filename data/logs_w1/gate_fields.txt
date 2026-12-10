@@ -1,0 +1,31 @@
+    Finished `release` profile [optimized] target(s) in 0.04s
+     Running `target\release\lawgate.exe fields --lean-root D:\law-atlas\slice\lean --sources D:\law-atlas\slice\lean\sources --graph D:\law-atlas\data\graph --report D:\law-atlas\data\logs_w1\fields_report.txt`
+FIELDS LawSlice/KR/Act_010513/Art_172.lean structures=8 fields=50 spans=0 missing_fields=50 unknown_fields=0 bad_node=0 empty_span=0 not_in_text=0
+FIELDS LawSlice/KR/Act_010513/Art_173.lean structures=10 fields=35 spans=0 missing_fields=35 unknown_fields=0 bad_node=0 empty_span=0 not_in_text=0
+FIELDS LawSlice/KR/Act_010513/Art_173_2.lean structures=11 fields=46 spans=0 missing_fields=46 unknown_fields=0 bad_node=0 empty_span=0 not_in_text=0
+FIELDS LawSlice/KR/Act_010513/Art_173_3.lean structures=14 fields=77 spans=0 missing_fields=77 unknown_fields=0 bad_node=0 empty_span=0 not_in_text=0
+FIELDS LawSlice/KR/Act_010513/Art_174.lean structures=12 fields=80 spans=0 missing_fields=80 unknown_fields=0 bad_node=0 empty_span=0 not_in_text=0
+FIELDS LawSlice/KR/Act_010513/Art_175.lean structures=2 fields=9 spans=0 missing_fields=9 unknown_fields=0 bad_node=0 empty_span=0 not_in_text=0
+FIELDS LawSlice/KR/Act_010513/Art_176.lean structures=26 fields=188 spans=0 missing_fields=188 unknown_fields=0 bad_node=0 empty_span=0 not_in_text=0
+FIELDS LawSlice/KR/Act_010513/Art_177.lean structures=2 fields=17 spans=0 missing_fields=17 unknown_fields=0 bad_node=0 empty_span=0 not_in_text=0
+FIELDS LawSlice/KR/Act_010513/Art_178.lean structures=5 fields=21 spans=0 missing_fields=21 unknown_fields=0 bad_node=0 empty_span=0 not_in_text=0
+FIELDS LawSlice/KR/Act_010513/Art_178_2.lean structures=11 fields=78 spans=0 missing_fields=78 unknown_fields=0 bad_node=0 empty_span=0 not_in_text=0
+FIELDS LawSlice/KR/Act_010513/Art_178_3.lean structures=2 fields=14 spans=0 missing_fields=14 unknown_fields=0 bad_node=0 empty_span=0 not_in_text=0
+FIELDS LawSlice/KR/Act_010513/Art_179.lean structures=2 fields=13 spans=0 missing_fields=13 unknown_fields=0 bad_node=0 empty_span=0 not_in_text=0
+FIELDS LawSlice/KR/Act_010513/Art_180.lean structures=6 fields=64 spans=66 missing_fields=0 unknown_fields=0 bad_node=0 empty_span=0 not_in_text=0
+FIELDS LawSlice/KR/Act_010513/Art_180_2.lean structures=9 fields=35 spans=0 missing_fields=35 unknown_fields=0 bad_node=0 empty_span=0 not_in_text=0
+FIELDS LawSlice/KR/Act_010513/Art_180_3.lean structures=2 fields=7 spans=0 missing_fields=7 unknown_fields=0 bad_node=0 empty_span=0 not_in_text=0
+FIELDS LawSlice/KR/Act_010513/Art_180_4.lean structures=6 fields=29 spans=0 missing_fields=29 unknown_fields=0 bad_node=0 empty_span=0 not_in_text=0
+FIELDS LawSlice/KR/Act_010513/Art_180_5.lean structures=8 fields=34 spans=0 missing_fields=34 unknown_fields=0 bad_node=0 empty_span=0 not_in_text=0
+FIELDS LawSlice/KR/Act_010513/Art_180_6.lean structures=9 fields=36 spans=0 missing_fields=36 unknown_fields=0 bad_node=0 empty_span=0 not_in_text=0
+FIELDS LawSlice/KR/Act_010513/Art_181.lean structures=0 fields=0 spans=0 missing_fields=0 unknown_fields=0 bad_node=0 empty_span=0 not_in_text=0
+FIELDS LawSlice/KR/Act_010513/Art_182.lean structures=18 fields=95 spans=0 missing_fields=95 unknown_fields=0 bad_node=0 empty_span=0 not_in_text=0
+FIELDS LawSlice/KR/Act_010513/Art_182_2.lean structures=10 fields=38 spans=40 missing_fields=0 unknown_fields=0 bad_node=0 empty_span=0 not_in_text=0
+FIELDS LawSlice/KR/Act_010513/Art_183.lean structures=0 fields=0 spans=0 missing_fields=0 unknown_fields=0 bad_node=0 empty_span=0 not_in_text=0
+FIELDS LawSlice/KR/Act_010513/Art_184.lean structures=6 fields=32 spans=0 missing_fields=32 unknown_fields=0 bad_node=0 empty_span=0 not_in_text=0
+FIELDS LawSlice/KR/Act_010513/Art_185.lean structures=1 fields=3 spans=0 missing_fields=3 unknown_fields=0 bad_node=0 empty_span=0 not_in_text=0
+FIELDS LawSlice/KR/Act_010513/Art_186.lean structures=3 fields=21 spans=0 missing_fields=21 unknown_fields=0 bad_node=0 empty_span=0 not_in_text=0
+FIELDS LawSlice/KR/Act_010513/Art_187.lean structures=2 fields=13 spans=0 missing_fields=13 unknown_fields=0 bad_node=0 empty_span=0 not_in_text=0
+fields files=26 structures=185 fields=1035 spans=106 missing_fields=933 unknown_fields=0 bad_node=0 empty_span=0 not_in_text=0
+
+error: process didn't exit successfully: `target\release\lawgate.exe fields --lean-root D:\law-atlas\slice\lean --sources D:\law-atlas\slice\lean\sources --graph D:\law-atlas\data\graph --report D:\law-atlas\data\logs_w1\fields_report.txt` (exit code: 1)

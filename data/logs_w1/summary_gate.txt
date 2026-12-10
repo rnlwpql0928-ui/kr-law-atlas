@@ -1,0 +1,8 @@
+part=gate host=±Õ¡¶∫Ò snap=D:\law-atlas\upstream\lawgokr
+gate_fmt exit=0 ms=548
+gate_clippy exit=0 ms=16282
+gate_test exit=0 ms=14301
+gate_graph=D:\law-atlas\data\graph
+gate_bind exit=0 ms=20985
+gate_fields exit=1 ms=161
+gate_numbers exit=0 ms=150

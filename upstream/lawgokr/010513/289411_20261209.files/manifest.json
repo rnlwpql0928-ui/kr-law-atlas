@@ -1,0 +1,25 @@
+{
+  "schema": "lawfetch-files-1",
+  "law_id": "010513",
+  "mst": "289411",
+  "ef_yd": "20261209",
+  "source_manifest_sha256": "f6c3e816675e8c2669aea8c13373ee5920ba9385c2f557b0faa22cb2de03e3ae",
+  "started_at": "2026-12-10T03:19:24+09:00",
+  "finished_at": "2026-12-10T03:19:25+09:00",
+  "delay_ms": 3000,
+  "files": [
+    {
+      "no": "1",
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169729471",
+      "fetched_at": "2026-12-10T03:19:25+09:00",
+      "status": 200,
+      "content_type": "application/pdf;;charset=UTF-8",
+      "content_disposition": "attachment; filename=\"%5B%EB%B3%84%ED%91%9C%201%5D%20%EA%B8%88%EC%9C%B5%ED%88%AC%EC%9E%90%EC%97%85%EC%9E%90%20%EB%B0%8F%20%EA%B7%B8%20%EC%9E%84%EC%A7%81%EC%9B%90%EC%97%90%20%EB%8C%80%ED%95%9C%20%EC%B2%98%EB%B6%84%20%EB%B0%8F%20%EC%97%85%EB%AC%B4%20%EC%9C%84%ED%83%81%EA%B3%84%EC%95%BD%20%EC%B7%A8%EC%86%8C%C2%B7%EB%B3%80%EA%B2%BD%20%EB%AA%85%EB%A0%B9%EC%9D%98%20%EC%82%AC%EC%9C%A0%28%EC%A0%9C43%EC%A1%B0%EC%A0%9C2%ED%95%AD%EC%A0%9C4%ED%98%B8%C2%B8%20%EC%A0%9C420%EC%A1%B0%EC%A0%9C1%ED%95%AD%EC%A0%9C6%ED%98%B8%C2%B7%EC%A0%9C3%ED%95%AD%20%EB%B0%8F%20%EC%A0%9C422%EC%A1%B0%EC%A0%9C1%ED%95%AD%C2%B7%EC%A0%9C2%ED%95%AD%20%EA%B4%80%EB%A0%A8%29%28%EC%9E%90%EB%B3%B8%EC%8B%9C%EC%9E%A5%EA%B3%BC%20%EA%B8%88%EC%9C%B5%ED%88%AC%EC%9E%90%EC%97%85%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0%29.pdf\"",
+      "bytes": 148610,
+      "sha256": "d162017d409261c74562708b209890326fcdf0b0c3e07fce85d9bfad6b1087ba",
+      "kind": "pdf",
+      "path": "attached_1.pdf"
+    }
+  ],
+  "failed": []
+}

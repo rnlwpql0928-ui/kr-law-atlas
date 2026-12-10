@@ -1,0 +1,81 @@
+field	node	span
+EmployeeFacts.engagedInIssuerArticle161Paragraph1MatterPreparationChangePromotionDisclosureOrRelatedWork	KR:decree:010817:20261209#194-0-1	그 법인에서 법 제161조제1항 각 호의 어느 하나에 해당하는 사항의 수립ㆍ변경ㆍ추진ㆍ공시, 그 밖에 이에 관련된 업무에 종사하고 있는 직원
+EmployeeFacts.engagedInIssuerFinanceAccountingPlanningOrResearchAndDevelopmentWork	KR:decree:010817:20261209#194-0-2	그 법인의 재무ㆍ회계ㆍ기획ㆍ연구개발에 관련된 업무에 종사하고 있는 직원
+EmployeeFacts.recognizedBySfc	KR:decree:010817:20261209#194-0	증권선물위원회가 미공개중요정보를 알 수 있는 자로 인정하는 자
+SecurityFacts.issuerIssuedSecurity	KR:act:010513:20261209#172-1-1	그 법인이 발행한 증권(대통령령으로 정하는 증권을 제외한다)
+SecurityFacts.form	KR:decree:010817:20261209#196-0-1	채무증권
+SecurityFacts.form	KR:decree:010817:20261209#196-0-1-1	전환사채권
+SecurityFacts.form	KR:decree:010817:20261209#196-0-1-2	신주인수권부사채권
+SecurityFacts.form	KR:decree:010817:20261209#196-0-1-3	이익참가부사채권
+SecurityFacts.form	KR:decree:010817:20261209#196-0-1-4	그 법인이 발행한 지분증권(이와 관련된 증권예탁증권을 포함한다) 또는 가목부터 다목까지의 증권(이와 관련된 증권예탁증권을 포함한다)과 교환을 청구할 수 있는 교환사채권
+SecurityFacts.form	KR:decree:010817:20261209#196-0-2	수익증권
+SecurityFacts.form	KR:decree:010817:20261209#196-0-3	파생결합증권(법 제172조제1항제4호에 해당하는 파생결합증권은 제외한다)
+SecurityFacts.depositaryRelatedToItem1	KR:act:010513:20261209#172-1-2	제1호의 증권과 관련된 증권예탁증권
+SecurityFacts.otherIssuerExchangeBondForItem1Or2	KR:act:010513:20261209#172-1-3	그 법인 외의 자가 발행한 것으로서 제1호 또는 제2호의 증권과 교환을 청구할 수 있는 교환사채권
+SecurityFacts.financialProductOnlyUnderlyingItems123	KR:act:010513:20261209#172-1-4	제1호부터 제3호까지의 증권만을 기초자산으로 하는 금융투자상품
+ProfitFacts.prices	KR:decree:010817:20261209#195-1-1	매도단가
+ProfitFacts.prices	KR:decree:010817:20261209#195-1-1	매수단가
+ProfitFacts.prices	KR:decree:010817:20261209#195-2	매수가격ㆍ매도가격은 특정증권등의 종류 및 종목에 따라 다음 각 호에서 정하는 가격으로 한다.
+ProfitFacts.prices	KR:decree:010817:20261209#195-2-1	매수 특정증권등과 매도 특정증권등이 종류는 같으나 종목이 다른 경우: 매수 후 매도하여 이익을 얻은 경우에는 매도한 날의 매수 특정증권등의 최종가격을 매도 특정증권등의 매도가격으로 하고, 매도 후 매수하여 이익을 얻은 경우에는 매수한 날의 매도 특정증권등의 최종가격을 매수 특정증권등의 매수가격으로 한다.
+ProfitFacts.prices	KR:decree:010817:20261209#195-2-2	매수 특정증권등과 매도 특정증권등이 종류가 다른 경우: 지분증권 외의 특정증권등의 가격은 증권선물위원회가 정하여 고시하는 방법에 따라 지분증권으로 환산하여 계산한 가격으로 한다.
+ProfitFacts.prices	KR:decree:010817:20261209#195-4	매수 또는 매도 후 특정증권등의 권리락ㆍ배당락 또는 이자락, 그 밖에 이에 준하는 경우로서 증권선물위원회가 정하여 고시하는 사유가 있는 경우에는 이를 고려하여 환산한 가격 및 수량
+ProfitFacts.buyQuantityConvertedForKindAndAdjustedForExRightsBySfcMethod	KR:decree:010817:20261209#195-1-1	매수수량
+ProfitFacts.buyQuantityConvertedForKindAndAdjustedForExRightsBySfcMethod	KR:decree:010817:20261209#195-3	매수 특정증권등과 매도 특정증권등이 종류가 다른 경우 그 수량의 계산은 증권선물위원회가 정하여 고시하는 방법에 따라 계산된 수량으로 한다.
+ProfitFacts.buyQuantityConvertedForKindAndAdjustedForExRightsBySfcMethod	KR:decree:010817:20261209#195-4	매수 또는 매도 후 특정증권등의 권리락ㆍ배당락 또는 이자락, 그 밖에 이에 준하는 경우로서 증권선물위원회가 정하여 고시하는 사유가 있는 경우에는 이를 고려하여 환산한 가격 및 수량
+ProfitFacts.sellQuantityConvertedForKindAndAdjustedForExRightsBySfcMethod	KR:decree:010817:20261209#195-1-1	매도수량
+ProfitFacts.sellQuantityConvertedForKindAndAdjustedForExRightsBySfcMethod	KR:decree:010817:20261209#195-3	매수 특정증권등과 매도 특정증권등이 종류가 다른 경우 그 수량의 계산은 증권선물위원회가 정하여 고시하는 방법에 따라 계산된 수량으로 한다.
+ProfitFacts.sellQuantityConvertedForKindAndAdjustedForExRightsBySfcMethod	KR:decree:010817:20261209#195-4	매수 또는 매도 후 특정증권등의 권리락ㆍ배당락 또는 이자락, 그 밖에 이에 준하는 경우로서 증권선물위원회가 정하여 고시하는 사유가 있는 경우에는 이를 고려하여 환산한 가격 및 수량
+ProfitFacts.matchedQuantityTradingFees	KR:decree:010817:20261209#195-1-1	해당 매매일치수량분에 관한 매매거래수수료
+ProfitFacts.matchedQuantitySecuritiesTransactionTax	KR:decree:010817:20261209#195-1-1	해당 매매일치수량분에 관한 매매거래수수료와 증권거래세액 및 농어촌특별세액
+ProfitFacts.matchedQuantityRuralSpecialTax	KR:decree:010817:20261209#195-1-1	해당 매매일치수량분에 관한 매매거래수수료와 증권거래세액 및 농어촌특별세액
+ProfitCalculation.pairsMatchedWithinSixMonthsEarliestFirstForMultipleOppositeTradesWithResidualRematching	KR:decree:010817:20261209#195-1-2	해당 매수 또는 매도 후 6개월 이내에 2회 이상 매도 또는 매수한 경우에는 가장 시기가 빠른 매수분과 가장 시기가 빠른 매도분을 대응하여 제1호에 따른 방법으로 계산한 금액을 이익으로 산정하고, 그 다음의 매수분과 매도분에 대하여는 대응할 매도분이나 매수분이 없어질 때까지 같은 방법으로 대응하여 제1호에 따른 방법으로 계산한 금액을 이익으로 산정하는 방법. 이 경우 대응된 매수분이나 매도분 중 매매일치수량을 초과하는 수량은 해당 매수 또는 매도와 별개의 매수 또는 매도로 보아 대응의 대상으로 한다.
+ExceptionFacts.inevitableByLaw	KR:decree:010817:20261209#198-0-1	법령에 따라 불가피하게 매수하거나 매도하는 경우
+ExceptionFacts.tradePursuantToGovernmentApprovalOrWrittenGuidanceOrRecommendation	KR:decree:010817:20261209#198-0-2	정부의 허가ㆍ인가ㆍ승인 등이나 문서에 의한 지도ㆍ권고에 따라 매수하거나 매도하는 경우
+ExceptionFacts.stabilizationOrMarketMaking	KR:decree:010817:20261209#198-0-3	안정조작이나 시장조성을 위하여 매수ㆍ매도 또는 매도ㆍ매수하는 경우
+ExceptionFacts.underwritingAcquisitionOrDisposal	KR:decree:010817:20261209#198-0-4	모집ㆍ사모ㆍ매출하는 특정증권등의 인수에 따라 취득하거나 인수한 특정증권등을 처분하는 경우
+ExceptionFacts.stockAcquiredByExerciseOfStockOption	KR:decree:010817:20261209#198-0-5	주식매수선택권의 행사에 따라 주식을 취득하는 경우
+ExceptionFacts.stockAcquiredByExerciseOfOwnedEquitySecuritiesSubscriptionRightsConvertibleBondsOrBondsWithWarrants	KR:decree:010817:20261209#198-0-6	이미 소유하고 있는 지분증권, 신주인수권이 표시된 것, 전환사채권 또는 신주인수권부사채권의 권리행사에 따라 주식을 취득하는 경우
+ExceptionFacts.item1SecuritiesAcquiredByTerminationOfItem2DepositaryAgreement	KR:decree:010817:20261209#198-0-7	법 제172조제1항제2호에 따른 증권예탁증권의 예탁계약 해지에 따라 법 제172조제1항제1호에 따른 증권을 취득하는 경우
+ExceptionFacts.securitiesAcquiredByExerciseOfItem1Decree196Item1dOrItem3ExchangeBonds	KR:decree:010817:20261209#198-0-8	법 제172조제1항제1호에 따른 증권 중 제196조제1호라목에 따른 교환사채권 또는 법 제172조제1항제3호에 따른 교환사채권의 권리행사에 따라 증권을 취득하는 경우
+ExceptionFacts.specificSecuritiesAcquiredBySubscriptionToPublicOrSecondaryOffering	KR:decree:010817:20261209#198-0-9	모집ㆍ매출하는 특정증권등의 청약에 따라 취득하는 경우
+ExceptionFacts.companySharesAcquiredByEmployeeShareAssociationMemberThroughAssociationUnderLaborWelfareActArticles36To39Or44	KR:decree:010817:20261209#198-0-10	「근로복지기본법」 제36조부터 제39조까지 또는 제44조에 따라 우리사주조합원이 우리사주조합을 통하여 회사의 주식을 취득하는 경우
+ExceptionFacts.employeeSharesHeldThroughTrusteeUnderLaborWelfareActArticle43	KR:decree:010817:20261209#198-0-10	(그 취득한 주식을 같은 법 제43조에 따라 수탁기관을 통해서 보유하는 경우만 해당한다)
+ExceptionFacts.appraisalRights	KR:decree:010817:20261209#198-0-11	주식매수청구권의 행사에 따라 주식을 처분하는 경우
+ExceptionFacts.stockEtcDisposedByTenderingInTenderOffer	KR:decree:010817:20261209#198-0-12	공개매수에 응모함에 따라 주식등을 처분하는 경우
+ExceptionFacts.noRiskOfUsingMaterialUndisclosedInformation	KR:decree:010817:20261209#198-0-13	그 밖에 미공개중요정보를 이용할 염려가 없는 경우
+ExceptionFacts.recognizedBySfc	KR:decree:010817:20261209#198-0-13	증권선물위원회가 인정하는 경우
+DealerFacts.isInvestmentDealer	KR:decree:010817:20261209#199-0	투자매매업자
+DealerFacts.underwroteOfferedSpecificSecurities	KR:act:010513:20261209#172-7	주권상장법인이 모집ㆍ사모ㆍ매출하는 특정증권등을 인수한 투자매매업자
+DealerFacts.withinThreeMonthsOfContract	KR:decree:010817:20261209#199-0	투자매매업자가 인수계약을 체결한 날부터 3개월 이내에 매수 또는 매도하여
+DealerFacts.stabilizationOrMarketMaking	KR:decree:010817:20261209#199-0	투자매매업자가 안정조작이나 시장조성을 위하여 매매하는 경우
+DealerFacts.withinStabilizationOrMarketMakingPeriod	KR:decree:010817:20261209#199-0	해당 안정조작이나 시장조성기간 내에 매수 또는 매도하여
+ClaimFacts.listedIssuer	KR:act:010513:20261209#172-1	주권상장법인
+ClaimFacts.listedIssuer	KR:act:010513:20261209#172-7	주권상장법인
+ClaimFacts.subject	KR:act:010513:20261209#172-1	주권상장법인의 임원(「상법」 제401조의2제1항 각 호의 자를 포함한다. 이하 이 장에서 같다), 직원(직무상 제174조제1항의 미공개중요정보를 알 수 있는 자로서 대통령령으로 정하는 자에 한한다. 이하 이 조에서 같다) 또는 주요주주
+ClaimFacts.subject	KR:act:010513:20261209#172-7	주권상장법인이 모집ㆍ사모ㆍ매출하는 특정증권등을 인수한 투자매매업자
+ClaimFacts.buySecurity	KR:act:010513:20261209#172-1	다음 각 호의 어느 하나에 해당하는 금융투자상품(이하 "특정증권등"이라 한다)
+ClaimFacts.buySecurity	KR:decree:010817:20261209#195-2-1	매수 특정증권등
+ClaimFacts.sellSecurity	KR:act:010513:20261209#172-1	다음 각 호의 어느 하나에 해당하는 금융투자상품(이하 "특정증권등"이라 한다)
+ClaimFacts.sellSecurity	KR:decree:010817:20261209#195-2-1	매도 특정증권등
+ClaimFacts.firstSideIncludingDeemedBuyFromRightsExerciseCounterpartySale	KR:act:010513:20261209#172-1	매수(권리 행사의 상대방이 되는 경우로서 매수자의 지위를 가지게 되는 특정증권등의 매도를 포함한다. 이하 이 조에서 같다)한 후
+ClaimFacts.firstSideIncludingDeemedBuyFromRightsExerciseCounterpartySale	KR:act:010513:20261209#172-1	특정증권등을 매도한 후
+ClaimFacts.firstSideIncludingDeemedBuyFromRightsExerciseCounterpartySale	KR:decree:010817:20261209#199-0	매수 또는 매도하여
+ClaimFacts.secondSideIncludingDeemedSellFromPurchaseWithExercisableRights	KR:act:010513:20261209#172-1	6개월 이내에 매도(권리를 행사할 수 있는 경우로서 매도자의 지위를 가지게 되는 특정증권등의 매수를 포함한다. 이하 이 조에서 같다)
+ClaimFacts.secondSideIncludingDeemedSellFromPurchaseWithExercisableRights	KR:act:010513:20261209#172-1	6개월 이내에 매수
+ClaimFacts.secondSideIncludingDeemedSellFromPurchaseWithExercisableRights	KR:decree:010817:20261209#199-0	그 날부터 6개월 이내에 매도 또는 매수하는 경우
+ClaimFacts.withinSixMonthsIncludingFirstDay	KR:act:010513:20261209#172-1	매수(권리 행사의 상대방이 되는 경우로서 매수자의 지위를 가지게 되는 특정증권등의 매도를 포함한다. 이하 이 조에서 같다)한 후 6개월 이내에 매도(권리를 행사할 수 있는 경우로서 매도자의 지위를 가지게 되는 특정증권등의 매수를 포함한다. 이하 이 조에서 같다)하거나 특정증권등을 매도한 후 6개월 이내에 매수
+ClaimFacts.withinSixMonthsIncludingFirstDay	KR:decree:010817:20261209#195-1-1	해당 매수[권리 행사의 상대방이 되는 경우로서 매수자의 지위를 가지게 되는 특정증권등(법 제172조제1항 전단에 따른 특정증권등을 말한다. 이하 같다)의 매도를 포함한다. 이하 이 조부터 제199조까지의 규정에서 같다] 또는 매도(권리를 행사할 수 있는 경우로서 매도자의 지위를 가지게 되는 특정증권등의 매수를 포함한다. 이하 이 조부터 제199조까지의 규정에서 같다) 후 6개월(초일을 산입한다. 이하 이 조에서 같다) 이내에 매도 또는 매수한 경우
+ClaimFacts.withinSixMonthsIncludingFirstDay	KR:decree:010817:20261209#199-0	그 날부터 6개월 이내에 매도 또는 매수하는 경우
+ClaimFacts.profit	KR:act:010513:20261209#172-1	그 이익(이하 "단기매매차익"이라 한다)
+ClaimFacts.profit	KR:decree:010817:20261209#195-1	법 제172조제1항에 따른 이익
+ClaimFacts.profit	KR:decree:010817:20261209#195-1-1	매도단가에서 매수단가를 뺀 금액에 매수수량과 매도수량 중 적은 수량(이하 이 조에서 "매매일치수량"이라 한다)을 곱하여 계산한 금액에서 해당 매매일치수량분에 관한 매매거래수수료와 증권거래세액 및 농어촌특별세액을 공제한 금액
+ClaimFacts.exceptions	KR:act:010513:20261209#172-6	임직원 또는 주요주주로서 행한 매도 또는 매수의 성격, 그 밖의 사정 등을 고려하여 대통령령으로 정하는 경우
+ClaimFacts.exceptions	KR:decree:010817:20261209#198-0	다음 각 호의 어느 하나에 해당하는 경우
+ClaimFacts.exceptions	KR:decree:010817:20261209#199-0	(제198조제4호의 경우는 제외한다)
+ClaimFacts.exceptions	KR:decree:010817:20261209#199-0	(제198조제3호의 경우는 제외한다)
+DisclosureFacts.position	KR:decree:010817:20261209#197-0-1	단기매매차익을 반환해야 할 자의 지위[임원(「상법」 제401조의2제1항 각 호의 자를 포함한다. 이하 이 조에서 같다), 직원 또는 주요주주를 말한다]
+DisclosureFacts.aggregatedAmountByPerson	KR:decree:010817:20261209#197-0-2	단기매매차익 금액(임원별ㆍ직원별 또는 주요주주별로 합산한 금액을 말한다)
+DisclosureFacts.noticeReceivedDate	KR:decree:010817:20261209#197-0-3	증권선물위원회로부터 단기매매차익 발생사실을 통보받은 날
+DisclosureFacts.companyClaimPlan	KR:decree:010817:20261209#197-0-4	해당 법인의 단기매매차익 반환 청구 계획
+DisclosureFacts.statesShareholderIncludingNonShareEquityOrDepositaryHoldersDemandForShortSwingProfitReturnAndSubrogationIfIssuerDoesNotClaimWithinTwoMonthsOfDemandReceipt	KR:decree:010817:20261209#197-0-5	해당 법인의 주주(주권 외의 지분증권이나 증권예탁증권을 소유한 자를 포함한다. 이하 이 호에서 같다)는 그 법인으로 하여금 단기매매차익을 얻은 자에게 단기매매차익의 반환청구를 하도록 요구할 수 있으며, 그 법인이 요구를 받은 날부터 2개월 이내에 그 청구를 하지 아니하는 경우에는 그 주주는 그 법인을 대위(代位)하여 청구를 할 수 있다는 뜻
+DisclosureFacts.withoutDelay	KR:decree:010817:20261209#197-0	다음 각 호의 사항이 지체 없이 공시되도록 하는 것

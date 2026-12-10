@@ -1,0 +1,5 @@
+name = "LawSlice"
+defaultTargets = ["LawSlice"]
+
+[[lean_lib]]
+name = "LawSlice"

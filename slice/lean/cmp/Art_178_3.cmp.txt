@@ -1,0 +1,4 @@
+CMP notificationRequired inputs=128 diff=0 exhaustive=true
+CMP notificationCompliance inputs=128 diff=0 exhaustive=true
+CMP informationProvisionPermitted inputs=128 diff=0 exhaustive=true
+CMP_TOTAL functions=3 compared=3 skipped=0 with_diff=0

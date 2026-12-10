@@ -1,0 +1,10 @@
+field	node	span
+CompensationFacts.actorViolatedArticle174	KR:act:010513:20261209#175-1	제174조를 위반한 자
+CompensationFacts.claimantTradedRelevantSpecificSecurities	KR:act:010513:20261209#175-1	해당 특정증권등의 매매, 그 밖의 거래를 한 자
+CompensationFacts.claimantSufferedLoss	KR:act:010513:20261209#175-1	그 매매, 그 밖의 거래와 관련하여 입은 손해
+CompensationFacts.lossRelatedToTrade	KR:act:010513:20261209#175-1	그 매매, 그 밖의 거래와 관련하여 입은 손해
+LimitationFacts.claimUnderParagraphOne	KR:act:010513:20261209#175-2	제1항에 따른 손해배상청구권
+LimitationFacts.twoYearsSinceKnowledgeElapsed	KR:act:010513:20261209#175-2	청구권자가 제174조를 위반한 행위가 있었던 사실을 안 때부터 2년간
+LimitationFacts.notExercisedWithinKnowledgePeriod	KR:act:010513:20261209#175-2	청구권자가 제174조를 위반한 행위가 있었던 사실을 안 때부터 2년간 또는 그 행위가 있었던 때부터 5년간 이를 행사하지 아니한 경우
+LimitationFacts.fiveYearsSinceActElapsed	KR:act:010513:20261209#175-2	그 행위가 있었던 때부터 5년간
+LimitationFacts.notExercisedWithinActPeriod	KR:act:010513:20261209#175-2	청구권자가 제174조를 위반한 행위가 있었던 사실을 안 때부터 2년간 또는 그 행위가 있었던 때부터 5년간 이를 행사하지 아니한 경우

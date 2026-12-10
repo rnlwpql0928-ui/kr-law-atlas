@@ -1,0 +1,380 @@
+{
+  "schema": 2,
+  "lean_file": "LawSlice/KR/Act_010513/Art_191.lean",
+  "namespace": "KR.Act_010513.Art_191",
+  "sources": [
+    {
+      "law_id": "010513",
+      "mst": "289411",
+      "ef_yd": "20261209",
+      "article": "191",
+      "block_sha256": "49a2962b416a5a74bbb47b5608943d649710b81cd189d8e59f4506fcee72120b"
+    },
+    {
+      "law_id": "010817",
+      "mst": "292487",
+      "ef_yd": "20261209",
+      "article": "222",
+      "block_sha256": "c9ec1b68a632293f1f3c237e0e93afed2911a0fc460ae8f27738e14c2f0f3fcb"
+    }
+  ],
+  "slots": [
+    {
+      "node": "KR:act:010513:20261209#191-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_191.PurchaseClaimFacts",
+        "KR.Act_010513.Art_191.purchaseClaimRequirements"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#191-1-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_191.resolutionClaimWithinTwentyDays",
+        "KR.Act_010513.Art_191.ResolutionClaimFacts",
+        "KR.Act_010513.Art_191.resolutionOppositionGround",
+        "KR.Act_010513.Art_191.purchaseClaimRequirements"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#191-1-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_191.SpecialMergerOppositionFacts",
+        "KR.Act_010513.Art_191.specialMergerOppositionGround",
+        "KR.Act_010513.Art_191.purchaseClaimRequirements"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#191-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_191.PurchaseFeeFacts",
+        "KR.Act_010513.Art_191.purchaseFeeDutySatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#191-3",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_191.purchaseWithinFifteenDays",
+        "KR.Act_010513.Art_191.PurchaseDutyFacts",
+        "KR.Act_010513.Art_191.purchasePostponementPermitted",
+        "KR.Act_010513.Art_191.purchaseDutySatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#191-4",
+      "status": "open_predicate",
+      "lean": [
+        "KR.Act_010513.Art_191.CancellationFacts",
+        "KR.Act_010513.Art_191.cancellationDutySatisfied"
+      ],
+      "reason": "「지체 없이」의 판단 기준이 원문에 없음."
+    },
+    {
+      "node": "KR:decree:010817:20261209#222-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_191.specialMergerOppositionWithinTwentyDays",
+        "KR.Act_010513.Art_191.SpecialMergerOppositionFacts",
+        "KR.Act_010513.Art_191.decreeOppositionMethod",
+        "KR.Act_010513.Art_191.specialMergerOppositionGround"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#222-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_191.PurchaseMethodFacts",
+        "KR.Act_010513.Art_191.decreePurchaseMethod",
+        "KR.Act_010513.Art_191.purchaseDutySatisfied"
+      ],
+      "reason": ""
+    }
+  ],
+  "definitions": [
+    {
+      "lean_name": "KR.Act_010513.Art_191.resolutionClaimWithinTwentyDays",
+      "nodes": [
+        "KR:act:010513:20261209#191-1-1"
+      ],
+      "quote": "1. 제188조제2항 각 호 외의 부분 후단에 따른 신탁계약의 변경 또는 제193조제2항에 따른 투자신탁의 합병에 대한 수익자총회의 결의에 반대(수익자총회 전에 해당 집합투자업자에게 서면으로 그 결의에 반대하는 의사를 통지한 경우로 한정한다)하는 수익자가 그 수익자총회의 결의일부터 20일 이내에 수익증권의 매수를 청구하는 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_191.specialMergerOppositionWithinTwentyDays",
+      "nodes": [
+        "KR:decree:010817:20261209#222-1"
+      ],
+      "quote": "① 법 제191조제1항제2호에서 \"대통령령으로 정하는 방법\"이란 집합투자업자가 제225조의2제2항에 따른 통지를 한 날부터 20일 이내에 그 집합투자업자에게 서면으로 합병에 반대하는 의사를 통지하는 것을 말한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_191.ResolutionClaimFacts",
+      "nodes": [
+        "KR:act:010513:20261209#191-1-1"
+      ],
+      "quote": "1. 제188조제2항 각 호 외의 부분 후단에 따른 신탁계약의 변경 또는 제193조제2항에 따른 투자신탁의 합병에 대한 수익자총회의 결의에 반대(수익자총회 전에 해당 집합투자업자에게 서면으로 그 결의에 반대하는 의사를 통지한 경우로 한정한다)하는 수익자가 그 수익자총회의 결의일부터 20일 이내에 수익증권의 매수를 청구하는 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_191.resolutionOppositionGround",
+      "nodes": [
+        "KR:act:010513:20261209#191-1-1"
+      ],
+      "quote": "1. 제188조제2항 각 호 외의 부분 후단에 따른 신탁계약의 변경 또는 제193조제2항에 따른 투자신탁의 합병에 대한 수익자총회의 결의에 반대(수익자총회 전에 해당 집합투자업자에게 서면으로 그 결의에 반대하는 의사를 통지한 경우로 한정한다)하는 수익자가 그 수익자총회의 결의일부터 20일 이내에 수익증권의 매수를 청구하는 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_191.SpecialMergerOppositionFacts",
+      "nodes": [
+        "KR:act:010513:20261209#191-1-2",
+        "KR:decree:010817:20261209#222-1"
+      ],
+      "quote": "2. 제193조제2항 각 호 외의 부분 단서에 따른 투자신탁의 합병에 반대하는 수익자가 대통령령으로 정하는 방법에 따라 수익증권의 매수를 청구하는 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_191.decreeOppositionMethod",
+      "nodes": [
+        "KR:decree:010817:20261209#222-1"
+      ],
+      "quote": "① 법 제191조제1항제2호에서 \"대통령령으로 정하는 방법\"이란 집합투자업자가 제225조의2제2항에 따른 통지를 한 날부터 20일 이내에 그 집합투자업자에게 서면으로 합병에 반대하는 의사를 통지하는 것을 말한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_191.specialMergerOppositionGround",
+      "nodes": [
+        "KR:act:010513:20261209#191-1-2",
+        "KR:decree:010817:20261209#222-1"
+      ],
+      "quote": "2. 제193조제2항 각 호 외의 부분 단서에 따른 투자신탁의 합병에 반대하는 수익자가 대통령령으로 정하는 방법에 따라 수익증권의 매수를 청구하는 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_191.PurchaseClaimFacts",
+      "nodes": [
+        "KR:act:010513:20261209#191-1"
+      ],
+      "quote": "① 투자신탁의 수익자는 다음 각 호의 어느 하나에 해당하는 경우 집합투자업자에게 수익증권의 수를 기재한 서면으로 자기가 소유하고 있는 수익증권의 매수를 청구할 수 있다. <개정 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_191.purchaseClaimRequirements",
+      "nodes": [
+        "KR:act:010513:20261209#191-1",
+        "KR:act:010513:20261209#191-1-1",
+        "KR:act:010513:20261209#191-1-2"
+      ],
+      "quote": "① 투자신탁의 수익자는 다음 각 호의 어느 하나에 해당하는 경우 집합투자업자에게 수익증권의 수를 기재한 서면으로 자기가 소유하고 있는 수익증권의 매수를 청구할 수 있다. <개정 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_191.PurchaseFeeFacts",
+      "nodes": [
+        "KR:act:010513:20261209#191-2"
+      ],
+      "quote": "② 투자신탁을 설정한 집합투자업자는 제1항에 따른 청구가 있는 경우 해당 수익자에게 수익증권의 매수에 따른 수수료, 그 밖의 비용을 부담시켜서는 아니 된다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_191.purchaseFeeDutySatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#191-2"
+      ],
+      "quote": "② 투자신탁을 설정한 집합투자업자는 제1항에 따른 청구가 있는 경우 해당 수익자에게 수익증권의 매수에 따른 수수료, 그 밖의 비용을 부담시켜서는 아니 된다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_191.purchaseWithinFifteenDays",
+      "nodes": [
+        "KR:act:010513:20261209#191-3"
+      ],
+      "quote": "③ 투자신탁을 설정한 집합투자업자는 제1항에 따른 청구가 있는 경우에는 매수청구기간이 만료된 날부터 15일 이내에 그 투자신탁재산으로 대통령령으로 정하는 방법에 따라 그 수익증권을 매수하여야 한다. 다만, 매수자금이 부족하여 매수에 응할 수 없는 경우에는 금융위원회의 승인을 받아 수익증권의 매수를 연기할 수 있다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_191.PurchaseMethodFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#222-2"
+      ],
+      "quote": "② 집합투자업자는 법 제191조제3항 본문에 따라 투자신탁재산으로 수익증권을 매수하는 경우에는 매수청구기간의 종료일에 환매청구한 것으로 보아 신탁계약에서 정하는 바에 따라 매수하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_191.decreePurchaseMethod",
+      "nodes": [
+        "KR:decree:010817:20261209#222-2"
+      ],
+      "quote": "② 집합투자업자는 법 제191조제3항 본문에 따라 투자신탁재산으로 수익증권을 매수하는 경우에는 매수청구기간의 종료일에 환매청구한 것으로 보아 신탁계약에서 정하는 바에 따라 매수하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_191.PurchaseDutyFacts",
+      "nodes": [
+        "KR:act:010513:20261209#191-3"
+      ],
+      "quote": "③ 투자신탁을 설정한 집합투자업자는 제1항에 따른 청구가 있는 경우에는 매수청구기간이 만료된 날부터 15일 이내에 그 투자신탁재산으로 대통령령으로 정하는 방법에 따라 그 수익증권을 매수하여야 한다. 다만, 매수자금이 부족하여 매수에 응할 수 없는 경우에는 금융위원회의 승인을 받아 수익증권의 매수를 연기할 수 있다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_191.purchasePostponementPermitted",
+      "nodes": [
+        "KR:act:010513:20261209#191-3"
+      ],
+      "quote": "③ 투자신탁을 설정한 집합투자업자는 제1항에 따른 청구가 있는 경우에는 매수청구기간이 만료된 날부터 15일 이내에 그 투자신탁재산으로 대통령령으로 정하는 방법에 따라 그 수익증권을 매수하여야 한다. 다만, 매수자금이 부족하여 매수에 응할 수 없는 경우에는 금융위원회의 승인을 받아 수익증권의 매수를 연기할 수 있다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_191.purchaseDutySatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#191-3",
+        "KR:decree:010817:20261209#222-2"
+      ],
+      "quote": "③ 투자신탁을 설정한 집합투자업자는 제1항에 따른 청구가 있는 경우에는 매수청구기간이 만료된 날부터 15일 이내에 그 투자신탁재산으로 대통령령으로 정하는 방법에 따라 그 수익증권을 매수하여야 한다. 다만, 매수자금이 부족하여 매수에 응할 수 없는 경우에는 금융위원회의 승인을 받아 수익증권의 매수를 연기할 수 있다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_191.CancellationFacts",
+      "nodes": [
+        "KR:act:010513:20261209#191-4"
+      ],
+      "quote": "④ 투자신탁을 설정한 집합투자업자는 제3항 본문에 따라 수익증권을 매수한 경우에는 지체 없이 그 수익증권을 소각(消却)하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_191.cancellationDutySatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#191-4"
+      ],
+      "quote": "④ 투자신탁을 설정한 집합투자업자는 제3항 본문에 따라 수익증권을 매수한 경우에는 지체 없이 그 수익증권을 소각(消却)하여야 한다."
+    }
+  ],
+  "assumptions": [
+    {
+      "lean_name": "KR.Act_010513.Art_191.resolutionClaimWithinTwentyDays",
+      "node": "KR:act:010513:20261209#191-1-1",
+      "what": "결의일부터 청구일까지의 법정 기간 계산 결과를 받음."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_191.specialMergerOppositionWithinTwentyDays",
+      "node": "KR:decree:010817:20261209#222-1",
+      "what": "제225조의2제2항의 통지일부터 반대 통지일까지의 법정 기간 계산 결과를 받음."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_191.purchaseWithinFifteenDays",
+      "node": "KR:act:010513:20261209#191-3",
+      "what": "청구기간 만료일부터 매수일까지의 법정 기간 계산 결과를 받음."
+    }
+  ],
+  "numbers_not_from_text": [],
+  "review_queue": [],
+  "test_inputs": [],
+  "field_spans": [
+    {
+      "field": "ResolutionClaimFacts.opposesBeneficiaryMeetingResolutionOnTrustContractChangeUnder188_2OrMergerUnder193_2",
+      "node": "KR:act:010513:20261209#191-1-1",
+      "span": "제188조제2항 각 호 외의 부분 후단에 따른 신탁계약의 변경 또는 제193조제2항에 따른 투자신탁의 합병에 대한 수익자총회의 결의에 반대"
+    },
+    {
+      "field": "ResolutionClaimFacts.gaveWrittenNoticeOfOppositionToRelevantManagerBeforeBeneficiaryMeeting",
+      "node": "KR:act:010513:20261209#191-1-1",
+      "span": "수익자총회 전에 해당 집합투자업자에게 서면으로 그 결의에 반대하는 의사를 통지한 경우"
+    },
+    {
+      "field": "ResolutionClaimFacts.claimsPurchaseWithinTwentyDaysOfBeneficiaryMeetingResolution",
+      "node": "KR:act:010513:20261209#191-1-1",
+      "span": "그 수익자총회의 결의일부터 20일 이내에 수익증권의 매수를 청구하는 경우"
+    },
+    {
+      "field": "SpecialMergerOppositionFacts.opposesMergerUnder193_2Proviso",
+      "node": "KR:act:010513:20261209#191-1-2",
+      "span": "제193조제2항 각 호 외의 부분 단서에 따른 투자신탁의 합병에 반대하는 수익자"
+    },
+    {
+      "field": "SpecialMergerOppositionFacts.gaveWrittenMergerOppositionNoticeToThatManager",
+      "node": "KR:decree:010817:20261209#222-1",
+      "span": "그 집합투자업자에게 서면으로 합병에 반대하는 의사를 통지하는 것"
+    },
+    {
+      "field": "SpecialMergerOppositionFacts.noticeWithinTwentyDaysOfManagerNoticeUnder225_2_2",
+      "node": "KR:decree:010817:20261209#222-1",
+      "span": "집합투자업자가 제225조의2제2항에 따른 통지를 한 날부터 20일 이내에"
+    },
+    {
+      "field": "PurchaseClaimFacts.investmentTrustBeneficiary",
+      "node": "KR:act:010513:20261209#191-1",
+      "span": "투자신탁의 수익자"
+    },
+    {
+      "field": "PurchaseClaimFacts.writtenClaimToManagerSpecifyingNumberOfBeneficiarySecurities",
+      "node": "KR:act:010513:20261209#191-1",
+      "span": "집합투자업자에게 수익증권의 수를 기재한 서면으로"
+    },
+    {
+      "field": "PurchaseClaimFacts.claimsPurchaseOfOwnBeneficiarySecurities",
+      "node": "KR:act:010513:20261209#191-1",
+      "span": "자기가 소유하고 있는 수익증권의 매수를 청구"
+    },
+    {
+      "field": "PurchaseFeeFacts.managerEstablishedInvestmentTrust",
+      "node": "KR:act:010513:20261209#191-2",
+      "span": "투자신탁을 설정한 집합투자업자"
+    },
+    {
+      "field": "PurchaseFeeFacts.claimUnderParagraph1",
+      "node": "KR:act:010513:20261209#191-2",
+      "span": "제1항에 따른 청구가 있는 경우"
+    },
+    {
+      "field": "PurchaseFeeFacts.chargedRelevantBeneficiaryFeeOrOtherCostForBeneficiarySecuritiesPurchase",
+      "node": "KR:act:010513:20261209#191-2",
+      "span": "해당 수익자에게 수익증권의 매수에 따른 수수료, 그 밖의 비용을 부담"
+    },
+    {
+      "field": "PurchaseMethodFacts.deemedRedemptionClaimOnPurchaseClaimPeriodEndDate",
+      "node": "KR:decree:010817:20261209#222-2",
+      "span": "매수청구기간의 종료일에 환매청구한 것으로 보아"
+    },
+    {
+      "field": "PurchaseMethodFacts.purchaseAccordingToTrustContract",
+      "node": "KR:decree:010817:20261209#222-2",
+      "span": "신탁계약에서 정하는 바에 따라 매수"
+    },
+    {
+      "field": "PurchaseDutyFacts.managerEstablishedInvestmentTrust",
+      "node": "KR:act:010513:20261209#191-3",
+      "span": "투자신탁을 설정한 집합투자업자"
+    },
+    {
+      "field": "PurchaseDutyFacts.claimUnderParagraph1",
+      "node": "KR:act:010513:20261209#191-3",
+      "span": "제1항에 따른 청구가 있는 경우"
+    },
+    {
+      "field": "PurchaseDutyFacts.purchasedThoseBeneficiarySecuritiesWithThatInvestmentTrustProperty",
+      "node": "KR:act:010513:20261209#191-3",
+      "span": "그 투자신탁재산으로 대통령령으로 정하는 방법에 따라 그 수익증권을 매수"
+    },
+    {
+      "field": "PurchaseDutyFacts.purchaseWithinFifteenDaysOfClaimPeriodExpiry",
+      "node": "KR:act:010513:20261209#191-3",
+      "span": "매수청구기간이 만료된 날부터 15일 이내에"
+    },
+    {
+      "field": "PurchaseDutyFacts.unableToPurchaseDueToInsufficientPurchaseFunds",
+      "node": "KR:act:010513:20261209#191-3",
+      "span": "매수자금이 부족하여 매수에 응할 수 없는 경우"
+    },
+    {
+      "field": "PurchaseDutyFacts.obtainedFscApprovalToPostponePurchase",
+      "node": "KR:act:010513:20261209#191-3",
+      "span": "금융위원회의 승인을 받아 수익증권의 매수를 연기"
+    },
+    {
+      "field": "CancellationFacts.managerEstablishedInvestmentTrust",
+      "node": "KR:act:010513:20261209#191-4",
+      "span": "투자신탁을 설정한 집합투자업자"
+    },
+    {
+      "field": "CancellationFacts.purchasedBeneficiarySecuritiesUnderParagraph3MainText",
+      "node": "KR:act:010513:20261209#191-4",
+      "span": "제3항 본문에 따라 수익증권을 매수한 경우"
+    },
+    {
+      "field": "CancellationFacts.cancelledThoseSecuritiesWithoutDelay",
+      "node": "KR:act:010513:20261209#191-4",
+      "span": "지체 없이 그 수익증권을 소각(消却)"
+    }
+  ]
+}

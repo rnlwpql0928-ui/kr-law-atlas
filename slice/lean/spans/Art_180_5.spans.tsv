@@ -1,0 +1,45 @@
+field	node	span
+LendingInfoFacts.contractTimeRetained	KR:act:010513:20261209#180_5-1	계약체결 일시, 종목 및 수량 등 대통령령으로 정하는 대차거래정보를 대통령령으로 정하는 방법으로 5년간 보관하여야 한다
+LendingInfoFacts.contractTimeRetained	KR:decree:010817:20261209#208_5-1-1	계약체결 일시
+LendingInfoFacts.counterpartyIsCorporation	KR:decree:010817:20261209#208_5-1-2	법인인 경우
+LendingInfoFacts.individualNameRetained	KR:act:010513:20261209#180_5-1	계약체결 일시, 종목 및 수량 등 대통령령으로 정하는 대차거래정보를 대통령령으로 정하는 방법으로 5년간 보관하여야 한다
+LendingInfoFacts.individualNameRetained	KR:decree:010817:20261209#208_5-1-2	계약상대방의 성명(법인인 경우 법인명을 말한다)
+LendingInfoFacts.corporateNameRetained	KR:act:010513:20261209#180_5-1	계약체결 일시, 종목 및 수량 등 대통령령으로 정하는 대차거래정보를 대통령령으로 정하는 방법으로 5년간 보관하여야 한다
+LendingInfoFacts.corporateNameRetained	KR:decree:010817:20261209#208_5-1-2	계약상대방의 성명(법인인 경우 법인명을 말한다)
+LendingInfoFacts.contractedSecurityRetained	KR:act:010513:20261209#180_5-1	계약체결 일시, 종목 및 수량 등 대통령령으로 정하는 대차거래정보를 대통령령으로 정하는 방법으로 5년간 보관하여야 한다
+LendingInfoFacts.contractedSecurityRetained	KR:decree:010817:20261209#208_5-1-3	계약종목
+LendingInfoFacts.contractedQuantityRetained	KR:act:010513:20261209#180_5-1	계약체결 일시, 종목 및 수량 등 대통령령으로 정하는 대차거래정보를 대통령령으로 정하는 방법으로 5년간 보관하여야 한다
+LendingInfoFacts.contractedQuantityRetained	KR:decree:010817:20261209#208_5-1-3	계약수량
+LendingInfoFacts.settlementDateRetained	KR:act:010513:20261209#180_5-1	계약체결 일시, 종목 및 수량 등 대통령령으로 정하는 대차거래정보를 대통령령으로 정하는 방법으로 5년간 보관하여야 한다
+LendingInfoFacts.settlementDateRetained	KR:decree:010817:20261209#208_5-1-4	결제일
+LendingInfoFacts.lendingPeriodRetained	KR:act:010513:20261209#180_5-1	계약체결 일시, 종목 및 수량 등 대통령령으로 정하는 대차거래정보를 대통령령으로 정하는 방법으로 5년간 보관하여야 한다
+LendingInfoFacts.lendingPeriodRetained	KR:decree:010817:20261209#208_5-1-5	상장증권의 대차기간
+LendingInfoFacts.lendingFeeRateRetained	KR:act:010513:20261209#180_5-1	계약체결 일시, 종목 및 수량 등 대통령령으로 정하는 대차거래정보를 대통령령으로 정하는 방법으로 5년간 보관하여야 한다
+LendingInfoFacts.lendingFeeRateRetained	KR:decree:010817:20261209#208_5-1-5	상장증권의 대차기간 및 대차수수료율
+LendingInfoFacts.fscNotifiedAnalogousInfoRetained	KR:act:010513:20261209#180_5-1	계약체결 일시, 종목 및 수량 등 대통령령으로 정하는 대차거래정보를 대통령령으로 정하는 방법으로 5년간 보관하여야 한다
+LendingInfoFacts.fscNotifiedAnalogousInfoRetained	KR:decree:010817:20261209#208_5-1-6	그 밖에 제1호부터 제5호까지의 거래정보에 준하는 것으로서 금융위원회가 정하여 고시하는 거래정보
+RetentionMethodFacts.electronicRetentionThroughInformationProcessingDevice	KR:decree:010817:20261209#208_5-2-1	정보통신처리장치를 통해 대차거래정보를 전자적으로 보관할 것
+RetentionMethodFacts.facilitiesOrSystemPreventingForgeryAlterationOrDamage	KR:decree:010817:20261209#208_5-2-2	대차거래정보의 위ㆍ변조 또는 훼손을 방지할 수 있는 설비 또는 시스템을 갖출 것
+RetentionMethodFacts.proceduresAndStandardsPreventingIllegalAccess	KR:decree:010817:20261209#208_5-2-3	대차거래정보의 불법 접근을 방지하기 위한 절차 및 기준을 마련할 것
+RetentionMethodFacts.fscNotifiedAnalogousEfficientRetentionRequirementsMet	KR:decree:010817:20261209#208_5-2-4	그 밖에 제1호부터 제3호까지의 요건에 준하는 것으로서 대차거래정보의 효율적 보관을 위해 금융위원회가 정하여 고시하는 요건을 갖출 것
+RetentionSubjectFacts.enteredListedSecuritiesLendingContract	KR:act:010513:20261209#180_5-1	차입공매도를 목적으로 상장증권의 대차거래 계약을 체결한 자
+RetentionSubjectFacts.borrowedShortSalePurpose	KR:act:010513:20261209#180_5-1	차입공매도를 목적으로
+SubmissionFacts.fscAndExchangeRequest	KR:act:010513:20261209#180_5-2	금융위원회 및 거래소가 그 자료의 제출을 요구하는 경우
+SubmissionFacts.requestedMaterialsSubmitted	KR:act:010513:20261209#180_5-2	이를 지체 없이 제출하여야 한다
+SubmissionFacts.submittedWithoutDelay	KR:act:010513:20261209#180_5-2	이를 지체 없이 제출하여야 한다
+OrdinaryRepaymentFacts.agreedRepaymentPeriodWithinNinetyDays	KR:decree:010817:20261209#208_6-2-1	상환기간은 90일의 범위에서 정하되
+OrdinaryRepaymentFacts.periodExtended	KR:decree:010817:20261209#208_6-2-1	그 기간을 연장하는 경우
+OrdinaryRepaymentFacts.totalRepaymentWithinTwelveMonths	KR:decree:010817:20261209#208_6-2-1	그 기간을 연장하는 경우에도 총 상환기간은 12개월을 넘지 않을 것
+ExceptionalRepaymentFacts.repayableListedShareTradingSuspendedOnScheduledEndDay	KR:decree:010817:20261209#208_6-2-2	상환기간의 종료일에 상환해야 하는 상장주권이 매매거래가 정지되거나 상장이 폐지되어
+ExceptionalRepaymentFacts.repayableListedShareDelistedOnScheduledEndDay	KR:decree:010817:20261209#208_6-2-2	상환기간의 종료일에 상환해야 하는 상장주권이 매매거래가 정지되거나 상장이 폐지되어
+ExceptionalRepaymentFacts.unableToBuyOnMarketBecauseOfSuspensionOrDelisting	KR:decree:010817:20261209#208_6-2-2	상환기간의 종료일에 상환해야 하는 상장주권이 매매거래가 정지되거나 상장이 폐지되어 증권시장에서 해당 상장주권을 매수할 수 없거나 계좌 간 대체를 할 수 없는 경우
+ExceptionalRepaymentFacts.unableToTransferBetweenAccountsBecauseOfSuspensionOrDelisting	KR:decree:010817:20261209#208_6-2-2	상환기간의 종료일에 상환해야 하는 상장주권이 매매거래가 정지되거나 상장이 폐지되어 증권시장에서 해당 상장주권을 매수할 수 없거나 계좌 간 대체를 할 수 없는 경우
+ExceptionalRepaymentFacts.adjustedEndIsThirdBusinessDayAfterCauseEnds	KR:decree:010817:20261209#208_6-2-2	해당 사유가 종료되는 날부터 3영업일이 되는 날을 상환기간의 종료일로 할 것
+RepaymentContractFacts.intendsLendingContract	KR:act:010513:20261209#180_5-3	차입공매도를 목적으로 대통령령으로 정하는 상장증권의 대차거래 계약을 체결하려는 자
+RepaymentContractFacts.borrowedShortSalePurpose	KR:act:010513:20261209#180_5-3	차입공매도를 목적으로
+RepaymentContractFacts.listedShareCertificate	KR:act:010513:20261209#180_5-3	대통령령으로 정하는 상장증권
+RepaymentContractFacts.listedShareCertificate	KR:decree:010817:20261209#208_6-1	상장주권
+RepaymentContractFacts.repaymentPeriodSetInContract	KR:act:010513:20261209#180_5-3	대통령령으로 정하는 바에 따라 상환기간을 정하여 계약을 체결하여야 한다
+ContractManagementFacts.intendsSecuritiesLendingBrokerageOrArrangementOrAgency	KR:act:010513:20261209#180_5-4	증권의 대차거래의 중개ㆍ주선이나 대리업무를 하려는 자
+ContractManagementFacts.borrowerEnteredContractForBorrowedShortSale	KR:act:010513:20261209#180_5-4	차입자가 차입공매도를 목적으로 대차거래 계약을 체결하는 경우
+ContractManagementFacts.separatelyManagedSoParagraphThreeRepaymentPeriodApplies	KR:act:010513:20261209#180_5-4	제3항의 상환기간이 적용되도록 대차거래 계약을 구분하여 관리하여야 한다

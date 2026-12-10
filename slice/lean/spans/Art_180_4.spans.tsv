@@ -1,0 +1,30 @@
+field	node	span
+SharePeriodFacts.afterEarliestDisclosureDay	KR:decree:010817:20261209#208_4-1	상장주식에 대한 모집 또는 매출 계획이 처음 공시된 날(법 제123조, 제129조, 제130조 및 제391조에 따라 공시된 날 중 가장 빨리 공시된 날을 말한다)의 다음 날부터
+SharePeriodFacts.noLaterThanOfferingOrSalePriceDecisionDay	KR:decree:010817:20261209#208_4-1	해당 공시 또는 변경공시에 따른 모집가액 또는 매출가액이 결정되는 날까지
+BondPeriodFacts.afterEarliestDisclosureDay	KR:decree:010817:20261209#208_4-3	전환사채 또는 신주인수권부사채의 모집 또는 매출 계획이 처음 공시된 날(법 제123조, 제129조, 제130조 및 제391조에 따라 공시된 날 중 가장 빨리 공시된 날을 말한다)의 다음 날부터
+BondPeriodFacts.noLaterThanConversionOrExercisePriceDecisionDay	KR:decree:010817:20261209#208_4-3	전환사채 또는 신주인수권부사채가 발행되기 전의 날로서 해당 공시 또는 변경공시에 따른 전환가액 또는 신주인수권행사가액이 결정되는 날까지
+BondPeriodFacts.priceDecisionDayBeforeIssuanceDay	KR:decree:010817:20261209#208_4-3	전환사채 또는 신주인수권부사채가 발행되기 전의 날로서 해당 공시 또는 변경공시에 따른 전환가액 또는 신주인수권행사가액이 결정되는 날
+PurchaseFacts.purchaseExceedsAllShortOrders	KR:decree:010817:20261209#208_4-2-1	제1항에 따른 기간(전환사채 또는 신주인수권부사채의 모집 또는 매출의 경우에는 제3항에 따른 기간) 이내에 전체 공매도 주문수량보다 많은 수량의 주식을 가격경쟁에 의한 거래 방식으로 매수[증권시장업무규정(다자간매매체결회사에서의 매수의 경우에는 다자간매매체결회사업무규정)에 따른 정규시장의 매매거래시간에 매수한 경우로 한정한다]한 경우
+PurchaseFacts.boughtByPriceCompetition	KR:decree:010817:20261209#208_4-2-1	가격경쟁에 의한 거래 방식으로 매수
+PurchaseFacts.onMultilateralTradingCompany	KR:decree:010817:20261209#208_4-2-1	다자간매매체결회사에서의 매수의 경우
+PurchaseFacts.withinExchangeRegularHoursUnderRules	KR:decree:010817:20261209#208_4-2-1	증권시장업무규정(다자간매매체결회사에서의 매수의 경우에는 다자간매매체결회사업무규정)에 따른 정규시장의 매매거래시간에 매수한 경우로 한정한다
+PurchaseFacts.withinMultilateralRegularHoursUnderRules	KR:decree:010817:20261209#208_4-2-1	증권시장업무규정(다자간매매체결회사에서의 매수의 경우에는 다자간매매체결회사업무규정)에 따른 정규시장의 매매거래시간에 매수한 경우로 한정한다
+NoticeExceptionFacts.liquiditySupplyForRelevantShares	KR:decree:010817:20261209#208_4-2-2	금융위원회가 정하여 고시하는 바에 따라 해당 주식에 대한 유동성을 공급하기 위해
+NoticeExceptionFacts.shortSoldOrEntrustedShortOrder	KR:decree:010817:20261209#208_4-2-2	금융위원회가 정하여 고시하는 바에 따라 해당 주식에 대한 유동성을 공급하기 위해 공매도를 하거나 공매도 주문을 위탁한 경우
+NoticeExceptionFacts.fscLiquidityNoticeSatisfied	KR:decree:010817:20261209#208_4-2-2	금융위원회가 정하여 고시하는 바에 따라 해당 주식에 대한 유동성을 공급하기 위해 공매도를 하거나 공매도 주문을 위탁한 경우
+NoticeExceptionFacts.analogousToItemOneOrTwo	KR:decree:010817:20261209#208_4-2-3	그 밖에 제1호 또는 제2호에 준하는 경우
+NoticeExceptionFacts.fscNoticeReasonForSmoothTrading	KR:decree:010817:20261209#208_4-2-3	증권시장의 원활한 거래를 위해 금융위원회가 정하여 고시하는 사유에 해당하는 경우
+ShareAcquisitionFacts.listedShareOfferingOrSalePlanDisclosed	KR:act:010513:20261209#180_4-1	증권시장에 상장된 주식에 대한 모집 또는 매출 계획이 공시된 이후부터
+ShareAcquisitionFacts.beforeOfferingOrSalePriceDecision	KR:act:010513:20261209#180_4-1	해당 주식의 모집가액 또는 매출가액이 결정되기 전까지
+ShareAcquisitionFacts.sameIssueInSecuritiesMarket	KR:act:010513:20261209#180_4-1	모집 또는 매출 대상 주식과 동일한 종목에 대하여 증권시장에서
+ShareAcquisitionFacts.shortSold	KR:act:010513:20261209#180_4-1	모집 또는 매출 대상 주식과 동일한 종목에 대하여 증권시장에서 공매도를 하거나 공매도 주문을 위탁한 경우
+ShareAcquisitionFacts.entrustedShortOrder	KR:act:010513:20261209#180_4-1	모집 또는 매출 대상 주식과 동일한 종목에 대하여 증권시장에서 공매도를 하거나 공매도 주문을 위탁한 경우
+ShareAcquisitionFacts.acquisitionUnderThatOfferingOrSale	KR:act:010513:20261209#180_4-1	해당 모집 또는 매출에 따른 주식을 취득
+ShareAcquisitionFacts.fairOfferingOrSalePriceFormationNotImpaired	KR:act:010513:20261209#180_4-1	모집가액 또는 매출가액의 공정한 가격형성을 저해하지 아니하는 경우
+BondAcquisitionFacts.listedCorporationConvertibleOrWarrantBondIssuePlanDisclosed	KR:act:010513:20261209#180_4-2	주권상장법인의 전환사채 또는 신주인수권부사채 발행 계획이 공시된 이후부터
+BondAcquisitionFacts.beforeConversionOrExercisePriceDecision	KR:act:010513:20261209#180_4-2	전환가액 또는 신주인수권행사가액이 결정되기 전까지
+BondAcquisitionFacts.issuerSharesInSecuritiesMarket	KR:act:010513:20261209#180_4-2	해당 주권상장법인의 주식에 대하여 증권시장에서
+BondAcquisitionFacts.shortSold	KR:act:010513:20261209#180_4-2	해당 주권상장법인의 주식에 대하여 증권시장에서 공매도를 하거나 공매도 주문을 위탁한 경우
+BondAcquisitionFacts.entrustedShortOrder	KR:act:010513:20261209#180_4-2	해당 주권상장법인의 주식에 대하여 증권시장에서 공매도를 하거나 공매도 주문을 위탁한 경우
+BondAcquisitionFacts.acquisitionOfConvertibleOrWarrantBondUnderThatIssue	KR:act:010513:20261209#180_4-2	해당 사채 발행에 따른 전환사채 또는 신주인수권부사채를 취득
+BondAcquisitionFacts.fairConversionOrExercisePriceFormationNotImpaired	KR:act:010513:20261209#180_4-2	전환가액 또는 신주인수권행사가액의 공정한 가격형성을 저해하지 아니하는 경우

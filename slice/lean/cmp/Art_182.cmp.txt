@@ -1,0 +1,76 @@
+CMP registrationActor inputs=28 diff=0 exhaustive=true
+CMP registrationRequired inputs=56 diff=0 exhaustive=true
+CMP registrationApplicationRequired inputs=56 diff=0 exhaustive=true
+CMP registrationApplicationSubmissionMet inputs=112 diff=0 exhaustive=true
+CMP deemedRegistration inputs=112 diff=0 exhaustive=true
+CMP registrationDutyMet inputs=448 diff=0 exhaustive=true
+CMP noRelevantBusinessSuspension inputs=112 diff=0 exhaustive=true
+CMP oneYearHasPassed inputs=15 diff=0 exhaustive=false
+CMP principalBelowFiftyEok inputs=15 diff=0 exhaustive=false
+CMP ratioDenominatorMember inputs=64 diff=0 exhaustive=true
+CMP ratioNumeratorMember inputs=64 diff=0 exhaustive=true
+CMP fscDesignatedPrincipalBelowFiftyEokFundRatioAmongSameManagerOtherNonPrivateFundsOpenToAdditionalInvestmentDuringExistenceAfterOneYearSinceSetupOrEstablishmentAtMostFivePerHundred inputs=324 diff=1 exhaustive=false
+DIFF fscDesignatedPrincipalBelowFiftyEokFundRatioAmongSameManagerOtherNonPrivateFundsOpenToAdditionalInvestmentDuringExistenceAfterOneYearSinceSetupOrEstablishmentAtMostFivePerHundred A=false B=true input=numerator=0, denominator=0
+CMP purchasePlanRequirementMet inputs=4 diff=0 exhaustive=true
+CMP contributionPlanRequirementMet inputs=4 diff=0 exhaustive=true
+CMP ratioRequirementOrException inputs=8 diff=0 exhaustive=true
+CMP trustRequirements209 inputs=32 diff=0 exhaustive=true
+CMP companyCapitalRequirement inputs=36 diff=0 exhaustive=false
+CMP otherCapitalOrContributionRequirement inputs=36 diff=8 exhaustive=false
+DIFF otherCapitalOrContributionRequirement A=false B=true input=capitalOrContributionAtApplicationWon=100000000, fscNoticeAmountWon=0
+DIFF otherCapitalOrContributionRequirement A=false B=true input=capitalOrContributionAtApplicationWon=100000000, fscNoticeAmountWon=1
+DIFF otherCapitalOrContributionRequirement A=false B=true input=capitalOrContributionAtApplicationWon=100000000, fscNoticeAmountWon=2
+DIFF otherCapitalOrContributionRequirement A=false B=true input=capitalOrContributionAtApplicationWon=100000000, fscNoticeAmountWon=99999999
+DIFF otherCapitalOrContributionRequirement A=false B=true input=capitalOrContributionAtApplicationWon=100000001, fscNoticeAmountWon=0
+CMP contributionAndRatioRequirements inputs=32 diff=0 exhaustive=true
+CMP companyRequirements209 inputs=2048 diff=0 exhaustive=true
+CMP otherFormRequirements209 inputs=2048 diff=0 exhaustive=true
+CMP decree209Requirements inputs=14336 diff=0 exhaustive=true
+CMP fundRulesRequirementMet inputs=4 diff=0 exhaustive=true
+CMP registrationRequirements inputs=2408 diff=0 exhaustive=false
+CMP rule19ExcludedPeriod inputs=4 diff=0 exhaustive=true
+CMP excludedFromReviewPeriod inputs=4 diff=0 exhaustive=true
+CMP reviewPeriodWithinTwentyDays inputs=14 diff=0 exhaustive=false
+CMP reviewDecisionNoticeDutyMet inputs=128 diff=0 exhaustive=true
+CMP correctionMayBeRequested inputs=8 diff=0 exhaustive=true
+CMP registrationRefusalGroundExists inputs=3878 diff=0 exhaustive=false
+CMP registrationRefusalProhibited inputs=3878 diff=0 exhaustive=false
+CMP refusalConstraintMet inputs=4214 diff=0 exhaustive=false
+CMP registrationPublicityDutyMet inputs=16 diff=0 exhaustive=true
+CMP decree210Exception inputs=8 diff=0 exhaustive=true
+CMP changeRegistrationRequired inputs=896 diff=0 exhaustive=true
+CMP changeWithinTwoWeeks inputs=16 diff=0 exhaustive=false
+CMP deemedChangeApplicationSubmitted inputs=56 diff=0 exhaustive=true
+CMP deemedChangeRegistered inputs=112 diff=0 exhaustive=true
+CMP changeRegistrationDutyMet inputs=7168 diff=0 exhaustive=true
+CMP contributionEntryMet inputs=14 diff=0 exhaustive=true
+CMP managerEntryMet inputs=28 diff=0 exhaustive=true
+CMP trusteeAndAdministratorEntryMet inputs=8 diff=0 exhaustive=true
+CMP delegationEntryMet inputs=4 diff=0 exhaustive=true
+CMP applicationEntriesComplete inputs=2674 diff=0 exhaustive=false
+CMP formationProofAttachmentMet inputs=1484 diff=0 exhaustive=false
+CMP contributionPaymentProofMet inputs=1484 diff=0 exhaustive=false
+CMP managerContractAttachmentMet inputs=1484 diff=0 exhaustive=false
+CMP trusteeContractAttachmentMet inputs=16384 diff=0 exhaustive=true
+CMP administratorContractAttachmentMet inputs=16384 diff=0 exhaustive=true
+CMP delegateContractAttachmentMet inputs=16384 diff=0 exhaustive=true
+CMP delegationContractAttachmentsMet inputs=1484 diff=0 exhaustive=false
+CMP planRequiredUnder209 inputs=14 diff=0 exhaustive=true
+CMP planAttachmentRequirementMet inputs=1694 diff=0 exhaustive=false
+CMP applicationAttachmentsComplete inputs=1694 diff=0 exhaustive=false
+CMP registryCertificateCheckDutyMet inputs=8 diff=0 exhaustive=true
+CMP changeApplicationDocumentsComplete inputs=4 diff=0 exhaustive=true
+CMP decree211ReviewDutyMet inputs=16 diff=0 exhaustive=true
+CMP reviewedRequirementsResult inputs=2408 diff=0 exhaustive=false
+CMP registrationApplicationFormComplete inputs=8344 diff=0 exhaustive=false
+CMP changeRegistrationApplicationFormComplete inputs=4 diff=0 exhaustive=true
+CMP registrationReviewProcedureMet inputs=16 diff=0 exhaustive=true
+CMP changeRegistrationRequirements inputs=2408 diff=0 exhaustive=false
+CMP changeRegistrationSubmissionDutyMet inputs=224 diff=0 exhaustive=true
+CMP changeRegistrationReviewDecisionNoticeDutyMet inputs=128 diff=0 exhaustive=true
+CMP changeRegistrationCorrectionMayBeRequested inputs=8 diff=0 exhaustive=true
+CMP changeRegistrationReviewPeriodExcluded inputs=4 diff=0 exhaustive=true
+CMP changeRegistrationRefusalProhibited inputs=3878 diff=0 exhaustive=false
+CMP changeRegistrationRefusalConstraintMet inputs=4214 diff=0 exhaustive=false
+CMP changeRegistrationPublicityDutyMet inputs=16 diff=0 exhaustive=true
+CMP_TOTAL functions=69 compared=69 skipped=0 with_diff=2

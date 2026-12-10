@@ -1,0 +1,470 @@
+{
+  "schema": 2,
+  "lean_file": "LawSlice/KR/Act_010513/Art_184.lean",
+  "namespace": "KR.Act_010513.Art_184",
+  "sources": [
+    {
+      "law_id": "010513",
+      "mst": "289411",
+      "ef_yd": "20261209",
+      "article": "184",
+      "block_sha256": "df0e09736bd8ff004f9ee00c9e6894d3f5793907930db14c3ebfe9e2f4501308"
+    },
+    {
+      "law_id": "010817",
+      "mst": "292487",
+      "ef_yd": "20261209",
+      "article": "212",
+      "block_sha256": "7c5e2c7cd36decd1a8241dc5d2362307b51d0981400685a7f21594f30b74b52a"
+    }
+  ],
+  "slots": [
+    {
+      "node": "KR:act:010513:20261209#184-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_184.votingRightsExerciseSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#184-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_184.managementDutySatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#184-3",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_184.custodyEntrustmentDutySatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#184-4",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_184.selfCustodyProhibitionSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#184-5",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_184.directSaleException",
+        "KR.Act_010513.Art_184.saleContractDutySatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#184-6",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_184.administrativeWork",
+        "KR.Act_010513.Art_184.administrativeEntrustmentDutySatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#184-6-1",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_184.AdministrativeWorkFacts",
+        "KR.Act_010513.Art_184.administrativeWork"
+      ],
+      "reason": "투자회사 주식의 발행 및 명의개서 업무에 해당하는지 입력."
+    },
+    {
+      "node": "KR:act:010513:20261209#184-6-2",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_184.AdministrativeWorkFacts",
+        "KR.Act_010513.Art_184.administrativeWork"
+      ],
+      "reason": "투자회사재산 계산 업무 해당 여부 입력."
+    },
+    {
+      "node": "KR:act:010513:20261209#184-6-3",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_184.AdministrativeWorkFacts",
+        "KR.Act_010513.Art_184.administrativeWork"
+      ],
+      "reason": "법령 또는 정관에 의한 통지 및 공고 업무 해당 여부 입력."
+    },
+    {
+      "node": "KR:act:010513:20261209#184-6-4",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_184.AdministrativeWorkFacts",
+        "KR.Act_010513.Art_184.administrativeWork"
+      ],
+      "reason": "이사회 및 주주총회의 소집·개최·의사록 작성 등 업무 해당 여부 입력."
+    },
+    {
+      "node": "KR:act:010513:20261209#184-6-5",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_184.administrativeWork",
+        "KR.Act_010513.Art_184.administrativeEntrustmentDutySatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#184-7",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_184.staffingAndOfficeRestrictionsSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#212-0",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_184.decreeAdministrativeWork"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#212-0-1",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_184.DecreeWorkFacts",
+        "KR.Act_010513.Art_184.decreeAdministrativeWork"
+      ],
+      "reason": "제238조제8항에 따라 위탁받은 업무인지 입력."
+    },
+    {
+      "node": "KR:decree:010817:20261209#212-0-2",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_184.DecreeWorkFacts",
+        "KR.Act_010513.Art_184.decreeAdministrativeWork"
+      ],
+      "reason": "투자회사 운영 업무인지 입력."
+    }
+  ],
+  "definitions": [
+    {
+      "lean_name": "KR.Act_010513.Art_184.VotingFacts",
+      "nodes": [
+        "KR:act:010513:20261209#184-1"
+      ],
+      "quote": "① 투자신탁재산 또는 투자익명조합재산에 속하는 지분증권(그 지분증권과 관련된 증권예탁증권을 포함한다. 이하 이 조에서 같다)의 의결권 행사는 그 투자신탁 또는 투자익명조합의 집합투자업자가 수행하여야 하며, 투자회사등의 집합투자재산에 속하는 지분증권의 의결권 행사는 그 투자회사등이 수행하여야 한다. 다만, 투자회사등은 그 투자회사등의 집합투자업자에게 그 투자회사등의 집합투자재산에 속하는 지분증권의 의결권 행사를 위탁할 수 있다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_184.votingRightsExerciseSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#184-1"
+      ],
+      "quote": "① 투자신탁재산 또는 투자익명조합재산에 속하는 지분증권(그 지분증권과 관련된 증권예탁증권을 포함한다. 이하 이 조에서 같다)의 의결권 행사는 그 투자신탁 또는 투자익명조합의 집합투자업자가 수행하여야 하며, 투자회사등의 집합투자재산에 속하는 지분증권의 의결권 행사는 그 투자회사등이 수행하여야 한다. 다만, 투자회사등은 그 투자회사등의 집합투자업자에게 그 투자회사등의 집합투자재산에 속하는 지분증권의 의결권 행사를 위탁할 수 있다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_184.ManagementFacts",
+      "nodes": [
+        "KR:act:010513:20261209#184-2"
+      ],
+      "quote": "② 투자신탁재산 또는 투자익명조합재산의 운용업무는 그 투자신탁 또는 투자익명조합의 집합투자업자가 이를 수행하며, 투자회사등의 집합투자재산 운용업무는 그 투자회사등의 법인이사ㆍ업무집행사원ㆍ업무집행자 또는 업무집행조합원인 집합투자업자가 이를 수행한다. <개정 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_184.managementDutySatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#184-2"
+      ],
+      "quote": "② 투자신탁재산 또는 투자익명조합재산의 운용업무는 그 투자신탁 또는 투자익명조합의 집합투자업자가 이를 수행하며, 투자회사등의 집합투자재산 운용업무는 그 투자회사등의 법인이사ㆍ업무집행사원ㆍ업무집행자 또는 업무집행조합원인 집합투자업자가 이를 수행한다. <개정 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_184.custodyEntrustmentDutySatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#184-3"
+      ],
+      "quote": "③ 투자신탁이나 투자익명조합의 집합투자업자 또는 투자회사등은 집합투자재산의 보관ㆍ관리업무를 신탁업자에게 위탁하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_184.selfCustodyProhibitionSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#184-4"
+      ],
+      "quote": "④ 집합투자업자는 자신이 운용하는 집합투자재산을 보관ㆍ관리하는 신탁업자가 되어서는 아니 된다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_184.SalesFacts",
+      "nodes": [
+        "KR:act:010513:20261209#184-5"
+      ],
+      "quote": "⑤ 투자신탁이나 투자익명조합의 집합투자업자 또는 투자회사등은 집합투자기구의 집합투자증권을 판매하고자 하는 경우 투자매매업자와 판매계약을 체결하거나 투자중개업자와 위탁판매계약을 체결하여야 한다. 다만, 투자신탁이나 투자익명조합의 집합투자업자가 투자매매업자 또는 투자중개업자로서 집합투자기구의 집합투자증권을 판매하는 경우에는 판매계약 또는 위탁판매계약을 체결하지 아니한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_184.directSaleException",
+      "nodes": [
+        "KR:act:010513:20261209#184-5"
+      ],
+      "quote": "⑤ 투자신탁이나 투자익명조합의 집합투자업자 또는 투자회사등은 집합투자기구의 집합투자증권을 판매하고자 하는 경우 투자매매업자와 판매계약을 체결하거나 투자중개업자와 위탁판매계약을 체결하여야 한다. 다만, 투자신탁이나 투자익명조합의 집합투자업자가 투자매매업자 또는 투자중개업자로서 집합투자기구의 집합투자증권을 판매하는 경우에는 판매계약 또는 위탁판매계약을 체결하지 아니한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_184.saleContractDutySatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#184-5"
+      ],
+      "quote": "⑤ 투자신탁이나 투자익명조합의 집합투자업자 또는 투자회사등은 집합투자기구의 집합투자증권을 판매하고자 하는 경우 투자매매업자와 판매계약을 체결하거나 투자중개업자와 위탁판매계약을 체결하여야 한다. 다만, 투자신탁이나 투자익명조합의 집합투자업자가 투자매매업자 또는 투자중개업자로서 집합투자기구의 집합투자증권을 판매하는 경우에는 판매계약 또는 위탁판매계약을 체결하지 아니한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_184.DecreeWorkFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#212-0-1",
+        "KR:decree:010817:20261209#212-0-2"
+      ],
+      "quote": "1. 법 제238조제8항에 따라 위탁받은 업무"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_184.decreeAdministrativeWork",
+      "nodes": [
+        "KR:decree:010817:20261209#212-0",
+        "KR:decree:010817:20261209#212-0-1",
+        "KR:decree:010817:20261209#212-0-2"
+      ],
+      "quote": "법 제184조제6항제5호에서 \"대통령령으로 정하는 업무\"란 다음 각 호의 업무를 말한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_184.AdministrativeWorkFacts",
+      "nodes": [
+        "KR:act:010513:20261209#184-6-1",
+        "KR:act:010513:20261209#184-6-2",
+        "KR:act:010513:20261209#184-6-3",
+        "KR:act:010513:20261209#184-6-4"
+      ],
+      "quote": "1. 투자회사 주식의 발행 및 명의개서(名義改書)"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_184.administrativeWork",
+      "nodes": [
+        "KR:act:010513:20261209#184-6",
+        "KR:act:010513:20261209#184-6-1",
+        "KR:act:010513:20261209#184-6-2",
+        "KR:act:010513:20261209#184-6-3",
+        "KR:act:010513:20261209#184-6-4",
+        "KR:act:010513:20261209#184-6-5"
+      ],
+      "quote": "⑥ 투자회사는 다음 각 호의 업무를 일반사무관리회사에 위탁하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_184.administrativeEntrustmentDutySatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#184-6",
+        "KR:act:010513:20261209#184-6-5"
+      ],
+      "quote": "⑥ 투자회사는 다음 각 호의 업무를 일반사무관리회사에 위탁하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_184.StaffingAndOfficeFacts",
+      "nodes": [
+        "KR:act:010513:20261209#184-7"
+      ],
+      "quote": "⑦ 투자회사등은 상근임원 또는 직원을 둘 수 없으며, 본점 외의 영업소를 설치할 수 없다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_184.staffingAndOfficeRestrictionsSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#184-7"
+      ],
+      "quote": "⑦ 투자회사등은 상근임원 또는 직원을 둘 수 없으며, 본점 외의 영업소를 설치할 수 없다."
+    }
+  ],
+  "assumptions": [
+    {
+      "lean_name": "KR.Act_010513.Art_184.votingRightsExerciseSatisfied",
+      "node": "KR:act:010513:20261209#184-1",
+      "what": "의결권 행사의 담당 주체에 대한 규정으로 두어, 의결권 행사 자체가 있었는지와 그 담당 주체를 입력받음."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_184.saleContractDutySatisfied",
+      "node": "KR:act:010513:20261209#184-5",
+      "what": "단서의 '체결하지 아니한다'를 해당 집합투자업자의 직접 판매 시 두 계약을 체결하지 않는 조건으로 옮김."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_184.administrativeEntrustmentDutySatisfied",
+      "node": "KR:act:010513:20261209#184-6",
+      "what": "업무별로 적용하여 위탁 대상에 속하는 각각의 업무에 대해 일반사무관리회사 위탁 여부를 입력받음."
+    }
+  ],
+  "numbers_not_from_text": [],
+  "review_queue": [],
+  "test_inputs": [],
+  "field_spans": [
+    {
+      "field": "VotingFacts.trustOrSilentPartnershipProperty",
+      "node": "KR:act:010513:20261209#184-1",
+      "span": "투자신탁재산 또는 투자익명조합재산"
+    },
+    {
+      "field": "VotingFacts.investmentCompanyEtcProperty",
+      "node": "KR:act:010513:20261209#184-1",
+      "span": "투자회사등의 집합투자재산"
+    },
+    {
+      "field": "VotingFacts.equitySecurityOrRelatedDepositaryReceipt",
+      "node": "KR:act:010513:20261209#184-1",
+      "span": "투자신탁재산 또는 투자익명조합재산에 속하는 지분증권(그 지분증권과 관련된 증권예탁증권을 포함한다. 이하 이 조에서 같다)"
+    },
+    {
+      "field": "VotingFacts.equitySecurityOrRelatedDepositaryReceipt",
+      "node": "KR:act:010513:20261209#184-1",
+      "span": "투자회사등의 집합투자재산에 속하는 지분증권"
+    },
+    {
+      "field": "VotingFacts.votingRightsExercised",
+      "node": "KR:act:010513:20261209#184-1",
+      "span": "투자신탁재산 또는 투자익명조합재산에 속하는 지분증권(그 지분증권과 관련된 증권예탁증권을 포함한다. 이하 이 조에서 같다)의 의결권 행사"
+    },
+    {
+      "field": "VotingFacts.votingRightsExercised",
+      "node": "KR:act:010513:20261209#184-1",
+      "span": "투자회사등의 집합투자재산에 속하는 지분증권의 의결권 행사"
+    },
+    {
+      "field": "VotingFacts.sameTrustOrSilentPartnershipManagerExercisesRights",
+      "node": "KR:act:010513:20261209#184-1",
+      "span": "투자신탁재산 또는 투자익명조합재산에 속하는 지분증권(그 지분증권과 관련된 증권예탁증권을 포함한다. 이하 이 조에서 같다)의 의결권 행사는 그 투자신탁 또는 투자익명조합의 집합투자업자가 수행하여야 하며"
+    },
+    {
+      "field": "VotingFacts.sameInvestmentCompanyEtcExercisesRights",
+      "node": "KR:act:010513:20261209#184-1",
+      "span": "투자회사등의 집합투자재산에 속하는 지분증권의 의결권 행사는 그 투자회사등이 수행하여야 한다"
+    },
+    {
+      "field": "VotingFacts.sameInvestmentCompanyEtcEntrustedRightsToItsManager",
+      "node": "KR:act:010513:20261209#184-1",
+      "span": "투자회사등은 그 투자회사등의 집합투자업자에게 그 투자회사등의 집합투자재산에 속하는 지분증권의 의결권 행사를 위탁할 수 있다"
+    },
+    {
+      "field": "VotingFacts.itsManagerExercisesRights",
+      "node": "KR:act:010513:20261209#184-1",
+      "span": "투자회사등은 그 투자회사등의 집합투자업자에게 그 투자회사등의 집합투자재산에 속하는 지분증권의 의결권 행사를 위탁할 수 있다"
+    },
+    {
+      "field": "ManagementFacts.trustOrSilentPartnershipProperty",
+      "node": "KR:act:010513:20261209#184-2",
+      "span": "투자신탁재산 또는 투자익명조합재산"
+    },
+    {
+      "field": "ManagementFacts.investmentCompanyEtcProperty",
+      "node": "KR:act:010513:20261209#184-2",
+      "span": "투자회사등의 집합투자재산"
+    },
+    {
+      "field": "ManagementFacts.managedByItsTrustOrSilentPartnershipManager",
+      "node": "KR:act:010513:20261209#184-2",
+      "span": "투자신탁재산 또는 투자익명조합재산의 운용업무는 그 투자신탁 또는 투자익명조합의 집합투자업자가 이를 수행하며"
+    },
+    {
+      "field": "ManagementFacts.managedByItsFundManagerAsCorporateDirector",
+      "node": "KR:act:010513:20261209#184-2",
+      "span": "투자회사등의 집합투자재산 운용업무는 그 투자회사등의 법인이사ㆍ업무집행사원ㆍ업무집행자 또는 업무집행조합원인 집합투자업자가 이를 수행한다"
+    },
+    {
+      "field": "ManagementFacts.managedByItsFundManagerAsExecutiveMember",
+      "node": "KR:act:010513:20261209#184-2",
+      "span": "투자회사등의 집합투자재산 운용업무는 그 투자회사등의 법인이사ㆍ업무집행사원ㆍ업무집행자 또는 업무집행조합원인 집합투자업자가 이를 수행한다"
+    },
+    {
+      "field": "ManagementFacts.managedByItsFundManagerAsExecutiveOfficer",
+      "node": "KR:act:010513:20261209#184-2",
+      "span": "투자회사등의 집합투자재산 운용업무는 그 투자회사등의 법인이사ㆍ업무집행사원ㆍ업무집행자 또는 업무집행조합원인 집합투자업자가 이를 수행한다"
+    },
+    {
+      "field": "ManagementFacts.managedByItsFundManagerAsExecutivePartner",
+      "node": "KR:act:010513:20261209#184-2",
+      "span": "투자회사등의 집합투자재산 운용업무는 그 투자회사등의 법인이사ㆍ업무집행사원ㆍ업무집행자 또는 업무집행조합원인 집합투자업자가 이를 수행한다"
+    },
+    {
+      "field": "SalesFacts.trustOrSilentPartnershipManager",
+      "node": "KR:act:010513:20261209#184-5",
+      "span": "투자신탁이나 투자익명조합의 집합투자업자"
+    },
+    {
+      "field": "SalesFacts.investmentCompanyEtc",
+      "node": "KR:act:010513:20261209#184-5",
+      "span": "투자회사등"
+    },
+    {
+      "field": "SalesFacts.intendsToSellFundSecurities",
+      "node": "KR:act:010513:20261209#184-5",
+      "span": "집합투자기구의 집합투자증권을 판매하고자 하는 경우"
+    },
+    {
+      "field": "SalesFacts.sellsFundSecuritiesAsInvestmentDealer",
+      "node": "KR:act:010513:20261209#184-5",
+      "span": "투자신탁이나 투자익명조합의 집합투자업자가 투자매매업자 또는 투자중개업자로서 집합투자기구의 집합투자증권을 판매하는 경우"
+    },
+    {
+      "field": "SalesFacts.sellsFundSecuritiesAsInvestmentBroker",
+      "node": "KR:act:010513:20261209#184-5",
+      "span": "투자신탁이나 투자익명조합의 집합투자업자가 투자매매업자 또는 투자중개업자로서 집합투자기구의 집합투자증권을 판매하는 경우"
+    },
+    {
+      "field": "SalesFacts.salesContractWithInvestmentDealer",
+      "node": "KR:act:010513:20261209#184-5",
+      "span": "투자매매업자와 판매계약을 체결하거나"
+    },
+    {
+      "field": "SalesFacts.entrustedSalesContractWithInvestmentBroker",
+      "node": "KR:act:010513:20261209#184-5",
+      "span": "투자중개업자와 위탁판매계약을 체결하여야 한다"
+    },
+    {
+      "field": "DecreeWorkFacts.entrustedWorkUnderArticle238Para8",
+      "node": "KR:decree:010817:20261209#212-0-1",
+      "span": "법 제238조제8항에 따라 위탁받은 업무"
+    },
+    {
+      "field": "DecreeWorkFacts.investmentCompanyOperationWork",
+      "node": "KR:decree:010817:20261209#212-0-2",
+      "span": "투자회사의 운영에 관한 업무"
+    },
+    {
+      "field": "AdministrativeWorkFacts.issuanceAndNameTransferOfInvestmentCompanySharesWork",
+      "node": "KR:act:010513:20261209#184-6-1",
+      "span": "투자회사 주식의 발행 및 명의개서(名義改書)"
+    },
+    {
+      "field": "AdministrativeWorkFacts.investmentCompanyPropertyCalculationWork",
+      "node": "KR:act:010513:20261209#184-6-2",
+      "span": "투자회사재산의 계산"
+    },
+    {
+      "field": "AdministrativeWorkFacts.noticeAndAnnouncementUnderLawOrArticlesWork",
+      "node": "KR:act:010513:20261209#184-6-3",
+      "span": "법령 또는 정관에 의한 통지 및 공고"
+    },
+    {
+      "field": "AdministrativeWorkFacts.conveningAndHoldingBoardAndShareholderMeetingsAndMinutesWork",
+      "node": "KR:act:010513:20261209#184-6-4",
+      "span": "이사회 및 주주총회의 소집ㆍ개최ㆍ의사록 작성 등에 관한 업무"
+    },
+    {
+      "field": "StaffingAndOfficeFacts.investmentCompanyEtc",
+      "node": "KR:act:010513:20261209#184-7",
+      "span": "투자회사등"
+    },
+    {
+      "field": "StaffingAndOfficeFacts.hasFullTimeOfficer",
+      "node": "KR:act:010513:20261209#184-7",
+      "span": "투자회사등은 상근임원 또는 직원을 둘 수 없으며"
+    },
+    {
+      "field": "StaffingAndOfficeFacts.hasEmployee",
+      "node": "KR:act:010513:20261209#184-7",
+      "span": "투자회사등은 상근임원 또는 직원을 둘 수 없으며"
+    },
+    {
+      "field": "StaffingAndOfficeFacts.hasBusinessOfficeOtherThanHeadOffice",
+      "node": "KR:act:010513:20261209#184-7",
+      "span": "본점 외의 영업소를 설치할 수 없다"
+    }
+  ]
+}

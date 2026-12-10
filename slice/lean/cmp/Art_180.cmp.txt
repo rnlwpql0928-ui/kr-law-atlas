@@ -1,0 +1,40 @@
+CMP bondSecurity inputs=512 diff=0 exhaustive=true
+CMP eligibleDepositaryReceipt inputs=512 diff=0 exhaustive=true
+CMP prescribedSecurity inputs=512 diff=0 exhaustive=true
+CMP prescribedPrice inputs=602 diff=0 exhaustive=false
+CMP investorRoute inputs=602 diff=0 exhaustive=false
+CMP investorNotification inputs=602 diff=0 exhaustive=false
+CMP brokerConfirmation inputs=602 diff=18 exhaustive=false
+DIFF brokerConfirmation A=false B=true input=all_other_fields=true, f.brokerConfirmationUnderExchangeRules=false
+DIFF brokerConfirmation A=false B=true input=all_other_fields=true, f.atsShortSale=false, f.brokerConfirmationUnderExchangeRules=false
+DIFF brokerConfirmation A=false B=true input=all_other_fields=true, f.priceUnderExchangeMarketRules=false, f.brokerConfirmationUnderExchangeRules=false
+DIFF brokerConfirmation A=false B=true input=all_other_fields=true, f.priceUnderAtsRules=false, f.brokerConfirmationUnderExchangeRules=false
+DIFF brokerConfirmation A=false B=true input=all_other_fields=true, f.investorNotifiedBrokerWhetherShort=false, f.brokerConfirmationUnderExchangeRules=false
+CMP brokerSettlementGuard inputs=602 diff=0 exhaustive=false
+CMP exchangeBrokerNotification inputs=602 diff=0 exhaustive=false
+CMP atsBrokerNotification inputs=602 diff=0 exhaustive=false
+CMP investorOrderMethod inputs=602 diff=1 exhaustive=false
+DIFF investorOrderMethod A=false B=true input=all_other_fields=true, f.brokerConfirmationUnderExchangeRules=false, f.settlementFailureConcern=false
+CMP exchangeMemberOrderMethod inputs=602 diff=0 exhaustive=false
+CMP atsParticipantOrderMethod inputs=602 diff=0 exhaustive=false
+CMP prescribedBorrowedMethod inputs=602 diff=257 exhaustive=false
+DIFF prescribedBorrowedMethod A=false B=true input=all_other_fields=true
+DIFF prescribedBorrowedMethod A=false B=true input=all_other_fields=true, f.atsShortSale=false
+DIFF prescribedBorrowedMethod A=false B=true input=all_other_fields=true, f.priceUnderExchangeMarketRules=false
+DIFF prescribedBorrowedMethod A=false B=true input=all_other_fields=true, f.investorIncludingNonMemberNonParticipantDealerOrBrokerEntrustedSaleOrderToExchangeMemberBroker=false
+DIFF prescribedBorrowedMethod A=false B=true input=all_other_fields=true, f.investorIncludingNonMemberNonParticipantDealerOrBrokerEntrustedSaleOrderToAtsParticipantBroker=false
+CMP otherCustodyOrOwnershipSale inputs=16384 diff=0 exhaustive=true
+CMP lentSecurityReturnSale inputs=16384 diff=0 exhaustive=true
+CMP depositaryReceiptAcquisitionSale inputs=16384 diff=0 exhaustive=true
+CMP otherDeliverySale inputs=16384 diff=0 exhaustive=true
+CMP prescribedNonShortCase inputs=16384 diff=0 exhaustive=true
+CMP preSettlementPurchaseSale inputs=128 diff=0 exhaustive=true
+CMP acquisitionRightsSale inputs=128 diff=0 exhaustive=true
+CMP otherNonShortCase inputs=464 diff=0 exhaustive=false
+CMP nonShortCase inputs=464 diff=0 exhaustive=false
+CMP shortSaleClassified inputs=1408 diff=0 exhaustive=false
+CMP borrowedShortException inputs=3784 diff=0 exhaustive=false
+CMP shortSaleProhibition inputs=3784 diff=0 exhaustive=false
+CMP borrowedRestrictionAuthority inputs=8 diff=0 exhaustive=true
+CMP borrowedRestrictionConditions inputs=8 diff=0 exhaustive=true
+CMP_TOTAL functions=28 compared=28 skipped=0 with_diff=3

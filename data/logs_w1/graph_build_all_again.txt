@@ -1,0 +1,3 @@
+    Finished `release` profile [optimized] target(s) in 0.22s
+     Running `target\release\lawslice.exe build --law C:\_compute\workspaces\lawatlas_lawgokr\010513\289411_20261209 --decree C:\_compute\workspaces\lawatlas_lawgokr\010817\292487_20261209 --rule C:\_compute\workspaces\lawatlas_lawgokr\010820\291415_20261020 --all --out-dir C:\_compute\workspaces\lawatlas_root\data\graph_again`
+built C:\_compute\workspaces\lawatlas_root\data\graph_again: 12803 nodes, 12435 edges, 66 unresolved mentions

@@ -1,0 +1,18 @@
+{
+  "schema": "law-atlas.upstream.v1",
+  "law_id": "999001",
+  "mst": "123",
+  "ef_yd": "20261209",
+  "files": [
+    {
+      "path": "articles/1.json",
+      "sha256": "4a83446523f070a72113dc4388d458f9c3f36a0a074f3c31d6282aed3398d097",
+      "bytes": 393
+    },
+    {
+      "path": "articles/2.json",
+      "sha256": "dbca52d2ec8d9a2b2953c00bc9e3ae6c2d327b85e51f7cf5fdc1dee124a9cdc7",
+      "bytes": 273
+    }
+  ]
+}

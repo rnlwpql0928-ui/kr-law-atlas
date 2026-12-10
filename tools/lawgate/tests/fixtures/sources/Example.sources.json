@@ -1,0 +1,124 @@
+{
+  "schema": 2,
+  "lean_file": "Example.lean",
+  "namespace": "TestLaw",
+  "sources": [
+    {
+      "law_id": "999001",
+      "mst": "123",
+      "ef_yd": "20261209",
+      "article": "1",
+      "block_sha256": "254c0cb24fdcbdb3f865e91827968205c7a2a173d11bf7ab8dcd3eeb9e8f0446"
+    },
+    {
+      "law_id": "999001",
+      "mst": "123",
+      "ef_yd": "20261209",
+      "article": "2",
+      "block_sha256": "c8e597d1a780df51f822715f2ad312fe05b344047f122703b5e5a3dacf9c19b4"
+    }
+  ],
+  "slots": [
+    {
+      "node": "KR:act:999001:20261209#1-1",
+      "status": "direct",
+      "lean": [
+        "TestLaw.qualifies",
+        "TestLaw.amount"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:999001:20261209#1-1-1",
+      "status": "value",
+      "lean": [
+        "TestLaw.itemValue"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:999001:20261209#1-1-1-1",
+      "status": "unlinked",
+      "lean": [],
+      "reason": "시험용 빈 목"
+    },
+    {
+      "node": "KR:act:999001:20261209#1-1-2",
+      "status": "unlinked",
+      "lean": [],
+      "reason": "시험용 빈 호"
+    },
+    {
+      "node": "KR:act:999001:20261209#1-2",
+      "status": "unlinked",
+      "lean": [],
+      "reason": "시험용 빈 항"
+    },
+    {
+      "node": "KR:act:999001:20261209#2-0",
+      "status": "value",
+      "lean": [
+        "TestLaw.Fact.limit"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:999001:20261209#2-0-1",
+      "status": "deleted",
+      "lean": [],
+      "reason": ""
+    }
+  ],
+  "definitions": [
+    {
+      "lean_name": "TestLaw.qualifies",
+      "nodes": [
+        "KR:act:999001:20261209#1-1"
+      ],
+      "quote": "① 시험용 가짜 조문 5천만원, 100분의 5, 1,000원, 6개월."
+    },
+    {
+      "lean_name": "TestLaw.amount",
+      "nodes": [
+        "KR:act:999001:20261209#1-1"
+      ],
+      "quote": "① 시험용 가짜 조문 5천만원, 100분의 5, 1,000원, 6개월."
+    },
+    {
+      "lean_name": "TestLaw.itemValue",
+      "nodes": [
+        "KR:act:999001:20261209#1-1-1"
+      ],
+      "quote": "1. 시험용 가짜 조문 수치 7."
+    },
+    {
+      "lean_name": "TestLaw.Fact.limit",
+      "nodes": [
+        "KR:act:999001:20261209#2-0"
+      ],
+      "quote": "시험용 가짜 조문 2년."
+    }
+  ],
+  "assumptions": [
+    {
+      "lean_name": "TestLaw.Fact.limit",
+      "node": "KR:act:999001:20261209#2-0",
+      "what": "시험용 가짜 조문"
+    }
+  ],
+  "numbers_not_from_text": [],
+  "review_queue": [
+    {
+      "type": "test",
+      "status": "검토 대기",
+      "nodes": [
+        "KR:act:999001:20261209#1-1",
+        "KR:act:999001:20261209#2-0"
+      ],
+      "quotes": [
+        "① 시험용 가짜 조문 5천만원, 100분의 5, 1,000원, 6개월.",
+        "시험용 가짜 조문 2년."
+      ]
+    }
+  ]
+}

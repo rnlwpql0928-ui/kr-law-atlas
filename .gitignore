@@ -1,0 +1,30 @@
+# 빌드 부산물
+**/target/
+**/.lake/
+*.olean
+*.ilean
+
+# 민간 묶음에서 받은 원문 사본 (공개 저장소에는 법제처에서 직접 받은 원문만 싣는다 — docs/02_후보비교.md ①)
+upstream/legalize-kr/
+slice/input/
+
+# 내부 기획·작업 기록 (공개 대상 아님)
+.spearhead/
+00_인계.md
+00_초안.md
+01_계획.md
+docs/ref/
+slice/build/logs*/
+**/TASK_*.md
+**/sub/superseded/
+**/backup_*/
+**/before_fix*/
+
+# 기타
+*.log
+.DS_Store
+Thumbs.db
+
+# 민간 묶음 원문으로 만든 옛 그래프, 재현 확인용 중복 사본
+slice/graph.json
+data/graph_again/

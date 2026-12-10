@@ -1,0 +1,1134 @@
+{
+  "schema": 2,
+  "lean_file": "LawSlice/KR/Act_010513/Art_190.lean",
+  "namespace": "KR.Act_010513.Art_190",
+  "sources": [
+    {
+      "law_id": "010513",
+      "mst": "289411",
+      "ef_yd": "20261209",
+      "article": "190",
+      "block_sha256": "6a665061b1b002af58eb890dba6d96573ee1bc71b0a0ab5d067cfb79ae2e36c1"
+    },
+    {
+      "law_id": "010817",
+      "mst": "292487",
+      "ef_yd": "20261209",
+      "article": "220",
+      "block_sha256": "d48a8f92ac82704588ceee3e6b877f030afcebe1a3e2cf152c09c83b5bd005b5"
+    },
+    {
+      "law_id": "010817",
+      "mst": "292487",
+      "ef_yd": "20261209",
+      "article": "221",
+      "block_sha256": "95427a6dc4bca9c479bdc6a1f775c32415a4f9f00878a045d1899aee074c967a"
+    },
+    {
+      "law_id": "010820",
+      "mst": "291415",
+      "ef_yd": "20261020",
+      "article": "20",
+      "block_sha256": "ff83c89be68ccbb62ab51ede563dd1059f46198a7e6591e08a08699371920713"
+    }
+  ],
+  "slots": [
+    {
+      "node": "KR:act:010513:20261209#190-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_190.beneficiaryMeetingCompositionSatisfied",
+        "KR.Act_010513.Art_190.meetingResolutionMatterPermitted",
+        "KR.Act_010513.Art_190.MeetingResolutionFacts",
+        "KR.Act_010513.Art_190.resolutionUnderScopeAndThresholdsSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#190-10",
+      "status": "unlinked",
+      "lean": [],
+      "reason": "수익자총회에 준용되는 「상법」 제364조ㆍ제366조의2제2항ㆍ제3항ㆍ제367조ㆍ제368조제3항ㆍ제4항ㆍ제368조의4ㆍ제369조제1항ㆍ제2항ㆍ제371조부터 제373조까지ㆍ제376조ㆍ제377조ㆍ제379조부터 제381조까지의 원문이 사본에 없음."
+    },
+    {
+      "node": "KR:act:010513:20261209#190-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_190.ordinaryMeetingConvenerSatisfied",
+        "KR.Act_010513.Art_190.meetingConvenerEligible"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#190-3",
+      "status": "open_predicate",
+      "lean": [
+        "KR.Act_010513.Art_190.fivePercentOwnershipThreshold",
+        "KR.Act_010513.Art_190.MeetingConveningRequestFacts",
+        "KR.Act_010513.Art_190.meetingConveningRequestEligible",
+        "KR.Act_010513.Art_190.requestedMeetingConveningSatisfied",
+        "KR.Act_010513.Art_190.FallbackMeetingConveningFacts",
+        "KR.Act_010513.Art_190.fallbackMeetingMayBeHeld",
+        "KR.Act_010513.Art_190.meetingConvenerEligible"
+      ],
+      "reason": "정당한 사유를 열린 입력으로 두고 1개월은 요청일부터 소집까지 기간 계산 결과를 입력함."
+    },
+    {
+      "node": "KR:act:010513:20261209#190-4",
+      "status": "unlinked",
+      "lean": [],
+      "reason": "수익자총회 소집통지에 준용되는 「상법」 제363조제1항 및 제2항 원문이 사본에 없음."
+    },
+    {
+      "node": "KR:act:010513:20261209#190-5",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_190.majorityOfAttendingBeneficiariesVotingRightsThreshold",
+        "KR.Act_010513.Art_190.ordinaryStatutoryResolutionIssuedUnitsThreshold",
+        "KR.Act_010513.Art_190.ordinaryContractOnlyResolutionIssuedUnitsThreshold",
+        "KR.Act_010513.Art_190.MeetingResolutionFacts",
+        "KR.Act_010513.Art_190.resolutionUnderScopeAndThresholdsSatisfied",
+        "KR.Act_010513.Art_190.ordinaryMeetingResolutionSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#190-6",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_190.writtenVotingByAbsentBeneficiarySatisfied",
+        "KR.Act_010513.Art_190.deemedVotingRequirementsSatisfied",
+        "KR.Act_010513.Art_190.deemedVotingTreatmentSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#190-6-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_190.DeemedVotingFacts",
+        "KR.Act_010513.Art_190.deemedVotingRequirementsSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#190-6-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_190.DeemedVotingFacts",
+        "KR.Act_010513.Art_190.deemedVotingRequirementsSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#190-6-3",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_190.deemedVotingParticipationThreshold",
+        "KR.Act_010513.Art_190.DeemedVotingFacts",
+        "KR.Act_010513.Art_190.deemedVotingRequirementsSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#190-6-4",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_190.DeemedVotingFacts",
+        "KR.Act_010513.Art_190.deemedVotingRequirementsSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#190-7",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_190.fivePercentOwnershipThreshold",
+        "KR.Act_010513.Art_190.meetingConvenerEligible",
+        "KR.Act_010513.Art_190.adjournedMeetingConveningSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#190-8",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_190.majorityOfAttendingBeneficiariesVotingRightsThreshold",
+        "KR.Act_010513.Art_190.adjournedStatutoryResolutionIssuedUnitsThreshold",
+        "KR.Act_010513.Art_190.adjournedContractOnlyResolutionIssuedUnitsThreshold",
+        "KR.Act_010513.Art_190.resolutionUnderScopeAndThresholdsSatisfied",
+        "KR.Act_010513.Art_190.adjournedMeetingResolutionSatisfied",
+        "KR.Act_010513.Art_190.adjournedMeetingDeemedVotingTreatmentSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#190-9",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_190.meetingNoticeEntrustmentUnderPara9Satisfied",
+        "KR.Act_010513.Art_190.writtenFormDispatchAndMaterialsUnderPara9Satisfied",
+        "KR.Act_010513.Art_190.adjournedMeetingNoticeUnderPara9Satisfied",
+        "KR.Act_010513.Art_190.writtenVotingByAbsentBeneficiarySatisfied",
+        "KR.Act_010513.Art_190.writtenVoteCountAggregationUnderPara9Satisfied",
+        "KR.Act_010513.Art_190.writtenMaterialsRetentionUnderPara9Satisfied",
+        "KR.Act_010513.Art_190.inspectionAndCopyingRequestUnderPara9Permitted",
+        "KR.Act_010513.Art_190.meetingChairSelectionUnderPara9Satisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#220-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_190.fivePercentOwnershipThreshold",
+        "KR.Act_010513.Art_190.decree220MeetingNoticeEntrustmentSatisfied",
+        "KR.Act_010513.Art_190.Decree220AdjournedMeetingNoticeFacts"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#220-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_190.Decree220WrittenFormDispatchFacts",
+        "KR.Act_010513.Art_190.decree220WrittenFormDispatchSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#220-3",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_190.Decree220WrittenFormContentsFacts",
+        "KR.Act_010513.Art_190.decree220WrittenFormContentsAndMaterialsSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#220-4",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_190.Decree220AdjournedMeetingNoticeFacts",
+        "KR.Act_010513.Art_190.decree220AdjournedMeetingNoticeSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#221-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_190.fivePercentOwnershipThreshold",
+        "KR.Act_010513.Art_190.Decree221WrittenVoteSubmissionFacts",
+        "KR.Act_010513.Art_190.decree221WrittenVoteSubmissionSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#221-2",
+      "status": "computed_input",
+      "lean": [
+        "KR.Act_010513.Art_190.decree221WrittenVoteCountAggregationSatisfied",
+        "KR.Act_010513.Art_190.writtenVoteCountAggregationUnderPara9Satisfied"
+      ],
+      "reason": "서면 행사 수와 출석 행사 수를 합산한 결과를 입력받고 합산 관계를 대조함."
+    },
+    {
+      "node": "KR:decree:010817:20261209#221-3",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_190.decree221WrittenMaterialsRetentionSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#221-4",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_190.decree221InspectionAndCopyingRequestPermitted"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#221-5",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_190.decree221MeetingChairSelectionSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#221-6",
+      "status": "open_predicate",
+      "lean": [
+        "KR.Act_010513.Art_190.Decree221VotingNoticeMethodFacts",
+        "KR.Act_010513.Art_190.decree221VotingNoticeMethodSatisfied"
+      ],
+      "reason": "이와 비슷한 전자통신의 방법의 구체 범위를 열린 입력으로 둠."
+    },
+    {
+      "node": "KR:decree:010817:20261209#221-7",
+      "status": "unlinked",
+      "lean": [],
+      "reason": "간주의결권행사의 결과 제공에 관한 금융위원회 고시의 구체 내용이 사본에 없음. 고시에 따른 제공 여부만 입력."
+    },
+    {
+      "node": "KR:rule:010820:20261020#20-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_190.Rule20ReferenceMaterialsFacts",
+        "KR.Act_010513.Art_190.rule20ReferenceMaterialsSatisfied",
+        "KR.Act_010513.Art_190.rule20DepositoryAndSettlementInstitutionDispatchSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:rule:010820:20261020#20-1-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_190.Rule20ReferenceMaterialsFacts",
+        "KR.Act_010513.Art_190.rule20ReferenceMaterialsSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:rule:010820:20261020#20-1-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_190.Rule20ReferenceMaterialsFacts",
+        "KR.Act_010513.Art_190.rule20ReferenceMaterialsSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:rule:010820:20261020#20-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_190.Rule20PublishedContentFacts",
+        "KR.Act_010513.Art_190.rule20PublishedContentSubstitutionSatisfied",
+        "KR.Act_010513.Art_190.rule20ReferenceMaterialsSatisfied"
+      ],
+      "reason": ""
+    }
+  ],
+  "definitions": [
+    {
+      "lean_name": "KR.Act_010513.Art_190.beneficiaryMeetingCompositionSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#190-1"
+      ],
+      "quote": "① 투자신탁에는 전체 수익자로 구성되는 수익자총회를 두며, 수익자총회는 이 법 또는 신탁계약에서 정한 사항에 대하여만 결의할 수 있다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.meetingResolutionMatterPermitted",
+      "nodes": [
+        "KR:act:010513:20261209#190-1"
+      ],
+      "quote": "① 투자신탁에는 전체 수익자로 구성되는 수익자총회를 두며, 수익자총회는 이 법 또는 신탁계약에서 정한 사항에 대하여만 결의할 수 있다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.ordinaryMeetingConvenerSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#190-2"
+      ],
+      "quote": "② 수익자총회는 투자신탁을 설정한 집합투자업자가 소집한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.fivePercentOwnershipThreshold",
+      "nodes": [
+        "KR:act:010513:20261209#190-3",
+        "KR:act:010513:20261209#190-7",
+        "KR:decree:010817:20261209#220-1",
+        "KR:decree:010817:20261209#221-1"
+      ],
+      "quote": "③ 투자신탁을 설정한 집합투자업자는 투자신탁재산을 보관ㆍ관리하는 신탁업자 또는 발행된 수익증권의 총좌수의 100분의 5 이상을 소유한 수익자가 수익자총회의 목적과 소집의 이유를 기재한 서면을 제출하여 수익자총회의 소집을 그 집합투자업자에 요청하는 경우 1개월 이내에 수익자총회를 소집하여야 한다. 이 경우 집합투자업자가 정당한 사유 없이 수익자총회를 소집하기 위한 절차를 거치지 아니하는 경우에는 그 신탁업자 또는 발행된 수익증권총좌수의 100분의 5 이상을 소유한 수익자는 금융위원회의 승인을 받아 수익자총회를 개최할 수 있다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.MeetingConveningRequestFacts",
+      "nodes": [
+        "KR:act:010513:20261209#190-3"
+      ],
+      "quote": "③ 투자신탁을 설정한 집합투자업자는 투자신탁재산을 보관ㆍ관리하는 신탁업자 또는 발행된 수익증권의 총좌수의 100분의 5 이상을 소유한 수익자가 수익자총회의 목적과 소집의 이유를 기재한 서면을 제출하여 수익자총회의 소집을 그 집합투자업자에 요청하는 경우 1개월 이내에 수익자총회를 소집하여야 한다. 이 경우 집합투자업자가 정당한 사유 없이 수익자총회를 소집하기 위한 절차를 거치지 아니하는 경우에는 그 신탁업자 또는 발행된 수익증권총좌수의 100분의 5 이상을 소유한 수익자는 금융위원회의 승인을 받아 수익자총회를 개최할 수 있다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.meetingConveningRequestEligible",
+      "nodes": [
+        "KR:act:010513:20261209#190-3"
+      ],
+      "quote": "③ 투자신탁을 설정한 집합투자업자는 투자신탁재산을 보관ㆍ관리하는 신탁업자 또는 발행된 수익증권의 총좌수의 100분의 5 이상을 소유한 수익자가 수익자총회의 목적과 소집의 이유를 기재한 서면을 제출하여 수익자총회의 소집을 그 집합투자업자에 요청하는 경우 1개월 이내에 수익자총회를 소집하여야 한다. 이 경우 집합투자업자가 정당한 사유 없이 수익자총회를 소집하기 위한 절차를 거치지 아니하는 경우에는 그 신탁업자 또는 발행된 수익증권총좌수의 100분의 5 이상을 소유한 수익자는 금융위원회의 승인을 받아 수익자총회를 개최할 수 있다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.requestedMeetingConveningSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#190-3"
+      ],
+      "quote": "③ 투자신탁을 설정한 집합투자업자는 투자신탁재산을 보관ㆍ관리하는 신탁업자 또는 발행된 수익증권의 총좌수의 100분의 5 이상을 소유한 수익자가 수익자총회의 목적과 소집의 이유를 기재한 서면을 제출하여 수익자총회의 소집을 그 집합투자업자에 요청하는 경우 1개월 이내에 수익자총회를 소집하여야 한다. 이 경우 집합투자업자가 정당한 사유 없이 수익자총회를 소집하기 위한 절차를 거치지 아니하는 경우에는 그 신탁업자 또는 발행된 수익증권총좌수의 100분의 5 이상을 소유한 수익자는 금융위원회의 승인을 받아 수익자총회를 개최할 수 있다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.FallbackMeetingConveningFacts",
+      "nodes": [
+        "KR:act:010513:20261209#190-3"
+      ],
+      "quote": "③ 투자신탁을 설정한 집합투자업자는 투자신탁재산을 보관ㆍ관리하는 신탁업자 또는 발행된 수익증권의 총좌수의 100분의 5 이상을 소유한 수익자가 수익자총회의 목적과 소집의 이유를 기재한 서면을 제출하여 수익자총회의 소집을 그 집합투자업자에 요청하는 경우 1개월 이내에 수익자총회를 소집하여야 한다. 이 경우 집합투자업자가 정당한 사유 없이 수익자총회를 소집하기 위한 절차를 거치지 아니하는 경우에는 그 신탁업자 또는 발행된 수익증권총좌수의 100분의 5 이상을 소유한 수익자는 금융위원회의 승인을 받아 수익자총회를 개최할 수 있다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.fallbackMeetingMayBeHeld",
+      "nodes": [
+        "KR:act:010513:20261209#190-3"
+      ],
+      "quote": "③ 투자신탁을 설정한 집합투자업자는 투자신탁재산을 보관ㆍ관리하는 신탁업자 또는 발행된 수익증권의 총좌수의 100분의 5 이상을 소유한 수익자가 수익자총회의 목적과 소집의 이유를 기재한 서면을 제출하여 수익자총회의 소집을 그 집합투자업자에 요청하는 경우 1개월 이내에 수익자총회를 소집하여야 한다. 이 경우 집합투자업자가 정당한 사유 없이 수익자총회를 소집하기 위한 절차를 거치지 아니하는 경우에는 그 신탁업자 또는 발행된 수익증권총좌수의 100분의 5 이상을 소유한 수익자는 금융위원회의 승인을 받아 수익자총회를 개최할 수 있다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.meetingConvenerEligible",
+      "nodes": [
+        "KR:act:010513:20261209#190-2",
+        "KR:act:010513:20261209#190-3",
+        "KR:act:010513:20261209#190-7"
+      ],
+      "quote": "② 수익자총회는 투자신탁을 설정한 집합투자업자가 소집한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.majorityOfAttendingBeneficiariesVotingRightsThreshold",
+      "nodes": [
+        "KR:act:010513:20261209#190-5",
+        "KR:act:010513:20261209#190-8"
+      ],
+      "quote": "⑤ 수익자총회는 출석한 수익자의 의결권의 과반수와 발행된 수익증권 총좌수의 4분의 1 이상의 수로 결의한다. 다만, 이 법에서 정한 수익자총회의 결의사항 외에 신탁계약으로 정한 수익자총회의 결의사항에 대하여는 출석한 수익자의 의결권의 과반수와 발행된 수익증권의 총좌수의 5분의 1 이상의 수로 결의할 수 있다. <개정 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.ordinaryStatutoryResolutionIssuedUnitsThreshold",
+      "nodes": [
+        "KR:act:010513:20261209#190-5"
+      ],
+      "quote": "⑤ 수익자총회는 출석한 수익자의 의결권의 과반수와 발행된 수익증권 총좌수의 4분의 1 이상의 수로 결의한다. 다만, 이 법에서 정한 수익자총회의 결의사항 외에 신탁계약으로 정한 수익자총회의 결의사항에 대하여는 출석한 수익자의 의결권의 과반수와 발행된 수익증권의 총좌수의 5분의 1 이상의 수로 결의할 수 있다. <개정 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.ordinaryContractOnlyResolutionIssuedUnitsThreshold",
+      "nodes": [
+        "KR:act:010513:20261209#190-5"
+      ],
+      "quote": "⑤ 수익자총회는 출석한 수익자의 의결권의 과반수와 발행된 수익증권 총좌수의 4분의 1 이상의 수로 결의한다. 다만, 이 법에서 정한 수익자총회의 결의사항 외에 신탁계약으로 정한 수익자총회의 결의사항에 대하여는 출석한 수익자의 의결권의 과반수와 발행된 수익증권의 총좌수의 5분의 1 이상의 수로 결의할 수 있다. <개정 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.adjournedStatutoryResolutionIssuedUnitsThreshold",
+      "nodes": [
+        "KR:act:010513:20261209#190-8"
+      ],
+      "quote": "⑧ 연기수익자총회의 결의에 관하여는 제5항 및 제6항을 준용한다. 이 경우 \"발행된 수익증권 총좌수의 4분의 1 이상\"은 \"발행된 수익증권 총좌수의 8분의 1 이상\"으로 보고, \"수익증권의 총좌수의 5분의 1 이상\"은 \"수익증권의 총좌수의 10분의 1 이상\"으로 본다. <개정 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.adjournedContractOnlyResolutionIssuedUnitsThreshold",
+      "nodes": [
+        "KR:act:010513:20261209#190-8"
+      ],
+      "quote": "⑧ 연기수익자총회의 결의에 관하여는 제5항 및 제6항을 준용한다. 이 경우 \"발행된 수익증권 총좌수의 4분의 1 이상\"은 \"발행된 수익증권 총좌수의 8분의 1 이상\"으로 보고, \"수익증권의 총좌수의 5분의 1 이상\"은 \"수익증권의 총좌수의 10분의 1 이상\"으로 본다. <개정 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.MeetingResolutionFacts",
+      "nodes": [
+        "KR:act:010513:20261209#190-1",
+        "KR:act:010513:20261209#190-5"
+      ],
+      "quote": "① 투자신탁에는 전체 수익자로 구성되는 수익자총회를 두며, 수익자총회는 이 법 또는 신탁계약에서 정한 사항에 대하여만 결의할 수 있다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.resolutionUnderScopeAndThresholdsSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#190-1",
+        "KR:act:010513:20261209#190-5",
+        "KR:act:010513:20261209#190-8"
+      ],
+      "quote": "① 투자신탁에는 전체 수익자로 구성되는 수익자총회를 두며, 수익자총회는 이 법 또는 신탁계약에서 정한 사항에 대하여만 결의할 수 있다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.ordinaryMeetingResolutionSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#190-5"
+      ],
+      "quote": "⑤ 수익자총회는 출석한 수익자의 의결권의 과반수와 발행된 수익증권 총좌수의 4분의 1 이상의 수로 결의한다. 다만, 이 법에서 정한 수익자총회의 결의사항 외에 신탁계약으로 정한 수익자총회의 결의사항에 대하여는 출석한 수익자의 의결권의 과반수와 발행된 수익증권의 총좌수의 5분의 1 이상의 수로 결의할 수 있다. <개정 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.adjournedMeetingResolutionSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#190-8"
+      ],
+      "quote": "⑧ 연기수익자총회의 결의에 관하여는 제5항 및 제6항을 준용한다. 이 경우 \"발행된 수익증권 총좌수의 4분의 1 이상\"은 \"발행된 수익증권 총좌수의 8분의 1 이상\"으로 보고, \"수익증권의 총좌수의 5분의 1 이상\"은 \"수익증권의 총좌수의 10분의 1 이상\"으로 본다. <개정 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.Rule20PublishedContentFacts",
+      "nodes": [
+        "KR:rule:010820:20261020#20-2"
+      ],
+      "quote": "② 제1항 각 호의 사항 중 이미 관보ㆍ신문 등에 공고된 내용에 대하여는 공고된 관보ㆍ신문의 명칭과 일자를 자료에 표기하는 방법으로 그 기재를 갈음할 수 있다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.rule20PublishedContentSubstitutionSatisfied",
+      "nodes": [
+        "KR:rule:010820:20261020#20-2"
+      ],
+      "quote": "② 제1항 각 호의 사항 중 이미 관보ㆍ신문 등에 공고된 내용에 대하여는 공고된 관보ㆍ신문의 명칭과 일자를 자료에 표기하는 방법으로 그 기재를 갈음할 수 있다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.Rule20ReferenceMaterialsFacts",
+      "nodes": [
+        "KR:rule:010820:20261020#20-1-1",
+        "KR:rule:010820:20261020#20-1",
+        "KR:rule:010820:20261020#20-1-2"
+      ],
+      "quote": "1. 수익자총회의 목적사항이 신탁계약 변경에 관한 사항인 경우에는 그 변경의 목적과 내용이 기재된 자료"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.rule20ReferenceMaterialsSatisfied",
+      "nodes": [
+        "KR:rule:010820:20261020#20-1",
+        "KR:rule:010820:20261020#20-1-1",
+        "KR:rule:010820:20261020#20-1-2",
+        "KR:rule:010820:20261020#20-2"
+      ],
+      "quote": "① 예탁결제원은 영 제220조제3항에 따라 수익자에게 다음 각 호의 자료를 보내야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.rule20DepositoryAndSettlementInstitutionDispatchSatisfied",
+      "nodes": [
+        "KR:rule:010820:20261020#20-1"
+      ],
+      "quote": "① 예탁결제원은 영 제220조제3항에 따라 수익자에게 다음 각 호의 자료를 보내야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.decree220MeetingNoticeEntrustmentSatisfied",
+      "nodes": [
+        "KR:decree:010817:20261209#220-1"
+      ],
+      "quote": "① 집합투자업자(법 제190조제3항 후단에 따라 수익자총회를 소집하는 신탁업자 또는 발행된 수익증권의 총좌수의 100분의 5 이상을 소유한 수익자를 포함한다. 이하 이 조에서 같다)는 수익자총회의 소집통지를 전자등록기관에 위탁하여야 한다. <개정 2019.6.25>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.meetingNoticeEntrustmentUnderPara9Satisfied",
+      "nodes": [
+        "KR:act:010513:20261209#190-9"
+      ],
+      "quote": "⑨ 수익자총회 및 연기수익자총회의 소집 방법, 서면에 의한 의결권 행사 방법, 그 밖에 수익자총회에 관하여 필요한 사항은 대통령령으로 정한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.Decree220WrittenFormDispatchFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#220-2"
+      ],
+      "quote": "② 전자등록기관은 제1항에 따라 수익자총회의 소집을 통지하거나 수익자의 청구가 있을 때에는 법 제190조제6항 각 호 외의 부분 본문에 따른 의결권 행사를 위한 서면을 보내야 한다. <개정 2013.8.27, 2019.6.25>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.decree220WrittenFormDispatchSatisfied",
+      "nodes": [
+        "KR:decree:010817:20261209#220-2"
+      ],
+      "quote": "② 전자등록기관은 제1항에 따라 수익자총회의 소집을 통지하거나 수익자의 청구가 있을 때에는 법 제190조제6항 각 호 외의 부분 본문에 따른 의결권 행사를 위한 서면을 보내야 한다. <개정 2013.8.27, 2019.6.25>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.Decree220WrittenFormContentsFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#220-3"
+      ],
+      "quote": "③ 전자등록기관은 제2항에 따라 의결권 행사를 위한 서면을 보내는 때에는 가부 등의 표시로 그 수익자의 의사가 명확히 표시될 수 있도록 하여야 하며, 총리령으로 정하는 바에 따라 의결권 행사에 참고할 수 있는 자료를 집합투자업자로부터 제출받아 보내야 한다. <개정 2019.6.25>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.decree220WrittenFormContentsAndMaterialsSatisfied",
+      "nodes": [
+        "KR:decree:010817:20261209#220-3"
+      ],
+      "quote": "③ 전자등록기관은 제2항에 따라 의결권 행사를 위한 서면을 보내는 때에는 가부 등의 표시로 그 수익자의 의사가 명확히 표시될 수 있도록 하여야 하며, 총리령으로 정하는 바에 따라 의결권 행사에 참고할 수 있는 자료를 집합투자업자로부터 제출받아 보내야 한다. <개정 2019.6.25>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.writtenFormDispatchAndMaterialsUnderPara9Satisfied",
+      "nodes": [
+        "KR:act:010513:20261209#190-9"
+      ],
+      "quote": "⑨ 수익자총회 및 연기수익자총회의 소집 방법, 서면에 의한 의결권 행사 방법, 그 밖에 수익자총회에 관하여 필요한 사항은 대통령령으로 정한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.Decree220AdjournedMeetingNoticeFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#220-1",
+        "KR:decree:010817:20261209#220-4"
+      ],
+      "quote": "① 집합투자업자(법 제190조제3항 후단에 따라 수익자총회를 소집하는 신탁업자 또는 발행된 수익증권의 총좌수의 100분의 5 이상을 소유한 수익자를 포함한다. 이하 이 조에서 같다)는 수익자총회의 소집통지를 전자등록기관에 위탁하여야 한다. <개정 2019.6.25>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.decree220AdjournedMeetingNoticeSatisfied",
+      "nodes": [
+        "KR:decree:010817:20261209#220-4"
+      ],
+      "quote": "④ 집합투자업자는 법 제190조제7항에 따른 연기수익자총회(이하 이 항에서 \"연기수익자총회\"라 한다)를 소집하려는 경우에는 연기수익자총회일 1주 전까지 법 제190조제8항에 따른 내용을 명시하여 제1항에 따라 연기수익자총회의 소집을 통지하여야 한다. <개정 2013.8.27>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.adjournedMeetingConveningSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#190-7"
+      ],
+      "quote": "⑦ 투자신탁을 설정한 집합투자업자(제3항 후단에 따라 수익자총회를 소집하는 신탁업자 또는 발행된 수익증권 총좌수의 100분의 5 이상을 소유한 수익자를 포함한다. 이하 이 항에서 같다)는 제5항에 따른 수익자총회의 결의가 이루어지지 아니한 경우 그 날부터 2주 이내에 연기된 수익자총회(이하 \"연기수익자총회\"라 한다)를 소집하여야 한다. <개정 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.adjournedMeetingNoticeUnderPara9Satisfied",
+      "nodes": [
+        "KR:act:010513:20261209#190-9"
+      ],
+      "quote": "⑨ 수익자총회 및 연기수익자총회의 소집 방법, 서면에 의한 의결권 행사 방법, 그 밖에 수익자총회에 관하여 필요한 사항은 대통령령으로 정한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.Decree221WrittenVoteSubmissionFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#221-1"
+      ],
+      "quote": "① 법 제190조제6항 각 호 외의 부분 본문에 따라 서면에 의하여 의결권을 행사하려는 수익자는 제220조제2항에 따른 서면에 의결권 행사의 내용을 기재하여 수익자총회일 전날까지 집합투자업자(법 제190조제3항 후단에 따라 수익자총회를 소집하는 신탁업자 또는 발행된 수익증권의 총좌수의 100분의 5 이상을 소유한 수익자를 포함한다)에 제출하여야 한다. <개정 2013.8.27>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.decree221WrittenVoteSubmissionSatisfied",
+      "nodes": [
+        "KR:decree:010817:20261209#221-1"
+      ],
+      "quote": "① 법 제190조제6항 각 호 외의 부분 본문에 따라 서면에 의하여 의결권을 행사하려는 수익자는 제220조제2항에 따른 서면에 의결권 행사의 내용을 기재하여 수익자총회일 전날까지 집합투자업자(법 제190조제3항 후단에 따라 수익자총회를 소집하는 신탁업자 또는 발행된 수익증권의 총좌수의 100분의 5 이상을 소유한 수익자를 포함한다)에 제출하여야 한다. <개정 2013.8.27>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.writtenVotingByAbsentBeneficiarySatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#190-6",
+        "KR:act:010513:20261209#190-9"
+      ],
+      "quote": "⑥ 수익자는 수익자총회에 출석하지 아니하고 서면에 의하여 의결권을 행사할 수 있다. 다만, 다음 각 호의 요건을 모두 충족하는 경우에는 수익자총회에 출석한 수익자가 소유한 수익증권의 총좌수의 결의내용에 영향을 미치지 아니하도록 의결권을 행사(이하 이 항에서 \"간주의결권행사\"라 한다)한 것으로 본다. <개정 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.decree221WrittenVoteCountAggregationSatisfied",
+      "nodes": [
+        "KR:decree:010817:20261209#221-2"
+      ],
+      "quote": "② 법 제190조제6항 각 호 외의 부분 본문에 따라 서면에 의하여 행사한 의결권의 수는 수익자총회에 출석하여 행사한 의결권의 수에 합산한다. <개정 2013.8.27>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.writtenVoteCountAggregationUnderPara9Satisfied",
+      "nodes": [
+        "KR:act:010513:20261209#190-9",
+        "KR:decree:010817:20261209#221-2"
+      ],
+      "quote": "⑨ 수익자총회 및 연기수익자총회의 소집 방법, 서면에 의한 의결권 행사 방법, 그 밖에 수익자총회에 관하여 필요한 사항은 대통령령으로 정한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.decree221WrittenMaterialsRetentionSatisfied",
+      "nodes": [
+        "KR:decree:010817:20261209#221-3"
+      ],
+      "quote": "③ 집합투자업자는 제1항에 따라 수익자로부터 제출된 의결권 행사를 위한 서면과 의결권행사에 참고할 수 있는 자료를 수익자총회일부터 6개월간 본점에 비치하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.writtenMaterialsRetentionUnderPara9Satisfied",
+      "nodes": [
+        "KR:act:010513:20261209#190-9"
+      ],
+      "quote": "⑨ 수익자총회 및 연기수익자총회의 소집 방법, 서면에 의한 의결권 행사 방법, 그 밖에 수익자총회에 관하여 필요한 사항은 대통령령으로 정한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.decree221InspectionAndCopyingRequestPermitted",
+      "nodes": [
+        "KR:decree:010817:20261209#221-4"
+      ],
+      "quote": "④ 수익자는 집합투자업자의 영업시간 중에 언제든지 제3항에 따른 서면 및 자료의 열람과 복사를 청구할 수 있다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.inspectionAndCopyingRequestUnderPara9Permitted",
+      "nodes": [
+        "KR:act:010513:20261209#190-9"
+      ],
+      "quote": "⑨ 수익자총회 및 연기수익자총회의 소집 방법, 서면에 의한 의결권 행사 방법, 그 밖에 수익자총회에 관하여 필요한 사항은 대통령령으로 정한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.decree221MeetingChairSelectionSatisfied",
+      "nodes": [
+        "KR:decree:010817:20261209#221-5"
+      ],
+      "quote": "⑤ 수익자총회의 의장은 수익자 중에서 총회에서 선출한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.meetingChairSelectionUnderPara9Satisfied",
+      "nodes": [
+        "KR:act:010513:20261209#190-9"
+      ],
+      "quote": "⑨ 수익자총회 및 연기수익자총회의 소집 방법, 서면에 의한 의결권 행사 방법, 그 밖에 수익자총회에 관하여 필요한 사항은 대통령령으로 정한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.Decree221VotingNoticeMethodFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#221-6"
+      ],
+      "quote": "⑥ 법 제190조제6항제1호에서 \"대통령령으로 정하는 방법\"이란 같은 항 제2호에 따라 집합투자규약에 적힌 내용을 알리는 서면, 전화ㆍ전신ㆍ팩스, 전자우편 또는 이와 비슷한 전자통신의 방법을 말한다. <신설 2013.8.27>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.decree221VotingNoticeMethodSatisfied",
+      "nodes": [
+        "KR:decree:010817:20261209#221-6"
+      ],
+      "quote": "⑥ 법 제190조제6항제1호에서 \"대통령령으로 정하는 방법\"이란 같은 항 제2호에 따라 집합투자규약에 적힌 내용을 알리는 서면, 전화ㆍ전신ㆍ팩스, 전자우편 또는 이와 비슷한 전자통신의 방법을 말한다. <신설 2013.8.27>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.decree221DeemedVotingResultProvisionSatisfied",
+      "nodes": [
+        "KR:decree:010817:20261209#221-7"
+      ],
+      "quote": "⑦ 법 제190조제6항제4호에서 \"대통령령으로 정하는 방법 및 절차\"란 수익자의 이익 보호와 수익자총회 결의의 공정성 등을 위하여 같은 항 각 호 외의 부분 단서에 따른 간주의결권행사의 결과를 금융위원회가 정하여 고시하는 바에 따라 수익자에게 제공하는 것을 말한다. <신설 2013.8.27>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.deemedVotingParticipationThreshold",
+      "nodes": [
+        "KR:act:010513:20261209#190-6-3"
+      ],
+      "quote": "3. 수익자총회에서 의결권을 행사한 수익증권의 총좌수가 발행된 수익증권의 총좌수의 10분의 1 이상일 것"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.DeemedVotingFacts",
+      "nodes": [
+        "KR:act:010513:20261209#190-6-1",
+        "KR:act:010513:20261209#190-6-2",
+        "KR:act:010513:20261209#190-6-3",
+        "KR:decree:010817:20261209#221-7",
+        "KR:act:010513:20261209#190-6-4"
+      ],
+      "quote": "1. 수익자에게 대통령령으로 정하는 방법에 따라 의결권 행사에 관한 통지가 있었으나 의결권이 행사되지 아니하였을 것"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.deemedVotingRequirementsSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#190-6",
+        "KR:act:010513:20261209#190-6-1",
+        "KR:act:010513:20261209#190-6-2",
+        "KR:act:010513:20261209#190-6-3",
+        "KR:act:010513:20261209#190-6-4"
+      ],
+      "quote": "⑥ 수익자는 수익자총회에 출석하지 아니하고 서면에 의하여 의결권을 행사할 수 있다. 다만, 다음 각 호의 요건을 모두 충족하는 경우에는 수익자총회에 출석한 수익자가 소유한 수익증권의 총좌수의 결의내용에 영향을 미치지 아니하도록 의결권을 행사(이하 이 항에서 \"간주의결권행사\"라 한다)한 것으로 본다. <개정 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.deemedVotingTreatmentSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#190-6"
+      ],
+      "quote": "⑥ 수익자는 수익자총회에 출석하지 아니하고 서면에 의하여 의결권을 행사할 수 있다. 다만, 다음 각 호의 요건을 모두 충족하는 경우에는 수익자총회에 출석한 수익자가 소유한 수익증권의 총좌수의 결의내용에 영향을 미치지 아니하도록 의결권을 행사(이하 이 항에서 \"간주의결권행사\"라 한다)한 것으로 본다. <개정 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.adjournedMeetingDeemedVotingTreatmentSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#190-8"
+      ],
+      "quote": "⑧ 연기수익자총회의 결의에 관하여는 제5항 및 제6항을 준용한다. 이 경우 \"발행된 수익증권 총좌수의 4분의 1 이상\"은 \"발행된 수익증권 총좌수의 8분의 1 이상\"으로 보고, \"수익증권의 총좌수의 5분의 1 이상\"은 \"수익증권의 총좌수의 10분의 1 이상\"으로 본다. <개정 2013.5.28>"
+    }
+  ],
+  "assumptions": [
+    {
+      "lean_name": "KR.Act_010513.Art_190.meetingConveningRequestEligible",
+      "node": "KR:act:010513:20261209#190-3",
+      "what": "5% 소유 여부는 fivePercentOwnershipThreshold의 계산 결과를 받음."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.requestedMeetingConveningSatisfied",
+      "node": "KR:act:010513:20261209#190-3",
+      "what": "1개월 이내 여부는 요청 시점을 기준으로 달력 기간 계산 결과를 입력함."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.fallbackMeetingMayBeHeld",
+      "node": "KR:act:010513:20261209#190-3",
+      "what": "요청 요건, 소집 절차 미이행, 정당한 사유 부재, 그 신탁업자 또는 수익자의 승인 여부를 구분함. 원문에 별도로 없는 대기기간을 추가하지 않음."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.meetingConvenerEligible",
+      "node": "KR:act:010513:20261209#190-3",
+      "what": "후단에 따른 소집 여부는 fallbackMeetingMayBeHeld의 결과에 해당하는 사실을 입력함."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.ordinaryMeetingResolutionSatisfied",
+      "node": "KR:act:010513:20261209#190-5",
+      "what": "과반수 및 총좌수 비율의 계산 결과를 각각의 Bool 입력으로 받음. 법에서 정한 결의사항이면 신탁계약에도 정해져 있어도 본문 기준을 사용함."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.adjournedMeetingResolutionSatisfied",
+      "node": "KR:act:010513:20261209#190-8",
+      "what": "연기총회는 제5항의 나머지 요건을 유지하고 총좌수 기준만 각각 8분의 1ㆍ10분의 1로 바꿈."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.rule20ReferenceMaterialsSatisfied",
+      "node": "KR:rule:010820:20261020#20-2",
+      "what": "자료 자체의 발송과 내용 기재를 구분함. 공고된 내용의 기재를 갈음할 때는 생략한 모든 해당 내용의 공고 사실과 관보ㆍ신문 등의 명칭ㆍ일자 표기 여부를 받음."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.rule20ReferenceMaterialsSatisfied",
+      "node": "KR:rule:010820:20261020#20-1-2",
+      "what": "법 제193조제4항 각 호의 서류 발송 여부를 입력으로 받음."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.decree220WrittenFormContentsAndMaterialsSatisfied",
+      "node": "KR:decree:010817:20261209#220-3",
+      "what": "시행규칙 제20조의 자료 내용 요건을 호출하되 전자등록기관을 예탁결제원으로 일률 치환하지 않음."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.decree220AdjournedMeetingNoticeSatisfied",
+      "node": "KR:decree:010817:20261209#220-4",
+      "what": "1주 전까지의 통지 여부는 연기총회일을 기준으로 계산한 결과를 입력함."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.adjournedMeetingConveningSatisfied",
+      "node": "KR:act:010513:20261209#190-7",
+      "what": "2주 이내의 소집 여부는 결의 불성립일을 기준으로 계산한 결과를 입력함."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.decree221WrittenMaterialsRetentionSatisfied",
+      "node": "KR:decree:010817:20261209#221-3",
+      "what": "수익자총회일부터 6개월간 본점 비치 여부는 계산 결과를 입력함."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.decree221VotingNoticeMethodSatisfied",
+      "node": "KR:decree:010817:20261209#221-6",
+      "what": "집합투자규약에 적힌 내용을 알리는 한정이 나열된 모든 통지 방법에 걸리는 것으로 둠."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.deemedVotingRequirementsSatisfied",
+      "node": "KR:act:010513:20261209#190-6",
+      "what": "각 호의 요건 판정과 결의내용에 영향을 미치지 않는 간주의결권행사로 보는 처리를 별개 함수로 둠."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.deemedVotingRequirementsSatisfied",
+      "node": "KR:act:010513:20261209#190-6-3",
+      "what": "10분의 1 이상 여부는 deemedVotingParticipationThreshold 계산 결과로 입력함."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.fivePercentOwnershipThreshold",
+      "node": "KR:act:010513:20261209#190-3",
+      "what": "발행된 수익증권 총좌수가 0이면 「총좌수의 ○분의 1 이상」을 따질 수익자가 없으므로 거짓으로 둠(0 < 총좌수를 함께 검). 따로 옮겨 비교에서 이 조건이 없는 나 쪽과 총좌수 0인 입력에서만 갈렸고, 오케가 원문과 맞대 유지함(2026-12-10)."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.ordinaryStatutoryResolutionIssuedUnitsThreshold",
+      "node": "KR:act:010513:20261209#190-5",
+      "what": "발행된 수익증권 총좌수가 0이면 「총좌수의 ○분의 1 이상」을 따질 수익자가 없으므로 거짓으로 둠(0 < 총좌수를 함께 검). 따로 옮겨 비교에서 이 조건이 없는 나 쪽과 총좌수 0인 입력에서만 갈렸고, 오케가 원문과 맞대 유지함(2026-12-10)."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.ordinaryContractOnlyResolutionIssuedUnitsThreshold",
+      "node": "KR:act:010513:20261209#190-5",
+      "what": "발행된 수익증권 총좌수가 0이면 「총좌수의 ○분의 1 이상」을 따질 수익자가 없으므로 거짓으로 둠(0 < 총좌수를 함께 검). 따로 옮겨 비교에서 이 조건이 없는 나 쪽과 총좌수 0인 입력에서만 갈렸고, 오케가 원문과 맞대 유지함(2026-12-10)."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.adjournedStatutoryResolutionIssuedUnitsThreshold",
+      "node": "KR:act:010513:20261209#190-8",
+      "what": "발행된 수익증권 총좌수가 0이면 「총좌수의 ○분의 1 이상」을 따질 수익자가 없으므로 거짓으로 둠(0 < 총좌수를 함께 검). 따로 옮겨 비교에서 이 조건이 없는 나 쪽과 총좌수 0인 입력에서만 갈렸고, 오케가 원문과 맞대 유지함(2026-12-10)."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.adjournedContractOnlyResolutionIssuedUnitsThreshold",
+      "node": "KR:act:010513:20261209#190-8",
+      "what": "발행된 수익증권 총좌수가 0이면 「총좌수의 ○분의 1 이상」을 따질 수익자가 없으므로 거짓으로 둠(0 < 총좌수를 함께 검). 따로 옮겨 비교에서 이 조건이 없는 나 쪽과 총좌수 0인 입력에서만 갈렸고, 오케가 원문과 맞대 유지함(2026-12-10)."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.deemedVotingParticipationThreshold",
+      "node": "KR:act:010513:20261209#190-6-3",
+      "what": "발행된 수익증권 총좌수가 0이면 「총좌수의 ○분의 1 이상」을 따질 수익자가 없으므로 거짓으로 둠(0 < 총좌수를 함께 검). 따로 옮겨 비교에서 이 조건이 없는 나 쪽과 총좌수 0인 입력에서만 갈렸고, 오케가 원문과 맞대 유지함(2026-12-10)."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.decree221WrittenVoteSubmissionSatisfied",
+      "node": "KR:decree:010817:20261209#221-1",
+      "what": "서면 행사 의사(법 제190조제6항 본문)를 함께 거는 「서면 행사가 제대로 됐는가」 조건으로 둠. writtenVotingByAbsentBeneficiarySatisfied 안에서 이 꼴로 쓰이므로 의무 함수의 `!(계기) || 의무` 꼴로 바꾸지 않음(2026-12-10 비교 g1 판정)."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.writtenVotingByAbsentBeneficiarySatisfied",
+      "node": "KR:act:010513:20261209#190-6",
+      "what": "계기를 안에 품는 && 꼴로 둠(2026-12-10 코디 규칙: 의무 함수는 계기가 없으면 참, 방법·요건 함수는 고치지 않고 까닭을 적음). 법 제190조제6항 「출석하지 아니하고 서면에 의하여 의결권을 행사할 수 있다」의 허용 요건(불출석과 서면 행사 방식)을 함께 보는 함수라 의무 함수가 아님."
+    }
+  ],
+  "numbers_not_from_text": [
+    {
+      "lean_name": "KR.Act_010513.Art_190.fivePercentOwnershipThreshold",
+      "value": "0",
+      "why": "총좌수 0에서는 비율이 정의되지 않아 양수 분모 조건을 둠."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.ordinaryStatutoryResolutionIssuedUnitsThreshold",
+      "value": "0",
+      "why": "총좌수 0에서는 비율이 정의되지 않아 양수 분모 조건을 둠."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.ordinaryContractOnlyResolutionIssuedUnitsThreshold",
+      "value": "0",
+      "why": "총좌수 0에서는 비율이 정의되지 않아 양수 분모 조건을 둠."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.adjournedStatutoryResolutionIssuedUnitsThreshold",
+      "value": "0",
+      "why": "총좌수 0에서는 비율이 정의되지 않아 양수 분모 조건을 둠."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.adjournedContractOnlyResolutionIssuedUnitsThreshold",
+      "value": "0",
+      "why": "총좌수 0에서는 비율이 정의되지 않아 양수 분모 조건을 둠."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.deemedVotingParticipationThreshold",
+      "value": "0",
+      "why": "총좌수 0에서는 비율이 정의되지 않아 양수 분모 조건을 둠."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_190.majorityOfAttendingBeneficiariesVotingRightsThreshold",
+      "value": "2",
+      "why": "과반수는 찬성 의결권 수의 두 배가 출석 의결권 수보다 큰 것으로 정수 비교함."
+    }
+  ],
+  "review_queue": [
+    {
+      "type": "scope_gap",
+      "status": "검토 대기",
+      "nodes": [
+        "KR:decree:010817:20261209#220-3",
+        "KR:rule:010820:20261020#20-1"
+      ],
+      "quotes": [
+        "③ 전자등록기관은 제2항에 따라 의결권 행사를 위한 서면을 보내는 때에는 가부 등의 표시로 그 수익자의 의사가 명확히 표시될 수 있도록 하여야 하며, 총리령으로 정하는 바에 따라 의결권 행사에 참고할 수 있는 자료를 집합투자업자로부터 제출받아 보내야 한다. <개정 2019.6.25>",
+        "① 예탁결제원은 영 제220조제3항에 따라 수익자에게 다음 각 호의 자료를 보내야 한다."
+      ]
+    }
+  ],
+  "field_spans": [
+    {
+      "field": "MeetingConveningRequestFacts.requesterTrusteeKeepingAndManagingInvestmentTrustProperty",
+      "node": "KR:act:010513:20261209#190-3",
+      "span": "투자신탁재산을 보관ㆍ관리하는 신탁업자"
+    },
+    {
+      "field": "MeetingConveningRequestFacts.requesterBeneficiaryOwningAtLeastFivePercentOfTotalIssuedBeneficiaryCertificateUnits",
+      "node": "KR:act:010513:20261209#190-3",
+      "span": "발행된 수익증권의 총좌수의 100분의 5 이상을 소유한 수익자"
+    },
+    {
+      "field": "MeetingConveningRequestFacts.writtenStatementOfMeetingPurposeAndReasonForConveningSubmitted",
+      "node": "KR:act:010513:20261209#190-3",
+      "span": "수익자총회의 목적과 소집의 이유를 기재한 서면을 제출하여"
+    },
+    {
+      "field": "MeetingConveningRequestFacts.requestToEstablishingManagerToConveneBeneficiaryMeeting",
+      "node": "KR:act:010513:20261209#190-3",
+      "span": "수익자총회의 소집을 그 집합투자업자에 요청하는 경우"
+    },
+    {
+      "field": "FallbackMeetingConveningFacts.managerFailedToTakeProceduresToConveneBeneficiaryMeeting",
+      "node": "KR:act:010513:20261209#190-3",
+      "span": "집합투자업자가 정당한 사유 없이 수익자총회를 소집하기 위한 절차를 거치지 아니하는 경우"
+    },
+    {
+      "field": "FallbackMeetingConveningFacts.managerHasJustifiableReasonForNotTakingProceduresToConveneBeneficiaryMeeting",
+      "node": "KR:act:010513:20261209#190-3",
+      "span": "집합투자업자가 정당한 사유 없이 수익자총회를 소집하기 위한 절차를 거치지 아니하는 경우"
+    },
+    {
+      "field": "FallbackMeetingConveningFacts.requestingTrusteeOrFivePercentBeneficiaryObtainedFscApproval",
+      "node": "KR:act:010513:20261209#190-3",
+      "span": "그 신탁업자 또는 발행된 수익증권총좌수의 100분의 5 이상을 소유한 수익자는 금융위원회의 승인을 받아"
+    },
+    {
+      "field": "MeetingResolutionFacts.matterPrescribedInAct",
+      "node": "KR:act:010513:20261209#190-1",
+      "span": "이 법 또는 신탁계약에서 정한 사항에 대하여만 결의할 수 있다"
+    },
+    {
+      "field": "MeetingResolutionFacts.matterPrescribedInTrustContract",
+      "node": "KR:act:010513:20261209#190-5",
+      "span": "이 법에서 정한 수익자총회의 결의사항 외에 신탁계약으로 정한 수익자총회의 결의사항"
+    },
+    {
+      "field": "MeetingResolutionFacts.matterPrescribedInTrustContract",
+      "node": "KR:act:010513:20261209#190-1",
+      "span": "이 법 또는 신탁계약에서 정한 사항에 대하여만 결의할 수 있다"
+    },
+    {
+      "field": "MeetingResolutionFacts.affirmativeVotesMajorityOfAttendingBeneficiariesVotingRights",
+      "node": "KR:act:010513:20261209#190-5",
+      "span": "출석한 수익자의 의결권의 과반수"
+    },
+    {
+      "field": "Rule20PublishedContentFacts.allRequiredContentOmittedFromMaterialAlreadyPublishedInOfficialGazetteNewspaperEtc",
+      "node": "KR:rule:010820:20261020#20-2",
+      "span": "제1항 각 호의 사항 중 이미 관보ㆍ신문 등에 공고된 내용"
+    },
+    {
+      "field": "Rule20PublishedContentFacts.namesAndDatesOfOfficialGazetteNewspaperEtcForAllSuchOmittedContentIndicatedInMaterial",
+      "node": "KR:rule:010820:20261020#20-2",
+      "span": "공고된 관보ㆍ신문의 명칭과 일자를 자료에 표기하는 방법"
+    },
+    {
+      "field": "Rule20ReferenceMaterialsFacts.beneficiaryMeetingPurposeMatterConcernsTrustContractChange",
+      "node": "KR:rule:010820:20261020#20-1-1",
+      "span": "수익자총회의 목적사항이 신탁계약 변경에 관한 사항인 경우"
+    },
+    {
+      "field": "Rule20ReferenceMaterialsFacts.trustContractChangeMaterialSentToBeneficiary",
+      "node": "KR:rule:010820:20261020#20-1",
+      "span": "수익자에게 다음 각 호의 자료를 보내야 한다"
+    },
+    {
+      "field": "Rule20ReferenceMaterialsFacts.trustContractChangeMaterialSentToBeneficiary",
+      "node": "KR:rule:010820:20261020#20-1-1",
+      "span": "그 변경의 목적과 내용이 기재된 자료"
+    },
+    {
+      "field": "Rule20ReferenceMaterialsFacts.changePurposeAndContentFullyRecordedInMaterial",
+      "node": "KR:rule:010820:20261020#20-1-1",
+      "span": "그 변경의 목적과 내용이 기재된 자료"
+    },
+    {
+      "field": "Rule20ReferenceMaterialsFacts.beneficiaryMeetingPurposeMatterConcernsMerger",
+      "node": "KR:rule:010820:20261020#20-1-2",
+      "span": "수익자총회의 목적사항이 합병에 관한 사항인 경우"
+    },
+    {
+      "field": "Rule20ReferenceMaterialsFacts.mergerMaterialSentToBeneficiary",
+      "node": "KR:rule:010820:20261020#20-1",
+      "span": "수익자에게 다음 각 호의 자료를 보내야 한다"
+    },
+    {
+      "field": "Rule20ReferenceMaterialsFacts.mergerMaterialSentToBeneficiary",
+      "node": "KR:rule:010820:20261020#20-1-2",
+      "span": "합병의 목적ㆍ경위와 합병계약서의 주요내용이 기재된 자료"
+    },
+    {
+      "field": "Rule20ReferenceMaterialsFacts.mergerPurposeCircumstancesAndMajorContentsOfMergerAgreementFullyRecordedInMaterial",
+      "node": "KR:rule:010820:20261020#20-1-2",
+      "span": "합병의 목적ㆍ경위와 합병계약서의 주요내용이 기재된 자료"
+    },
+    {
+      "field": "Rule20ReferenceMaterialsFacts.documentsUnderActArt193Para4ItemsSentToBeneficiary",
+      "node": "KR:rule:010820:20261020#20-1-2",
+      "span": "법 제193조제4항 각 호의 서류"
+    },
+    {
+      "field": "Rule20ReferenceMaterialsFacts.documentsUnderActArt193Para4ItemsSentToBeneficiary",
+      "node": "KR:rule:010820:20261020#20-1",
+      "span": "수익자에게 다음 각 호의 자료를 보내야 한다"
+    },
+    {
+      "field": "Decree220WrittenFormDispatchFacts.electronicRegistrationInstitution",
+      "node": "KR:decree:010817:20261209#220-2",
+      "span": "전자등록기관"
+    },
+    {
+      "field": "Decree220WrittenFormDispatchFacts.meetingConveningNotifiedUnderPara1",
+      "node": "KR:decree:010817:20261209#220-2",
+      "span": "제1항에 따라 수익자총회의 소집을 통지하거나"
+    },
+    {
+      "field": "Decree220WrittenFormDispatchFacts.beneficiaryRequestedWrittenForm",
+      "node": "KR:decree:010817:20261209#220-2",
+      "span": "수익자의 청구가 있을 때에는"
+    },
+    {
+      "field": "Decree220WrittenFormDispatchFacts.writtenFormForVotingRightsExerciseUnderAct190Para6MainSent",
+      "node": "KR:decree:010817:20261209#220-2",
+      "span": "법 제190조제6항 각 호 외의 부분 본문에 따른 의결권 행사를 위한 서면을 보내야 한다"
+    },
+    {
+      "field": "Decree220WrittenFormContentsFacts.electronicRegistrationInstitutionSendingWrittenVotingFormUnderPara2",
+      "node": "KR:decree:010817:20261209#220-3",
+      "span": "전자등록기관은 제2항에 따라 의결권 행사를 위한 서면을 보내는 때에는"
+    },
+    {
+      "field": "Decree220WrittenFormContentsFacts.beneficiaryIntentClearlyExpressibleByForAgainstEtcMarks",
+      "node": "KR:decree:010817:20261209#220-3",
+      "span": "가부 등의 표시로 그 수익자의 의사가 명확히 표시될 수 있도록 하여야 하며"
+    },
+    {
+      "field": "Decree220WrittenFormContentsFacts.votingReferenceMaterialsReceivedFromCollectiveInvestmentManagerAndSent",
+      "node": "KR:decree:010817:20261209#220-3",
+      "span": "총리령으로 정하는 바에 따라 의결권 행사에 참고할 수 있는 자료를 집합투자업자로부터 제출받아 보내야 한다"
+    },
+    {
+      "field": "Decree220AdjournedMeetingNoticeFacts.managerOrTrusteeOrFivePercentBeneficiaryConveningUnderAct190Para3Latter",
+      "node": "KR:decree:010817:20261209#220-1",
+      "span": "집합투자업자(법 제190조제3항 후단에 따라 수익자총회를 소집하는 신탁업자 또는 발행된 수익증권의 총좌수의 100분의 5 이상을 소유한 수익자를 포함한다. 이하 이 조에서 같다)"
+    },
+    {
+      "field": "Decree220AdjournedMeetingNoticeFacts.intendsToConveneAdjournedMeetingUnderAct190Para7",
+      "node": "KR:decree:010817:20261209#220-4",
+      "span": "법 제190조제7항에 따른 연기수익자총회(이하 이 항에서 \"연기수익자총회\"라 한다)를 소집하려는 경우"
+    },
+    {
+      "field": "Decree220AdjournedMeetingNoticeFacts.adjournedMeetingConveningNoticeEntrustedToElectronicRegistrationInstitution",
+      "node": "KR:decree:010817:20261209#220-1",
+      "span": "수익자총회의 소집통지를 전자등록기관에 위탁하여야 한다"
+    },
+    {
+      "field": "Decree220AdjournedMeetingNoticeFacts.adjournedMeetingConveningNoticeEntrustedToElectronicRegistrationInstitution",
+      "node": "KR:decree:010817:20261209#220-4",
+      "span": "제1항에 따라 연기수익자총회의 소집을 통지하여야 한다"
+    },
+    {
+      "field": "Decree220AdjournedMeetingNoticeFacts.adjournedMeetingConveningNotifiedByOneWeekBeforeMeetingDateStatingAct190Para8Contents",
+      "node": "KR:decree:010817:20261209#220-4",
+      "span": "연기수익자총회일 1주 전까지 법 제190조제8항에 따른 내용을 명시하여 제1항에 따라 연기수익자총회의 소집을 통지하여야 한다"
+    },
+    {
+      "field": "Decree221WrittenVoteSubmissionFacts.beneficiaryIntendsToExerciseVotingRightsInWritingUnderAct190Para6Main",
+      "node": "KR:decree:010817:20261209#221-1",
+      "span": "법 제190조제6항 각 호 외의 부분 본문에 따라 서면에 의하여 의결권을 행사하려는 수익자"
+    },
+    {
+      "field": "Decree221WrittenVoteSubmissionFacts.votingRightsExerciseContentRecordedOnWrittenFormUnderDecree220Para2",
+      "node": "KR:decree:010817:20261209#221-1",
+      "span": "제220조제2항에 따른 서면에 의결권 행사의 내용을 기재하여"
+    },
+    {
+      "field": "Decree221WrittenVoteSubmissionFacts.writtenFormSubmittedByDayBeforeMeetingToManagerOrTrusteeOrFivePercentBeneficiaryConveningUnderAct190Para3Latter",
+      "node": "KR:decree:010817:20261209#221-1",
+      "span": "수익자총회일 전날까지 집합투자업자(법 제190조제3항 후단에 따라 수익자총회를 소집하는 신탁업자 또는 발행된 수익증권의 총좌수의 100분의 5 이상을 소유한 수익자를 포함한다)에 제출하여야 한다"
+    },
+    {
+      "field": "Decree221VotingNoticeMethodFacts.noticeConveysContentsRecordedInCollectiveInvestmentAgreementUnderAct190Para6Item2",
+      "node": "KR:decree:010817:20261209#221-6",
+      "span": "같은 항 제2호에 따라 집합투자규약에 적힌 내용을 알리는"
+    },
+    {
+      "field": "Decree221VotingNoticeMethodFacts.viaWriting",
+      "node": "KR:decree:010817:20261209#221-6",
+      "span": "같은 항 제2호에 따라 집합투자규약에 적힌 내용을 알리는 서면"
+    },
+    {
+      "field": "Decree221VotingNoticeMethodFacts.viaTelephoneTelegraphOrFax",
+      "node": "KR:decree:010817:20261209#221-6",
+      "span": "전화ㆍ전신ㆍ팩스"
+    },
+    {
+      "field": "Decree221VotingNoticeMethodFacts.viaEmail",
+      "node": "KR:decree:010817:20261209#221-6",
+      "span": "전자우편"
+    },
+    {
+      "field": "Decree221VotingNoticeMethodFacts.viaSimilarElectronicCommunication",
+      "node": "KR:decree:010817:20261209#221-6",
+      "span": "이와 비슷한 전자통신의 방법"
+    },
+    {
+      "field": "DeemedVotingFacts.votingRightsExerciseNoticeGivenToBeneficiary",
+      "node": "KR:act:010513:20261209#190-6-1",
+      "span": "수익자에게 대통령령으로 정하는 방법에 따라 의결권 행사에 관한 통지가 있었으나"
+    },
+    {
+      "field": "DeemedVotingFacts.beneficiaryDidNotExerciseVotingRights",
+      "node": "KR:act:010513:20261209#190-6-1",
+      "span": "의결권이 행사되지 아니하였을 것"
+    },
+    {
+      "field": "DeemedVotingFacts.deemedVotingMethodRecordedInCollectiveInvestmentAgreement",
+      "node": "KR:act:010513:20261209#190-6-2",
+      "span": "간주의결권행사의 방법이 집합투자규약에 기재되어 있을 것"
+    },
+    {
+      "field": "DeemedVotingFacts.beneficiaryCertificateUnitsForWhichVotingRightsExercisedAtMeetingAtLeastTenthOfTotalIssuedBeneficiaryCertificateUnits",
+      "node": "KR:act:010513:20261209#190-6-3",
+      "span": "수익자총회에서 의결권을 행사한 수익증권의 총좌수가 발행된 수익증권의 총좌수의 10분의 1 이상일 것"
+    },
+    {
+      "field": "DeemedVotingFacts.deemedVotingResultsUnderAct190Para6ProvisoProvidedToBeneficiariesAsNotifiedByFsc",
+      "node": "KR:decree:010817:20261209#221-7",
+      "span": "수익자의 이익 보호와 수익자총회 결의의 공정성 등을 위하여 같은 항 각 호 외의 부분 단서에 따른 간주의결권행사의 결과를 금융위원회가 정하여 고시하는 바에 따라 수익자에게 제공하는 것"
+    },
+    {
+      "field": "DeemedVotingFacts.deemedVotingResultsUnderAct190Para6ProvisoProvidedToBeneficiariesAsNotifiedByFsc",
+      "node": "KR:act:010513:20261209#190-6-4",
+      "span": "그 밖에 수익자를 보호하기 위하여 대통령령으로 정하는 방법 및 절차를 따를 것"
+    }
+  ]
+}

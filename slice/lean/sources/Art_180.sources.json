@@ -1,0 +1,1050 @@
+{
+  "schema": 2,
+  "lean_file": "LawSlice/KR/Act_010513/Art_180.lean",
+  "namespace": "KR.Act_010513.Art_180",
+  "sources": [
+    {
+      "law_id": "010513",
+      "mst": "289411",
+      "ef_yd": "20261209",
+      "article": "180",
+      "block_sha256": "1eeb6a048bbb1efeb8eb57219048de80791e15b63e372f47ee9268761c312434"
+    },
+    {
+      "law_id": "010817",
+      "mst": "292487",
+      "ef_yd": "20261209",
+      "article": "208",
+      "block_sha256": "67c42aa08c36f70eb99150d4157e5eb52a549f9621f5679daa9a903a1cc29fa9"
+    }
+  ],
+  "slots": [
+    {
+      "node": "KR:act:010513:20261209#180-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_180.shortSaleClassified",
+        "KR.Act_010513.Art_180.borrowedShortException",
+        "KR.Act_010513.Art_180.shortSaleProhibition"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#180-1-1",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_180.ShortSaleFacts"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#180-1-2",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_180.ShortSaleFacts",
+        "KR.Act_010513.Art_180.borrowedShortException"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#180-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_180.nonShortCase"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#180-2-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_180.preSettlementPurchaseSale"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#180-2-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_180.acquisitionRightsSale"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#180-2-3",
+      "status": "open_predicate",
+      "lean": [
+        "KR.Act_010513.Art_180.otherNonShortCase"
+      ],
+      "reason": "결제를 이행하지 아니할 우려가 없는지는 열린 입력이다."
+    },
+    {
+      "node": "KR:act:010513:20261209#180-3",
+      "status": "open_predicate",
+      "lean": [
+        "KR.Act_010513.Art_180.borrowedRestrictionAuthority",
+        "KR.Act_010513.Art_180.borrowedRestrictionConditions"
+      ],
+      "reason": "증권시장의 안정성 및 공정한 가격형성을 저해할 우려의 판단을 열린 입력으로 둔다."
+    },
+    {
+      "node": "KR:decree:010817:20261209#208-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_180.prescribedSecurity"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#208-1-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_180.bondSecurity"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#208-1-2",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_180.SecurityFacts"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#208-1-3",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_180.SecurityFacts"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#208-1-4",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_180.SecurityFacts"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#208-1-5",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_180.eligibleDepositaryReceipt"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#208-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_180.prescribedBorrowedMethod",
+        "KR.Act_010513.Art_180.prescribedPrice"
+      ],
+      "reason": "업무규정상 가격 자체는 범위 원문에 없으므로 해당 업무규정의 가격 충족 여부를 입력한다."
+    },
+    {
+      "node": "KR:decree:010817:20261209#208-2-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_180.investorRoute",
+        "KR.Act_010513.Art_180.investorOrderMethod"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#208-2-1-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_180.investorNotification"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#208-2-1-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_180.brokerConfirmation"
+      ],
+      "reason": "증권시장업무규정·다자간매매체결회사업무규정에서 정하는 확인 방법은 입력한다."
+    },
+    {
+      "node": "KR:decree:010817:20261209#208-2-1-3",
+      "status": "open_predicate",
+      "lean": [
+        "KR.Act_010513.Art_180.brokerSettlementGuard"
+      ],
+      "reason": "공매도에 따른 결제를 이행하지 아니할 염려가 있는지는 열린 입력이다."
+    },
+    {
+      "node": "KR:decree:010817:20261209#208-2-1-4",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_180.exchangeBrokerNotification"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#208-2-1-5",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_180.atsBrokerNotification"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#208-2-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_180.exchangeMemberOrderMethod"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#208-2-3",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_180.atsParticipantOrderMethod"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#208-3",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_180.prescribedNonShortCase"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#208-3-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_180.otherCustodyOrOwnershipSale"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#208-3-2",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_180.DecreeNonShortFacts"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#208-3-3",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_180.DecreeNonShortFacts"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#208-3-4",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_180.DecreeNonShortFacts"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#208-3-5",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_180.lentSecurityReturnSale"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#208-3-6",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_180.DecreeNonShortFacts"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#208-3-7",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_180.depositaryReceiptAcquisitionSale"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#208-3-8",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_180.otherDeliverySale"
+      ],
+      "reason": "증권시장업무규정으로 정하는 경우인지는 별도 입력이며 해당 업무규정의 세부 내용은 범위 원문에 없다."
+    },
+    {
+      "node": "KR:decree:010817:20261209#208-4",
+      "status": "deleted",
+      "lean": [],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#208-5",
+      "status": "unlinked",
+      "lean": [],
+      "reason": "금융위원회 고시의 공매도 범위·판단기준 등 세부 원문이 범위에 없다."
+    }
+  ],
+  "definitions": [
+    {
+      "lean_name": "KR.Act_010513.Art_180.SecurityFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#208-1",
+        "KR:decree:010817:20261209#208-1-1",
+        "KR:decree:010817:20261209#208-1-2",
+        "KR:decree:010817:20261209#208-1-3",
+        "KR:decree:010817:20261209#208-1-4",
+        "KR:decree:010817:20261209#208-1-5"
+      ],
+      "quote": "① 법 제180조제1항 각 호 외의 부분 본문에서 \"대통령령으로 정하는 증권\"이란 다음 각 호의 어느 하나의 증권을 말한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.bondSecurity",
+      "nodes": [
+        "KR:decree:010817:20261209#208-1-1"
+      ],
+      "quote": "1. 전환사채권, 신주인수권부사채권, 이익참가부사채권 또는 교환사채권"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.eligibleDepositaryReceipt",
+      "nodes": [
+        "KR:decree:010817:20261209#208-1-5"
+      ],
+      "quote": "5. 증권예탁증권(제1호부터 제4호까지의 증권과 관련된 증권예탁증권만 해당한다)"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.prescribedSecurity",
+      "nodes": [
+        "KR:decree:010817:20261209#208-1",
+        "KR:decree:010817:20261209#208-1-1",
+        "KR:decree:010817:20261209#208-1-2",
+        "KR:decree:010817:20261209#208-1-3",
+        "KR:decree:010817:20261209#208-1-4",
+        "KR:decree:010817:20261209#208-1-5"
+      ],
+      "quote": "① 법 제180조제1항 각 호 외의 부분 본문에서 \"대통령령으로 정하는 증권\"이란 다음 각 호의 어느 하나의 증권을 말한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.BorrowedMethodFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#208-2",
+        "KR:decree:010817:20261209#208-2-1",
+        "KR:decree:010817:20261209#208-2-1-1",
+        "KR:decree:010817:20261209#208-2-1-2",
+        "KR:decree:010817:20261209#208-2-1-3",
+        "KR:decree:010817:20261209#208-2-1-4",
+        "KR:decree:010817:20261209#208-2-1-5",
+        "KR:decree:010817:20261209#208-2-2",
+        "KR:decree:010817:20261209#208-2-3"
+      ],
+      "quote": "② 법 제180조제1항 각 호 외의 부분 단서에서 \"대통령령으로 정하는 방법\"이란 같은 항 각 호 외의 부분 단서에 따른 공매도(이하 \"차입공매도\"라 한다)에 대하여 법 제393조제1항에 따른 증권시장업무규정(이하 \"증권시장업무규정\"이라 한다)에서 정하는 가격[다자간매매체결회사에서의 차입공매도의 경우에는 제78조제2항에 따른 다자간매매체결회사의 업무규정(이하 \"다자간매매체결회사업무규정\"이라 한다)에서 정하는 가격]으로 다음 각 호의 방법에 따라 하는 것을 말한다. <개정 2009.2.3, 2012.6.29, 2013.1.16, 2013.8.27, 2016.6.28, 2025.2.25>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.prescribedPrice",
+      "nodes": [
+        "KR:decree:010817:20261209#208-2"
+      ],
+      "quote": "② 법 제180조제1항 각 호 외의 부분 단서에서 \"대통령령으로 정하는 방법\"이란 같은 항 각 호 외의 부분 단서에 따른 공매도(이하 \"차입공매도\"라 한다)에 대하여 법 제393조제1항에 따른 증권시장업무규정(이하 \"증권시장업무규정\"이라 한다)에서 정하는 가격[다자간매매체결회사에서의 차입공매도의 경우에는 제78조제2항에 따른 다자간매매체결회사의 업무규정(이하 \"다자간매매체결회사업무규정\"이라 한다)에서 정하는 가격]으로 다음 각 호의 방법에 따라 하는 것을 말한다. <개정 2009.2.3, 2012.6.29, 2013.1.16, 2013.8.27, 2016.6.28, 2025.2.25>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.investorRoute",
+      "nodes": [
+        "KR:decree:010817:20261209#208-2-1"
+      ],
+      "quote": "1. 투자자(거래소의 회원 또는 다자간매매체결회사의 거래참가자가 아닌 투자매매업자나 투자중개업자를 포함한다. 이하 이 호에서 같다)가 거래소의 회원 또는 다자간매매체결회사의 거래참가자인 투자중개업자에게 매도주문을 위탁하는 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.investorNotification",
+      "nodes": [
+        "KR:decree:010817:20261209#208-2-1-1",
+        "KR:decree:010817:20261209#208-2-1"
+      ],
+      "quote": "가. 증권의 매도를 위탁하는 투자자는 그 매도가 공매도인지를 거래소의 회원 또는 다자간매매체결회사의 거래참가자인 투자중개업자에게 알릴 것. 이 경우 그 투자자가 해당 상장법인의 임직원인 경우에는 그 상장법인의 임직원임을 함께 알릴 것"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.brokerConfirmation",
+      "nodes": [
+        "KR:decree:010817:20261209#208-2-1-2",
+        "KR:decree:010817:20261209#208-2-1"
+      ],
+      "quote": "나. 거래소의 회원 또는 다자간매매체결회사의 거래참가자인 투자중개업자는 투자자로부터 증권의 매도를 위탁받는 경우에는 증권시장업무규정(다자간매매체결회사의 거래참가자인 투자중개업자의 경우에는 다자간매매체결회사업무규정)으로 정하는 방법에 따라 그 매도가 공매도인지와 그 공매도에 따른 결제가 가능한지를 확인할 것"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.brokerSettlementGuard",
+      "nodes": [
+        "KR:decree:010817:20261209#208-2-1-3",
+        "KR:decree:010817:20261209#208-2-1"
+      ],
+      "quote": "다. 거래소의 회원 또는 다자간매매체결회사의 거래참가자인 투자중개업자는 공매도에 따른 결제를 이행하지 아니할 염려가 있는 경우에는 공매도의 위탁을 받거나 증권시장(다자간매매체결회사에서의 증권의 매매거래를 포함한다. 이하 이 조 및 제208조의2에서 같다)에 공매도 주문을 하지 아니할 것"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.exchangeBrokerNotification",
+      "nodes": [
+        "KR:decree:010817:20261209#208-2-1-4",
+        "KR:decree:010817:20261209#208-2-1"
+      ],
+      "quote": "라. 거래소의 회원인 투자중개업자는 투자자로부터 공매도를 위탁받은 경우에는 그 매도가 공매도임을 거래소에 알릴 것"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.atsBrokerNotification",
+      "nodes": [
+        "KR:decree:010817:20261209#208-2-1-5",
+        "KR:decree:010817:20261209#208-2-1"
+      ],
+      "quote": "마. 다자간매매체결회사의 거래참가자인 투자중개업자는 다자간매매체결회사에서의 공매도를 위탁받은 경우에는 그 매도가 공매도임을 다자간매매체결회사에 알리고, 다자간매매체결회사는 해당 공매도의 내역을 거래소에 알릴 것"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.investorOrderMethod",
+      "nodes": [
+        "KR:decree:010817:20261209#208-2-1",
+        "KR:decree:010817:20261209#208-2-1-1",
+        "KR:decree:010817:20261209#208-2-1-2",
+        "KR:decree:010817:20261209#208-2-1-3",
+        "KR:decree:010817:20261209#208-2-1-4",
+        "KR:decree:010817:20261209#208-2-1-5"
+      ],
+      "quote": "1. 투자자(거래소의 회원 또는 다자간매매체결회사의 거래참가자가 아닌 투자매매업자나 투자중개업자를 포함한다. 이하 이 호에서 같다)가 거래소의 회원 또는 다자간매매체결회사의 거래참가자인 투자중개업자에게 매도주문을 위탁하는 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.exchangeMemberOrderMethod",
+      "nodes": [
+        "KR:decree:010817:20261209#208-2-2"
+      ],
+      "quote": "2. 거래소의 회원인 투자매매업자나 투자중개업자가 매도에 관한 청약이나 주문을 내는 경우에는 그 매도가 공매도임을 거래소에 알릴 것"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.atsParticipantOrderMethod",
+      "nodes": [
+        "KR:decree:010817:20261209#208-2-3"
+      ],
+      "quote": "3. 다자간매매체결회사의 거래참가자인 투자매매업자나 투자중개업자가 다자간매매체결회사에 매도에 관한 청약이나 주문을 내는 경우에는 그 매도가 공매도임을 다자간매매체결회사에 알리고, 다자간매매체결회사는 해당 공매도의 내역을 거래소에 알릴 것"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.prescribedBorrowedMethod",
+      "nodes": [
+        "KR:decree:010817:20261209#208-2",
+        "KR:decree:010817:20261209#208-2-1",
+        "KR:decree:010817:20261209#208-2-2",
+        "KR:decree:010817:20261209#208-2-3"
+      ],
+      "quote": "② 법 제180조제1항 각 호 외의 부분 단서에서 \"대통령령으로 정하는 방법\"이란 같은 항 각 호 외의 부분 단서에 따른 공매도(이하 \"차입공매도\"라 한다)에 대하여 법 제393조제1항에 따른 증권시장업무규정(이하 \"증권시장업무규정\"이라 한다)에서 정하는 가격[다자간매매체결회사에서의 차입공매도의 경우에는 제78조제2항에 따른 다자간매매체결회사의 업무규정(이하 \"다자간매매체결회사업무규정\"이라 한다)에서 정하는 가격]으로 다음 각 호의 방법에 따라 하는 것을 말한다. <개정 2009.2.3, 2012.6.29, 2013.1.16, 2013.8.27, 2016.6.28, 2025.2.25>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.DecreeNonShortFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#208-3",
+        "KR:decree:010817:20261209#208-3-1",
+        "KR:decree:010817:20261209#208-3-2",
+        "KR:decree:010817:20261209#208-3-3",
+        "KR:decree:010817:20261209#208-3-4",
+        "KR:decree:010817:20261209#208-3-5",
+        "KR:decree:010817:20261209#208-3-6",
+        "KR:decree:010817:20261209#208-3-7",
+        "KR:decree:010817:20261209#208-3-8"
+      ],
+      "quote": "③ 법 제180조제2항제3호에서 \"대통령령으로 정하는 경우\"란 다음 각 호의 어느 하나에 해당하는 매도로서 결제일까지 결제가 가능한 경우를 말한다. <개정 2009.2.3, 2021.10.21>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.otherCustodyOrOwnershipSale",
+      "nodes": [
+        "KR:decree:010817:20261209#208-3-1"
+      ],
+      "quote": "1. 매도주문을 위탁받는 투자중개업자 외의 다른 보관기관에 보관하고 있거나, 그 밖의 방법으로 소유하고 있는 사실이 확인된 상장증권의 매도"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.lentSecurityReturnSale",
+      "nodes": [
+        "KR:decree:010817:20261209#208-3-5"
+      ],
+      "quote": "5. 대여 중인 상장증권 중 반환이 확정된 증권의 매도"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.depositaryReceiptAcquisitionSale",
+      "nodes": [
+        "KR:decree:010817:20261209#208-3-7"
+      ],
+      "quote": "7. 제1항제1호부터 제4호까지의 증권을 예탁하고 취득할 증권예탁증권의 매도"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.otherDeliverySale",
+      "nodes": [
+        "KR:decree:010817:20261209#208-3-8"
+      ],
+      "quote": "8. 그 밖에 계약, 약정 또는 권리 행사에 의하여 인도받을 상장증권을 매도하는 경우로서 증권시장업무규정으로 정하는 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.prescribedNonShortCase",
+      "nodes": [
+        "KR:decree:010817:20261209#208-3",
+        "KR:decree:010817:20261209#208-3-1",
+        "KR:decree:010817:20261209#208-3-2",
+        "KR:decree:010817:20261209#208-3-3",
+        "KR:decree:010817:20261209#208-3-4",
+        "KR:decree:010817:20261209#208-3-5",
+        "KR:decree:010817:20261209#208-3-6",
+        "KR:decree:010817:20261209#208-3-7",
+        "KR:decree:010817:20261209#208-3-8"
+      ],
+      "quote": "③ 법 제180조제2항제3호에서 \"대통령령으로 정하는 경우\"란 다음 각 호의 어느 하나에 해당하는 매도로서 결제일까지 결제가 가능한 경우를 말한다. <개정 2009.2.3, 2021.10.21>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.NonShortFacts",
+      "nodes": [
+        "KR:act:010513:20261209#180-2",
+        "KR:act:010513:20261209#180-2-1",
+        "KR:act:010513:20261209#180-2-2",
+        "KR:act:010513:20261209#180-2-3"
+      ],
+      "quote": "② 제1항 본문에 불구하고 다음 각 호의 어느 하나에 해당하는 경우에는 이를 공매도로 보지 아니한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.preSettlementPurchaseSale",
+      "nodes": [
+        "KR:act:010513:20261209#180-2-1"
+      ],
+      "quote": "1. 증권시장에서 매수계약이 체결된 상장증권을 해당 수량의 범위에서 결제일 전에 매도하는 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.acquisitionRightsSale",
+      "nodes": [
+        "KR:act:010513:20261209#180-2-2"
+      ],
+      "quote": "2. 전환사채ㆍ교환사채ㆍ신주인수권부사채 등의 권리 행사, 유ㆍ무상증자, 주식배당 등으로 취득할 주식을 매도하는 경우로서 결제일까지 그 주식이 상장되어 결제가 가능한 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.otherNonShortCase",
+      "nodes": [
+        "KR:act:010513:20261209#180-2-3",
+        "KR:decree:010817:20261209#208-3"
+      ],
+      "quote": "3. 그 밖에 결제를 이행하지 아니할 우려가 없는 경우로서 대통령령으로 정하는 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.nonShortCase",
+      "nodes": [
+        "KR:act:010513:20261209#180-2",
+        "KR:act:010513:20261209#180-2-1",
+        "KR:act:010513:20261209#180-2-2",
+        "KR:act:010513:20261209#180-2-3"
+      ],
+      "quote": "② 제1항 본문에 불구하고 다음 각 호의 어느 하나에 해당하는 경우에는 이를 공매도로 보지 아니한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.ShortSaleFacts",
+      "nodes": [
+        "KR:act:010513:20261209#180-1",
+        "KR:act:010513:20261209#180-1-1",
+        "KR:act:010513:20261209#180-1-2"
+      ],
+      "quote": "① 누구든지 증권시장(다자간매매체결회사에서의 증권의 매매거래를 포함한다. 이하 이 장에서 같다)에서 상장증권(대통령령으로 정하는 증권에 한한다. 이하 이 장에서 같다)에 대하여 다음 각 호의 어느 하나에 해당하는 매도(이하 \"공매도\"라 한다)를 하거나 그 위탁 또는 수탁을 하여서는 아니 된다. 다만, 제2호에 해당하는 경우로서(이하 \"차입공매도\"라 한다) 증권시장의 안정성 및 공정한 가격형성을 위하여 대통령령으로 정하는 방법에 따르는 경우에는 이를 할 수 있다. <개정 2013.5.28, 2016.3.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.shortSaleClassified",
+      "nodes": [
+        "KR:act:010513:20261209#180-1",
+        "KR:act:010513:20261209#180-1-1",
+        "KR:act:010513:20261209#180-1-2",
+        "KR:act:010513:20261209#180-2",
+        "KR:decree:010817:20261209#208-1"
+      ],
+      "quote": "① 누구든지 증권시장(다자간매매체결회사에서의 증권의 매매거래를 포함한다. 이하 이 장에서 같다)에서 상장증권(대통령령으로 정하는 증권에 한한다. 이하 이 장에서 같다)에 대하여 다음 각 호의 어느 하나에 해당하는 매도(이하 \"공매도\"라 한다)를 하거나 그 위탁 또는 수탁을 하여서는 아니 된다. 다만, 제2호에 해당하는 경우로서(이하 \"차입공매도\"라 한다) 증권시장의 안정성 및 공정한 가격형성을 위하여 대통령령으로 정하는 방법에 따르는 경우에는 이를 할 수 있다. <개정 2013.5.28, 2016.3.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.borrowedShortException",
+      "nodes": [
+        "KR:act:010513:20261209#180-1",
+        "KR:act:010513:20261209#180-1-2",
+        "KR:decree:010817:20261209#208-2"
+      ],
+      "quote": "① 누구든지 증권시장(다자간매매체결회사에서의 증권의 매매거래를 포함한다. 이하 이 장에서 같다)에서 상장증권(대통령령으로 정하는 증권에 한한다. 이하 이 장에서 같다)에 대하여 다음 각 호의 어느 하나에 해당하는 매도(이하 \"공매도\"라 한다)를 하거나 그 위탁 또는 수탁을 하여서는 아니 된다. 다만, 제2호에 해당하는 경우로서(이하 \"차입공매도\"라 한다) 증권시장의 안정성 및 공정한 가격형성을 위하여 대통령령으로 정하는 방법에 따르는 경우에는 이를 할 수 있다. <개정 2013.5.28, 2016.3.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.shortSaleProhibition",
+      "nodes": [
+        "KR:act:010513:20261209#180-1",
+        "KR:act:010513:20261209#180-1-1",
+        "KR:act:010513:20261209#180-1-2",
+        "KR:act:010513:20261209#180-2",
+        "KR:decree:010817:20261209#208-1",
+        "KR:decree:010817:20261209#208-2",
+        "KR:decree:010817:20261209#208-3"
+      ],
+      "quote": "① 누구든지 증권시장(다자간매매체결회사에서의 증권의 매매거래를 포함한다. 이하 이 장에서 같다)에서 상장증권(대통령령으로 정하는 증권에 한한다. 이하 이 장에서 같다)에 대하여 다음 각 호의 어느 하나에 해당하는 매도(이하 \"공매도\"라 한다)를 하거나 그 위탁 또는 수탁을 하여서는 아니 된다. 다만, 제2호에 해당하는 경우로서(이하 \"차입공매도\"라 한다) 증권시장의 안정성 및 공정한 가격형성을 위하여 대통령령으로 정하는 방법에 따르는 경우에는 이를 할 수 있다. <개정 2013.5.28, 2016.3.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.RestrictionFacts",
+      "nodes": [
+        "KR:act:010513:20261209#180-3"
+      ],
+      "quote": "③ 금융위원회는 증권시장의 안정성 및 공정한 가격형성을 저해할 우려가 있는 경우에는 거래소의 요청에 따라 상장증권의 범위, 매매거래의 유형 및 기한 등을 정하여 차입공매도를 제한할 수 있다. <신설 2016.3.29, 2021.1.5>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.borrowedRestrictionAuthority",
+      "nodes": [
+        "KR:act:010513:20261209#180-3"
+      ],
+      "quote": "③ 금융위원회는 증권시장의 안정성 및 공정한 가격형성을 저해할 우려가 있는 경우에는 거래소의 요청에 따라 상장증권의 범위, 매매거래의 유형 및 기한 등을 정하여 차입공매도를 제한할 수 있다. <신설 2016.3.29, 2021.1.5>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.borrowedRestrictionConditions",
+      "nodes": [
+        "KR:act:010513:20261209#180-3"
+      ],
+      "quote": "③ 금융위원회는 증권시장의 안정성 및 공정한 가격형성을 저해할 우려가 있는 경우에는 거래소의 요청에 따라 상장증권의 범위, 매매거래의 유형 및 기한 등을 정하여 차입공매도를 제한할 수 있다. <신설 2016.3.29, 2021.1.5>"
+    }
+  ],
+  "assumptions": [
+    {
+      "lean_name": "KR.Act_010513.Art_180.ShortSaleFacts",
+      "node": "KR:act:010513:20261209#180-1",
+      "what": "하나의 동일한 매도와 관련된 사실을 입력한다. 시장·상장 여부, 소유 여부 및 차입증권 결제 의사, 행위 유형은 별도 사실이다. 제2항 비공매도 예외와 제1항 단서의 방법을 각각 호출하며 제3항의 별도 제한은 별도 판정이다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.borrowedShortException",
+      "node": "KR:act:010513:20261209#180-1",
+      "what": "제2호와 제1호에 동시에 해당하는 경우에도 제2호에 해당하고 시행령 방법에 따르는지 판정한다. 단서는 본문의 시장·상장증권 및 행위 범위를 그대로 적용한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.SecurityFacts",
+      "node": "KR:decree:010817:20261209#208-1-5",
+      "what": "예탁증권의 관련 대상이 제1호부터 제4호까지의 증권인 사실은 relatedToItemsOneThroughFour에 입력한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.BorrowedMethodFacts",
+      "node": "KR:decree:010817:20261209#208-2",
+      "what": "한 차입공매도의 실제 거래 장소에 따라 가격 규정을 선택한다. 업무규정상 가격과 확인방법의 충족 여부는 외부 규정에 따라 입력한다. 각 경로에 해당하는 행위의 의무는 동시에 적용되면 모두 충족하도록 둔다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.BorrowedMethodFacts",
+      "node": "KR:decree:010817:20261209#208-2-1",
+      "what": "투자자에는 회원 또는 거래참가자가 아닌 투자매매업자나 투자중개업자가 포함된다. 수탁·주문을 받는 투자중개업자의 실제 경로별 자격을 입력하며, 같은 거래에 양 경로가 실제 적용되면 각각의 확인 규정 충족 사실을 입력한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.brokerConfirmation",
+      "node": "KR:decree:010817:20261209#208-2-1-2",
+      "what": "brokerConfirmedWhetherSettlementPossible은 결제 가능 여부를 확인했음을 뜻하며 결제 가능하다는 확인 결과 자체를 뜻하지 않는다. 결제불이행 염려는 별도 열린 입력으로 둔다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.otherCustodyOrOwnershipSale",
+      "node": "KR:decree:010817:20261209#208-3-1",
+      "what": "다른 보관기관에 보관하고 있는 사실 또는 그 밖의 방법으로 소유하고 있는 사실이 확인된 같은 상장증권의 매도로 입력한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.DecreeNonShortFacts",
+      "node": "KR:decree:010817:20261209#208-3-7",
+      "what": "예탁 대상 증권이 제1항제1호부터 제4호까지에 속하는지는 동일 증권의 종류 판정 결과를 입력한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.NonShortFacts",
+      "node": "KR:act:010513:20261209#180-2-1",
+      "what": "해당 수량 범위 및 결제일 전 여부는 같은 매수계약과 매도에 관해 계산한 결과를 받는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.NonShortFacts",
+      "node": "KR:act:010513:20261209#180-2-2",
+      "what": "권리 행사ㆍ증자ㆍ배당 등의 취득 사유의 해당 여부 및 상장·결제 가능 여부를 동일 주식 및 결제일에 대해 받는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.borrowedRestrictionConditions",
+      "node": "KR:act:010513:20261209#180-3",
+      "what": "권한 주체는 금융위원회이고 제한대상은 차입공매도이다. 구체적으로 정한 범위ㆍ유형ㆍ기한 등은 별도 사실로 받는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.investorNotification",
+      "node": "KR:decree:010817:20261209#208-2-1",
+      "what": "시행령 제208조제2항제1호(투자자가 위탁하는 경우)에 해당하지 않는 입력에서는 거짓을 돌려주게 썼다(investorRoute를 함께 검). 나 쪽 본문은 그 입력에서 참을 돌려주게 썼다. 이 함수를 부르는 investorOrderMethod·prescribedBorrowedMethod는 investorRoute를 따로 건다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.brokerSettlementGuard",
+      "node": "KR:decree:010817:20261209#208-2-1",
+      "what": "시행령 제208조제2항제1호(투자자가 위탁하는 경우)에 해당하지 않는 입력에서는 거짓을 돌려주게 썼다(investorRoute를 함께 검). 나 쪽 본문은 그 입력에서 참을 돌려주게 썼다. 이 함수를 부르는 investorOrderMethod·prescribedBorrowedMethod는 investorRoute를 따로 건다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.exchangeBrokerNotification",
+      "node": "KR:decree:010817:20261209#208-2-1",
+      "what": "시행령 제208조제2항제1호(투자자가 위탁하는 경우)에 해당하지 않는 입력에서는 거짓을 돌려주게 썼다(investorRoute를 함께 검). 나 쪽 본문은 그 입력에서 참을 돌려주게 썼다. 이 함수를 부르는 investorOrderMethod·prescribedBorrowedMethod는 investorRoute를 따로 건다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.atsBrokerNotification",
+      "node": "KR:decree:010817:20261209#208-2-1",
+      "what": "시행령 제208조제2항제1호(투자자가 위탁하는 경우)에 해당하지 않는 입력에서는 거짓을 돌려주게 썼다(investorRoute를 함께 검). 나 쪽 본문은 그 입력에서 참을 돌려주게 썼다. 이 함수를 부르는 investorOrderMethod·prescribedBorrowedMethod는 investorRoute를 따로 건다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.brokerConfirmation",
+      "node": "KR:decree:010817:20261209#208-2-1-2",
+      "what": "시행령 제208조제2항제1호(투자자가 위탁하는 경우)에 해당하지 않는 입력에서는 거짓을 돌려주게 썼다(investorRoute를 함께 검). 나 쪽 본문은 그 입력에서 참을 돌려주게 썼다. 이 함수를 부르는 investorOrderMethod·prescribedBorrowedMethod는 investorRoute를 따로 건다. 또 거래소 회원이면서 다자간매매체결회사 거래참가자인 투자중개업자에게 위탁한 입력에서는 두 업무규정의 확인을 모두 걸었다. 나 쪽 본문은 그 입력에서 다자간매매체결회사업무규정의 확인만 걸었다(검토 대기 건 scope_ambiguity)."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.prescribedBorrowedMethod",
+      "node": "KR:decree:010817:20261209#208-2",
+      "what": "「다음 각 호의 방법에 따라」를 해당하는 호(「…경우에는」)마다 그 호의 방법을 모두 지키는 것으로 옮겼다. 나 쪽 본문은 세 호 가운데 하나를 지키면 참으로 썼다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.prescribedBorrowedMethod",
+      "node": "KR:decree:010817:20261209#208-2",
+      "what": "계기를 안에 품는 && 꼴로 둠(2026-12-10 코디 규칙: 의무 함수는 계기가 없으면 참, 방법·요건 함수는 고치지 않고 까닭을 적음). 시행령 제208조의2 차입공매도 방법을 따랐는가를 보는 borrowedShortException의 요건이라, 주문 경로가 하나도 없으면 방법을 따른 것이 아님. 경로별 의무 묶음(investorOrderMethod 등)은 경로가 없으면 참으로 바꿨고 여기서 `!경로 || 방법`으로 고름."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180.investorOrderMethod",
+      "node": "KR:decree:010817:20261209#208-2-1",
+      "what": "계기를 안에 품는 && 꼴로 둠(2026-12-10 코디 규칙: 방법 함수는 고치지 않고 까닭을 적음). 투자자 경로로 낸 주문이 시행령 제208조의2의 투자자 경로 방법을 따랐는가를 보는 방법 함수다. 안의 의무 다섯(investorNotification 등)은 경로가 없으면 참으로 바꿨고, prescribedBorrowedMethod가 `!investorRoute f || investorOrderMethod f`로 경로를 고름. 한때 함의 꼴로 바꿨다가 두 쪽 비교에서 나 쪽이 독립으로 같은 && 꼴을 쓴 것을 보고 방법 함수로 판정해 되돌림."
+    }
+  ],
+  "numbers_not_from_text": [],
+  "review_queue": [
+    {
+      "type": "scope_ambiguity",
+      "status": "검토 대기",
+      "nodes": [
+        "KR:decree:010817:20261209#208-2-1-2",
+        "KR:decree:010817:20261209#208-2-1"
+      ],
+      "quotes": [
+        "나. 거래소의 회원 또는 다자간매매체결회사의 거래참가자인 투자중개업자는 투자자로부터 증권의 매도를 위탁받는 경우에는 증권시장업무규정(다자간매매체결회사의 거래참가자인 투자중개업자의 경우에는 다자간매매체결회사업무규정)으로 정하는 방법에 따라 그 매도가 공매도인지와 그 공매도에 따른 결제가 가능한지를 확인할 것",
+        "1. 투자자(거래소의 회원 또는 다자간매매체결회사의 거래참가자가 아닌 투자매매업자나 투자중개업자를 포함한다. 이하 이 호에서 같다)가 거래소의 회원 또는 다자간매매체결회사의 거래참가자인 투자중개업자에게 매도주문을 위탁하는 경우"
+      ],
+      "found_by": "따로 옮겨 비교(가 쪽과 나 쪽의 본문이 표본 602개 가운데 273개에서 갈림, 그 가운데 거래소 회원이면서 다자간매매체결회사 거래참가자인 투자중개업자에게 위탁한 입력: KR.Act_010513.Art_180.brokerConfirmation)"
+    }
+  ],
+  "field_spans": [
+    {
+      "field": "SecurityFacts.convertibleBond",
+      "node": "KR:decree:010817:20261209#208-1-1",
+      "span": "전환사채권"
+    },
+    {
+      "field": "SecurityFacts.warrantBond",
+      "node": "KR:decree:010817:20261209#208-1-1",
+      "span": "신주인수권부사채권"
+    },
+    {
+      "field": "SecurityFacts.profitParticipationBond",
+      "node": "KR:decree:010817:20261209#208-1-1",
+      "span": "이익참가부사채권"
+    },
+    {
+      "field": "SecurityFacts.exchangeableBond",
+      "node": "KR:decree:010817:20261209#208-1-1",
+      "span": "교환사채권"
+    },
+    {
+      "field": "SecurityFacts.equitySecurity",
+      "node": "KR:decree:010817:20261209#208-1-2",
+      "span": "지분증권"
+    },
+    {
+      "field": "SecurityFacts.beneficiarySecurity",
+      "node": "KR:decree:010817:20261209#208-1-3",
+      "span": "수익증권"
+    },
+    {
+      "field": "SecurityFacts.derivativeLinkedSecurity",
+      "node": "KR:decree:010817:20261209#208-1-4",
+      "span": "파생결합증권"
+    },
+    {
+      "field": "SecurityFacts.depositaryReceipt",
+      "node": "KR:decree:010817:20261209#208-1-5",
+      "span": "증권예탁증권(제1호부터 제4호까지의 증권과 관련된 증권예탁증권만 해당한다)"
+    },
+    {
+      "field": "SecurityFacts.relatedToItemsOneThroughFour",
+      "node": "KR:decree:010817:20261209#208-1-5",
+      "span": "제1호부터 제4호까지의 증권과 관련된 증권예탁증권만 해당한다"
+    },
+    {
+      "field": "BorrowedMethodFacts.atsShortSale",
+      "node": "KR:decree:010817:20261209#208-2",
+      "span": "다자간매매체결회사에서의 차입공매도의 경우"
+    },
+    {
+      "field": "BorrowedMethodFacts.priceUnderExchangeMarketRules",
+      "node": "KR:decree:010817:20261209#208-2",
+      "span": "법 제393조제1항에 따른 증권시장업무규정(이하 \"증권시장업무규정\"이라 한다)에서 정하는 가격"
+    },
+    {
+      "field": "BorrowedMethodFacts.priceUnderAtsRules",
+      "node": "KR:decree:010817:20261209#208-2",
+      "span": "다자간매매체결회사에서의 차입공매도의 경우에는 제78조제2항에 따른 다자간매매체결회사의 업무규정(이하 \"다자간매매체결회사업무규정\"이라 한다)에서 정하는 가격"
+    },
+    {
+      "field": "BorrowedMethodFacts.investorIncludingNonMemberNonParticipantDealerOrBrokerEntrustedSaleOrderToExchangeMemberBroker",
+      "node": "KR:decree:010817:20261209#208-2-1",
+      "span": "투자자(거래소의 회원 또는 다자간매매체결회사의 거래참가자가 아닌 투자매매업자나 투자중개업자를 포함한다. 이하 이 호에서 같다)가 거래소의 회원 또는 다자간매매체결회사의 거래참가자인 투자중개업자에게 매도주문을 위탁하는 경우"
+    },
+    {
+      "field": "BorrowedMethodFacts.investorIncludingNonMemberNonParticipantDealerOrBrokerEntrustedSaleOrderToAtsParticipantBroker",
+      "node": "KR:decree:010817:20261209#208-2-1",
+      "span": "투자자(거래소의 회원 또는 다자간매매체결회사의 거래참가자가 아닌 투자매매업자나 투자중개업자를 포함한다. 이하 이 호에서 같다)가 거래소의 회원 또는 다자간매매체결회사의 거래참가자인 투자중개업자에게 매도주문을 위탁하는 경우"
+    },
+    {
+      "field": "BorrowedMethodFacts.investorNotifiedBrokerWhetherShort",
+      "node": "KR:decree:010817:20261209#208-2-1-1",
+      "span": "증권의 매도를 위탁하는 투자자는 그 매도가 공매도인지를 거래소의 회원 또는 다자간매매체결회사의 거래참가자인 투자중개업자에게 알릴 것"
+    },
+    {
+      "field": "BorrowedMethodFacts.investorIsListedIssuerOfficerOrEmployee",
+      "node": "KR:decree:010817:20261209#208-2-1-1",
+      "span": "그 투자자가 해당 상장법인의 임직원인 경우"
+    },
+    {
+      "field": "BorrowedMethodFacts.investorNotifiedBrokerOfficerOrEmployee",
+      "node": "KR:decree:010817:20261209#208-2-1-1",
+      "span": "이 경우 그 투자자가 해당 상장법인의 임직원인 경우에는 그 상장법인의 임직원임을 함께 알릴 것"
+    },
+    {
+      "field": "BorrowedMethodFacts.brokerReceivedInvestorSaleEntrustment",
+      "node": "KR:decree:010817:20261209#208-2-1-2",
+      "span": "거래소의 회원 또는 다자간매매체결회사의 거래참가자인 투자중개업자는 투자자로부터 증권의 매도를 위탁받는 경우"
+    },
+    {
+      "field": "BorrowedMethodFacts.brokerConfirmedWhetherShort",
+      "node": "KR:decree:010817:20261209#208-2-1-2",
+      "span": "거래소의 회원 또는 다자간매매체결회사의 거래참가자인 투자중개업자는 투자자로부터 증권의 매도를 위탁받는 경우에는 증권시장업무규정(다자간매매체결회사의 거래참가자인 투자중개업자의 경우에는 다자간매매체결회사업무규정)으로 정하는 방법에 따라 그 매도가 공매도인지와 그 공매도에 따른 결제가 가능한지를 확인할 것"
+    },
+    {
+      "field": "BorrowedMethodFacts.brokerConfirmedWhetherSettlementPossible",
+      "node": "KR:decree:010817:20261209#208-2-1-2",
+      "span": "거래소의 회원 또는 다자간매매체결회사의 거래참가자인 투자중개업자는 투자자로부터 증권의 매도를 위탁받는 경우에는 증권시장업무규정(다자간매매체결회사의 거래참가자인 투자중개업자의 경우에는 다자간매매체결회사업무규정)으로 정하는 방법에 따라 그 매도가 공매도인지와 그 공매도에 따른 결제가 가능한지를 확인할 것"
+    },
+    {
+      "field": "BorrowedMethodFacts.brokerConfirmationUnderExchangeRules",
+      "node": "KR:decree:010817:20261209#208-2-1-2",
+      "span": "거래소의 회원 또는 다자간매매체결회사의 거래참가자인 투자중개업자는 투자자로부터 증권의 매도를 위탁받는 경우에는 증권시장업무규정(다자간매매체결회사의 거래참가자인 투자중개업자의 경우에는 다자간매매체결회사업무규정)으로 정하는 방법에 따라 그 매도가 공매도인지와 그 공매도에 따른 결제가 가능한지를 확인할 것"
+    },
+    {
+      "field": "BorrowedMethodFacts.brokerConfirmationUnderAtsRules",
+      "node": "KR:decree:010817:20261209#208-2-1-2",
+      "span": "거래소의 회원 또는 다자간매매체결회사의 거래참가자인 투자중개업자는 투자자로부터 증권의 매도를 위탁받는 경우에는 증권시장업무규정(다자간매매체결회사의 거래참가자인 투자중개업자의 경우에는 다자간매매체결회사업무규정)으로 정하는 방법에 따라 그 매도가 공매도인지와 그 공매도에 따른 결제가 가능한지를 확인할 것"
+    },
+    {
+      "field": "BorrowedMethodFacts.settlementFailureConcern",
+      "node": "KR:decree:010817:20261209#208-2-1-3",
+      "span": "공매도에 따른 결제를 이행하지 아니할 염려가 있는 경우"
+    },
+    {
+      "field": "BorrowedMethodFacts.brokerAcceptedShortEntrustment",
+      "node": "KR:decree:010817:20261209#208-2-1-3",
+      "span": "공매도의 위탁을 받거나 증권시장(다자간매매체결회사에서의 증권의 매매거래를 포함한다. 이하 이 조 및 제208조의2에서 같다)에 공매도 주문을 하지 아니할 것"
+    },
+    {
+      "field": "BorrowedMethodFacts.brokerPlacedShortOrder",
+      "node": "KR:decree:010817:20261209#208-2-1-3",
+      "span": "공매도의 위탁을 받거나 증권시장(다자간매매체결회사에서의 증권의 매매거래를 포함한다. 이하 이 조 및 제208조의2에서 같다)에 공매도 주문을 하지 아니할 것"
+    },
+    {
+      "field": "BorrowedMethodFacts.brokerReceivedInvestorShortEntrustment",
+      "node": "KR:decree:010817:20261209#208-2-1-4",
+      "span": "거래소의 회원인 투자중개업자는 투자자로부터 공매도를 위탁받은 경우"
+    },
+    {
+      "field": "BorrowedMethodFacts.brokerReceivedInvestorShortEntrustment",
+      "node": "KR:decree:010817:20261209#208-2-1-5",
+      "span": "다자간매매체결회사의 거래참가자인 투자중개업자는 다자간매매체결회사에서의 공매도를 위탁받은 경우"
+    },
+    {
+      "field": "BorrowedMethodFacts.exchangeBrokerNotifiedExchangeThatSaleWasShort",
+      "node": "KR:decree:010817:20261209#208-2-1-4",
+      "span": "거래소의 회원인 투자중개업자는 투자자로부터 공매도를 위탁받은 경우에는 그 매도가 공매도임을 거래소에 알릴 것"
+    },
+    {
+      "field": "BorrowedMethodFacts.atsBrokerNotifiedAtsThatSaleWasShort",
+      "node": "KR:decree:010817:20261209#208-2-1-5",
+      "span": "다자간매매체결회사의 거래참가자인 투자중개업자는 다자간매매체결회사에서의 공매도를 위탁받은 경우에는 그 매도가 공매도임을 다자간매매체결회사에 알리고"
+    },
+    {
+      "field": "BorrowedMethodFacts.atsNotifiedExchangeOfShortSaleDetails",
+      "node": "KR:decree:010817:20261209#208-2-1-5",
+      "span": "다자간매매체결회사는 해당 공매도의 내역을 거래소에 알릴 것"
+    },
+    {
+      "field": "BorrowedMethodFacts.atsNotifiedExchangeOfShortSaleDetails",
+      "node": "KR:decree:010817:20261209#208-2-3",
+      "span": "다자간매매체결회사는 해당 공매도의 내역을 거래소에 알릴 것"
+    },
+    {
+      "field": "BorrowedMethodFacts.exchangeMemberDealerOrBrokerSubmittedSaleBidOrOrder",
+      "node": "KR:decree:010817:20261209#208-2-2",
+      "span": "거래소의 회원인 투자매매업자나 투자중개업자가 매도에 관한 청약이나 주문을 내는 경우"
+    },
+    {
+      "field": "BorrowedMethodFacts.memberNotifiedExchangeThatSaleWasShort",
+      "node": "KR:decree:010817:20261209#208-2-2",
+      "span": "거래소의 회원인 투자매매업자나 투자중개업자가 매도에 관한 청약이나 주문을 내는 경우에는 그 매도가 공매도임을 거래소에 알릴 것"
+    },
+    {
+      "field": "BorrowedMethodFacts.atsParticipantDealerOrBrokerSubmittedSaleBidOrOrderToAts",
+      "node": "KR:decree:010817:20261209#208-2-3",
+      "span": "다자간매매체결회사의 거래참가자인 투자매매업자나 투자중개업자가 다자간매매체결회사에 매도에 관한 청약이나 주문을 내는 경우"
+    },
+    {
+      "field": "BorrowedMethodFacts.participantNotifiedAtsThatSaleWasShort",
+      "node": "KR:decree:010817:20261209#208-2-3",
+      "span": "다자간매매체결회사의 거래참가자인 투자매매업자나 투자중개업자가 다자간매매체결회사에 매도에 관한 청약이나 주문을 내는 경우에는 그 매도가 공매도임을 다자간매매체결회사에 알리고"
+    },
+    {
+      "field": "DecreeNonShortFacts.settlementPossibleBySettlementDate",
+      "node": "KR:decree:010817:20261209#208-3",
+      "span": "결제일까지 결제가 가능한 경우"
+    },
+    {
+      "field": "DecreeNonShortFacts.listedSecuritySale",
+      "node": "KR:decree:010817:20261209#208-3-1",
+      "span": "매도주문을 위탁받는 투자중개업자 외의 다른 보관기관에 보관하고 있거나, 그 밖의 방법으로 소유하고 있는 사실이 확인된 상장증권의 매도"
+    },
+    {
+      "field": "DecreeNonShortFacts.heldAtCustodianOtherThanBrokerEntrustedWithSaleOrder",
+      "node": "KR:decree:010817:20261209#208-3-1",
+      "span": "매도주문을 위탁받는 투자중개업자 외의 다른 보관기관에 보관하고 있거나"
+    },
+    {
+      "field": "DecreeNonShortFacts.ownershipConfirmedByOtherMeans",
+      "node": "KR:decree:010817:20261209#208-3-1",
+      "span": "그 밖의 방법으로 소유하고 있는 사실이 확인된 상장증권"
+    },
+    {
+      "field": "DecreeNonShortFacts.saleOfFundSecuritiesToReceiveByAdditionalIssuanceOfListedFund",
+      "node": "KR:decree:010817:20261209#208-3-2",
+      "span": "상장된 집합투자증권의 추가발행에 따라 받게 될 집합투자증권의 매도"
+    },
+    {
+      "field": "DecreeNonShortFacts.saleOfListedSecuritiesToReceiveByEtfRedemption",
+      "node": "KR:decree:010817:20261209#208-3-3",
+      "span": "상장지수집합투자기구의 집합투자증권의 환매청구에 따라 받게 될 상장증권의 매도"
+    },
+    {
+      "field": "DecreeNonShortFacts.saleOfListedSecuritiesToAcquireByDepositaryReceiptDepositContractTermination",
+      "node": "KR:decree:010817:20261209#208-3-4",
+      "span": "증권예탁증권에 대한 예탁계약의 해지로 취득할 상장증권의 매도"
+    },
+    {
+      "field": "DecreeNonShortFacts.saleOfLentListedSecurity",
+      "node": "KR:decree:010817:20261209#208-3-5",
+      "span": "대여 중인 상장증권 중 반환이 확정된 증권의 매도"
+    },
+    {
+      "field": "DecreeNonShortFacts.returnConfirmed",
+      "node": "KR:decree:010817:20261209#208-3-5",
+      "span": "대여 중인 상장증권 중 반환이 확정된 증권"
+    },
+    {
+      "field": "DecreeNonShortFacts.saleOfListedSecuritiesToReceiveByOffMarketTrade",
+      "node": "KR:decree:010817:20261209#208-3-6",
+      "span": "증권시장 외에서의 매매에 의하여 인도받을 상장증권의 매도"
+    },
+    {
+      "field": "DecreeNonShortFacts.saleOfDepositaryReceiptsToAcquireByDeposit",
+      "node": "KR:decree:010817:20261209#208-3-7",
+      "span": "제1항제1호부터 제4호까지의 증권을 예탁하고 취득할 증권예탁증권의 매도"
+    },
+    {
+      "field": "DecreeNonShortFacts.depositedItemsOneThroughFour",
+      "node": "KR:decree:010817:20261209#208-3-7",
+      "span": "제1항제1호부터 제4호까지의 증권을 예탁하고"
+    },
+    {
+      "field": "DecreeNonShortFacts.saleOfListedSecurityToReceiveByContractOrAgreementOrRightsExercise",
+      "node": "KR:decree:010817:20261209#208-3-8",
+      "span": "그 밖에 계약, 약정 또는 권리 행사에 의하여 인도받을 상장증권을 매도하는 경우"
+    },
+    {
+      "field": "DecreeNonShortFacts.prescribedByExchangeMarketRules",
+      "node": "KR:decree:010817:20261209#208-3-8",
+      "span": "증권시장업무규정으로 정하는 경우"
+    },
+    {
+      "field": "NonShortFacts.saleOfListedSecurityWithPurchaseContractOnMarket",
+      "node": "KR:act:010513:20261209#180-2-1",
+      "span": "증권시장에서 매수계약이 체결된 상장증권을 해당 수량의 범위에서 결제일 전에 매도하는 경우"
+    },
+    {
+      "field": "NonShortFacts.withinPurchasedQuantity",
+      "node": "KR:act:010513:20261209#180-2-1",
+      "span": "해당 수량의 범위에서"
+    },
+    {
+      "field": "NonShortFacts.saleBeforeSettlementDate",
+      "node": "KR:act:010513:20261209#180-2-1",
+      "span": "증권시장에서 매수계약이 체결된 상장증권을 해당 수량의 범위에서 결제일 전에 매도하는 경우"
+    },
+    {
+      "field": "NonShortFacts.saleOfSharesToAcquireByBondRightsOrCapitalIncreaseOrStockDividendOrSimilar",
+      "node": "KR:act:010513:20261209#180-2-2",
+      "span": "전환사채ㆍ교환사채ㆍ신주인수권부사채 등의 권리 행사, 유ㆍ무상증자, 주식배당 등으로 취득할 주식을 매도하는 경우"
+    },
+    {
+      "field": "NonShortFacts.sharesListedBySettlementDate",
+      "node": "KR:act:010513:20261209#180-2-2",
+      "span": "결제일까지 그 주식이 상장되어 결제가 가능한 경우"
+    },
+    {
+      "field": "NonShortFacts.settlementPossibleBySettlementDate",
+      "node": "KR:act:010513:20261209#180-2-2",
+      "span": "결제일까지 그 주식이 상장되어 결제가 가능한 경우"
+    },
+    {
+      "field": "NonShortFacts.noSettlementFailureConcern",
+      "node": "KR:act:010513:20261209#180-2-3",
+      "span": "결제를 이행하지 아니할 우려가 없는 경우"
+    },
+    {
+      "field": "ShortSaleFacts.onSecuritiesMarketIncludingAts",
+      "node": "KR:act:010513:20261209#180-1",
+      "span": "증권시장(다자간매매체결회사에서의 증권의 매매거래를 포함한다. 이하 이 장에서 같다)"
+    },
+    {
+      "field": "ShortSaleFacts.listedSecurity",
+      "node": "KR:act:010513:20261209#180-1",
+      "span": "상장증권(대통령령으로 정하는 증권에 한한다. 이하 이 장에서 같다)"
+    },
+    {
+      "field": "ShortSaleFacts.saleOfUnownedListedSecurity",
+      "node": "KR:act:010513:20261209#180-1-1",
+      "span": "소유하지 아니한 상장증권의 매도"
+    },
+    {
+      "field": "ShortSaleFacts.saleToSettleWithBorrowedListedSecurity",
+      "node": "KR:act:010513:20261209#180-1-2",
+      "span": "차입한 상장증권으로 결제하고자 하는 매도"
+    },
+    {
+      "field": "ShortSaleFacts.sells",
+      "node": "KR:act:010513:20261209#180-1",
+      "span": "다음 각 호의 어느 하나에 해당하는 매도(이하 \"공매도\"라 한다)"
+    },
+    {
+      "field": "ShortSaleFacts.entrusts",
+      "node": "KR:act:010513:20261209#180-1",
+      "span": "그 위탁 또는 수탁"
+    },
+    {
+      "field": "ShortSaleFacts.acceptsEntrustment",
+      "node": "KR:act:010513:20261209#180-1",
+      "span": "그 위탁 또는 수탁"
+    },
+    {
+      "field": "RestrictionFacts.riskToMarketStabilityAndFairPriceFormation",
+      "node": "KR:act:010513:20261209#180-3",
+      "span": "증권시장의 안정성 및 공정한 가격형성을 저해할 우려가 있는 경우"
+    },
+    {
+      "field": "RestrictionFacts.exchangeRequested",
+      "node": "KR:act:010513:20261209#180-3",
+      "span": "거래소의 요청에 따라"
+    },
+    {
+      "field": "RestrictionFacts.restrictionScopeTradeTypesAndTermEtcSpecified",
+      "node": "KR:act:010513:20261209#180-3",
+      "span": "상장증권의 범위, 매매거래의 유형 및 기한 등을 정하여"
+    }
+  ]
+}

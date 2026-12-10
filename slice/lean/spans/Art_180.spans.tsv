@@ -1,0 +1,67 @@
+field	node	span
+SecurityFacts.convertibleBond	KR:decree:010817:20261209#208-1-1	전환사채권
+SecurityFacts.warrantBond	KR:decree:010817:20261209#208-1-1	신주인수권부사채권
+SecurityFacts.profitParticipationBond	KR:decree:010817:20261209#208-1-1	이익참가부사채권
+SecurityFacts.exchangeableBond	KR:decree:010817:20261209#208-1-1	교환사채권
+SecurityFacts.equitySecurity	KR:decree:010817:20261209#208-1-2	지분증권
+SecurityFacts.beneficiarySecurity	KR:decree:010817:20261209#208-1-3	수익증권
+SecurityFacts.derivativeLinkedSecurity	KR:decree:010817:20261209#208-1-4	파생결합증권
+SecurityFacts.depositaryReceipt	KR:decree:010817:20261209#208-1-5	증권예탁증권(제1호부터 제4호까지의 증권과 관련된 증권예탁증권만 해당한다)
+SecurityFacts.relatedToItemsOneThroughFour	KR:decree:010817:20261209#208-1-5	제1호부터 제4호까지의 증권과 관련된 증권예탁증권만 해당한다
+BorrowedMethodFacts.atsShortSale	KR:decree:010817:20261209#208-2	다자간매매체결회사에서의 차입공매도의 경우
+BorrowedMethodFacts.priceUnderExchangeMarketRules	KR:decree:010817:20261209#208-2	법 제393조제1항에 따른 증권시장업무규정(이하 "증권시장업무규정"이라 한다)에서 정하는 가격
+BorrowedMethodFacts.priceUnderAtsRules	KR:decree:010817:20261209#208-2	다자간매매체결회사에서의 차입공매도의 경우에는 제78조제2항에 따른 다자간매매체결회사의 업무규정(이하 "다자간매매체결회사업무규정"이라 한다)에서 정하는 가격
+BorrowedMethodFacts.investorIncludingNonMemberNonParticipantDealerOrBrokerEntrustedSaleOrderToExchangeMemberBroker	KR:decree:010817:20261209#208-2-1	투자자(거래소의 회원 또는 다자간매매체결회사의 거래참가자가 아닌 투자매매업자나 투자중개업자를 포함한다. 이하 이 호에서 같다)가 거래소의 회원 또는 다자간매매체결회사의 거래참가자인 투자중개업자에게 매도주문을 위탁하는 경우
+BorrowedMethodFacts.investorIncludingNonMemberNonParticipantDealerOrBrokerEntrustedSaleOrderToAtsParticipantBroker	KR:decree:010817:20261209#208-2-1	투자자(거래소의 회원 또는 다자간매매체결회사의 거래참가자가 아닌 투자매매업자나 투자중개업자를 포함한다. 이하 이 호에서 같다)가 거래소의 회원 또는 다자간매매체결회사의 거래참가자인 투자중개업자에게 매도주문을 위탁하는 경우
+BorrowedMethodFacts.investorNotifiedBrokerWhetherShort	KR:decree:010817:20261209#208-2-1-1	증권의 매도를 위탁하는 투자자는 그 매도가 공매도인지를 거래소의 회원 또는 다자간매매체결회사의 거래참가자인 투자중개업자에게 알릴 것
+BorrowedMethodFacts.investorIsListedIssuerOfficerOrEmployee	KR:decree:010817:20261209#208-2-1-1	그 투자자가 해당 상장법인의 임직원인 경우
+BorrowedMethodFacts.investorNotifiedBrokerOfficerOrEmployee	KR:decree:010817:20261209#208-2-1-1	이 경우 그 투자자가 해당 상장법인의 임직원인 경우에는 그 상장법인의 임직원임을 함께 알릴 것
+BorrowedMethodFacts.brokerReceivedInvestorSaleEntrustment	KR:decree:010817:20261209#208-2-1-2	거래소의 회원 또는 다자간매매체결회사의 거래참가자인 투자중개업자는 투자자로부터 증권의 매도를 위탁받는 경우
+BorrowedMethodFacts.brokerConfirmedWhetherShort	KR:decree:010817:20261209#208-2-1-2	거래소의 회원 또는 다자간매매체결회사의 거래참가자인 투자중개업자는 투자자로부터 증권의 매도를 위탁받는 경우에는 증권시장업무규정(다자간매매체결회사의 거래참가자인 투자중개업자의 경우에는 다자간매매체결회사업무규정)으로 정하는 방법에 따라 그 매도가 공매도인지와 그 공매도에 따른 결제가 가능한지를 확인할 것
+BorrowedMethodFacts.brokerConfirmedWhetherSettlementPossible	KR:decree:010817:20261209#208-2-1-2	거래소의 회원 또는 다자간매매체결회사의 거래참가자인 투자중개업자는 투자자로부터 증권의 매도를 위탁받는 경우에는 증권시장업무규정(다자간매매체결회사의 거래참가자인 투자중개업자의 경우에는 다자간매매체결회사업무규정)으로 정하는 방법에 따라 그 매도가 공매도인지와 그 공매도에 따른 결제가 가능한지를 확인할 것
+BorrowedMethodFacts.brokerConfirmationUnderExchangeRules	KR:decree:010817:20261209#208-2-1-2	거래소의 회원 또는 다자간매매체결회사의 거래참가자인 투자중개업자는 투자자로부터 증권의 매도를 위탁받는 경우에는 증권시장업무규정(다자간매매체결회사의 거래참가자인 투자중개업자의 경우에는 다자간매매체결회사업무규정)으로 정하는 방법에 따라 그 매도가 공매도인지와 그 공매도에 따른 결제가 가능한지를 확인할 것
+BorrowedMethodFacts.brokerConfirmationUnderAtsRules	KR:decree:010817:20261209#208-2-1-2	거래소의 회원 또는 다자간매매체결회사의 거래참가자인 투자중개업자는 투자자로부터 증권의 매도를 위탁받는 경우에는 증권시장업무규정(다자간매매체결회사의 거래참가자인 투자중개업자의 경우에는 다자간매매체결회사업무규정)으로 정하는 방법에 따라 그 매도가 공매도인지와 그 공매도에 따른 결제가 가능한지를 확인할 것
+BorrowedMethodFacts.settlementFailureConcern	KR:decree:010817:20261209#208-2-1-3	공매도에 따른 결제를 이행하지 아니할 염려가 있는 경우
+BorrowedMethodFacts.brokerAcceptedShortEntrustment	KR:decree:010817:20261209#208-2-1-3	공매도의 위탁을 받거나 증권시장(다자간매매체결회사에서의 증권의 매매거래를 포함한다. 이하 이 조 및 제208조의2에서 같다)에 공매도 주문을 하지 아니할 것
+BorrowedMethodFacts.brokerPlacedShortOrder	KR:decree:010817:20261209#208-2-1-3	공매도의 위탁을 받거나 증권시장(다자간매매체결회사에서의 증권의 매매거래를 포함한다. 이하 이 조 및 제208조의2에서 같다)에 공매도 주문을 하지 아니할 것
+BorrowedMethodFacts.brokerReceivedInvestorShortEntrustment	KR:decree:010817:20261209#208-2-1-4	거래소의 회원인 투자중개업자는 투자자로부터 공매도를 위탁받은 경우
+BorrowedMethodFacts.brokerReceivedInvestorShortEntrustment	KR:decree:010817:20261209#208-2-1-5	다자간매매체결회사의 거래참가자인 투자중개업자는 다자간매매체결회사에서의 공매도를 위탁받은 경우
+BorrowedMethodFacts.exchangeBrokerNotifiedExchangeThatSaleWasShort	KR:decree:010817:20261209#208-2-1-4	거래소의 회원인 투자중개업자는 투자자로부터 공매도를 위탁받은 경우에는 그 매도가 공매도임을 거래소에 알릴 것
+BorrowedMethodFacts.atsBrokerNotifiedAtsThatSaleWasShort	KR:decree:010817:20261209#208-2-1-5	다자간매매체결회사의 거래참가자인 투자중개업자는 다자간매매체결회사에서의 공매도를 위탁받은 경우에는 그 매도가 공매도임을 다자간매매체결회사에 알리고
+BorrowedMethodFacts.atsNotifiedExchangeOfShortSaleDetails	KR:decree:010817:20261209#208-2-1-5	다자간매매체결회사는 해당 공매도의 내역을 거래소에 알릴 것
+BorrowedMethodFacts.atsNotifiedExchangeOfShortSaleDetails	KR:decree:010817:20261209#208-2-3	다자간매매체결회사는 해당 공매도의 내역을 거래소에 알릴 것
+BorrowedMethodFacts.exchangeMemberDealerOrBrokerSubmittedSaleBidOrOrder	KR:decree:010817:20261209#208-2-2	거래소의 회원인 투자매매업자나 투자중개업자가 매도에 관한 청약이나 주문을 내는 경우
+BorrowedMethodFacts.memberNotifiedExchangeThatSaleWasShort	KR:decree:010817:20261209#208-2-2	거래소의 회원인 투자매매업자나 투자중개업자가 매도에 관한 청약이나 주문을 내는 경우에는 그 매도가 공매도임을 거래소에 알릴 것
+BorrowedMethodFacts.atsParticipantDealerOrBrokerSubmittedSaleBidOrOrderToAts	KR:decree:010817:20261209#208-2-3	다자간매매체결회사의 거래참가자인 투자매매업자나 투자중개업자가 다자간매매체결회사에 매도에 관한 청약이나 주문을 내는 경우
+BorrowedMethodFacts.participantNotifiedAtsThatSaleWasShort	KR:decree:010817:20261209#208-2-3	다자간매매체결회사의 거래참가자인 투자매매업자나 투자중개업자가 다자간매매체결회사에 매도에 관한 청약이나 주문을 내는 경우에는 그 매도가 공매도임을 다자간매매체결회사에 알리고
+DecreeNonShortFacts.settlementPossibleBySettlementDate	KR:decree:010817:20261209#208-3	결제일까지 결제가 가능한 경우
+DecreeNonShortFacts.listedSecuritySale	KR:decree:010817:20261209#208-3-1	매도주문을 위탁받는 투자중개업자 외의 다른 보관기관에 보관하고 있거나, 그 밖의 방법으로 소유하고 있는 사실이 확인된 상장증권의 매도
+DecreeNonShortFacts.heldAtCustodianOtherThanBrokerEntrustedWithSaleOrder	KR:decree:010817:20261209#208-3-1	매도주문을 위탁받는 투자중개업자 외의 다른 보관기관에 보관하고 있거나
+DecreeNonShortFacts.ownershipConfirmedByOtherMeans	KR:decree:010817:20261209#208-3-1	그 밖의 방법으로 소유하고 있는 사실이 확인된 상장증권
+DecreeNonShortFacts.saleOfFundSecuritiesToReceiveByAdditionalIssuanceOfListedFund	KR:decree:010817:20261209#208-3-2	상장된 집합투자증권의 추가발행에 따라 받게 될 집합투자증권의 매도
+DecreeNonShortFacts.saleOfListedSecuritiesToReceiveByEtfRedemption	KR:decree:010817:20261209#208-3-3	상장지수집합투자기구의 집합투자증권의 환매청구에 따라 받게 될 상장증권의 매도
+DecreeNonShortFacts.saleOfListedSecuritiesToAcquireByDepositaryReceiptDepositContractTermination	KR:decree:010817:20261209#208-3-4	증권예탁증권에 대한 예탁계약의 해지로 취득할 상장증권의 매도
+DecreeNonShortFacts.saleOfLentListedSecurity	KR:decree:010817:20261209#208-3-5	대여 중인 상장증권 중 반환이 확정된 증권의 매도
+DecreeNonShortFacts.returnConfirmed	KR:decree:010817:20261209#208-3-5	대여 중인 상장증권 중 반환이 확정된 증권
+DecreeNonShortFacts.saleOfListedSecuritiesToReceiveByOffMarketTrade	KR:decree:010817:20261209#208-3-6	증권시장 외에서의 매매에 의하여 인도받을 상장증권의 매도
+DecreeNonShortFacts.saleOfDepositaryReceiptsToAcquireByDeposit	KR:decree:010817:20261209#208-3-7	제1항제1호부터 제4호까지의 증권을 예탁하고 취득할 증권예탁증권의 매도
+DecreeNonShortFacts.depositedItemsOneThroughFour	KR:decree:010817:20261209#208-3-7	제1항제1호부터 제4호까지의 증권을 예탁하고
+DecreeNonShortFacts.saleOfListedSecurityToReceiveByContractOrAgreementOrRightsExercise	KR:decree:010817:20261209#208-3-8	그 밖에 계약, 약정 또는 권리 행사에 의하여 인도받을 상장증권을 매도하는 경우
+DecreeNonShortFacts.prescribedByExchangeMarketRules	KR:decree:010817:20261209#208-3-8	증권시장업무규정으로 정하는 경우
+NonShortFacts.saleOfListedSecurityWithPurchaseContractOnMarket	KR:act:010513:20261209#180-2-1	증권시장에서 매수계약이 체결된 상장증권을 해당 수량의 범위에서 결제일 전에 매도하는 경우
+NonShortFacts.withinPurchasedQuantity	KR:act:010513:20261209#180-2-1	해당 수량의 범위에서
+NonShortFacts.saleBeforeSettlementDate	KR:act:010513:20261209#180-2-1	증권시장에서 매수계약이 체결된 상장증권을 해당 수량의 범위에서 결제일 전에 매도하는 경우
+NonShortFacts.saleOfSharesToAcquireByBondRightsOrCapitalIncreaseOrStockDividendOrSimilar	KR:act:010513:20261209#180-2-2	전환사채ㆍ교환사채ㆍ신주인수권부사채 등의 권리 행사, 유ㆍ무상증자, 주식배당 등으로 취득할 주식을 매도하는 경우
+NonShortFacts.sharesListedBySettlementDate	KR:act:010513:20261209#180-2-2	결제일까지 그 주식이 상장되어 결제가 가능한 경우
+NonShortFacts.settlementPossibleBySettlementDate	KR:act:010513:20261209#180-2-2	결제일까지 그 주식이 상장되어 결제가 가능한 경우
+NonShortFacts.noSettlementFailureConcern	KR:act:010513:20261209#180-2-3	결제를 이행하지 아니할 우려가 없는 경우
+ShortSaleFacts.onSecuritiesMarketIncludingAts	KR:act:010513:20261209#180-1	증권시장(다자간매매체결회사에서의 증권의 매매거래를 포함한다. 이하 이 장에서 같다)
+ShortSaleFacts.listedSecurity	KR:act:010513:20261209#180-1	상장증권(대통령령으로 정하는 증권에 한한다. 이하 이 장에서 같다)
+ShortSaleFacts.saleOfUnownedListedSecurity	KR:act:010513:20261209#180-1-1	소유하지 아니한 상장증권의 매도
+ShortSaleFacts.saleToSettleWithBorrowedListedSecurity	KR:act:010513:20261209#180-1-2	차입한 상장증권으로 결제하고자 하는 매도
+ShortSaleFacts.sells	KR:act:010513:20261209#180-1	다음 각 호의 어느 하나에 해당하는 매도(이하 "공매도"라 한다)
+ShortSaleFacts.entrusts	KR:act:010513:20261209#180-1	그 위탁 또는 수탁
+ShortSaleFacts.acceptsEntrustment	KR:act:010513:20261209#180-1	그 위탁 또는 수탁
+RestrictionFacts.riskToMarketStabilityAndFairPriceFormation	KR:act:010513:20261209#180-3	증권시장의 안정성 및 공정한 가격형성을 저해할 우려가 있는 경우
+RestrictionFacts.exchangeRequested	KR:act:010513:20261209#180-3	거래소의 요청에 따라
+RestrictionFacts.restrictionScopeTradeTypesAndTermEtcSpecified	KR:act:010513:20261209#180-3	상장증권의 범위, 매매거래의 유형 및 기한 등을 정하여

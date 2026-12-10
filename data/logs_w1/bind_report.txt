@@ -1,0 +1,12 @@
+WARN LawSlice/KR/Act_010513/Art_172.lean: employeeShareholding has no example
+WARN LawSlice/KR/Act_010513/Art_182.lean: ChangeApplicationDocuments has no example
+WARN LawSlice/KR/Act_010513/Art_182.lean: ContributionPlanFacts has no example
+WARN LawSlice/KR/Act_010513/Art_182.lean: OtherFundRatioFacts has no example
+WARN LawSlice/KR/Act_010513/Art_182.lean: PublicityFacts has no example
+WARN LawSlice/KR/Act_010513/Art_182.lean: PurchasePlanFacts has no example
+WARN LawSlice/KR/Act_010513/Art_182.lean: Registrant has no example
+WARN LawSlice/KR/Act_010513/Art_182.lean: ReviewProcedureFacts has no example
+WARN LawSlice/KR/Act_010513/Art_182.lean: changedRegisteredMattersPursuantToActAndDecreeAmendments has no example
+WARN LawSlice/KR/Act_010513/Art_182.lean: changedRegisteredMattersPursuantToFscOrder has no example
+WARN LawSlice/KR/Act_010513/Art_183.lean: kindMark has no example
+bind files=26 sources=60 hash_mismatch=0 slots=570 missing_slots=0 extra_slots=0 bad_status=0 missing_lean=0 quote_mismatch=0 banned=0 example_missing=0 warnings=11 bad_test_input=0

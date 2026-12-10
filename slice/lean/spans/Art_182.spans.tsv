@@ -1,0 +1,153 @@
+field	node	span
+Registrant.form	KR:act:010513:20261209#182-1	투자신탁이나 투자익명조합
+Registrant.form	KR:act:010513:20261209#182-1	투자회사ㆍ투자유한회사ㆍ투자합자회사ㆍ투자유한책임회사 및 투자합자조합(이하 이 편에서 "투자회사등"이라 한다)
+Registrant.isCollectiveInvestmentManagerOfFund	KR:act:010513:20261209#182-1	투자신탁이나 투자익명조합의 집합투자업자
+Registrant.isRelevantInvestmentCompanyEtc	KR:act:010513:20261209#182-1	투자회사ㆍ투자유한회사ㆍ투자합자회사ㆍ투자유한책임회사 및 투자합자조합(이하 이 편에서 "투자회사등"이라 한다)
+SuspensionFacts.fundAssetManagingCollectiveInvestmentManagerSuspended	KR:act:010513:20261209#182-2-1	다음 각 목의 자가 업무정지기간 중에 있지 아니할 것
+SuspensionFacts.fundAssetManagingCollectiveInvestmentManagerSuspended	KR:act:010513:20261209#182-2-1-1	그 집합투자재산을 운용하는 집합투자업자
+SuspensionFacts.fundAssetHoldingAndManagingTrusteeSuspended	KR:act:010513:20261209#182-2-1	다음 각 목의 자가 업무정지기간 중에 있지 아니할 것
+SuspensionFacts.fundAssetHoldingAndManagingTrusteeSuspended	KR:act:010513:20261209#182-2-1-2	그 집합투자재산을 보관ㆍ관리하는 신탁업자
+SuspensionFacts.fundSecuritiesSellingDealerOrBrokerSuspended	KR:act:010513:20261209#182-2-1	다음 각 목의 자가 업무정지기간 중에 있지 아니할 것
+SuspensionFacts.fundSecuritiesSellingDealerOrBrokerSuspended	KR:act:010513:20261209#182-2-1-3	그 집합투자증권을 판매하는 투자매매업자ㆍ투자중개업자
+SuspensionFacts.generalAdministratorDelegatedArticle184Paragraph6WorkByThatInvestmentCompanySuspended	KR:act:010513:20261209#182-2-1	다음 각 목의 자가 업무정지기간 중에 있지 아니할 것
+SuspensionFacts.generalAdministratorDelegatedArticle184Paragraph6WorkByThatInvestmentCompanySuspended	KR:act:010513:20261209#182-2-1-4	투자회사인 경우 그 투자회사로부터 제184조제6항의 업무를 위탁받은 일반사무관리회사(제254조에 따른 일반사무관리회사를 말한다. 이하 같다)
+OtherFundRatioFacts.otherFundManagedBySameManager	KR:decree:010817:20261209#209-0-1-2	해당 집합투자업자가 운용하는 다른 집합투자기구[존속하는 동안 투자금을 추가로 모집할 수 있는 집합투자기구(사모집합투자기구는 제외한다)로서 설정ㆍ설립 이후 1년이 지난 집합투자기구로 한정한다]
+OtherFundRatioFacts.canRaiseAdditionalInvestmentDuringExistence	KR:decree:010817:20261209#209-0-1-2	존속하는 동안 투자금을 추가로 모집할 수 있는 집합투자기구(사모집합투자기구는 제외한다)
+OtherFundRatioFacts.isPrivateCollectiveInvestmentScheme	KR:decree:010817:20261209#209-0-1-2	사모집합투자기구는 제외한다
+OtherFundRatioFacts.oneYearHasPassedSinceSetupOrEstablishment	KR:decree:010817:20261209#209-0-1-2	설정ㆍ설립 이후 1년이 지난 집합투자기구
+OtherFundRatioFacts.principalBelowFiftyEok	KR:decree:010817:20261209#209-0-1-2	원본액이 50억원 미만인 집합투자기구
+OtherFundRatioFacts.fundDesignatedByFscNotice	KR:decree:010817:20261209#209-0-1-2	원본액이 50억원 미만인 집합투자기구로서 금융위원회가 정하여 고시하는 집합투자기구
+PurchasePlanFacts.purchasePlanForSecuritiesOfFundToBeRegisteredEstablishedByThatManagerOrItsMajorShareholdersAffiliatesOrProspectusSpecifiedFundAssetManagers	KR:decree:010817:20261209#209-0-1-1	등록하려는 집합투자기구의 집합투자증권에 대한 해당 집합투자업자(집합투자업자의 대주주와 계열회사, 투자설명서상 집합투자재산의 운용업무를 담당하는 자를 포함한다)의 매수 계획으로서 매수 규모ㆍ기간 등에 관하여 금융위원회가 정하여 고시하는 기준을 충족하는 계획을 수립할 것
+PurchasePlanFacts.purchasePlanMeetsFscNoticeScaleAndPeriodEtc	KR:decree:010817:20261209#209-0-1-1	등록하려는 집합투자기구의 집합투자증권에 대한 해당 집합투자업자(집합투자업자의 대주주와 계열회사, 투자설명서상 집합투자재산의 운용업무를 담당하는 자를 포함한다)의 매수 계획으로서 매수 규모ㆍ기간 등에 관하여 금융위원회가 정하여 고시하는 기준을 충족하는 계획을 수립할 것
+ContributionPlanFacts.contributionPlanForFundToBeRegisteredEstablishedByThatManagerOrItsMajorShareholdersAffiliatesOrProspectusSpecifiedFundAssetManagers	KR:decree:010817:20261209#209-0-1-1	등록하려는 집합투자기구의 집합투자증권에 대한 해당 집합투자업자(집합투자업자의 대주주와 계열회사, 투자설명서상 집합투자재산의 운용업무를 담당하는 자를 포함한다)의 매수 계획으로서 매수 규모ㆍ기간 등에 관하여 금융위원회가 정하여 고시하는 기준을 충족하는 계획을 수립할 것
+ContributionPlanFacts.contributionPlanForFundToBeRegisteredEstablishedByThatManagerOrItsMajorShareholdersAffiliatesOrProspectusSpecifiedFundAssetManagers	KR:decree:010817:20261209#209-0-1_2-3	제1호의 요건. 이 경우 같은 호 가목 중 "집합투자기구의 집합투자증권"은 "집합투자기구"로, "매수"는 "출자"로 본다.
+ContributionPlanFacts.contributionPlanForFundToBeRegisteredEstablishedByThatManagerOrItsMajorShareholdersAffiliatesOrProspectusSpecifiedFundAssetManagers	KR:decree:010817:20261209#209-0-2-2	제1호의 요건. 이 경우 같은 호 가목 중 "집합투자기구의 집합투자증권"은 "집합투자기구"로, "매수"는 "출자"로 본다.
+ContributionPlanFacts.contributionPlanMeetsFscNoticeScaleAndPeriodEtc	KR:decree:010817:20261209#209-0-1-1	등록하려는 집합투자기구의 집합투자증권에 대한 해당 집합투자업자(집합투자업자의 대주주와 계열회사, 투자설명서상 집합투자재산의 운용업무를 담당하는 자를 포함한다)의 매수 계획으로서 매수 규모ㆍ기간 등에 관하여 금융위원회가 정하여 고시하는 기준을 충족하는 계획을 수립할 것
+ContributionPlanFacts.contributionPlanMeetsFscNoticeScaleAndPeriodEtc	KR:decree:010817:20261209#209-0-1_2-3	제1호의 요건. 이 경우 같은 호 가목 중 "집합투자기구의 집합투자증권"은 "집합투자기구"로, "매수"는 "출자"로 본다.
+ContributionPlanFacts.contributionPlanMeetsFscNoticeScaleAndPeriodEtc	KR:decree:010817:20261209#209-0-2-2	제1호의 요건. 이 경우 같은 호 가목 중 "집합투자기구의 집합투자증권"은 "집합투자기구"로, "매수"는 "출자"로 본다.
+RatioExceptionFacts.lowRiskOfHarmingSoundTradingOrderAndInvestorProtection	KR:decree:010817:20261209#209-0-1	건전한 거래질서 및 투자자 보호를 저해할 우려가 크지 않은 경우
+RatioExceptionFacts.fscNoticeCase	KR:decree:010817:20261209#209-0-1	건전한 거래질서 및 투자자 보호를 저해할 우려가 크지 않은 경우로서 금융위원회가 정하여 고시하는 경우
+RatioExceptionFacts.fscDesignatedPrincipalBelowFiftyEokFundRatioAmongSameManagerOtherNonPrivateFundsOpenToAdditionalInvestmentDuringExistenceAfterOneYearSinceSetupOrEstablishmentAtMostFivePerHundred	KR:decree:010817:20261209#209-0-1-2	해당 집합투자업자가 운용하는 다른 집합투자기구[존속하는 동안 투자금을 추가로 모집할 수 있는 집합투자기구(사모집합투자기구는 제외한다)로서 설정ㆍ설립 이후 1년이 지난 집합투자기구로 한정한다] 중 원본액이 50억원 미만인 집합투자기구로서 금융위원회가 정하여 고시하는 집합투자기구가 차지하는 비율이 100분의 5 이하일 것
+Decree209Facts.foreignFundRegisteredUnderAct279Paragraph2Item1	KR:decree:010817:20261209#209-0-1_2	법 제279조에 따라 등록하는 외국 집합투자기구 중 같은 조 제2항제1호에 따라 등록하는 외국 집합투자기구
+Decree209Facts.foreignFundRegisteredUnderAct279Paragraph2Item1	KR:decree:010817:20261209#209-0-2	법 제279조에 따라 등록하는 외국 집합투자기구 중 같은 조 제2항제1호에 따라 등록하는 외국 집합투자기구
+Decree209Facts.purchasePlan	KR:decree:010817:20261209#209-0-1-1	등록하려는 집합투자기구의 집합투자증권에 대한 해당 집합투자업자(집합투자업자의 대주주와 계열회사, 투자설명서상 집합투자재산의 운용업무를 담당하는 자를 포함한다)의 매수 계획으로서 매수 규모ㆍ기간 등에 관하여 금융위원회가 정하여 고시하는 기준을 충족하는 계획을 수립할 것
+Decree209Facts.contributionPlan	KR:decree:010817:20261209#209-0-1-1	등록하려는 집합투자기구의 집합투자증권에 대한 해당 집합투자업자(집합투자업자의 대주주와 계열회사, 투자설명서상 집합투자재산의 운용업무를 담당하는 자를 포함한다)의 매수 계획으로서 매수 규모ㆍ기간 등에 관하여 금융위원회가 정하여 고시하는 기준을 충족하는 계획을 수립할 것
+Decree209Facts.contributionPlan	KR:decree:010817:20261209#209-0-1_2-3	제1호의 요건. 이 경우 같은 호 가목 중 "집합투자기구의 집합투자증권"은 "집합투자기구"로, "매수"는 "출자"로 본다.
+Decree209Facts.contributionPlan	KR:decree:010817:20261209#209-0-2-2	제1호의 요건. 이 경우 같은 호 가목 중 "집합투자기구의 집합투자증권"은 "집합투자기구"로, "매수"는 "출자"로 본다.
+Decree209Facts.ratio	KR:decree:010817:20261209#209-0-1	건전한 거래질서 및 투자자 보호를 저해할 우려가 크지 않은 경우로서 금융위원회가 정하여 고시하는 경우에는 가목의 요건으로 한정한다
+Decree209Facts.ratio	KR:decree:010817:20261209#209-0-1-2	해당 집합투자업자가 운용하는 다른 집합투자기구[존속하는 동안 투자금을 추가로 모집할 수 있는 집합투자기구(사모집합투자기구는 제외한다)로서 설정ㆍ설립 이후 1년이 지난 집합투자기구로 한정한다] 중 원본액이 50억원 미만인 집합투자기구로서 금융위원회가 정하여 고시하는 집합투자기구가 차지하는 비율이 100분의 5 이하일 것
+Decree209Facts.supervisoryDirectorDisqualifiedUnderGovernanceActArticle5Paragraph1	KR:decree:010817:20261209#209-0-1_2-1	감독이사가 「금융회사의 지배구조에 관한 법률」 제5조제1항 각 호의 어느 하나에 해당하지 아니할 것
+Decree209Facts.companyCapitalRequirementMet	KR:decree:010817:20261209#209-0-1_2-2	등록 신청 당시의 자본금이 1억원 이상으로서 금융위원회가 정하여 고시하는 금액 이상일 것
+Decree209Facts.otherCapitalOrContributionRequirementMet	KR:decree:010817:20261209#209-0-2-1	등록 신청 당시의 자본금 또는 출자금이 1억원 이상의 범위에서 금융위원회가 정하여 고시하는 금액 이상일 것
+RegistrationRequirementsFacts.suspension	KR:act:010513:20261209#182-2-1	다음 각 목의 자가 업무정지기간 중에 있지 아니할 것
+RegistrationRequirementsFacts.suspension	KR:act:010513:20261209#182-2-1-1	그 집합투자재산을 운용하는 집합투자업자
+RegistrationRequirementsFacts.suspension	KR:act:010513:20261209#182-2-1-2	그 집합투자재산을 보관ㆍ관리하는 신탁업자
+RegistrationRequirementsFacts.suspension	KR:act:010513:20261209#182-2-1-3	그 집합투자증권을 판매하는 투자매매업자ㆍ투자중개업자
+RegistrationRequirementsFacts.suspension	KR:act:010513:20261209#182-2-1-4	투자회사인 경우 그 투자회사로부터 제184조제6항의 업무를 위탁받은 일반사무관리회사(제254조에 따른 일반사무관리회사를 말한다. 이하 같다)
+RegistrationRequirementsFacts.fundLawfullySetUpOrEstablishedUnderAct	KR:act:010513:20261209#182-2-2	집합투자기구가 이 법에 따라 적법하게 설정ㆍ설립되었을 것
+RegistrationRequirementsFacts.fundRulesViolateLawOrRegulations	KR:act:010513:20261209#182-2-3	집합투자규약이 법령을 위반하거나 투자자의 이익을 명백히 침해하지 아니할 것
+RegistrationRequirementsFacts.fundRulesClearlyHarmInvestorInterests	KR:act:010513:20261209#182-2-3	집합투자규약이 법령을 위반하거나 투자자의 이익을 명백히 침해하지 아니할 것
+RegistrationRequirementsFacts.decree	KR:act:010513:20261209#182-2-4	그 밖에 제9조제18항 각 호의 집합투자기구의 형태 등을 고려하여 대통령령으로 정하는 요건을 갖출 것
+RegistrationRequirementsFacts.decree	KR:decree:010817:20261209#209-0	법 제182조제2항제4호에서 "대통령령으로 정하는 요건"이란 다음 각 호의 요건을 말한다
+ReviewPeriodFacts.waitingForNecessaryDataFromOtherInstitutionsEtcToCheckRegistrationRequirements	KR:rule:010820:20261020#19-0-1	법 제182조제2항 각 호의 요건을 충족하는지를 확인하기 위하여 다른 기관 등으로부터 필요한 자료를 제공받는 데에 걸리는 기간
+ReviewPeriodFacts.periodForCorrectionOfApplicationDefectsRequestedUnder182Paragraph4	KR:rule:010820:20261020#19-0-2	법 제182조제4항 후단에 따른 등록신청서 흠결의 보완을 요구한 경우에는 그 보완기간
+DecisionNoticeFacts.isFsc	KR:act:010513:20261209#182-4	금융위원회
+DecisionNoticeFacts.receivedRegistrationApplication	KR:act:010513:20261209#182-4	제3항의 등록신청서를 접수한 경우
+DecisionNoticeFacts.reviewedRegistrationApplicationContents	KR:act:010513:20261209#182-4	제3항의 등록신청서를 접수한 경우에는 그 내용을 검토하여
+DecisionNoticeFacts.decidedWhetherToRegister	KR:act:010513:20261209#182-4	20일 이내에 등록 여부를 결정하고
+DecisionNoticeFacts.withinTwentyCountedReviewDaysExcludingRule19Periods	KR:act:010513:20261209#182-4	20일 이내에 등록 여부를 결정하고
+DecisionNoticeFacts.withinTwentyCountedReviewDaysExcludingRule19Periods	KR:act:010513:20261209#182-5	제4항의 검토기간을 산정함에 있어서 등록신청서 흠결의 보완기간 등 총리령으로 정하는 기간은 검토기간에 산입하지 아니한다
+DecisionNoticeFacts.withinTwentyCountedReviewDaysExcludingRule19Periods	KR:rule:010820:20261020#19-0-1	법 제182조제2항 각 호의 요건을 충족하는지를 확인하기 위하여 다른 기관 등으로부터 필요한 자료를 제공받는 데에 걸리는 기간
+DecisionNoticeFacts.withinTwentyCountedReviewDaysExcludingRule19Periods	KR:rule:010820:20261020#19-0-2	법 제182조제4항 후단에 따른 등록신청서 흠결의 보완을 요구한 경우에는 그 보완기간
+DecisionNoticeFacts.notifiedApplicantInWritingOfResultAndReasons	KR:act:010513:20261209#182-4	그 결과와 이유를 지체 없이 신청인에게 문서로 통지하여야 한다
+DecisionNoticeFacts.withoutDelay	KR:act:010513:20261209#182-4	지체 없이
+RefusalFacts.isFsc	KR:act:010513:20261209#182-6	금융위원회
+RefusalFacts.decidingWhetherToRegister	KR:act:010513:20261209#182-6	제4항의 등록 여부를 결정함에 있어서
+RefusalFacts.registrationApplicationFalselyPrepared	KR:act:010513:20261209#182-6-2	제3항의 등록신청서를 거짓으로 작성한 경우
+RefusalFacts.correctionRequestedUnderParagraph4	KR:act:010513:20261209#182-4	등록신청서에 흠결이 있는 때에는 보완을 요구할 수 있다
+RefusalFacts.correctionRequestedUnderParagraph4	KR:act:010513:20261209#182-6-3	제4항 후단의 보완요구
+RefusalFacts.correctionRequestPerformed	KR:act:010513:20261209#182-6-3	제4항 후단의 보완요구를 이행하지 아니한 경우
+PublicityFacts.isFsc	KR:act:010513:20261209#182-7	금융위원회
+PublicityFacts.decidedRegistrationUnderParagraph4	KR:act:010513:20261209#182-7	제4항에 따라 등록을 결정한 경우
+PublicityFacts.enteredNecessaryItemsInFundRegister	KR:act:010513:20261209#182-7	집합투자기구등록부에 필요한 사항을 기재하여야 하며
+PublicityFacts.announcedRegistrationContentsOnWebsiteEtc	KR:act:010513:20261209#182-7	등록내용을 인터넷 홈페이지 등에 공고하여야 한다
+ChangeExceptionFacts.changedRegisteredMattersPursuantToActAndDecreeAmendments	KR:decree:010817:20261209#210-0-1	법 및 이 영의 개정이나 금융위원회의 명령에 따라 등록한 사항을 변경하는 경우
+ChangeExceptionFacts.changedRegisteredMattersPursuantToFscOrder	KR:decree:010817:20261209#210-0-1	법 및 이 영의 개정이나 금융위원회의 명령에 따라 등록한 사항을 변경하는 경우
+ChangeExceptionFacts.changedRegisteredMattersMinorAsDesignatedByFscNotice	KR:decree:010817:20261209#210-0-2	등록한 사항의 단순한 자구수정 등 금융위원회가 정하여 고시하는 경미한 사항을 변경하는 경우
+ChangeRegistrationFacts.registeredMattersUnderParagraph1Changed	KR:act:010513:20261209#182-8	제1항에 따라 등록된 사항이 변경된 경우
+ChangeRegistrationFacts.noRiskOfHarmingInvestorProtection	KR:act:010513:20261209#182-8	투자자 보호를 해할 우려가 없는 경우
+ChangeRegistrationFacts.exceptionFacts	KR:act:010513:20261209#182-8	투자자 보호를 해할 우려가 없는 경우로서 대통령령으로 정하는 경우
+ChangeRegistrationFacts.exceptionFacts	KR:decree:010817:20261209#210-0	법 제182조제8항 전단에서 "대통령령으로 정하는 경우"란 다음 각 호의 어느 하나에 해당하는 경우를 말한다
+ChangeRegistrationFacts.exceptionFacts	KR:decree:010817:20261209#210-0-1	법 및 이 영의 개정이나 금융위원회의 명령에 따라 등록한 사항을 변경하는 경우
+ChangeRegistrationFacts.exceptionFacts	KR:decree:010817:20261209#210-0-2	등록한 사항의 단순한 자구수정 등 금융위원회가 정하여 고시하는 경미한 사항을 변경하는 경우
+ApplicationEntries.fundNameEnteredInRegistrationApplication	KR:decree:010817:20261209#211-1	법 제182조제3항에 따른 등록신청서에는 다음 각 호의 사항을 기재하여야 한다
+ApplicationEntries.fundNameEnteredInRegistrationApplication	KR:decree:010817:20261209#211-1-1	집합투자기구의 명칭
+ApplicationEntries.investmentPurposeAndPolicyAndStrategyEnteredInRegistrationApplication	KR:decree:010817:20261209#211-1	법 제182조제3항에 따른 등록신청서에는 다음 각 호의 사항을 기재하여야 한다
+ApplicationEntries.investmentPurposeAndPolicyAndStrategyEnteredInRegistrationApplication	KR:decree:010817:20261209#211-1-2	투자목적ㆍ투자방침 및 투자전략에 관한 사항
+ApplicationEntries.rightsAndInvestmentRiskFactorsEnteredInRegistrationApplication	KR:decree:010817:20261209#211-1	법 제182조제3항에 따른 등록신청서에는 다음 각 호의 사항을 기재하여야 한다
+ApplicationEntries.rightsAndInvestmentRiskFactorsEnteredInRegistrationApplication	KR:decree:010817:20261209#211-1-3	권리의 내용 및 투자위험요소에 관한 사항
+ApplicationEntries.managementCompensationAndSalesFeesAndSalesCompensationAndOtherCostsEnteredInRegistrationApplication	KR:decree:010817:20261209#211-1	법 제182조제3항에 따른 등록신청서에는 다음 각 호의 사항을 기재하여야 한다
+ApplicationEntries.managementCompensationAndSalesFeesAndSalesCompensationAndOtherCostsEnteredInRegistrationApplication	KR:decree:010817:20261209#211-1-4	운용보수, 판매수수료ㆍ판매보수, 그 밖의 비용에 관한 사항
+ApplicationEntries.contributionDetailsEnteredInRegistrationApplication	KR:decree:010817:20261209#211-1	법 제182조제3항에 따른 등록신청서에는 다음 각 호의 사항을 기재하여야 한다
+ApplicationEntries.contributionDetailsEnteredInRegistrationApplication	KR:decree:010817:20261209#211-1-5	출자금에 관한 사항(투자신탁인 경우는 제외한다)
+ApplicationEntries.financialDetailsEnteredInRegistrationApplication	KR:decree:010817:20261209#211-1	법 제182조제3항에 따른 등록신청서에는 다음 각 호의 사항을 기재하여야 한다
+ApplicationEntries.financialDetailsEnteredInRegistrationApplication	KR:decree:010817:20261209#211-1-6	재무에 관한 사항
+ApplicationEntries.collectiveInvestmentManagerDetailsEnteredInRegistrationApplication	KR:decree:010817:20261209#211-1	법 제182조제3항에 따른 등록신청서에는 다음 각 호의 사항을 기재하여야 한다
+ApplicationEntries.collectiveInvestmentManagerDetailsEnteredInRegistrationApplication	KR:decree:010817:20261209#211-1-7	집합투자업자(투자회사인 경우에는 발기인과 감독이사를 포함한다)에 관한 사항
+ApplicationEntries.promotersAndSupervisoryDirectorsDetailsEnteredInRegistrationApplication	KR:decree:010817:20261209#211-1	법 제182조제3항에 따른 등록신청서에는 다음 각 호의 사항을 기재하여야 한다
+ApplicationEntries.promotersAndSupervisoryDirectorsDetailsEnteredInRegistrationApplication	KR:decree:010817:20261209#211-1-7	집합투자업자(투자회사인 경우에는 발기인과 감독이사를 포함한다)에 관한 사항
+ApplicationEntries.investmentManagementPersonnelDetailsEnteredInRegistrationApplication	KR:decree:010817:20261209#211-1	법 제182조제3항에 따른 등록신청서에는 다음 각 호의 사항을 기재하여야 한다
+ApplicationEntries.investmentManagementPersonnelDetailsEnteredInRegistrationApplication	KR:decree:010817:20261209#211-1-8	투자운용인력에 관한 사항
+ApplicationEntries.fundAssetManagementDetailsEnteredInRegistrationApplication	KR:decree:010817:20261209#211-1	법 제182조제3항에 따른 등록신청서에는 다음 각 호의 사항을 기재하여야 한다
+ApplicationEntries.fundAssetManagementDetailsEnteredInRegistrationApplication	KR:decree:010817:20261209#211-1-9	집합투자재산의 운용에 관한 사항
+ApplicationEntries.fundSecuritiesSaleAndRedemptionDetailsEnteredInRegistrationApplication	KR:decree:010817:20261209#211-1	법 제182조제3항에 따른 등록신청서에는 다음 각 호의 사항을 기재하여야 한다
+ApplicationEntries.fundSecuritiesSaleAndRedemptionDetailsEnteredInRegistrationApplication	KR:decree:010817:20261209#211-1-10	집합투자증권의 판매 및 환매에 관한 사항
+ApplicationEntries.fundAssetValuationAndDisclosureEtcEnteredInRegistrationApplication	KR:decree:010817:20261209#211-1	법 제182조제3항에 따른 등록신청서에는 다음 각 호의 사항을 기재하여야 한다
+ApplicationEntries.fundAssetValuationAndDisclosureEtcEnteredInRegistrationApplication	KR:decree:010817:20261209#211-1-11	집합투자재산의 평가 및 공시 등에 관한 사항
+ApplicationEntries.profitLossDistributionAndTaxationEnteredInRegistrationApplication	KR:decree:010817:20261209#211-1	법 제182조제3항에 따른 등록신청서에는 다음 각 호의 사항을 기재하여야 한다
+ApplicationEntries.profitLossDistributionAndTaxationEnteredInRegistrationApplication	KR:decree:010817:20261209#211-1-12	손익분배 및 과세에 관한 사항
+ApplicationEntries.trusteeDetailsEnteredInRegistrationApplication	KR:decree:010817:20261209#211-1	법 제182조제3항에 따른 등록신청서에는 다음 각 호의 사항을 기재하여야 한다
+ApplicationEntries.trusteeDetailsEnteredInRegistrationApplication	KR:decree:010817:20261209#211-1-13	신탁업자 및 일반사무관리회사(일반사무관리회사가 있는 경우만 해당한다)에 관한 사항
+ApplicationEntries.hasGeneralAdministrator	KR:decree:010817:20261209#211-1-13	일반사무관리회사가 있는 경우만 해당한다
+ApplicationEntries.generalAdministratorDetailsEnteredInRegistrationApplication	KR:decree:010817:20261209#211-1	법 제182조제3항에 따른 등록신청서에는 다음 각 호의 사항을 기재하여야 한다
+ApplicationEntries.generalAdministratorDetailsEnteredInRegistrationApplication	KR:decree:010817:20261209#211-1-13	신탁업자 및 일반사무관리회사(일반사무관리회사가 있는 경우만 해당한다)에 관한 사항
+ApplicationEntries.hasArticle42Delegation	KR:decree:010817:20261209#211-1-14	법 제42조에 따른 업무위탁에 관한 사항(그 업무위탁이 있는 경우만 해당한다)
+ApplicationEntries.article42DelegationDetailsEnteredInRegistrationApplication	KR:decree:010817:20261209#211-1	법 제182조제3항에 따른 등록신청서에는 다음 각 호의 사항을 기재하여야 한다
+ApplicationEntries.article42DelegationDetailsEnteredInRegistrationApplication	KR:decree:010817:20261209#211-1-14	법 제42조에 따른 업무위탁에 관한 사항(그 업무위탁이 있는 경우만 해당한다)
+ApplicationEntries.additionalItemsDesignatedByFscNoticeEntered	KR:decree:010817:20261209#211-1	법 제182조제3항에 따른 등록신청서에는 다음 각 호의 사항을 기재하여야 한다
+ApplicationEntries.additionalItemsDesignatedByFscNoticeEntered	KR:decree:010817:20261209#211-1-15	그 밖에 투자자를 보호하기 위하여 필요한 사항으로서 금융위원회가 정하여 고시하는 사항
+AttachmentFacts.fundRulesIncludingAnnexesAttachedToRegistrationApplication	KR:decree:010817:20261209#211-2	제1항에 따른 등록신청서에는 다음 각 호의 서류를 첨부해야 한다
+AttachmentFacts.fundRulesIncludingAnnexesAttachedToRegistrationApplication	KR:decree:010817:20261209#211-2-1	집합투자규약(부속서류를 포함한다)
+AttachmentFacts.formationCanBeVerifiedByCorporateRegistryCertificate	KR:decree:010817:20261209#211-2-2	법인 등기사항증명서로 확인할 수 없는 경우로 한정하며, 투자신탁, 투자합자조합 및 투자익명조합의 경우는 제외한다
+AttachmentFacts.documentEquivalentToCorporateRegistryCertificateProvingCorporateFormationAttachedToRegistrationApplication	KR:decree:010817:20261209#211-2	제1항에 따른 등록신청서에는 다음 각 호의 서류를 첨부해야 한다
+AttachmentFacts.documentEquivalentToCorporateRegistryCertificateProvingCorporateFormationAttachedToRegistrationApplication	KR:decree:010817:20261209#211-2-2	법인 등기사항증명서에 준하는 것으로서 법인 설립을 증명할 수 있는 서류(법인 등기사항증명서로 확인할 수 없는 경우로 한정하며, 투자신탁, 투자합자조합 및 투자익명조합의 경우는 제외한다)
+AttachmentFacts.proofOfContributionPaymentAttachedToRegistrationApplication	KR:decree:010817:20261209#211-2	제1항에 따른 등록신청서에는 다음 각 호의 서류를 첨부해야 한다
+AttachmentFacts.proofOfContributionPaymentAttachedToRegistrationApplication	KR:decree:010817:20261209#211-2-3	출자금의 납입을 증명할 수 있는 서류(투자신탁인 경우는 제외한다)
+AttachmentFacts.managerDelegationContractCopyIncludingAnnexesAttachedToRegistrationApplication	KR:decree:010817:20261209#211-2	제1항에 따른 등록신청서에는 다음 각 호의 서류를 첨부해야 한다
+AttachmentFacts.managerDelegationContractCopyIncludingAnnexesAttachedToRegistrationApplication	KR:decree:010817:20261209#211-2-4	다음 각 목의 자와 체결한 업무위탁계약서(부속서류를 포함한다. 이하 이 호에서 같다)의 사본
+AttachmentFacts.managerDelegationContractCopyIncludingAnnexesAttachedToRegistrationApplication	KR:decree:010817:20261209#211-2-4-1	집합투자업자(투자신탁 및 투자익명조합인 경우는 제외한다)
+AttachmentFacts.trusteeDelegationContractCopyIncludingAnnexesAttachedToRegistrationApplication	KR:decree:010817:20261209#211-2	제1항에 따른 등록신청서에는 다음 각 호의 서류를 첨부해야 한다
+AttachmentFacts.trusteeDelegationContractCopyIncludingAnnexesAttachedToRegistrationApplication	KR:decree:010817:20261209#211-2-4	다음 각 목의 자와 체결한 업무위탁계약서(부속서류를 포함한다. 이하 이 호에서 같다)의 사본
+AttachmentFacts.trusteeDelegationContractCopyIncludingAnnexesAttachedToRegistrationApplication	KR:decree:010817:20261209#211-2-4-2	신탁업자
+AttachmentFacts.sameTrusteeContractCopyIncludingAnnexesAlreadyAttachedAndSubmittedInFiscalYear	KR:decree:010817:20261209#211-2-4	다음 각 목의 자와 체결한 업무위탁계약서(부속서류를 포함한다. 이하 이 호에서 같다)의 사본. 다만, 나목 또는 다목의 자와 체결한 업무위탁계약서 사본의 경우에는 해당 사업연도에 같은 내용의 업무위탁계약서 사본을 이미 첨부하여 제출하였으면 그 업무위탁계약서 사본으로 갈음할 수 있다.
+AttachmentFacts.sameTrusteeContractCopyIncludingAnnexesAlreadyAttachedAndSubmittedInFiscalYear	KR:decree:010817:20261209#211-2-4-2	신탁업자
+AttachmentFacts.hasGeneralAdministratorDelegationContract	KR:decree:010817:20261209#211-2-4-3	일반사무관리회사(그 일반사무관리회사와 업무위탁계약을 체결한 경우만 해당한다)
+AttachmentFacts.generalAdministratorDelegationContractCopyIncludingAnnexesAttachedToRegistrationApplication	KR:decree:010817:20261209#211-2	제1항에 따른 등록신청서에는 다음 각 호의 서류를 첨부해야 한다
+AttachmentFacts.generalAdministratorDelegationContractCopyIncludingAnnexesAttachedToRegistrationApplication	KR:decree:010817:20261209#211-2-4	다음 각 목의 자와 체결한 업무위탁계약서(부속서류를 포함한다. 이하 이 호에서 같다)의 사본
+AttachmentFacts.generalAdministratorDelegationContractCopyIncludingAnnexesAttachedToRegistrationApplication	KR:decree:010817:20261209#211-2-4-3	일반사무관리회사(그 일반사무관리회사와 업무위탁계약을 체결한 경우만 해당한다)
+AttachmentFacts.sameAdministratorContractCopyIncludingAnnexesAlreadyAttachedAndSubmittedInFiscalYear	KR:decree:010817:20261209#211-2-4	다음 각 목의 자와 체결한 업무위탁계약서(부속서류를 포함한다. 이하 이 호에서 같다)의 사본. 다만, 나목 또는 다목의 자와 체결한 업무위탁계약서 사본의 경우에는 해당 사업연도에 같은 내용의 업무위탁계약서 사본을 이미 첨부하여 제출하였으면 그 업무위탁계약서 사본으로 갈음할 수 있다.
+AttachmentFacts.sameAdministratorContractCopyIncludingAnnexesAlreadyAttachedAndSubmittedInFiscalYear	KR:decree:010817:20261209#211-2-4-3	일반사무관리회사(그 일반사무관리회사와 업무위탁계약을 체결한 경우만 해당한다)
+AttachmentFacts.hasArticle42DelegateContract	KR:decree:010817:20261209#211-2-4-4	법 제42조에 따른 업무수탁자(그 업무수탁자와 업무위탁계약을 체결한 경우만 해당한다)
+AttachmentFacts.article42DelegateContractCopyIncludingAnnexesAttached	KR:decree:010817:20261209#211-2	제1항에 따른 등록신청서에는 다음 각 호의 서류를 첨부해야 한다
+AttachmentFacts.article42DelegateContractCopyIncludingAnnexesAttached	KR:decree:010817:20261209#211-2-4	다음 각 목의 자와 체결한 업무위탁계약서(부속서류를 포함한다. 이하 이 호에서 같다)의 사본
+AttachmentFacts.article42DelegateContractCopyIncludingAnnexesAttached	KR:decree:010817:20261209#211-2-4-4	법 제42조에 따른 업무수탁자(그 업무수탁자와 업무위탁계약을 체결한 경우만 해당한다)
+AttachmentFacts.applicablePlanDocumentUnder209AttachedToRegistrationApplication	KR:decree:010817:20261209#211-2	제1항에 따른 등록신청서에는 다음 각 호의 서류를 첨부해야 한다
+AttachmentFacts.applicablePlanDocumentUnder209AttachedToRegistrationApplication	KR:decree:010817:20261209#211-2-5	제209조제1호가목, 같은 조 제1호의2다목 또는 같은 조 제2호나목에 따른 계획서
+AttachmentFacts.additionalDocumentsDesignatedByFscNoticeAttached	KR:decree:010817:20261209#211-2	제1항에 따른 등록신청서에는 다음 각 호의 서류를 첨부해야 한다
+AttachmentFacts.additionalDocumentsDesignatedByFscNoticeAttached	KR:decree:010817:20261209#211-2-6	그 밖에 투자자를 보호하기 위하여 필요한 서류로서 금융위원회가 정하여 고시하는 서류
+ChangeApplicationDocuments.changeReasonsAndDetailsEnteredInChangeRegistrationApplicationByFscNoticeMethod	KR:decree:010817:20261209#211-3	법 제182조제8항에 따른 변경등록의 신청서에는 금융위원회가 정하여 고시하는 방법에 따라 변경사유 및 변경내용을 기재하여야 하며
+ChangeApplicationDocuments.documentsProvingChangeDetailsAttached	KR:decree:010817:20261209#211-3	변경결의를 한 집합투자자총회나 이사회의사록 사본, 집합투자규약, 등기부 등본, 주요계약서 사본 등 변경내용을 증명할 수 있는 서류를 첨부하여야 한다
+ReviewProcedureFacts.isFsc	KR:decree:010817:20261209#211-4	금융위원회
+ReviewProcedureFacts.registrationOrChangeRegistrationApplication	KR:decree:010817:20261209#211-4	법 제182조제1항에 따른 등록 및 같은 조 제8항에 따른 변경등록의 신청내용
+ReviewProcedureFacts.registrationOrChangeRegistrationApplicationContentsFactsVerified	KR:decree:010817:20261209#211-4	법 제182조제1항에 따른 등록 및 같은 조 제8항에 따른 변경등록의 신청내용에 관한 사실 여부를 확인하고
+ReviewProcedureFacts.registrationOrChangeRegistrationRequirementsReviewed	KR:decree:010817:20261209#211-4	그 신청내용이 같은 조 제2항(같은 조 제8항에서 준용하는 경우를 포함한다)의 등록요건 및 변경등록요건을 충족하는지를 검토하여야 한다

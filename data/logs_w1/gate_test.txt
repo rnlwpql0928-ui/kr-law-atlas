@@ -1,0 +1,109 @@
+   Compiling typenum v1.20.1
+   Compiling serde_core v1.0.230
+   Compiling generic-array v0.14.7
+   Compiling crypto-common v0.1.7
+   Compiling block-buffer v0.10.4
+   Compiling digest v0.10.7
+   Compiling zmij v1.0.23
+   Compiling cpufeatures v0.2.17
+   Compiling itoa v1.0.19
+   Compiling cfg-if v1.0.5
+   Compiling memchr v2.8.4
+   Compiling sha2 v0.10.9
+   Compiling serde v1.0.230
+   Compiling serde_json v1.0.157
+   Compiling lawgate v0.1.0 (D:\law-atlas\tools\lawgate)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 12.53s
+     Running unittests src\lib.rs (target\debug\build\lawgate/b8e6744e2b9781f5\out\lawgate-b8e6744e2b9781f5.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\main.rs (target\debug\build\lawgate/a1daccd9d8821cfe\out\lawgate-a1daccd9d8821cfe.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests\cli.rs (target\debug\build\lawgate/5846499a580fcc57\out\cli-5846499a580fcc57.exe)
+
+running 69 tests
+test bind_deleted_mismatch ... ok
+test bind_header_hash_changed ... ok
+test bind_bad_status ... ok
+test bind_duplicate_slot ... ok
+test bind_article_text_changed ... ok
+test bind_graph_hash_changed ... ok
+test bind_banned_word_in_comment ... ok
+test bind_missing_false_example ... ok
+test bind_extra_slot ... ok
+test bind_manifest_file_hash_and_size ... ok
+test bind_example_name_as_argument_counts ... ok
+test bind_copy_wrong_effective_date ... ok
+test bind_contract_hash_changed ... ok
+test bind_bool_signature_with_default_argument ... ok
+test bind_missing_lean_name ... ok
+test bind_missing_header_field ... ok
+test bind_missing_manifest_warns ... ok
+test bind_missing_slot ... ok
+test bind_quote_changed ... ok
+test bind_multiline_comment_is_not_false_example ... ok
+test bind_multiline_examples ... ok
+test bind_test_input_missing ... ok
+test bind_multiline_true_only ... ok
+test bind_test_input_in_definition ... ok
+test bind_test_input_used_in_decision ... ok
+test bind_review_and_reference_errors ... ok
+test bind_test_input_in_slot ... ok
+test bind_test_input_used_outside_declarations ... ok
+test bind_unlinked_without_reason ... ok
+test bind_test_inputs_allow_other_tests_and_theorems ... ok
+test canonical_empty_ho_and_mok_preserved ... ok
+test bind_test_input_wrong_namespace_or_kind ... ok
+test bind_valid_and_jsonl_graph_and_report ... ok
+test gate_span_cmp_no_extract ... ok
+test gate_span_cmp_invalid_tsv_is_input_error ... ok
+test gate_span_cmp_repeated_occurrence ... ok
+test gate_span_cmp_extract_inside_best_overlap ... ok
+test gate_span_cmp_inside_and_same ... ok
+test gate_span_cmp_other_classes_and_unknown ... ok
+test gate_span_cmp_wide_including_exact_threshold ... ok
+test gate_span_cmp_not_in_text ... ok
+test gate_span_fields_empty ... ok
+test numbers_lean_word_boundaries ... ok
+test gate_span_fields_bad_node ... ok
+test gate_span_fields_missing ... ok
+test numbers_source_korean_units_and_references ... ok
+test gate_span_fields_multiple_members_and_spans ... ok
+test gate_span_fields_no_structure ... ok
+test gate_span_fields_normalized ... ok
+test gate_span_fields_unknown ... ok
+test gate_span_fields_valid ... ok
+test gate_span_fields_not_in_text ... ok
+test numbers_declared_private_test_input ... ok
+test numbers_exempted ... ok
+test numbers_not_in_text ... ok
+test numbers_indented_open_does_not_end_declaration ... ok
+test input_errors_invalid_json ... ok
+test numbers_structure_default ... ok
+test numbers_uncontracted_def ... ok
+test numbers_undeclared_test_input_reason ... ok
+test numbers_unused_exemption_warns ... ok
+test numbers_valid_ignores_comments_strings_examples_and_projections ... ok
+test input_errors_bad_args_missing_file_and_schema ... ok
+test progress_unwritable_path_is_input_error ... ok
+test progress_without_slots_l1 ... ok
+test progress_keeps_unrelated_law ... ok
+test progress_new_and_deterministic ... ok
+test progress_partial_article_reports_total_and_preserves_raw_old_row ... ok
+test test_inputs_reject_non_string_arrays ... ok
+
+test result: ok. 69 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.97s
+
+   Doc-tests lawgate
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

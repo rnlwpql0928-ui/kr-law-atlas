@@ -1,0 +1,15 @@
+field	node	span
+NotificationFacts.isSecuritiesFuturesCommission	KR:act:010513:20261209#178_3-1	증권선물위원회
+NotificationFacts.penaltyCaseUnderArticle429And429_2	KR:act:010513:20261209#178_3-1	제429조 및 제429조의2의 과징금 사건
+NotificationFacts.recognizedSuspicionOfArticle173_2Para2	KR:act:010513:20261209#178_3-1	제173조의2제2항, 제174조, 제176조 또는 제178조의 위반 혐의가 있다고 인정하는 경우
+NotificationFacts.recognizedSuspicionOfArticle174	KR:act:010513:20261209#178_3-1	제173조의2제2항, 제174조, 제176조 또는 제178조의 위반 혐의가 있다고 인정하는 경우
+NotificationFacts.recognizedSuspicionOfArticle176	KR:act:010513:20261209#178_3-1	제173조의2제2항, 제174조, 제176조 또는 제178조의 위반 혐의가 있다고 인정하는 경우
+NotificationFacts.recognizedSuspicionOfArticle178	KR:act:010513:20261209#178_3-1	제173조의2제2항, 제174조, 제176조 또는 제178조의 위반 혐의가 있다고 인정하는 경우
+NotificationFacts.notifiedChiefOfSeriousCrimesInvestigationAgency	KR:act:010513:20261209#178_3-1	중대범죄수사청장에게 이를 통보하여야 한다
+InformationRequestFacts.isSecuritiesFuturesCommission	KR:act:010513:20261209#178_3-2	증권선물위원회
+InformationRequestFacts.personViolatedArticle173_2Para2	KR:act:010513:20261209#178_3-2	제173조의2제2항, 제174조, 제176조 또는 제178조를 위반한 자
+InformationRequestFacts.personViolatedArticle174	KR:act:010513:20261209#178_3-2	제173조의2제2항, 제174조, 제176조 또는 제178조를 위반한 자
+InformationRequestFacts.personViolatedArticle176	KR:act:010513:20261209#178_3-2	제173조의2제2항, 제174조, 제176조 또는 제178조를 위반한 자
+InformationRequestFacts.personViolatedArticle178	KR:act:010513:20261209#178_3-2	제173조의2제2항, 제174조, 제176조 또는 제178조를 위반한 자
+InformationRequestFacts.prosecutorGeneralRequestsRelevantInformationForProsecution	KR:act:010513:20261209#178_3-2	제173조의2제2항, 제174조, 제176조 또는 제178조를 위반한 자를 검찰총장이 소추하거나 중대범죄수사청장이 수사하기 위하여 관련 정보를 요구하는 경우
+InformationRequestFacts.chiefOfSeriousCrimesInvestigationAgencyRequestsRelevantInformationForInvestigation	KR:act:010513:20261209#178_3-2	제173조의2제2항, 제174조, 제176조 또는 제178조를 위반한 자를 검찰총장이 소추하거나 중대범죄수사청장이 수사하기 위하여 관련 정보를 요구하는 경우

@@ -1,0 +1,4 @@
+    Finished `release` profile [optimized] target(s) in 0.22s
+     Running `target\release\lawslice.exe compare --graph C:\_compute\workspaces\lawatlas_root\data\graph_all.json --three-tier-dir C:\_compute\workspaces\lawatlas_lawgokr\010513\289411_20261209\three_tier --report C:\_compute\workspaces\lawatlas_root\data\compare_three_tier_w1.csv`
+three_tier_only_outside_graph=13
+match=405 graph_only=0 three_tier_only=161 law_articles=599 with_pairs=359 graph_unresolved=0

@@ -1,0 +1,60 @@
+field	node	span
+DerivativeFacts.tradedOnDerivativesMarket	KR:act:010513:20261209#173_2-1	파생상품시장에서 거래되는 것만 해당한다
+DerivativeFacts.generalCommodityArt4	KR:act:010513:20261209#173_2-1	제4조제10항제3호에 따른 일반상품
+DerivativeFacts.stockIndex	KR:decree:010817:20261209#200_2-1	금융위원회가 정하여 고시하는 기준과 방법에 따른 주가지수
+DerivativeFacts.indexNoticeCriteriaAndMethodSatisfied	KR:decree:010817:20261209#200_2-1	금융위원회가 정하여 고시하는 기준과 방법에 따른 주가지수
+HoldingFacts.coveredProduct	KR:act:010513:20261209#173_2-1	동일 품목의 장내파생상품(제4조제10항제3호에 따른 일반상품, 그 밖에 대통령령으로 정하는 것을 기초자산으로 하는 파생상품으로서 파생상품시장에서 거래되는 것만 해당한다. 이하 이 조에서 같다)
+HoldingFacts.coveredProduct	KR:decree:010817:20261209#200_2-1	"대통령령으로 정하는 것"이란 금융위원회가 정하여 고시하는 기준과 방법에 따른 주가지수
+HoldingFacts.sameProduct	KR:act:010513:20261209#173_2-1	동일 품목
+HoldingFacts.ownAccountRegardlessOfName	KR:act:010513:20261209#173_2-1	누구의 명의로든지 자기의 계산으로 소유하는 경우
+HoldingChangeFacts.subjectToLargeHoldingReport	KR:act:010513:20261209#173_2-1	동일 품목의 장내파생상품(제4조제10항제3호에 따른 일반상품, 그 밖에 대통령령으로 정하는 것을 기초자산으로 하는 파생상품으로서 파생상품시장에서 거래되는 것만 해당한다. 이하 이 조에서 같다)을 금융위원회가 정하여 고시하는 수량 이상 보유(누구의 명의로든지 자기의 계산으로 소유하는 경우를 말한다. 이하 이 항에서 같다)하게 된 자
+HoldingChangeFacts.coveredProduct	KR:act:010513:20261209#173_2-1	동일 품목의 장내파생상품(제4조제10항제3호에 따른 일반상품, 그 밖에 대통령령으로 정하는 것을 기초자산으로 하는 파생상품으로서 파생상품시장에서 거래되는 것만 해당한다. 이하 이 조에서 같다)
+HoldingChangeFacts.coveredProduct	KR:decree:010817:20261209#200_2-1	"대통령령으로 정하는 것"이란 금융위원회가 정하여 고시하는 기준과 방법에 따른 주가지수
+HoldingChangeFacts.sameProduct	KR:act:010513:20261209#173_2-1	동일 품목
+HoldingChangeFacts.ownAccountRegardlessOfName	KR:act:010513:20261209#173_2-1	누구의 명의로든지 자기의 계산으로 소유하는 경우
+HoldingChangeFacts.holdingQuantityChanged	KR:act:010513:20261209#173_2-1	그 보유 수량이 금융위원회가 정하여 고시하는 수량 이상으로 변동된 경우
+HoldingReportFields.largeHolderAndEntrustedFirmInfo	KR:decree:010817:20261209#200_2-3-1	대량보유자 및 그 위탁을 받은 금융투자업자에 관한 사항
+HoldingReportFields.productAndIssue	KR:decree:010817:20261209#200_2-3-2	해당 장내파생상품거래의 품목 및 종목
+HoldingReportFields.holdingTimePriceQuantity	KR:decree:010817:20261209#200_2-3-3	해당 장내파생상품을 보유하게 된 시점, 가격 및 수량
+HoldingReportFields.additionalNoticeMatters	KR:decree:010817:20261209#200_2-3-4	제1호부터 제3호까지의 사항과 관련된 사항으로서 금융위원회가 정하여 고시하는 사항
+CombinedReportFacts.originalReportBeingMade	KR:decree:010817:20261209#200_2-4	당초의 대량보유 상황이나 그 변동 내용을 보고할 때
+CombinedReportFacts.newChangeReportRequired	KR:decree:010817:20261209#200_2-4	새로 변동 내용을 보고하여야 할 사유가 발생한 경우
+CombinedReportFacts.newTriggerByDayBeforeReport	KR:decree:010817:20261209#200_2-4	장내파생상품의 대량보유 상황이나 그 변동 내용을 보고하는 날 전날까지 새로 변동 내용을 보고하여야 할 사유가 발생한 경우
+ReportDeliveryFacts.sentToFinancialServicesCommission	KR:act:010513:20261209#173_2-1	금융위원회와 거래소에 보고하여야
+ReportDeliveryFacts.sentToExchange	KR:act:010513:20261209#173_2-1	금융위원회와 거래소에 보고하여야
+ReportDeliveryFacts.noticeMethodSatisfied	KR:act:010513:20261209#173_2-1	대통령령으로 정하는 방법에 따라
+ReportDeliveryFacts.noticeMethodSatisfied	KR:decree:010817:20261209#200_2-5	제1항부터 제4항까지에서 규정한 사항 외에 보고의 방법 및 절차 등에 관하여 필요한 사항은 금융위원회가 정하여 고시한다
+ReportDeliveryFacts.reportedByObligatedParty	KR:act:010513:20261209#173_2-1	동일 품목의 장내파생상품(제4조제10항제3호에 따른 일반상품, 그 밖에 대통령령으로 정하는 것을 기초자산으로 하는 파생상품으로서 파생상품시장에서 거래되는 것만 해당한다. 이하 이 조에서 같다)을 금융위원회가 정하여 고시하는 수량 이상 보유(누구의 명의로든지 자기의 계산으로 소유하는 경우를 말한다. 이하 이 항에서 같다)하게 된 자는 그 날부터 5일(대통령령으로 정하는 날은 산입하지 아니한다. 이하 이 조에서 같다) 이내에 그 보유 상황, 그 밖에 대통령령으로 정하는 사항을 대통령령으로 정하는 방법에 따라 금융위원회와 거래소에 보고하여야 하며, 그 보유 수량이 금융위원회가 정하여 고시하는 수량 이상으로 변동된 경우에는 그 변동된 날부터 5일 이내에 그 변동 내용을 대통령령으로 정하는 방법에 따라 금융위원회와 거래소에 보고하여야 한다
+ReportDeliveryFacts.obligatedPartyIsClient	KR:decree:010817:20261209#200_2-4	법 제173조의2제1항에 따라 금융위원회와 거래소에 보고하여야 할 자가 위탁자인 경우
+ReportDeliveryFacts.reportedOnBehalfByInvestmentBusiness	KR:decree:010817:20261209#200_2-4	금융투자업자로 하여금 대신하여 보고하게 할 수 있으며
+PolicyRoleFacts.draftsPolicy	KR:act:010513:20261209#173_2-2-1	장내파생상품의 시세에 영향을 미칠 수 있는 정책을 입안ㆍ수립 또는 집행하는 자
+PolicyRoleFacts.establishesPolicy	KR:act:010513:20261209#173_2-2-1	장내파생상품의 시세에 영향을 미칠 수 있는 정책을 입안ㆍ수립 또는 집행하는 자
+PolicyRoleFacts.executesPolicy	KR:act:010513:20261209#173_2-2-1	장내파생상품의 시세에 영향을 미칠 수 있는 정책을 입안ㆍ수립 또는 집행하는 자
+PolicyRoleFacts.policyMayInfluenceExchangeTradedDerivativePrice	KR:act:010513:20261209#173_2-2-1	장내파생상품의 시세에 영향을 미칠 수 있는 정책
+InformationRoleFacts.createsInformation	KR:act:010513:20261209#173_2-2-2	장내파생상품의 시세에 영향을 미칠 수 있는 정보를 생성ㆍ관리하는 자
+InformationRoleFacts.managesInformation	KR:act:010513:20261209#173_2-2-2	장내파생상품의 시세에 영향을 미칠 수 있는 정보를 생성ㆍ관리하는 자
+InformationRoleFacts.informationMayInfluenceExchangeTradedDerivativePrice	KR:act:010513:20261209#173_2-2-2	장내파생상품의 시세에 영향을 미칠 수 있는 정보
+UnderlyingWorkFacts.brokerageRelatedWork	KR:act:010513:20261209#173_2-2-3	장내파생상품의 기초자산의 중개ㆍ유통 또는 검사와 관련된 업무에 종사하는 자
+UnderlyingWorkFacts.distributionRelatedWork	KR:act:010513:20261209#173_2-2-3	장내파생상품의 기초자산의 중개ㆍ유통 또는 검사와 관련된 업무에 종사하는 자
+UnderlyingWorkFacts.inspectionRelatedWork	KR:act:010513:20261209#173_2-2-3	장내파생상품의 기초자산의 중개ㆍ유통 또는 검사와 관련된 업무에 종사하는 자
+InformationSourceFacts.policyRole	KR:act:010513:20261209#173_2-2-1	장내파생상품의 시세에 영향을 미칠 수 있는 정책을 입안ㆍ수립 또는 집행하는 자
+InformationSourceFacts.informationRole	KR:act:010513:20261209#173_2-2-2	장내파생상품의 시세에 영향을 미칠 수 있는 정보를 생성ㆍ관리하는 자
+InformationSourceFacts.underlyingWorkRole	KR:act:010513:20261209#173_2-2-3	장내파생상품의 기초자산의 중개ㆍ유통 또는 검사와 관련된 업무에 종사하는 자
+InformationSourceFacts.learnedInformationThroughWork	KR:act:010513:20261209#173_2-2	파생상품시장에서의 시세에 영향을 미칠 수 있는 정보를 업무와 관련하여 알게 된 자
+InformationSourceFacts.informationMayInfluenceDerivativeMarketPrice	KR:act:010513:20261209#173_2-2	파생상품시장에서의 시세에 영향을 미칠 수 있는 정보
+InformationConductFacts.coveredSource	KR:act:010513:20261209#173_2-2	다음 각 호의 어느 하나에 해당하는 자로서 파생상품시장에서의 시세에 영향을 미칠 수 있는 정보를 업무와 관련하여 알게 된 자
+InformationConductFacts.coveredSource	KR:act:010513:20261209#173_2-2-1	장내파생상품의 시세에 영향을 미칠 수 있는 정책을 입안ㆍ수립 또는 집행하는 자
+InformationConductFacts.coveredSource	KR:act:010513:20261209#173_2-2-2	장내파생상품의 시세에 영향을 미칠 수 있는 정보를 생성ㆍ관리하는 자
+InformationConductFacts.coveredSource	KR:act:010513:20261209#173_2-2-3	장내파생상품의 기초자산의 중개ㆍ유통 또는 검사와 관련된 업무에 종사하는 자
+InformationConductFacts.recipientFromCoveredSource	KR:act:010513:20261209#173_2-2	다음 각 호의 어느 하나에 해당하는 자로서 파생상품시장에서의 시세에 영향을 미칠 수 있는 정보를 업무와 관련하여 알게 된 자와 그 자로부터 그 정보를 전달받은 자
+InformationConductFacts.recipientFromCoveredSource	KR:act:010513:20261209#173_2-2-1	장내파생상품의 시세에 영향을 미칠 수 있는 정책을 입안ㆍ수립 또는 집행하는 자
+InformationConductFacts.recipientFromCoveredSource	KR:act:010513:20261209#173_2-2-2	장내파생상품의 시세에 영향을 미칠 수 있는 정보를 생성ㆍ관리하는 자
+InformationConductFacts.recipientFromCoveredSource	KR:act:010513:20261209#173_2-2-3	장내파생상품의 기초자산의 중개ㆍ유통 또는 검사와 관련된 업무에 종사하는 자
+InformationConductFacts.disclosedInformation	KR:act:010513:20261209#173_2-2	그 정보를 누설하거나
+InformationConductFacts.usedInCoveredDerivativeTrading	KR:act:010513:20261209#173_2-2	제1항에 따른 장내파생상품 및 그 기초자산의 매매나 그 밖의 거래에 이용하거나
+InformationConductFacts.usedInCoveredDerivativeTrading	KR:act:010513:20261209#173_2-1	동일 품목의 장내파생상품(제4조제10항제3호에 따른 일반상품, 그 밖에 대통령령으로 정하는 것을 기초자산으로 하는 파생상품으로서 파생상품시장에서 거래되는 것만 해당한다. 이하 이 조에서 같다)
+InformationConductFacts.usedInCoveredDerivativeTrading	KR:decree:010817:20261209#200_2-1	"대통령령으로 정하는 것"이란 금융위원회가 정하여 고시하는 기준과 방법에 따른 주가지수
+InformationConductFacts.usedInUnderlyingTrading	KR:act:010513:20261209#173_2-2	제1항에 따른 장내파생상품 및 그 기초자산의 매매나 그 밖의 거래에 이용하거나
+InformationConductFacts.usedInUnderlyingTrading	KR:act:010513:20261209#173_2-1	제4조제10항제3호에 따른 일반상품, 그 밖에 대통령령으로 정하는 것을 기초자산으로 하는 파생상품
+InformationConductFacts.usedInUnderlyingTrading	KR:decree:010817:20261209#200_2-1	"대통령령으로 정하는 것"이란 금융위원회가 정하여 고시하는 기준과 방법에 따른 주가지수
+InformationConductFacts.causedAnotherToUseThatInformationInCoveredDerivativeOrItsUnderlyingTrading	KR:act:010513:20261209#173_2-2	타인으로 하여금 이용하게 하여서는 아니 된다

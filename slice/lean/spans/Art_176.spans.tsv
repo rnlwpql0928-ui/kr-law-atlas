@@ -1,0 +1,359 @@
+field	node	span
+ConcertedTradeFacts.priorAgreementWithCounterparty	KR:act:010513:20261209#176-1-1	사전에 그 자와 서로 짠 후
+ConcertedTradeFacts.priorAgreementWithCounterparty	KR:act:010513:20261209#176-1-2	사전에 그 자와 서로 짠 후
+ConcertedTradeFacts.sameTime	KR:act:010513:20261209#176-1-1	자기가 매도하는 것과 같은 시기에
+ConcertedTradeFacts.sameTime	KR:act:010513:20261209#176-1-2	자기가 매수하는 것과 같은 시기에
+ConcertedTradeFacts.samePrice	KR:act:010513:20261209#176-1-1	그와 같은 가격 또는 약정수치로
+ConcertedTradeFacts.samePrice	KR:act:010513:20261209#176-1-2	그와 같은 가격 또는 약정수치로
+ConcertedTradeFacts.sameAgreedFigure	KR:act:010513:20261209#176-1-1	그와 같은 가격 또는 약정수치로
+ConcertedTradeFacts.sameAgreedFigure	KR:act:010513:20261209#176-1-2	그와 같은 가격 또는 약정수치로
+ConcertedTradeFacts.sameSecurityOrExchangeDerivative	KR:act:010513:20261209#176-1-1	그 증권 또는 장내파생상품
+ConcertedTradeFacts.sameSecurityOrExchangeDerivative	KR:act:010513:20261209#176-1-2	그 증권 또는 장내파생상품
+ConcertedTradeFacts.ownSaleOtherPurchase	KR:act:010513:20261209#176-1-1	자기가 매도하는 것과 같은 시기에 그와 같은 가격 또는 약정수치로 타인이 그 증권 또는 장내파생상품을 매수할 것을 사전에 그 자와 서로 짠 후 매도하는 행위
+ConcertedTradeFacts.ownPurchaseOtherSale	KR:act:010513:20261209#176-1-2	자기가 매수하는 것과 같은 시기에 그와 같은 가격 또는 약정수치로 타인이 그 증권 또는 장내파생상품을 매도할 것을 사전에 그 자와 서로 짠 후 매수하는 행위
+WashTradeFacts.tradeOfRelevantInstrument	KR:act:010513:20261209#176-1-3	그 증권 또는 장내파생상품의 매매를 함에 있어서
+WashTradeFacts.fictitiousTrade	KR:act:010513:20261209#176-1-3	거짓으로 꾸민 매매
+WashTradeFacts.intendedTransferOfRights	KR:act:010513:20261209#176-1-3	그 권리의 이전을 목적으로 하지 아니하는
+ParagraphOneConduct.concert	KR:act:010513:20261209#176-1-1	자기가 매도하는 것과 같은 시기에 그와 같은 가격 또는 약정수치로 타인이 그 증권 또는 장내파생상품을 매수할 것을 사전에 그 자와 서로 짠 후 매도하는 행위
+ParagraphOneConduct.concert	KR:act:010513:20261209#176-1-2	자기가 매수하는 것과 같은 시기에 그와 같은 가격 또는 약정수치로 타인이 그 증권 또는 장내파생상품을 매도할 것을 사전에 그 자와 서로 짠 후 매수하는 행위
+ParagraphOneConduct.wash	KR:act:010513:20261209#176-1-3	그 증권 또는 장내파생상품의 매매를 함에 있어서 그 권리의 이전을 목적으로 하지 아니하는 거짓으로 꾸민 매매를 하는 행위
+ParagraphOneConduct.ownAct	KR:act:010513:20261209#176-1-1	자기가 매도하는 것과 같은 시기에 그와 같은 가격 또는 약정수치로 타인이 그 증권 또는 장내파생상품을 매수할 것을 사전에 그 자와 서로 짠 후 매도하는 행위
+ParagraphOneConduct.ownAct	KR:act:010513:20261209#176-1-2	자기가 매수하는 것과 같은 시기에 그와 같은 가격 또는 약정수치로 타인이 그 증권 또는 장내파생상품을 매도할 것을 사전에 그 자와 서로 짠 후 매수하는 행위
+ParagraphOneConduct.ownAct	KR:act:010513:20261209#176-1-3	그 증권 또는 장내파생상품의 매매를 함에 있어서 그 권리의 이전을 목적으로 하지 아니하는 거짓으로 꾸민 매매를 하는 행위
+ParagraphOneConduct.entrustedAct	KR:act:010513:20261209#176-1-4	제1호부터 제3호까지의 행위를 위탁하거나 수탁하는 행위
+ParagraphOneConduct.acceptedEntrustment	KR:act:010513:20261209#176-1-4	제1호부터 제3호까지의 행위를 위탁하거나 수탁하는 행위
+ParagraphOneFacts.listedSecurityOrExchangeDerivative	KR:act:010513:20261209#176-1	상장증권 또는 장내파생상품
+ParagraphOneFacts.concerningTrade	KR:act:010513:20261209#176-1	상장증권 또는 장내파생상품의 매매에 관하여
+ParagraphOneFacts.purposeMisleadActiveTrading	KR:act:010513:20261209#176-1	그 매매가 성황을 이루고 있는 듯이 잘못 알게 하거나, 그 밖에 타인에게 그릇된 판단을 하게 할 목적으로
+ParagraphOneFacts.purposeCauseOtherWrongJudgment	KR:act:010513:20261209#176-1	그 밖에 타인에게 그릇된 판단을 하게 할 목적으로
+ParagraphOneFacts.conduct	KR:act:010513:20261209#176-1	다음 각 호의 어느 하나에 해당하는 행위
+ParagraphOneFacts.conduct	KR:act:010513:20261209#176-1-1	자기가 매도하는 것과 같은 시기에 그와 같은 가격 또는 약정수치로 타인이 그 증권 또는 장내파생상품을 매수할 것을 사전에 그 자와 서로 짠 후 매도하는 행위
+ParagraphOneFacts.conduct	KR:act:010513:20261209#176-1-2	자기가 매수하는 것과 같은 시기에 그와 같은 가격 또는 약정수치로 타인이 그 증권 또는 장내파생상품을 매도할 것을 사전에 그 자와 서로 짠 후 매수하는 행위
+ParagraphOneFacts.conduct	KR:act:010513:20261209#176-1-3	그 증권 또는 장내파생상품의 매매를 함에 있어서 그 권리의 이전을 목적으로 하지 아니하는 거짓으로 꾸민 매매를 하는 행위
+ParagraphOneFacts.conduct	KR:act:010513:20261209#176-1-4	제1호부터 제3호까지의 행위를 위탁하거나 수탁하는 행위
+PriceOriginFacts.listedSecurity	KR:decree:010817:20261209#202-0	상장(금융위원회가 정하여 고시하는 상장을 포함한다)되는 증권
+PriceOriginFacts.listedUnderFscNotice	KR:decree:010817:20261209#202-0	금융위원회가 정하여 고시하는 상장
+PriceOriginFacts.firstPriceFormedInSecuritiesMarket	KR:decree:010817:20261209#202-0	상장(금융위원회가 정하여 고시하는 상장을 포함한다)되는 증권에 대하여 증권시장에서 최초로 형성되는 시세
+PriceOriginFacts.priceFormedInSecuritiesMarket	KR:act:010513:20261209#176-2-1	증권시장 또는 파생상품시장에서 형성된 시세
+PriceOriginFacts.priceFormedInDerivativesMarket	KR:act:010513:20261209#176-2-1	증권시장 또는 파생상품시장에서 형성된 시세
+PriceOriginFacts.priceFormedByMtfIntermediatingListedShares	KR:act:010513:20261209#176-2-1	다자간매매체결회사가 상장주권의 매매를 중개함에 있어서 형성된 시세
+InducementTradeFacts.tradeOfRelevantInstrument	KR:act:010513:20261209#176-2-1	그 증권 또는 장내파생상품의 매매가 성황을 이루고 있는 듯이 잘못 알게 하거나 그 시세(증권시장 또는 파생상품시장에서 형성된 시세, 다자간매매체결회사가 상장주권의 매매를 중개함에 있어서 형성된 시세, 그 밖에 대통령령으로 정하는 시세를 말한다. 이하 같다)를 변동시키는 매매 또는 그 위탁이나 수탁을 하는 행위
+InducementTradeFacts.entrustedSuchTrade	KR:act:010513:20261209#176-2-1	그 증권 또는 장내파생상품의 매매가 성황을 이루고 있는 듯이 잘못 알게 하거나 그 시세(증권시장 또는 파생상품시장에서 형성된 시세, 다자간매매체결회사가 상장주권의 매매를 중개함에 있어서 형성된 시세, 그 밖에 대통령령으로 정하는 시세를 말한다. 이하 같다)를 변동시키는 매매 또는 그 위탁이나 수탁을 하는 행위
+InducementTradeFacts.acceptedSuchTrade	KR:act:010513:20261209#176-2-1	그 증권 또는 장내파생상품의 매매가 성황을 이루고 있는 듯이 잘못 알게 하거나 그 시세(증권시장 또는 파생상품시장에서 형성된 시세, 다자간매매체결회사가 상장주권의 매매를 중개함에 있어서 형성된 시세, 그 밖에 대통령령으로 정하는 시세를 말한다. 이하 같다)를 변동시키는 매매 또는 그 위탁이나 수탁을 하는 행위
+InducementTradeFacts.misleadsAsActiveTrading	KR:act:010513:20261209#176-2-1	그 증권 또는 장내파생상품의 매매가 성황을 이루고 있는 듯이 잘못 알게 하거나
+InducementTradeFacts.changesPrice	KR:act:010513:20261209#176-2-1	그 시세(증권시장 또는 파생상품시장에서 형성된 시세, 다자간매매체결회사가 상장주권의 매매를 중개함에 있어서 형성된 시세, 그 밖에 대통령령으로 정하는 시세를 말한다. 이하 같다)를 변동시키는 매매
+InducementTradeFacts.priceOrigin	KR:act:010513:20261209#176-2-1	증권시장 또는 파생상품시장에서 형성된 시세, 다자간매매체결회사가 상장주권의 매매를 중개함에 있어서 형성된 시세, 그 밖에 대통령령으로 정하는 시세
+InducementTradeFacts.priceOrigin	KR:decree:010817:20261209#202-0	상장(금융위원회가 정하여 고시하는 상장을 포함한다)되는 증권에 대하여 증권시장에서 최초로 형성되는 시세
+ManipulationRumorFacts.spreadsStatement	KR:act:010513:20261209#176-2-2	그 증권 또는 장내파생상품의 시세가 자기 또는 타인의 시장 조작에 의하여 변동한다는 말을 유포하는 행위
+ManipulationRumorFacts.statementAboutRelevantInstrumentPriceChanges	KR:act:010513:20261209#176-2-2	그 증권 또는 장내파생상품의 시세가 자기 또는 타인의 시장 조작에 의하여 변동한다는 말
+ManipulationRumorFacts.attributesChangeToOwnOrOtherMarketManipulation	KR:act:010513:20261209#176-2-2	그 증권 또는 장내파생상품의 시세가 자기 또는 타인의 시장 조작에 의하여 변동한다는 말
+MisrepresentationFacts.inTradingRelevantInstrument	KR:act:010513:20261209#176-2-3	그 증권 또는 장내파생상품의 매매를 함에 있어서
+MisrepresentationFacts.materialFact	KR:act:010513:20261209#176-2-3	중요한 사실
+MisrepresentationFacts.falseRepresentation	KR:act:010513:20261209#176-2-3	거짓의 표시
+MisrepresentationFacts.misleadingRepresentation	KR:act:010513:20261209#176-2-3	오해를 유발시키는 표시
+ParagraphTwoFacts.listedSecurityOrExchangeDerivative	KR:act:010513:20261209#176-2	상장증권 또는 장내파생상품
+ParagraphTwoFacts.purposeInduceTrading	KR:act:010513:20261209#176-2	상장증권 또는 장내파생상품의 매매를 유인할 목적으로
+ParagraphTwoFacts.trade	KR:act:010513:20261209#176-2-1	그 증권 또는 장내파생상품의 매매가 성황을 이루고 있는 듯이 잘못 알게 하거나 그 시세(증권시장 또는 파생상품시장에서 형성된 시세, 다자간매매체결회사가 상장주권의 매매를 중개함에 있어서 형성된 시세, 그 밖에 대통령령으로 정하는 시세를 말한다. 이하 같다)를 변동시키는 매매 또는 그 위탁이나 수탁을 하는 행위
+ParagraphTwoFacts.rumor	KR:act:010513:20261209#176-2-2	그 증권 또는 장내파생상품의 시세가 자기 또는 타인의 시장 조작에 의하여 변동한다는 말을 유포하는 행위
+ParagraphTwoFacts.representation	KR:act:010513:20261209#176-2-3	그 증권 또는 장내파생상품의 매매를 함에 있어서 중요한 사실에 관하여 거짓의 표시 또는 오해를 유발시키는 표시를 하는 행위
+DealerFacts.investmentDealer	KR:act:010513:20261209#176-3-1	투자매매업자(모집 또는 매출되는 증권의 발행인 또는 소유자와 인수계약을 체결한 투자매매업자로서 대통령령으로 정하는 자에 한한다. 이하 이 조에서 같다)
+DealerFacts.underwritingContractWithIssuerOrOwnerOfOfferedOrSoldSecurity	KR:act:010513:20261209#176-3-1	모집 또는 매출되는 증권의 발행인 또는 소유자와 인수계약을 체결한 투자매매업자
+DealerFacts.filedUnderArticle119ParagraphOne	KR:decree:010817:20261209#203-0-1	법 제119조제1항에 따른 신고서를 제출하는 경우
+DealerFacts.filedUnderArticle119ParagraphOne	KR:decree:010817:20261209#203-0-2	법 제119조제1항에 따른 신고서를 제출하지 아니하는 경우
+DealerFacts.filingStatesStabilization	KR:decree:010817:20261209#203-0-1	그 신고서에 안정조작이나 시장조성을 할 수 있다고 기재된 투자매매업자
+DealerFacts.filingStatesMarketMaking	KR:decree:010817:20261209#203-0-1	그 신고서에 안정조작이나 시장조성을 할 수 있다고 기재된 투자매매업자
+DealerFacts.underwritingContractStatesStabilization	KR:decree:010817:20261209#203-0-2	인수계약의 내용에 안정조작이나 시장조성을 할 수 있다고 기재된 투자매매업자
+DealerFacts.underwritingContractStatesMarketMaking	KR:decree:010817:20261209#203-0-2	인수계약의 내용에 안정조작이나 시장조성을 할 수 있다고 기재된 투자매매업자
+OperationDocuments.prospectusStatesOperationAllowed	KR:decree:010817:20261209#204-1	그 증권의 투자설명서에 다음 각 호의 사항을 모두 기재한 경우
+OperationDocuments.prospectusStatesOperationAllowed	KR:decree:010817:20261209#204-1-1	안정조작을 할 수 있다는 뜻
+OperationDocuments.prospectusStatesOperationAllowed	KR:decree:010817:20261209#205-3	시장조성에 관하여서는 제204조제1항ㆍ제2항ㆍ제5항 및 제6항을 준용한다. 이 경우 "안정조작"은 "시장조성"으로 본다.
+OperationDocuments.prospectusNamesMarket	KR:decree:010817:20261209#204-1	그 증권의 투자설명서에 다음 각 호의 사항을 모두 기재한 경우
+OperationDocuments.prospectusNamesMarket	KR:decree:010817:20261209#204-1-2	안정조작을 할 수 있는 증권시장의 명칭
+OperationDocuments.prospectusNamesMarket	KR:decree:010817:20261209#205-3	시장조성에 관하여서는 제204조제1항ㆍ제2항ㆍ제5항 및 제6항을 준용한다. 이 경우 "안정조작"은 "시장조성"으로 본다.
+OperationDocuments.contractStatesOperationAllowed	KR:decree:010817:20261209#204-1	제203조제2호의 경우에는 인수계약의 내용에 이를 기재하여야 한다
+OperationDocuments.contractStatesOperationAllowed	KR:decree:010817:20261209#204-1-1	안정조작을 할 수 있다는 뜻
+OperationDocuments.contractStatesOperationAllowed	KR:decree:010817:20261209#205-3	시장조성에 관하여서는 제204조제1항ㆍ제2항ㆍ제5항 및 제6항을 준용한다. 이 경우 "안정조작"은 "시장조성"으로 본다.
+OperationDocuments.contractNamesMarket	KR:decree:010817:20261209#204-1	제203조제2호의 경우에는 인수계약의 내용에 이를 기재하여야 한다
+OperationDocuments.contractNamesMarket	KR:decree:010817:20261209#204-1-2	안정조작을 할 수 있는 증권시장의 명칭
+OperationDocuments.contractNamesMarket	KR:decree:010817:20261209#205-3	시장조성에 관하여서는 제204조제1항ㆍ제2항ㆍ제5항 및 제6항을 준용한다. 이 경우 "안정조작"은 "시장조성"으로 본다.
+OperationDocuments.venueNamedInProspectus	KR:decree:010817:20261209#204-2	투자설명서나 인수계약의 내용에 기재된 증권시장
+OperationDocuments.venueNamedInProspectus	KR:decree:010817:20261209#205-3	시장조성에 관하여서는 제204조제1항ㆍ제2항ㆍ제5항 및 제6항을 준용한다. 이 경우 "안정조작"은 "시장조성"으로 본다.
+OperationDocuments.venueNamedInContract	KR:decree:010817:20261209#204-2	투자설명서나 인수계약의 내용에 기재된 증권시장
+OperationDocuments.venueNamedInContract	KR:decree:010817:20261209#205-3	시장조성에 관하여서는 제204조제1항ㆍ제2항ㆍ제5항 및 제6항을 준용한다. 이 경우 "안정조작"은 "시장조성"으로 본다.
+StabilizationNoticeFacts.firstStabilizationDuringPeriod	KR:decree:010817:20261209#204-3	안정조작을 할 수 있는 기간(이하 "안정조작기간"이라 한다) 중에 최초의 안정조작을 한 경우
+StabilizationNoticeFacts.dealerName	KR:decree:010817:20261209#204-3-1	안정조작을 한 투자매매업자의 상호
+StabilizationNoticeFacts.jointWithAnotherDealer	KR:decree:010817:20261209#204-3-2	다른 투자매매업자와 공동으로 안정조작을 한 경우
+StabilizationNoticeFacts.otherDealerName	KR:decree:010817:20261209#204-3-2	다른 투자매매업자와 공동으로 안정조작을 한 경우에는 그 다른 투자매매업자의 상호
+StabilizationNoticeFacts.securityNameAndTradePrice	KR:decree:010817:20261209#204-3-3	안정조작을 한 증권의 종목 및 매매가격
+StabilizationNoticeFacts.openingDayAndTime	KR:decree:010817:20261209#204-3-4	안정조작을 개시한 날과 시간
+StabilizationNoticeFacts.stabilizationPeriod	KR:decree:010817:20261209#204-3-5	안정조작기간
+StabilizationNoticeFacts.offeringOrSalePriceAndTotalAmount	KR:decree:010817:20261209#204-3-6	안정조작에 의하여 그 모집 또는 매출을 원활하게 하려는 증권의 모집 또는 매출가격과 모집 또는 매출가액의 총액
+StabilizationNoticeFacts.marketName	KR:decree:010817:20261209#204-3-7	안정조작을 한 증권시장의 명칭
+StabilizationNoticeFacts.submittedToFsc	KR:decree:010817:20261209#204-3	다음 각 호의 사항을 기재한 안정조작신고서(이하 "안정조작신고서"라 한다)를 금융위원회와 거래소에 제출
+StabilizationNoticeFacts.submittedToExchange	KR:decree:010817:20261209#204-3	다음 각 호의 사항을 기재한 안정조작신고서(이하 "안정조작신고서"라 한다)를 금융위원회와 거래소에 제출
+StabilizationNoticeFacts.withoutDelay	KR:decree:010817:20261209#204-3	지체 없이
+StabilizationPriceFacts.purchaseOfStabilizationSecurity	KR:decree:010817:20261209#204-4	안정조작의 대상이 되는 증권(이하 "안정조작증권"이라 한다)을 매수
+StabilizationPriceFacts.onOpeningDay	KR:decree:010817:20261209#204-4-1	안정조작개시일의 경우
+StabilizationPriceFacts.firstStabilization	KR:decree:010817:20261209#204-4-1-1	최초로 안정조작을 하는 경우
+StabilizationPriceFacts.withinFirstPriceCap	KR:decree:010817:20261209#204-4	다음 각 호에서 정하는 가격을 초과하여 안정조작의 대상이 되는 증권(이하 "안정조작증권"이라 한다)을 매수하여서는 아니 된다
+StabilizationPriceFacts.withinFirstPriceCap	KR:decree:010817:20261209#204-4-1	안정조작개시일의 경우
+StabilizationPriceFacts.withinFirstPriceCap	KR:decree:010817:20261209#204-4-1-1	최초로 안정조작을 하는 경우: 안정조작개시일 전에 증권시장에서 거래된 해당 증권의 직전 거래가격과 안정조작기간의 초일 전 20일간의 증권시장에서의 평균거래가격 중 낮은 가격
+StabilizationPriceFacts.withinOwnOpeningPriceCap	KR:decree:010817:20261209#204-4	다음 각 호에서 정하는 가격을 초과하여 안정조작의 대상이 되는 증권(이하 "안정조작증권"이라 한다)을 매수하여서는 아니 된다
+StabilizationPriceFacts.withinOwnOpeningPriceCap	KR:decree:010817:20261209#204-4-1	안정조작개시일의 경우
+StabilizationPriceFacts.withinOwnOpeningPriceCap	KR:decree:010817:20261209#204-4-1-2	최초 안정조작 이후에 안정조작을 하는 경우: 그 투자매매업자의 안정조작 개시가격
+StabilizationPriceFacts.withinLaterDayPriceCap	KR:decree:010817:20261209#204-4	다음 각 호에서 정하는 가격을 초과하여 안정조작의 대상이 되는 증권(이하 "안정조작증권"이라 한다)을 매수하여서는 아니 된다
+StabilizationPriceFacts.withinLaterDayPriceCap	KR:decree:010817:20261209#204-4-2	안정조작개시일의 다음 날 이후의 경우: 안정조작 개시가격(같은 날에 안정조작을 한 투자매매업자가 둘 이상 있는 경우에는 이들 투자매매업자의 안정조작 개시가격 중 가장 낮은 가격)과 안정조작을 하는 날 이전에 증권시장에서 거래된 해당 증권의 직전거래가격 중 낮은 가격
+OperationReportFacts.tradeInOperationSecurityAtVenueDuringOpeningThroughEnd	KR:decree:010817:20261209#204-5	안정조작을 한 증권시장마다 안정조작개시일부터 안정조작종료일까지의 기간 동안 안정조작증권의 매매거래
+OperationReportFacts.tradeInOperationSecurityAtVenueDuringOpeningThroughEnd	KR:decree:010817:20261209#205-3	시장조성에 관하여서는 제204조제1항ㆍ제2항ㆍ제5항 및 제6항을 준용한다. 이 경우 "안정조작"은 "시장조성"으로 본다.
+OperationReportFacts.securityName	KR:decree:010817:20261209#204-5-1	안정조작을 한 증권의 종목
+OperationReportFacts.securityName	KR:decree:010817:20261209#205-3	시장조성에 관하여서는 제204조제1항ㆍ제2항ㆍ제5항 및 제6항을 준용한다. 이 경우 "안정조작"은 "시장조성"으로 본다.
+OperationReportFacts.tradeDetails	KR:decree:010817:20261209#204-5-2	매매거래의 내용
+OperationReportFacts.tradeDetails	KR:decree:010817:20261209#205-3	시장조성에 관하여서는 제204조제1항ㆍ제2항ㆍ제5항 및 제6항을 준용한다. 이 경우 "안정조작"은 "시장조성"으로 본다.
+OperationReportFacts.dealerName	KR:decree:010817:20261209#204-5-3	안정조작을 한 투자매매업자의 상호
+OperationReportFacts.dealerName	KR:decree:010817:20261209#205-3	시장조성에 관하여서는 제204조제1항ㆍ제2항ㆍ제5항 및 제6항을 준용한다. 이 경우 "안정조작"은 "시장조성"으로 본다.
+OperationReportFacts.preparedReport	KR:decree:010817:20261209#204-5	다음 각 호의 사항을 기재한 안정조작보고서(이하 "안정조작보고서"라 한다)를 작성
+OperationReportFacts.preparedReport	KR:decree:010817:20261209#205-3	시장조성에 관하여서는 제204조제1항ㆍ제2항ㆍ제5항 및 제6항을 준용한다. 이 경우 "안정조작"은 "시장조성"으로 본다.
+OperationReportFacts.submittedToFsc	KR:decree:010817:20261209#204-5	다음 각 호의 사항을 기재한 안정조작보고서(이하 "안정조작보고서"라 한다)를 작성하여 금융위원회와 거래소에 제출
+OperationReportFacts.submittedToFsc	KR:decree:010817:20261209#205-3	시장조성에 관하여서는 제204조제1항ㆍ제2항ㆍ제5항 및 제6항을 준용한다. 이 경우 "안정조작"은 "시장조성"으로 본다.
+OperationReportFacts.submittedToExchange	KR:decree:010817:20261209#204-5	다음 각 호의 사항을 기재한 안정조작보고서(이하 "안정조작보고서"라 한다)를 작성하여 금융위원회와 거래소에 제출
+OperationReportFacts.submittedToExchange	KR:decree:010817:20261209#205-3	시장조성에 관하여서는 제204조제1항ㆍ제2항ㆍ제5항 및 제6항을 준용한다. 이 경우 "안정조작"은 "시장조성"으로 본다.
+OperationReportFacts.byNextDay	KR:decree:010817:20261209#204-5	해당 매매거래를 한 날의 다음 날까지
+OperationReportFacts.byNextDay	KR:decree:010817:20261209#205-3	시장조성에 관하여서는 제204조제1항ㆍ제2항ㆍ제5항 및 제6항을 준용한다. 이 경우 "안정조작"은 "시장조성"으로 본다.
+PublicRecordFacts.authorityIsFscOrExchange	KR:decree:010817:20261209#204-6	금융위원회와 거래소
+PublicRecordFacts.authorityIsFscOrExchange	KR:decree:010817:20261209#205-3	시장조성에 관하여서는 제204조제1항ㆍ제2항ㆍ제5항 및 제6항을 준용한다. 이 경우 "안정조작"은 "시장조성"으로 본다.
+PublicRecordFacts.recordIsOperationNoticeOrReport	KR:decree:010817:20261209#204-6	안정조작신고서와 안정조작보고서
+PublicRecordFacts.recordIsOperationNoticeOrReport	KR:decree:010817:20261209#205-3	시장조성에 관하여서는 제204조제1항ㆍ제2항ㆍ제5항 및 제6항을 준용한다. 이 경우 "안정조작"은 "시장조성"으로 본다.
+PublicRecordFacts.keptForThreeYearsFromApplicableStart	KR:decree:010817:20261209#204-6	다음 각 호에서 정하는 날부터 3년간 비치
+PublicRecordFacts.keptForThreeYearsFromApplicableStart	KR:decree:010817:20261209#204-6-1	안정조작신고서의 경우: 이를 접수한 날
+PublicRecordFacts.keptForThreeYearsFromApplicableStart	KR:decree:010817:20261209#204-6-2	안정조작보고서의 경우: 안정조작 종료일의 다음 날
+PublicRecordFacts.keptForThreeYearsFromApplicableStart	KR:decree:010817:20261209#205-3	시장조성에 관하여서는 제204조제1항ㆍ제2항ㆍ제5항 및 제6항을 준용한다. 이 경우 "안정조작"은 "시장조성"으로 본다.
+PublicRecordFacts.disclosedUsingInternetHomepageEtc	KR:decree:010817:20261209#204-6	인터넷 홈페이지 등을 이용하여 공시
+PublicRecordFacts.disclosedUsingInternetHomepageEtc	KR:decree:010817:20261209#205-3	시장조성에 관하여서는 제204조제1항ㆍ제2항ㆍ제5항 및 제6항을 준용한다. 이 경우 "안정조작"은 "시장조성"으로 본다.
+MarketMakingNoticeFacts.dealerName	KR:decree:010817:20261209#205-1-1	시장조성을 할 투자매매업자의 상호
+MarketMakingNoticeFacts.jointWithAnotherDealer	KR:decree:010817:20261209#205-1-2	다른 투자매매업자와 공동으로 시장조성을 할 경우
+MarketMakingNoticeFacts.otherDealerName	KR:decree:010817:20261209#205-1-2	다른 투자매매업자와 공동으로 시장조성을 할 경우에는 그 다른 투자매매업자의 상호
+MarketMakingNoticeFacts.securityName	KR:decree:010817:20261209#205-1-3	시장조성을 할 증권의 종목
+MarketMakingNoticeFacts.openingDayAndTime	KR:decree:010817:20261209#205-1-4	시장조성을 개시할 날과 시간
+MarketMakingNoticeFacts.marketMakingPeriod	KR:decree:010817:20261209#205-1-5	시장조성을 할 기간
+MarketMakingNoticeFacts.marketName	KR:decree:010817:20261209#205-1-6	시장조성을 할 증권시장의 명칭
+MarketMakingNoticeFacts.submittedInAdvanceToFsc	KR:decree:010817:20261209#205-1	다음 각 호의 사항을 기재한 시장조성신고서를 미리 금융위원회와 거래소에 제출
+MarketMakingNoticeFacts.submittedInAdvanceToExchange	KR:decree:010817:20261209#205-1	다음 각 호의 사항을 기재한 시장조성신고서를 미리 금융위원회와 거래소에 제출
+CompanyRelationFacts.ownsOverThirtyPercent	KR:decree:010817:20261209#206-0-3-1	지분증권총수의 100분의 30을 초과하는 지분증권을 소유하고 있는 관계
+CompanyRelationFacts.ownsOverTenPercent	KR:decree:010817:20261209#206-0-3-2	지분증권총수의 100분의 10을 초과하는 지분증권을 소유하고 있는 관계
+CompanyRelationFacts.relationUnderArticle2Item5	KR:decree:010817:20261209#206-0-3-2	제2조제5호에 해당하는 관계
+CommissionerFacts.directorOfIssuerOfOfferedOrSoldSecurity	KR:decree:010817:20261209#206-0-1	모집 또는 매출되는 증권의 발행인의 이사
+CommissionerFacts.securityBeingSold	KR:decree:010817:20261209#206-0-2	매출되는 증권
+CommissionerFacts.ownerOfSecurityBeingSold	KR:decree:010817:20261209#206-0-2	매출되는 증권의 소유자
+CommissionerFacts.transferredUnderUnderwritingContract	KR:decree:010817:20261209#206-0-2	인수계약에 따라 증권이 양도된 경우
+CommissionerFacts.transferorUnderUnderwritingContract	KR:decree:010817:20261209#206-0-2	인수계약에 따라 증권이 양도된 경우에는 그 증권을 양도한 자를 소유자로 본다
+CommissionerFacts.companyOrDirectorOfCompany	KR:decree:010817:20261209#206-0-3	모집 또는 매출되는 증권의 발행인이 다른 회사에 대하여 또는 다른 회사가 그 발행인에 대하여 다음 각 목의 어느 하나에 해당하는 관계가 있는 경우에는 그 회사 또는 그 회사의 이사
+CommissionerFacts.issuerToCompany	KR:decree:010817:20261209#206-0-3	모집 또는 매출되는 증권의 발행인이 다른 회사에 대하여 또는 다른 회사가 그 발행인에 대하여 다음 각 목의 어느 하나에 해당하는 관계가 있는 경우
+CommissionerFacts.issuerToCompany	KR:decree:010817:20261209#206-0-3-1	지분증권총수의 100분의 30을 초과하는 지분증권을 소유하고 있는 관계
+CommissionerFacts.issuerToCompany	KR:decree:010817:20261209#206-0-3-2	지분증권총수의 100분의 10을 초과하는 지분증권을 소유하고 있는 관계로서 제2조제5호에 해당하는 관계
+CommissionerFacts.companyToIssuer	KR:decree:010817:20261209#206-0-3	모집 또는 매출되는 증권의 발행인이 다른 회사에 대하여 또는 다른 회사가 그 발행인에 대하여 다음 각 목의 어느 하나에 해당하는 관계가 있는 경우
+CommissionerFacts.companyToIssuer	KR:decree:010817:20261209#206-0-3-1	지분증권총수의 100분의 30을 초과하는 지분증권을 소유하고 있는 관계
+CommissionerFacts.companyToIssuer	KR:decree:010817:20261209#206-0-3-2	지분증권총수의 100분의 10을 초과하는 지분증권을 소유하고 있는 관계로서 제2조제5호에 해당하는 관계
+CommissionerFacts.designatedByIssuerOrOwnerOfOfferedOrSoldSecurity	KR:decree:010817:20261209#206-0-4	모집 또는 매출되는 증권의 발행인 또는 소유자가 안정조작을 위탁할 수 있는 자로 지정
+CommissionerFacts.designatedForStabilizationCommission	KR:decree:010817:20261209#206-0-4	모집 또는 매출되는 증권의 발행인 또는 소유자가 안정조작을 위탁할 수 있는 자로 지정
+CommissionerFacts.notifiedFscInAdvance	KR:decree:010817:20261209#206-0-4	미리 금융위원회와 거래소에 통지한 자
+CommissionerFacts.notifiedExchangeInAdvance	KR:decree:010817:20261209#206-0-4	미리 금융위원회와 거래소에 통지한 자
+StabilizationTradeFacts.dealer	KR:act:010513:20261209#176-3-1	투자매매업자(모집 또는 매출되는 증권의 발행인 또는 소유자와 인수계약을 체결한 투자매매업자로서 대통령령으로 정하는 자에 한한다. 이하 이 조에서 같다)
+StabilizationTradeFacts.dealer	KR:decree:010817:20261209#203-0	법 제176조제3항제1호에서 "대통령령으로 정하는 자"란 다음 각 호의 어느 하나에 해당하는 자를 말한다.
+StabilizationTradeFacts.dealer	KR:decree:010817:20261209#203-0-1	법 제119조제1항에 따른 신고서를 제출하는 경우에는 그 신고서에 안정조작이나 시장조성을 할 수 있다고 기재된 투자매매업자
+StabilizationTradeFacts.dealer	KR:decree:010817:20261209#203-0-2	법 제119조제1항에 따른 신고서를 제출하지 아니하는 경우에는 인수계약의 내용에 안정조작이나 시장조성을 할 수 있다고 기재된 투자매매업자
+StabilizationTradeFacts.documents	KR:act:010513:20261209#176-3-1	대통령령으로 정하는 방법에 따라
+StabilizationTradeFacts.documents	KR:decree:010817:20261209#204-1	제203조에 따른 투자매매업자는 법 제176조제3항제1호에 따라 그 증권의 투자설명서에 다음 각 호의 사항을 모두 기재한 경우만 안정조작을 할 수 있다. 다만, 제203조제2호의 경우에는 인수계약의 내용에 이를 기재하여야 한다.
+StabilizationTradeFacts.documents	KR:decree:010817:20261209#204-1-1	안정조작을 할 수 있다는 뜻
+StabilizationTradeFacts.documents	KR:decree:010817:20261209#204-1-2	안정조작을 할 수 있는 증권시장의 명칭
+StabilizationTradeFacts.documents	KR:decree:010817:20261209#204-2	제203조에 따른 투자매매업자는 투자설명서나 인수계약의 내용에 기재된 증권시장 외에서는 안정조작을 하여서는 아니 된다.
+StabilizationTradeFacts.prices	KR:act:010513:20261209#176-3-1	대통령령으로 정하는 방법에 따라
+StabilizationTradeFacts.prices	KR:decree:010817:20261209#204-4	제203조에 따른 투자매매업자는 다음 각 호에서 정하는 가격을 초과하여 안정조작의 대상이 되는 증권(이하 "안정조작증권"이라 한다)을 매수하여서는 아니 된다.
+StabilizationTradeFacts.prices	KR:decree:010817:20261209#204-4-1	안정조작개시일의 경우
+StabilizationTradeFacts.prices	KR:decree:010817:20261209#204-4-1-1	최초로 안정조작을 하는 경우: 안정조작개시일 전에 증권시장에서 거래된 해당 증권의 직전 거래가격과 안정조작기간의 초일 전 20일간의 증권시장에서의 평균거래가격 중 낮은 가격
+StabilizationTradeFacts.prices	KR:decree:010817:20261209#204-4-1-2	최초 안정조작 이후에 안정조작을 하는 경우: 그 투자매매업자의 안정조작 개시가격
+StabilizationTradeFacts.prices	KR:decree:010817:20261209#204-4-2	안정조작개시일의 다음 날 이후의 경우: 안정조작 개시가격(같은 날에 안정조작을 한 투자매매업자가 둘 이상 있는 경우에는 이들 투자매매업자의 안정조작 개시가격 중 가장 낮은 가격)과 안정조작을 하는 날 이전에 증권시장에서 거래된 해당 증권의 직전거래가격 중 낮은 가격
+StabilizationTradeFacts.withinStabilizationTiming	KR:act:010513:20261209#176-3-1	그 증권의 모집 또는 매출의 청약기간의 종료일 전 30일의 범위에서 대통령령으로 정하는 날부터 그 청약기간의 종료일까지의 기간 동안
+StabilizationTradeFacts.withinStabilizationTiming	KR:decree:010817:20261209#204-7	법 제176조제3항제1호에서 "대통령령으로 정하는 날"이란 모집되거나 매출되는 증권의 모집 또는 매출의 청약기간의 종료일 전 20일이 되는 날을 말한다. 다만, 20일이 되는 날과 청약일 사이의 기간에 모집가액 또는 매출가액이 확정되는 경우에는 그 확정되는 날의 다음 날을 말한다.
+StabilizationTradeFacts.tradeToStabilizeSecurityPrice	KR:act:010513:20261209#176-3-1	증권의 가격을 안정시킴으로써 증권의 모집 또는 매출을 원활하도록 하기 위한 매매거래
+StabilizationTradeFacts.purposeFacilitateOfferingOrSale	KR:act:010513:20261209#176-3-1	증권의 가격을 안정시킴으로써 증권의 모집 또는 매출을 원활하도록 하기 위한
+MarketMakingTradeFacts.dealer	KR:act:010513:20261209#176-3-2	투자매매업자
+MarketMakingTradeFacts.dealer	KR:act:010513:20261209#176-3-1	투자매매업자(모집 또는 매출되는 증권의 발행인 또는 소유자와 인수계약을 체결한 투자매매업자로서 대통령령으로 정하는 자에 한한다. 이하 이 조에서 같다)
+MarketMakingTradeFacts.dealer	KR:decree:010817:20261209#203-0	법 제176조제3항제1호에서 "대통령령으로 정하는 자"란 다음 각 호의 어느 하나에 해당하는 자를 말한다.
+MarketMakingTradeFacts.dealer	KR:decree:010817:20261209#203-0-1	법 제119조제1항에 따른 신고서를 제출하는 경우에는 그 신고서에 안정조작이나 시장조성을 할 수 있다고 기재된 투자매매업자
+MarketMakingTradeFacts.dealer	KR:decree:010817:20261209#203-0-2	법 제119조제1항에 따른 신고서를 제출하지 아니하는 경우에는 인수계약의 내용에 안정조작이나 시장조성을 할 수 있다고 기재된 투자매매업자
+MarketMakingTradeFacts.documents	KR:act:010513:20261209#176-3-2	대통령령으로 정하는 방법에 따라
+MarketMakingTradeFacts.documents	KR:decree:010817:20261209#204-1	제203조에 따른 투자매매업자는 법 제176조제3항제1호에 따라 그 증권의 투자설명서에 다음 각 호의 사항을 모두 기재한 경우만 안정조작을 할 수 있다. 다만, 제203조제2호의 경우에는 인수계약의 내용에 이를 기재하여야 한다.
+MarketMakingTradeFacts.documents	KR:decree:010817:20261209#204-1-1	안정조작을 할 수 있다는 뜻
+MarketMakingTradeFacts.documents	KR:decree:010817:20261209#204-1-2	안정조작을 할 수 있는 증권시장의 명칭
+MarketMakingTradeFacts.documents	KR:decree:010817:20261209#204-2	제203조에 따른 투자매매업자는 투자설명서나 인수계약의 내용에 기재된 증권시장 외에서는 안정조작을 하여서는 아니 된다.
+MarketMakingTradeFacts.documents	KR:decree:010817:20261209#205-3	시장조성에 관하여서는 제204조제1항ㆍ제2항ㆍ제5항 및 제6항을 준용한다. 이 경우 "안정조작"은 "시장조성"으로 본다.
+MarketMakingTradeFacts.notice	KR:act:010513:20261209#176-3-2	대통령령으로 정하는 방법에 따라
+MarketMakingTradeFacts.notice	KR:decree:010817:20261209#205-1	제203조에 따른 투자매매업자는 법 제176조제3항제2호에 따라 시장조성을 하려는 경우에는 다음 각 호의 사항을 기재한 시장조성신고서를 미리 금융위원회와 거래소에 제출하여야 한다.
+MarketMakingTradeFacts.notice	KR:decree:010817:20261209#205-1-1	시장조성을 할 투자매매업자의 상호
+MarketMakingTradeFacts.notice	KR:decree:010817:20261209#205-1-2	다른 투자매매업자와 공동으로 시장조성을 할 경우에는 그 다른 투자매매업자의 상호
+MarketMakingTradeFacts.notice	KR:decree:010817:20261209#205-1-3	시장조성을 할 증권의 종목
+MarketMakingTradeFacts.notice	KR:decree:010817:20261209#205-1-4	시장조성을 개시할 날과 시간
+MarketMakingTradeFacts.notice	KR:decree:010817:20261209#205-1-5	시장조성을 할 기간
+MarketMakingTradeFacts.notice	KR:decree:010817:20261209#205-1-6	시장조성을 할 증권시장의 명칭
+MarketMakingTradeFacts.withinMarketMakingTiming	KR:act:010513:20261209#176-3-2	그 증권이 상장된 날부터 6개월의 범위에서 대통령령으로 정하는 기간 동안
+MarketMakingTradeFacts.withinMarketMakingTiming	KR:decree:010817:20261209#205-4	법 제176조제3항제2호에서 "대통령령으로 정하는 기간"이란 모집되거나 매출되는 증권이 상장된 날부터 1개월 이상 6개월 이하의 범위에서 인수계약으로 정하는 날까지의 기간을 말한다.
+MarketMakingTradeFacts.tradeToCreateSupplyAndDemandOfOfferedOrSoldSecurity	KR:act:010513:20261209#176-3-2	모집 또는 매출한 증권의 수요ㆍ공급을 그 증권이 상장된 날부터 6개월의 범위에서 대통령령으로 정하는 기간 동안 조성하는 매매거래
+MarketMakingTradeFacts.withinMarketMakingPriceRule	KR:act:010513:20261209#176-3-2	대통령령으로 정하는 방법에 따라
+MarketMakingTradeFacts.withinMarketMakingPriceRule	KR:decree:010817:20261209#205-2	제203조에 따른 투자매매업자는 시장조성의 대상이 되는 증권의 모집 또는 매출가격을 초과하여 매수하거나 모집 또는 매출가격을 밑도는 가격으로 매도하여서는 아니 된다. 다만, 권리락ㆍ배당락 또는 이자락이 발생한 경우에는 이를 고려하여 계산한 가격을 기준으로 한다.
+CommissionFacts.dealer	KR:act:010513:20261209#176-3-1	투자매매업자(모집 또는 매출되는 증권의 발행인 또는 소유자와 인수계약을 체결한 투자매매업자로서 대통령령으로 정하는 자에 한한다. 이하 이 조에서 같다)
+CommissionFacts.dealer	KR:decree:010817:20261209#203-0	법 제176조제3항제1호에서 "대통령령으로 정하는 자"란 다음 각 호의 어느 하나에 해당하는 자를 말한다.
+CommissionFacts.dealer	KR:decree:010817:20261209#203-0-1	법 제119조제1항에 따른 신고서를 제출하는 경우에는 그 신고서에 안정조작이나 시장조성을 할 수 있다고 기재된 투자매매업자
+CommissionFacts.dealer	KR:decree:010817:20261209#203-0-2	법 제119조제1항에 따른 신고서를 제출하지 아니하는 경우에는 인수계약의 내용에 안정조작이나 시장조성을 할 수 있다고 기재된 투자매매업자
+CommissionFacts.commissioner	KR:act:010513:20261209#176-3-3	모집 또는 매출되는 증권 발행인의 임원 등 대통령령으로 정하는 자
+CommissionFacts.commissioner	KR:decree:010817:20261209#206-0	법 제176조제3항제3호에서 "발행인의 임원 등 대통령령으로 정하는 자"란 다음 각 호의 어느 하나에 해당하는 자를 말한다.
+CommissionFacts.commissioner	KR:decree:010817:20261209#206-0-1	모집 또는 매출되는 증권의 발행인의 이사
+CommissionFacts.commissioner	KR:decree:010817:20261209#206-0-2	매출되는 증권의 소유자. 다만, 인수계약에 따라 증권이 양도된 경우에는 그 증권을 양도한 자를 소유자로 본다.
+CommissionFacts.commissioner	KR:decree:010817:20261209#206-0-3	모집 또는 매출되는 증권의 발행인이 다른 회사에 대하여 또는 다른 회사가 그 발행인에 대하여 다음 각 목의 어느 하나에 해당하는 관계가 있는 경우에는 그 회사 또는 그 회사의 이사
+CommissionFacts.commissioner	KR:decree:010817:20261209#206-0-3-1	지분증권총수의 100분의 30을 초과하는 지분증권을 소유하고 있는 관계
+CommissionFacts.commissioner	KR:decree:010817:20261209#206-0-3-2	지분증권총수의 100분의 10을 초과하는 지분증권을 소유하고 있는 관계로서 제2조제5호에 해당하는 관계
+CommissionFacts.commissioner	KR:decree:010817:20261209#206-0-4	모집 또는 매출되는 증권의 발행인 또는 소유자가 안정조작을 위탁할 수 있는 자로 지정하여 미리 금융위원회와 거래소에 통지한 자
+CommissionFacts.commissionerUnderwriterOfOfferedOrSoldSecurity	KR:act:010513:20261209#176-3-5	모집 또는 매출되는 증권의 인수인
+CommissionFacts.commissionStabilizationToDealer	KR:act:010513:20261209#176-3-3	투자매매업자에게 안정조작을 위탁하는 경우
+CommissionFacts.dealerAcceptsStabilizationCommission	KR:act:010513:20261209#176-3-4	투자매매업자가 제3호에 따라 안정조작을 수탁하는 경우
+CommissionFacts.dealerAcceptsStabilizationCommission	KR:act:010513:20261209#176-3-3	모집 또는 매출되는 증권 발행인의 임원 등 대통령령으로 정하는 자가 투자매매업자에게 안정조작을 위탁하는 경우
+CommissionFacts.commissionMarketMakingToDealer	KR:act:010513:20261209#176-3-5	투자매매업자에게 시장조성을 위탁하는 경우
+CommissionFacts.dealerAcceptsMarketMakingCommission	KR:act:010513:20261209#176-3-6	투자매매업자가 제5호에 따라 시장조성을 수탁하는 경우
+CommissionFacts.dealerAcceptsMarketMakingCommission	KR:act:010513:20261209#176-3-5	모집 또는 매출되는 증권의 인수인이 투자매매업자에게 시장조성을 위탁하는 경우
+ParagraphThreeFacts.listedSecurityOrExchangeDerivative	KR:act:010513:20261209#176-3	상장증권 또는 장내파생상품
+ParagraphThreeFacts.purposeFixPrice	KR:act:010513:20261209#176-3	상장증권 또는 장내파생상품의 시세를 고정시키거나 안정시킬 목적으로
+ParagraphThreeFacts.purposeStabilizePrice	KR:act:010513:20261209#176-3	상장증권 또는 장내파생상품의 시세를 고정시키거나 안정시킬 목적으로
+ParagraphThreeFacts.seriesOfTrades	KR:act:010513:20261209#176-3	그 증권 또는 장내파생상품에 관한 일련의 매매
+ParagraphThreeFacts.entrustSeriesOfTrades	KR:act:010513:20261209#176-3	그 증권 또는 장내파생상품에 관한 일련의 매매 또는 그 위탁이나 수탁을 하는 행위
+ParagraphThreeFacts.acceptEntrustmentOfSeries	KR:act:010513:20261209#176-3	그 증권 또는 장내파생상품에 관한 일련의 매매 또는 그 위탁이나 수탁을 하는 행위
+ParagraphThreeFacts.stabilization	KR:act:010513:20261209#176-3-1	투자매매업자(모집 또는 매출되는 증권의 발행인 또는 소유자와 인수계약을 체결한 투자매매업자로서 대통령령으로 정하는 자에 한한다. 이하 이 조에서 같다)가 대통령령으로 정하는 방법에 따라 그 증권의 모집 또는 매출의 청약기간의 종료일 전 30일의 범위에서 대통령령으로 정하는 날부터 그 청약기간의 종료일까지의 기간 동안 증권의 가격을 안정시킴으로써 증권의 모집 또는 매출을 원활하도록 하기 위한 매매거래(이하 이 항에서 "안정조작"이라 한다)를 하는 경우
+ParagraphThreeFacts.marketMaking	KR:act:010513:20261209#176-3-2	투자매매업자가 대통령령으로 정하는 방법에 따라 모집 또는 매출한 증권의 수요ㆍ공급을 그 증권이 상장된 날부터 6개월의 범위에서 대통령령으로 정하는 기간 동안 조성하는 매매거래(이하 이 항에서 "시장조성"이라 한다)를 하는 경우
+ParagraphThreeFacts.commission	KR:act:010513:20261209#176-3-3	모집 또는 매출되는 증권 발행인의 임원 등 대통령령으로 정하는 자가 투자매매업자에게 안정조작을 위탁하는 경우
+ParagraphThreeFacts.commission	KR:act:010513:20261209#176-3-4	투자매매업자가 제3호에 따라 안정조작을 수탁하는 경우
+ParagraphThreeFacts.commission	KR:act:010513:20261209#176-3-5	모집 또는 매출되는 증권의 인수인이 투자매매업자에게 시장조성을 위탁하는 경우
+ParagraphThreeFacts.commission	KR:act:010513:20261209#176-3-6	투자매매업자가 제5호에 따라 시장조성을 수탁하는 경우
+CrossMarketScopeFacts.securityListedOnExchange	KR:act:010513:20261209#176-4	증권, 파생상품 또는 그 증권ㆍ파생상품의 기초자산 중 어느 하나가 거래소에 상장되거나
+CrossMarketScopeFacts.derivativeListedOnExchange	KR:act:010513:20261209#176-4	증권, 파생상품 또는 그 증권ㆍ파생상품의 기초자산 중 어느 하나가 거래소에 상장되거나
+CrossMarketScopeFacts.underlyingOfSecurityListedOnExchange	KR:act:010513:20261209#176-4	증권, 파생상품 또는 그 증권ㆍ파생상품의 기초자산 중 어느 하나가 거래소에 상장되거나
+CrossMarketScopeFacts.underlyingOfDerivativeListedOnExchange	KR:act:010513:20261209#176-4	증권, 파생상품 또는 그 증권ㆍ파생상품의 기초자산 중 어느 하나가 거래소에 상장되거나
+CrossMarketScopeFacts.exchangeDeterminedDerivativeItemUnderArticle377ParagraphOneItemSix	KR:act:010513:20261209#176-4	그 밖에 이에 준하는 경우로서 대통령령으로 정하는 경우
+CrossMarketScopeFacts.exchangeDeterminedDerivativeItemUnderArticle377ParagraphOneItemSix	KR:decree:010817:20261209#206_2-0	법 제377조제1항제6호에 따라 거래소가 그 파생상품을 장내파생상품으로 품목의 결정을 하는 경우
+LinkedSecurityFacts.purposeUnjustBenefitForSelf	KR:decree:010817:20261209#207-0-1	부당한 이익을 얻거나 제3자에게 부당한 이익을 얻게 할 목적인 경우
+LinkedSecurityFacts.purposeUnjustBenefitForSelf	KR:decree:010817:20261209#207-0-2	부당한 이익을 얻거나 제3자에게 부당한 이익을 얻게 할 목적인 경우
+LinkedSecurityFacts.purposeUnjustBenefitForSelf	KR:decree:010817:20261209#207-0-3	부당한 이익을 얻거나 제3자에게 부당한 이익을 얻게 할 목적인 경우
+LinkedSecurityFacts.purposeUnjustBenefitForSelf	KR:decree:010817:20261209#207-0-4	부당한 이익을 얻거나 제3자에게 부당한 이익을 얻게 할 목적인 경우
+LinkedSecurityFacts.purposeUnjustBenefitForSelf	KR:decree:010817:20261209#207-0-5	부당한 이익을 얻거나 제3자에게 부당한 이익을 얻게 할 목적인 경우
+LinkedSecurityFacts.purposeUnjustBenefitForThirdParty	KR:decree:010817:20261209#207-0-1	제3자에게 부당한 이익을 얻게 할 목적인 경우
+LinkedSecurityFacts.purposeUnjustBenefitForThirdParty	KR:decree:010817:20261209#207-0-2	제3자에게 부당한 이익을 얻게 할 목적인 경우
+LinkedSecurityFacts.purposeUnjustBenefitForThirdParty	KR:decree:010817:20261209#207-0-3	제3자에게 부당한 이익을 얻게 할 목적인 경우
+LinkedSecurityFacts.purposeUnjustBenefitForThirdParty	KR:decree:010817:20261209#207-0-4	제3자에게 부당한 이익을 얻게 할 목적인 경우
+LinkedSecurityFacts.purposeUnjustBenefitForThirdParty	KR:decree:010817:20261209#207-0-5	제3자에게 부당한 이익을 얻게 할 목적인 경우
+LinkedSecurityFacts.baseConvertibleOrWarrantBondTrade	KR:decree:010817:20261209#207-0-1	전환사채권이나 신주인수권부사채권의 매매
+LinkedSecurityFacts.baseExchangeableBondTrade	KR:decree:010817:20261209#207-0-2	교환사채권의 매매
+LinkedSecurityFacts.baseEquityTrade	KR:decree:010817:20261209#207-0-3	지분증권의 매매
+LinkedSecurityFacts.baseDerivativeLinkedSecurityTrade	KR:decree:010817:20261209#207-0-4	파생결합증권의 매매
+LinkedSecurityFacts.baseDepositaryReceiptTrade	KR:decree:010817:20261209#207-0-5	증권예탁증권의 매매
+LinkedSecurityFacts.linkedToBaseConvertibleOrWarrantBond	KR:decree:010817:20261209#207-0-1	그 전환사채권이나 신주인수권부사채권과 연계된 다음 각 목의 어느 하나에 해당하는 증권
+LinkedSecurityFacts.exchangeTargetOfBaseExchangeableBond	KR:decree:010817:20261209#207-0-2	그 교환사채권의 교환대상이 되는 다음 각 목의 어느 하나에 해당하는 증권
+LinkedSecurityFacts.linkedToBaseEquity	KR:decree:010817:20261209#207-0-3	그 지분증권과 연계된 다음 각 목의 어느 하나에 해당하는 증권
+LinkedSecurityFacts.underlyingOfBaseDerivativeLinkedSecurity	KR:decree:010817:20261209#207-0-4	그 파생결합증권의 기초자산으로 되는 다음 각 목의 어느 하나에 해당하는 증권
+LinkedSecurityFacts.basisOfBaseDepositaryReceipt	KR:decree:010817:20261209#207-0-5	그 증권예탁증권의 기초로 되는 다음 각 목의 어느 하나에 해당하는 증권
+LinkedSecurityFacts.targetConvertibleOrWarrantBond	KR:decree:010817:20261209#207-0-2-1	전환사채권이나 신주인수권부사채권
+LinkedSecurityFacts.targetConvertibleOrWarrantBond	KR:decree:010817:20261209#207-0-3-1	전환사채권이나 신주인수권부사채권
+LinkedSecurityFacts.targetConvertibleOrWarrantBond	KR:decree:010817:20261209#207-0-4-1	전환사채권이나 신주인수권부사채권
+LinkedSecurityFacts.targetConvertibleOrWarrantBond	KR:decree:010817:20261209#207-0-5-1	전환사채권이나 신주인수권부사채권
+LinkedSecurityFacts.targetExchangeableBond	KR:decree:010817:20261209#207-0-1-1	그 전환사채권이나 신주인수권부사채권과 교환을 청구할 수 있는 교환사채권
+LinkedSecurityFacts.targetExchangeableBond	KR:decree:010817:20261209#207-0-3-2	그 지분증권과 교환을 청구할 수 있는 교환사채권
+LinkedSecurityFacts.targetExchangeableBond	KR:decree:010817:20261209#207-0-4-2	교환사채권(가목, 다목 또는 라목과 교환을 청구할 수 있는 것만 해당한다)
+LinkedSecurityFacts.targetExchangeableBond	KR:decree:010817:20261209#207-0-5-2	교환사채권(가목, 다목 또는 라목과 교환을 청구할 수 있는 것만 해당한다)
+LinkedSecurityFacts.targetEquity	KR:decree:010817:20261209#207-0-1-2	지분증권
+LinkedSecurityFacts.targetEquity	KR:decree:010817:20261209#207-0-2-2	지분증권
+LinkedSecurityFacts.targetEquity	KR:decree:010817:20261209#207-0-3-5	그 지분증권 외의 지분증권
+LinkedSecurityFacts.targetEquity	KR:decree:010817:20261209#207-0-4-3	지분증권
+LinkedSecurityFacts.targetEquity	KR:decree:010817:20261209#207-0-5-3	지분증권
+LinkedSecurityFacts.targetDerivativeLinkedSecurity	KR:decree:010817:20261209#207-0-1-3	그 전환사채권이나 신주인수권부사채권을 기초자산으로 하는 파생결합증권
+LinkedSecurityFacts.targetDerivativeLinkedSecurity	KR:decree:010817:20261209#207-0-2-3	파생결합증권
+LinkedSecurityFacts.targetDerivativeLinkedSecurity	KR:decree:010817:20261209#207-0-3-3	그 지분증권을 기초자산으로 하는 파생결합증권
+LinkedSecurityFacts.targetDerivativeLinkedSecurity	KR:decree:010817:20261209#207-0-5-4	파생결합증권
+LinkedSecurityFacts.targetDepositaryReceipt	KR:decree:010817:20261209#207-0-1-4	그 전환사채권이나 신주인수권부사채권과 관련된 증권예탁증권
+LinkedSecurityFacts.targetDepositaryReceipt	KR:decree:010817:20261209#207-0-2-4	증권예탁증권
+LinkedSecurityFacts.targetDepositaryReceipt	KR:decree:010817:20261209#207-0-3-4	그 지분증권과 관련된 증권예탁증권
+LinkedSecurityFacts.targetDepositaryReceipt	KR:decree:010817:20261209#207-0-4-4	증권예탁증권
+LinkedSecurityFacts.targetExchangeableForBaseConvertibleOrWarrantBond	KR:decree:010817:20261209#207-0-1-1	그 전환사채권이나 신주인수권부사채권과 교환을 청구할 수 있는 교환사채권
+LinkedSecurityFacts.targetDerivativeLinkedUnderlyingIsBaseConvertibleOrWarrantBond	KR:decree:010817:20261209#207-0-1-3	그 전환사채권이나 신주인수권부사채권을 기초자산으로 하는 파생결합증권
+LinkedSecurityFacts.targetDepositaryRelatedToBaseConvertibleOrWarrantBond	KR:decree:010817:20261209#207-0-1-4	그 전환사채권이나 신주인수권부사채권과 관련된 증권예탁증권
+LinkedSecurityFacts.targetExchangeableForBaseEquity	KR:decree:010817:20261209#207-0-3-2	그 지분증권과 교환을 청구할 수 있는 교환사채권
+LinkedSecurityFacts.targetDerivativeLinkedUnderlyingIsBaseEquity	KR:decree:010817:20261209#207-0-3-3	그 지분증권을 기초자산으로 하는 파생결합증권
+LinkedSecurityFacts.targetDepositaryRelatedToBaseEquity	KR:decree:010817:20261209#207-0-3-4	그 지분증권과 관련된 증권예탁증권
+LinkedSecurityFacts.targetOtherEquityThanBase	KR:decree:010817:20261209#207-0-3-5	그 지분증권 외의 지분증권
+LinkedSecurityFacts.targetExchangeableForConvertibleOrWarrantBondOrEquityOrDepositary	KR:decree:010817:20261209#207-0-4-2	교환사채권(가목, 다목 또는 라목과 교환을 청구할 수 있는 것만 해당한다)
+LinkedSecurityFacts.targetExchangeableForConvertibleOrWarrantBondOrEquityOrDepositary	KR:decree:010817:20261209#207-0-4-1	전환사채권이나 신주인수권부사채권
+LinkedSecurityFacts.targetExchangeableForConvertibleOrWarrantBondOrEquityOrDepositary	KR:decree:010817:20261209#207-0-4-3	지분증권
+LinkedSecurityFacts.targetExchangeableForConvertibleOrWarrantBondOrEquityOrDepositary	KR:decree:010817:20261209#207-0-4-4	증권예탁증권
+LinkedSecurityFacts.targetExchangeableForConvertibleOrWarrantBondOrEquityOrDerivativeLinked	KR:decree:010817:20261209#207-0-5-2	교환사채권(가목, 다목 또는 라목과 교환을 청구할 수 있는 것만 해당한다)
+LinkedSecurityFacts.targetExchangeableForConvertibleOrWarrantBondOrEquityOrDerivativeLinked	KR:decree:010817:20261209#207-0-5-1	전환사채권이나 신주인수권부사채권
+LinkedSecurityFacts.targetExchangeableForConvertibleOrWarrantBondOrEquityOrDerivativeLinked	KR:decree:010817:20261209#207-0-5-3	지분증권
+LinkedSecurityFacts.targetExchangeableForConvertibleOrWarrantBondOrEquityOrDerivativeLinked	KR:decree:010817:20261209#207-0-5-4	파생결합증권
+CrossMarketActFacts.purposeUnjustBenefitForSelf	KR:act:010513:20261209#176-4-1	부당한 이익을 얻거나 제삼자에게 부당한 이익을 얻게 할 목적으로
+CrossMarketActFacts.purposeUnjustBenefitForSelf	KR:act:010513:20261209#176-4-2	부당한 이익을 얻거나 제삼자에게 부당한 이익을 얻게 할 목적으로
+CrossMarketActFacts.purposeUnjustBenefitForSelf	KR:act:010513:20261209#176-4-3	부당한 이익을 얻거나 제삼자에게 부당한 이익을 얻게 할 목적으로
+CrossMarketActFacts.purposeUnjustBenefitForSelf	KR:act:010513:20261209#176-4-4	부당한 이익을 얻거나 제삼자에게 부당한 이익을 얻게 할 목적으로
+CrossMarketActFacts.purposeUnjustBenefitForSelf	KR:act:010513:20261209#176-4-5	부당한 이익을 얻거나 제삼자에게 부당한 이익을 얻게 할 목적으로
+CrossMarketActFacts.purposeUnjustBenefitForThirdParty	KR:act:010513:20261209#176-4-1	제삼자에게 부당한 이익을 얻게 할 목적으로
+CrossMarketActFacts.purposeUnjustBenefitForThirdParty	KR:act:010513:20261209#176-4-2	제삼자에게 부당한 이익을 얻게 할 목적으로
+CrossMarketActFacts.purposeUnjustBenefitForThirdParty	KR:act:010513:20261209#176-4-3	제삼자에게 부당한 이익을 얻게 할 목적으로
+CrossMarketActFacts.purposeUnjustBenefitForThirdParty	KR:act:010513:20261209#176-4-4	제삼자에게 부당한 이익을 얻게 할 목적으로
+CrossMarketActFacts.purposeUnjustBenefitForThirdParty	KR:act:010513:20261209#176-4-5	제삼자에게 부당한 이익을 얻게 할 목적으로
+CrossMarketActFacts.derivativeTradeOrOtherTransaction	KR:act:010513:20261209#176-4-1	파생상품의 매매등
+CrossMarketActFacts.derivativeTradeOrOtherTransaction	KR:act:010513:20261209#176-4-5	파생상품의 매매등
+CrossMarketActFacts.derivativeTradeOrOtherTransaction	KR:act:010513:20261209#176-4	그 증권 또는 파생상품에 관한 매매, 그 밖의 거래(이하 이 항, 제177조 및 제443조제1항제7호에서 "매매등"이라 한다)
+CrossMarketActFacts.derivativeUnderlyingTradeOrOtherTransaction	KR:act:010513:20261209#176-4-2	파생상품의 기초자산의 매매등
+CrossMarketActFacts.derivativeUnderlyingTradeOrOtherTransaction	KR:act:010513:20261209#176-4	그 증권 또는 파생상품에 관한 매매, 그 밖의 거래(이하 이 항, 제177조 및 제443조제1항제7호에서 "매매등"이라 한다)
+CrossMarketActFacts.securityTradeOrOtherTransaction	KR:act:010513:20261209#176-4-3	증권의 매매등
+CrossMarketActFacts.securityTradeOrOtherTransaction	KR:act:010513:20261209#176-4	그 증권 또는 파생상품에 관한 매매, 그 밖의 거래(이하 이 항, 제177조 및 제443조제1항제7호에서 "매매등"이라 한다)
+CrossMarketActFacts.securityUnderlyingTradeOrOtherTransaction	KR:act:010513:20261209#176-4-4	증권의 기초자산의 매매등
+CrossMarketActFacts.securityUnderlyingTradeOrOtherTransaction	KR:act:010513:20261209#176-4	그 증권 또는 파생상품에 관한 매매, 그 밖의 거래(이하 이 항, 제177조 및 제443조제1항제7호에서 "매매등"이라 한다)
+CrossMarketActFacts.changedOrFixedPriceOfDerivativeUnderlying	KR:act:010513:20261209#176-4-1	그 파생상품의 기초자산의 시세를 변동 또는 고정시키는 행위
+CrossMarketActFacts.changedOrFixedPriceOfDerivative	KR:act:010513:20261209#176-4-2	그 파생상품의 시세를 변동 또는 고정시키는 행위
+CrossMarketActFacts.changedOrFixedPriceOfLinkedSecurity	KR:act:010513:20261209#176-4-3	그 증권과 연계된 증권으로서 대통령령으로 정하는 증권 또는 그 증권의 기초자산의 시세를 변동 또는 고정시키는 행위
+CrossMarketActFacts.changedOrFixedPriceOfLinkedSecurityUnderlying	KR:act:010513:20261209#176-4-3	그 증권과 연계된 증권으로서 대통령령으로 정하는 증권 또는 그 증권의 기초자산의 시세를 변동 또는 고정시키는 행위
+CrossMarketActFacts.changedOrFixedPriceOfSecurity	KR:act:010513:20261209#176-4-4	그 증권의 시세를 변동 또는 고정시키는 행위
+CrossMarketActFacts.changedOrFixedPriceOfOtherDerivative	KR:act:010513:20261209#176-4-5	그 파생상품과 기초자산이 동일하거나 유사한 파생상품의 시세를 변동 또는 고정시키는 행위
+CrossMarketActFacts.otherDerivativeHasSameUnderlying	KR:act:010513:20261209#176-4-5	그 파생상품과 기초자산이 동일하거나 유사한 파생상품
+CrossMarketActFacts.otherDerivativeHasSimilarUnderlying	KR:act:010513:20261209#176-4-5	그 파생상품과 기초자산이 동일하거나 유사한 파생상품
+CrossMarketActFacts.linked	KR:act:010513:20261209#176-4-3	그 증권과 연계된 증권으로서 대통령령으로 정하는 증권
+CrossMarketActFacts.linked	KR:decree:010817:20261209#207-0	법 제176조제4항제3호에서 "대통령령으로 정하는 증권"이란 다음 각 호와 같다
+CrossMarketActFacts.linked	KR:decree:010817:20261209#207-0-1	전환사채권이나 신주인수권부사채권의 매매에서 부당한 이익을 얻거나 제3자에게 부당한 이익을 얻게 할 목적인 경우에는 그 전환사채권이나 신주인수권부사채권과 연계된 다음 각 목의 어느 하나에 해당하는 증권
+CrossMarketActFacts.linked	KR:decree:010817:20261209#207-0-1-1	그 전환사채권이나 신주인수권부사채권과 교환을 청구할 수 있는 교환사채권
+CrossMarketActFacts.linked	KR:decree:010817:20261209#207-0-1-2	지분증권
+CrossMarketActFacts.linked	KR:decree:010817:20261209#207-0-1-3	그 전환사채권이나 신주인수권부사채권을 기초자산으로 하는 파생결합증권
+CrossMarketActFacts.linked	KR:decree:010817:20261209#207-0-1-4	그 전환사채권이나 신주인수권부사채권과 관련된 증권예탁증권
+CrossMarketActFacts.linked	KR:decree:010817:20261209#207-0-2	교환사채권의 매매에서 부당한 이익을 얻거나 제3자에게 부당한 이익을 얻게 할 목적인 경우에는 그 교환사채권의 교환대상이 되는 다음 각 목의 어느 하나에 해당하는 증권
+CrossMarketActFacts.linked	KR:decree:010817:20261209#207-0-2-1	전환사채권이나 신주인수권부사채권
+CrossMarketActFacts.linked	KR:decree:010817:20261209#207-0-2-2	지분증권
+CrossMarketActFacts.linked	KR:decree:010817:20261209#207-0-2-3	파생결합증권
+CrossMarketActFacts.linked	KR:decree:010817:20261209#207-0-2-4	증권예탁증권
+CrossMarketActFacts.linked	KR:decree:010817:20261209#207-0-3	지분증권의 매매에서 부당한 이익을 얻거나 제3자에게 부당한 이익을 얻게 할 목적인 경우에는 그 지분증권과 연계된 다음 각 목의 어느 하나에 해당하는 증권
+CrossMarketActFacts.linked	KR:decree:010817:20261209#207-0-3-1	전환사채권이나 신주인수권부사채권
+CrossMarketActFacts.linked	KR:decree:010817:20261209#207-0-3-2	그 지분증권과 교환을 청구할 수 있는 교환사채권
+CrossMarketActFacts.linked	KR:decree:010817:20261209#207-0-3-3	그 지분증권을 기초자산으로 하는 파생결합증권
+CrossMarketActFacts.linked	KR:decree:010817:20261209#207-0-3-4	그 지분증권과 관련된 증권예탁증권
+CrossMarketActFacts.linked	KR:decree:010817:20261209#207-0-3-5	그 지분증권 외의 지분증권
+CrossMarketActFacts.linked	KR:decree:010817:20261209#207-0-4	파생결합증권의 매매에서 부당한 이익을 얻거나 제3자에게 부당한 이익을 얻게 할 목적인 경우에는 그 파생결합증권의 기초자산으로 되는 다음 각 목의 어느 하나에 해당하는 증권
+CrossMarketActFacts.linked	KR:decree:010817:20261209#207-0-4-1	전환사채권이나 신주인수권부사채권
+CrossMarketActFacts.linked	KR:decree:010817:20261209#207-0-4-2	교환사채권(가목, 다목 또는 라목과 교환을 청구할 수 있는 것만 해당한다)
+CrossMarketActFacts.linked	KR:decree:010817:20261209#207-0-4-3	지분증권
+CrossMarketActFacts.linked	KR:decree:010817:20261209#207-0-4-4	증권예탁증권
+CrossMarketActFacts.linked	KR:decree:010817:20261209#207-0-5	증권예탁증권의 매매에서 부당한 이익을 얻거나 제3자에게 부당한 이익을 얻게 할 목적인 경우에는 그 증권예탁증권의 기초로 되는 다음 각 목의 어느 하나에 해당하는 증권
+CrossMarketActFacts.linked	KR:decree:010817:20261209#207-0-5-1	전환사채권이나 신주인수권부사채권
+CrossMarketActFacts.linked	KR:decree:010817:20261209#207-0-5-2	교환사채권(가목, 다목 또는 라목과 교환을 청구할 수 있는 것만 해당한다)
+CrossMarketActFacts.linked	KR:decree:010817:20261209#207-0-5-3	지분증권
+CrossMarketActFacts.linked	KR:decree:010817:20261209#207-0-5-4	파생결합증권
+ParagraphFourFacts.scope	KR:act:010513:20261209#176-4	증권, 파생상품 또는 그 증권ㆍ파생상품의 기초자산 중 어느 하나가 거래소에 상장되거나 그 밖에 이에 준하는 경우로서 대통령령으로 정하는 경우
+ParagraphFourFacts.scope	KR:decree:010817:20261209#206_2-0	법 제176조제4항 각 호 외의 부분에서 "대통령령으로 정하는 경우"란 법 제377조제1항제6호에 따라 거래소가 그 파생상품을 장내파생상품으로 품목의 결정을 하는 경우를 말한다.
+ParagraphFourFacts.relatedToTradeOrOtherTransactionOfSecurityOrDerivative	KR:act:010513:20261209#176-4	그 증권 또는 파생상품에 관한 매매, 그 밖의 거래(이하 이 항, 제177조 및 제443조제1항제7호에서 "매매등"이라 한다)와 관련하여
+ParagraphFourFacts.conduct	KR:act:010513:20261209#176-4	다음 각 호의 어느 하나에 해당하는 행위
+ParagraphFourFacts.conduct	KR:act:010513:20261209#176-4-1	파생상품의 매매등에서 부당한 이익을 얻거나 제삼자에게 부당한 이익을 얻게 할 목적으로 그 파생상품의 기초자산의 시세를 변동 또는 고정시키는 행위
+ParagraphFourFacts.conduct	KR:act:010513:20261209#176-4-2	파생상품의 기초자산의 매매등에서 부당한 이익을 얻거나 제삼자에게 부당한 이익을 얻게 할 목적으로 그 파생상품의 시세를 변동 또는 고정시키는 행위
+ParagraphFourFacts.conduct	KR:act:010513:20261209#176-4-3	증권의 매매등에서 부당한 이익을 얻거나 제삼자에게 부당한 이익을 얻게 할 목적으로 그 증권과 연계된 증권으로서 대통령령으로 정하는 증권 또는 그 증권의 기초자산의 시세를 변동 또는 고정시키는 행위
+ParagraphFourFacts.conduct	KR:act:010513:20261209#176-4-4	증권의 기초자산의 매매등에서 부당한 이익을 얻거나 제삼자에게 부당한 이익을 얻게 할 목적으로 그 증권의 시세를 변동 또는 고정시키는 행위
+ParagraphFourFacts.conduct	KR:act:010513:20261209#176-4-5	파생상품의 매매등에서 부당한 이익을 얻거나 제삼자에게 부당한 이익을 얻게 할 목적으로 그 파생상품과 기초자산이 동일하거나 유사한 파생상품의 시세를 변동 또는 고정시키는 행위

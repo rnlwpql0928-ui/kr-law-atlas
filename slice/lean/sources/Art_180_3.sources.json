@@ -1,0 +1,187 @@
+{
+  "schema": 2,
+  "lean_file": "LawSlice/KR/Act_010513/Art_180_3.lean",
+  "namespace": "KR.Act_010513.Art_180_3",
+  "sources": [
+    {
+      "law_id": "010513",
+      "mst": "289411",
+      "ef_yd": "20261209",
+      "article": "180_3",
+      "block_sha256": "684cbe8645018a46f086d53b8d6a5771aafffedec612cfed0322b8a0a5ab82f6"
+    },
+    {
+      "law_id": "010817",
+      "mst": "292487",
+      "ef_yd": "20261209",
+      "article": "208_3",
+      "block_sha256": "28a588502f12afa2ba355166205c14845f19992a73da176b7cf53eb6199f1c74"
+    }
+  ],
+  "slots": [
+    {
+      "node": "KR:act:010513:20261209#180_3-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_180_3.disclosureRequired",
+        "KR.Act_010513.Art_180_3.disclosureContentComplete"
+      ],
+      "reason": "그 밖에 대통령령으로 정하는 공시 사항의 구체 목록은 범위 시행령 원문에서 특정되지 않아 해당 사항이 있으면 충족 여부를 입력한다."
+    },
+    {
+      "node": "KR:act:010513:20261209#180_3-2",
+      "status": "unlinked",
+      "lean": [],
+      "reason": "공시에 필요한 절차 및 방법 등의 금융위원회 고시 세부 원문이 범위에 없다."
+    },
+    {
+      "node": "KR:decree:010817:20261209#208_3-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_180_3.prescribedListedSecurity"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#208_3-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_180_3.prescribedDisclosureCriterion"
+      ],
+      "reason": ""
+    }
+  ],
+  "definitions": [
+    {
+      "lean_name": "KR.Act_010513.Art_180_3.DisclosureFacts",
+      "nodes": [
+        "KR:act:010513:20261209#180_3-1",
+        "KR:decree:010817:20261209#208_3-1",
+        "KR:decree:010817:20261209#208_3-2"
+      ],
+      "quote": "① 대통령령으로 정하는 상장증권의 종목별 발행총수 대비 매도자의 해당 증권에 대한 종목별 순보유잔고의 비율이 대통령령으로 정하는 기준에 해당하는 경우 매도자는 매도자에 관한 사항, 순보유잔고에 관한 사항, 그 밖에 대통령령으로 정하는 사항을 공시하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_3.prescribedListedSecurity",
+      "nodes": [
+        "KR:decree:010817:20261209#208_3-1"
+      ],
+      "quote": "① 법 제180조의3제1항에서 \"대통령령으로 정하는 상장증권\"이란 상장주권을 말한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_3.prescribedDisclosureCriterion",
+      "nodes": [
+        "KR:decree:010817:20261209#208_3-2"
+      ],
+      "quote": "② 법 제180조의3제1항에서 \"대통령령으로 정하는 기준\"이란 제208조의2제4항 각 호의 어느 하나에 해당하는 경우를 말한다. <개정 2024.11.12>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_3.disclosureRequired",
+      "nodes": [
+        "KR:act:010513:20261209#180_3-1",
+        "KR:decree:010817:20261209#208_3-1",
+        "KR:decree:010817:20261209#208_3-2"
+      ],
+      "quote": "① 대통령령으로 정하는 상장증권의 종목별 발행총수 대비 매도자의 해당 증권에 대한 종목별 순보유잔고의 비율이 대통령령으로 정하는 기준에 해당하는 경우 매도자는 매도자에 관한 사항, 순보유잔고에 관한 사항, 그 밖에 대통령령으로 정하는 사항을 공시하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_3.DisclosureContentFacts",
+      "nodes": [
+        "KR:act:010513:20261209#180_3-1"
+      ],
+      "quote": "① 대통령령으로 정하는 상장증권의 종목별 발행총수 대비 매도자의 해당 증권에 대한 종목별 순보유잔고의 비율이 대통령령으로 정하는 기준에 해당하는 경우 매도자는 매도자에 관한 사항, 순보유잔고에 관한 사항, 그 밖에 대통령령으로 정하는 사항을 공시하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_3.disclosureContentComplete",
+      "nodes": [
+        "KR:act:010513:20261209#180_3-1"
+      ],
+      "quote": "① 대통령령으로 정하는 상장증권의 종목별 발행총수 대비 매도자의 해당 증권에 대한 종목별 순보유잔고의 비율이 대통령령으로 정하는 기준에 해당하는 경우 매도자는 매도자에 관한 사항, 순보유잔고에 관한 사항, 그 밖에 대통령령으로 정하는 사항을 공시하여야 한다."
+    }
+  ],
+  "assumptions": [
+    {
+      "lean_name": "KR.Act_010513.Art_180_3.DisclosureFacts",
+      "node": "KR:act:010513:20261209#180_3-1",
+      "what": "하나의 매도자·종목·기준시점에 관한 사실을 입력한다. sellerUnderArticle180_2에는 제180조의2제1항 매도자 범위 판정(sellerEligible)의 결과를 받으며, 보고 의무 이행 여부를 별도 공시 요건으로 두지 않는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_3.prescribedDisclosureCriterion",
+      "node": "KR:decree:010817:20261209#208_3-2",
+      "what": "meets208_2Paragraph4Item1 및 meets208_2Paragraph4Item2는 Art_180_2.reportThresholdItemOne 및 Art_180_2.reportThresholdItemTwo의 같은 종목에 대한 판정 결과를 입력한다. 조문 파일별 독립 검사를 위해 해당 두 결과를 Boolean 입력으로 받고 수치 기준을 중복 정의하지 않는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_3.disclosureContentComplete",
+      "node": "KR:act:010513:20261209#180_3-1",
+      "what": "시행령 제208조의3제1항 및 제2항은 상장증권과 공시 기준을 정한다. 그 밖에 대통령령으로 정하는 공시 사항의 구체 목록은 이 범위에서 정하지 않고 해당 사항이 있을 때의 충족 여부를 입력한다. 고시상 절차·방법은 이 함수에서 판정하지 않는다."
+    }
+  ],
+  "numbers_not_from_text": [],
+  "review_queue": [
+    {
+      "type": "scope_gap",
+      "status": "검토 대기",
+      "nodes": [
+        "KR:act:010513:20261209#180_3-1",
+        "KR:decree:010817:20261209#208_3-2",
+        "KR:decree:010817:20261209#208_3-1"
+      ],
+      "quotes": [
+        "① 대통령령으로 정하는 상장증권의 종목별 발행총수 대비 매도자의 해당 증권에 대한 종목별 순보유잔고의 비율이 대통령령으로 정하는 기준에 해당하는 경우 매도자는 매도자에 관한 사항, 순보유잔고에 관한 사항, 그 밖에 대통령령으로 정하는 사항을 공시하여야 한다.",
+        "② 법 제180조의3제1항에서 \"대통령령으로 정하는 기준\"이란 제208조의2제4항 각 호의 어느 하나에 해당하는 경우를 말한다. <개정 2024.11.12>"
+      ]
+    }
+  ],
+  "field_spans": [
+    {
+      "field": "DisclosureFacts.sellerUnderArticle180_2",
+      "node": "KR:act:010513:20261209#180_3-1",
+      "span": "매도자"
+    },
+    {
+      "field": "DisclosureFacts.listedShare",
+      "node": "KR:act:010513:20261209#180_3-1",
+      "span": "대통령령으로 정하는 상장증권"
+    },
+    {
+      "field": "DisclosureFacts.listedShare",
+      "node": "KR:decree:010817:20261209#208_3-1",
+      "span": "상장주권"
+    },
+    {
+      "field": "DisclosureFacts.meets208_2Paragraph4Item1",
+      "node": "KR:act:010513:20261209#180_3-1",
+      "span": "대통령령으로 정하는 상장증권의 종목별 발행총수 대비 매도자의 해당 증권에 대한 종목별 순보유잔고의 비율이 대통령령으로 정하는 기준에 해당하는 경우"
+    },
+    {
+      "field": "DisclosureFacts.meets208_2Paragraph4Item1",
+      "node": "KR:decree:010817:20261209#208_3-2",
+      "span": "제208조의2제4항 각 호의 어느 하나에 해당하는 경우"
+    },
+    {
+      "field": "DisclosureFacts.meets208_2Paragraph4Item2",
+      "node": "KR:act:010513:20261209#180_3-1",
+      "span": "대통령령으로 정하는 상장증권의 종목별 발행총수 대비 매도자의 해당 증권에 대한 종목별 순보유잔고의 비율이 대통령령으로 정하는 기준에 해당하는 경우"
+    },
+    {
+      "field": "DisclosureFacts.meets208_2Paragraph4Item2",
+      "node": "KR:decree:010817:20261209#208_3-2",
+      "span": "제208조의2제4항 각 호의 어느 하나에 해당하는 경우"
+    },
+    {
+      "field": "DisclosureContentFacts.sellerMattersDisclosed",
+      "node": "KR:act:010513:20261209#180_3-1",
+      "span": "매도자에 관한 사항"
+    },
+    {
+      "field": "DisclosureContentFacts.netBalanceMattersDisclosed",
+      "node": "KR:act:010513:20261209#180_3-1",
+      "span": "순보유잔고에 관한 사항"
+    },
+    {
+      "field": "DisclosureContentFacts.otherPrescribedMattersIfAnyDisclosed",
+      "node": "KR:act:010513:20261209#180_3-1",
+      "span": "그 밖에 대통령령으로 정하는 사항"
+    }
+  ]
+}

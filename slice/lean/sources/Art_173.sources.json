@@ -1,0 +1,1215 @@
+{
+  "schema": 2,
+  "lean_file": "LawSlice/KR/Act_010513/Art_173.lean",
+  "namespace": "KR.Act_010513.Art_173",
+  "sources": [
+    {
+      "law_id": "010513",
+      "mst": "289411",
+      "ef_yd": "20261209",
+      "article": "173",
+      "block_sha256": "024bccd60c89d0699544d057dd56be75036c021228847a730e33d16f21166509"
+    },
+    {
+      "law_id": "010817",
+      "mst": "292487",
+      "ef_yd": "20261209",
+      "article": "200",
+      "block_sha256": "74280c42422b74b654abbf4e54af12c1460e1a3532fe209e8e9000a8b6fdd1bd"
+    }
+  ],
+  "slots": [
+    {
+      "node": "KR:act:010513:20261209#173-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_173.reportingSubject",
+        "KR.Act_010513.Art_173.initialReportingRequired",
+        "KR.Act_010513.Art_173.changeReportingRequiredFromAmounts",
+        "KR.Act_010513.Art_173.regularReportTimely",
+        "KR.Act_010513.Art_173.changeReportTimely",
+        "KR.Act_010513.Art_173.reportSubmissionComplete",
+        "KR.Act_010513.Art_173.unavoidableExtensionEligible",
+        "KR.Act_010513.Art_173.professionalExtensionEligible",
+        "KR.Act_010513.Art_173.changeReportTimelyFromRules"
+      ],
+      "reason": "기간 계산·고시 방식·특정증권등 해당성은 외부 입력. 특례별 허용 기한을 독립적으로 보존."
+    },
+    {
+      "node": "KR:act:010513:20261209#173-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_173.retentionDurationSatisfied",
+        "KR.Act_010513.Art_173.registryRequirementsSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#200-1",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_173.excludedReportDay",
+        "KR.Act_010513.Art_173.reportableDayCount"
+      ],
+      "reason": "시행령 제153조제1항 각 호의 날 해당 여부 입력."
+    },
+    {
+      "node": "KR:decree:010817:20261209#200-10",
+      "status": "unlinked",
+      "lean": [],
+      "reason": "증권선물위원회 고시의 보고서 서식·작성방법 등 세부 내용은 지정 사본에 없음."
+    },
+    {
+      "node": "KR:decree:010817:20261209#200-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_173.ownershipReportFieldsComplete"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#200-2-1",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_173.ownershipReportFieldsComplete",
+        "KR.Act_010513.Art_173.OwnershipReportFields.reporter"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#200-2-2",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_173.ownershipReportFieldsComplete",
+        "KR.Act_010513.Art_173.OwnershipReportFields.listedIssuer"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#200-2-3",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_173.ownershipReportFieldsComplete",
+        "KR.Act_010513.Art_173.OwnershipReportFields.holdingsAndChangesByType"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#200-3",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_173.initialReferenceDate"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#200-3-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_173.initialReferenceDate"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#200-3-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_173.initialReferenceDate"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#200-3-3",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_173.initialReferenceDate"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#200-3-4",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_173.initialReferenceDate"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#200-3-5",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_173.initialReferenceDate"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#200-4",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_173.changeReferenceDate"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#200-4-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_173.changeReferenceDate"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#200-4-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_173.changeReferenceDate"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#200-4-3",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_173.changeReferenceDate"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#200-4-4",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_173.changeReferenceDate"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#200-4-5",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_173.changeReferenceDate"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#200-4-6",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_173.changeReferenceDate"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#200-4-7",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_173.changeReferenceDate",
+        "KR.Act_010513.Art_173.inheritanceChangeDate"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#200-4-8",
+      "status": "computed_input",
+      "lean": [
+        "KR.Act_010513.Art_173.changeReferenceDate",
+        "KR.Act_010513.Art_173.ChangeEvent.other"
+      ],
+      "reason": "관련 법률에 따른 효력발생일은 계산 결과 입력."
+    },
+    {
+      "node": "KR:decree:010817:20261209#200-5",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_173.minorOwnershipChange"
+      ],
+      "reason": "고시 산정 수량·금액 및 직전 보고일 이후 합계 입력."
+    },
+    {
+      "node": "KR:decree:010817:20261209#200-6",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_173.unavoidableReason"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#200-6-1",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_173.unavoidableReason",
+        "KR.Act_010513.Art_173.UnavoidableFacts.stockDividend"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#200-6-2",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_173.unavoidableReason",
+        "KR.Act_010513.Art_173.UnavoidableFacts.reserveCapitalization"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#200-6-3",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_173.unavoidableReason",
+        "KR.Act_010513.Art_173.UnavoidableFacts.stockSplitOrConsolidation"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#200-6-4",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_173.unavoidableReason",
+        "KR.Act_010513.Art_173.UnavoidableFacts.capitalReduction"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#200-7",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_173.designatedInvestor"
+      ],
+      "reason": "제10조·제154조의 해당성은 외부 입력."
+    },
+    {
+      "node": "KR:decree:010817:20261209#200-7-1",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_173.DesignatedInvestorFacts",
+        "KR.Act_010513.Art_173.DesignatedInvestorFacts.art10Para1Item1Or2"
+      ],
+      "reason": "제10조제1항제1호ㆍ제2호 해당성 입력."
+    },
+    {
+      "node": "KR:decree:010817:20261209#200-7-2",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_173.DesignatedInvestorFacts",
+        "KR.Act_010513.Art_173.DesignatedInvestorFacts.art10Para3Item1Through14Except5And13"
+      ],
+      "reason": "제10조제3항제1호~제14호 중 제5호·제13호 제외 해당성 입력."
+    },
+    {
+      "node": "KR:decree:010817:20261209#200-8",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_173.unavoidableExtensionEligible",
+        "KR.Act_010513.Art_173.unavoidableExtensionTimely"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#200-9",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_173.professionalExtensionEligible",
+        "KR.Act_010513.Art_173.professionalExtensionTimely"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#200-9-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_173.professionalDeadlineReferenceMonth",
+        "KR.Act_010513.Art_173.professionalExtensionTimely"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#200-9-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_173.professionalDeadlineReferenceMonth",
+        "KR.Act_010513.Art_173.professionalExtensionTimely"
+      ],
+      "reason": ""
+    }
+  ],
+  "definitions": [
+    {
+      "lean_name": "KR.Act_010513.Art_173.excludedReportDay",
+      "nodes": [
+        "KR:decree:010817:20261209#200-1"
+      ],
+      "quote": "① 법 제173조제1항 전단에서 \"대통령령으로 정하는 날\"이란 제153조제1항 각 호의 날을 말한다. <개정 2013.8.27>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.reportableDayCount",
+      "nodes": [
+        "KR:act:010513:20261209#173-1",
+        "KR:decree:010817:20261209#200-1"
+      ],
+      "quote": "① 주권상장법인의 임원 또는 주요주주는 임원 또는 주요주주가 된 날부터 5일(대통령령으로 정하는 날은 산입하지 아니한다. 이하 이 조에서 같다) 이내에 누구의 명의로 하든지 자기의 계산으로 소유하고 있는 특정증권등의 소유상황을, 그 특정증권등의 소유상황에 변동이 있는 경우(대통령령으로 정하는 경미한 소유상황의 변동은 제외한다. 이하 이 조에서 같다)에는 그 변동이 있는 날부터 5일까지 그 내용을 대통령령으로 정하는 방법에 따라 각각 증권선물위원회와 거래소에 보고하여야 한다. 이 경우 대통령령으로 정하는 부득이한 사유에 따라 특정증권등의 소유상황에 변동이 있는 경우와 전문투자자 중 대통령령으로 정하는 자에 대하여는 그 보고 내용 및 시기를 대통령령으로 달리 정할 수 있다. <개정 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.withinFiveDays",
+      "nodes": [
+        "KR:act:010513:20261209#173-1"
+      ],
+      "quote": "① 주권상장법인의 임원 또는 주요주주는 임원 또는 주요주주가 된 날부터 5일(대통령령으로 정하는 날은 산입하지 아니한다. 이하 이 조에서 같다) 이내에 누구의 명의로 하든지 자기의 계산으로 소유하고 있는 특정증권등의 소유상황을, 그 특정증권등의 소유상황에 변동이 있는 경우(대통령령으로 정하는 경미한 소유상황의 변동은 제외한다. 이하 이 조에서 같다)에는 그 변동이 있는 날부터 5일까지 그 내용을 대통령령으로 정하는 방법에 따라 각각 증권선물위원회와 거래소에 보고하여야 한다. 이 경우 대통령령으로 정하는 부득이한 사유에 따라 특정증권등의 소유상황에 변동이 있는 경우와 전문투자자 중 대통령령으로 정하는 자에 대하여는 그 보고 내용 및 시기를 대통령령으로 달리 정할 수 있다. <개정 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.regularReportTimely",
+      "nodes": [
+        "KR:act:010513:20261209#173-1",
+        "KR:decree:010817:20261209#200-1"
+      ],
+      "quote": "① 주권상장법인의 임원 또는 주요주주는 임원 또는 주요주주가 된 날부터 5일(대통령령으로 정하는 날은 산입하지 아니한다. 이하 이 조에서 같다) 이내에 누구의 명의로 하든지 자기의 계산으로 소유하고 있는 특정증권등의 소유상황을, 그 특정증권등의 소유상황에 변동이 있는 경우(대통령령으로 정하는 경미한 소유상황의 변동은 제외한다. 이하 이 조에서 같다)에는 그 변동이 있는 날부터 5일까지 그 내용을 대통령령으로 정하는 방법에 따라 각각 증권선물위원회와 거래소에 보고하여야 한다. 이 경우 대통령령으로 정하는 부득이한 사유에 따라 특정증권등의 소유상황에 변동이 있는 경우와 전문투자자 중 대통령령으로 정하는 자에 대하여는 그 보고 내용 및 시기를 대통령령으로 달리 정할 수 있다. <개정 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.OwnershipReportFields",
+      "nodes": [
+        "KR:decree:010817:20261209#200-2",
+        "KR:decree:010817:20261209#200-2-1",
+        "KR:decree:010817:20261209#200-2-2",
+        "KR:decree:010817:20261209#200-2-3"
+      ],
+      "quote": "② 주권상장법인의 임원(「상법」 제401조의2제1항 각 호의 자를 포함한다) 또는 주요주주는 법 제173조제1항에 따라 특정증권등의 소유상황과 그 변동의 보고를 하는 경우에는 보고서에 다음 각 호의 사항을 기재하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.ownershipReportFieldsComplete",
+      "nodes": [
+        "KR:decree:010817:20261209#200-2",
+        "KR:decree:010817:20261209#200-2-1",
+        "KR:decree:010817:20261209#200-2-2",
+        "KR:decree:010817:20261209#200-2-3"
+      ],
+      "quote": "② 주권상장법인의 임원(「상법」 제401조의2제1항 각 호의 자를 포함한다) 또는 주요주주는 법 제173조제1항에 따라 특정증권등의 소유상황과 그 변동의 보고를 하는 경우에는 보고서에 다음 각 호의 사항을 기재하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.InitialEvent",
+      "nodes": [
+        "KR:decree:010817:20261209#200-3",
+        "KR:decree:010817:20261209#200-3-1",
+        "KR:decree:010817:20261209#200-3-2",
+        "KR:decree:010817:20261209#200-3-3",
+        "KR:decree:010817:20261209#200-3-4",
+        "KR:decree:010817:20261209#200-3-5"
+      ],
+      "quote": "③ 주권상장법인의 임원(「상법」 제401조의2제1항 각 호의 자를 포함한다) 또는 주요주주가 특정증권등의 소유상황을 보고하여야 하는 경우에 그 보고기간의 기준일은 다음 각 호와 같다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.initialReferenceDate",
+      "nodes": [
+        "KR:decree:010817:20261209#200-3",
+        "KR:decree:010817:20261209#200-3-1",
+        "KR:decree:010817:20261209#200-3-2",
+        "KR:decree:010817:20261209#200-3-3",
+        "KR:decree:010817:20261209#200-3-4",
+        "KR:decree:010817:20261209#200-3-5"
+      ],
+      "quote": "③ 주권상장법인의 임원(「상법」 제401조의2제1항 각 호의 자를 포함한다) 또는 주요주주가 특정증권등의 소유상황을 보고하여야 하는 경우에 그 보고기간의 기준일은 다음 각 호와 같다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.inheritanceChangeDate",
+      "nodes": [
+        "KR:decree:010817:20261209#200-4-7"
+      ],
+      "quote": "7. 상속으로 특정증권등을 취득하는 경우로서 상속인이 1인인 경우에는 단순승인이나 한정승인에 따라 상속이 확정되는 날, 상속인이 2인 이상인 경우에는 그 특정증권등과 관계되는 재산분할이 종료되는 날"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.ChangeEvent",
+      "nodes": [
+        "KR:decree:010817:20261209#200-4",
+        "KR:decree:010817:20261209#200-4-1",
+        "KR:decree:010817:20261209#200-4-2",
+        "KR:decree:010817:20261209#200-4-3",
+        "KR:decree:010817:20261209#200-4-4",
+        "KR:decree:010817:20261209#200-4-5",
+        "KR:decree:010817:20261209#200-4-6",
+        "KR:decree:010817:20261209#200-4-7",
+        "KR:decree:010817:20261209#200-4-8"
+      ],
+      "quote": "④ 주권상장법인의 임원이나 주요주주가 그 특정증권등의 소유상황의 변동을 보고하여야 하는 경우의 그 변동일은 다음 각 호와 같다. <개정 2013.8.27>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.changeReferenceDate",
+      "nodes": [
+        "KR:decree:010817:20261209#200-4",
+        "KR:decree:010817:20261209#200-4-1",
+        "KR:decree:010817:20261209#200-4-2",
+        "KR:decree:010817:20261209#200-4-3",
+        "KR:decree:010817:20261209#200-4-4",
+        "KR:decree:010817:20261209#200-4-5",
+        "KR:decree:010817:20261209#200-4-6",
+        "KR:decree:010817:20261209#200-4-7",
+        "KR:decree:010817:20261209#200-4-8"
+      ],
+      "quote": "④ 주권상장법인의 임원이나 주요주주가 그 특정증권등의 소유상황의 변동을 보고하여야 하는 경우의 그 변동일은 다음 각 호와 같다. <개정 2013.8.27>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.ChangeAmounts",
+      "nodes": [
+        "KR:decree:010817:20261209#200-5"
+      ],
+      "quote": "⑤ 법 제173조제1항 전단에서 \"대통령령으로 정하는 경미한 소유상황의 변동\"이란 증권선물위원회가 정하여 고시하는 바에 따라 산정된 특정증권등의 변동 수량이 1천주 미만이고, 그 취득 또는 처분금액이 1천만원 미만인 경우를 말한다. 다만, 직전 보고일 이후 증권선물위원회가 정하여 고시하는 바에 따라 산정된 특정증권등의 변동 수량의 합계가 1천주 이상이거나 그 취득 또는 처분금액의 합계액이 1천만원 이상인 경우는 제외한다. <신설 2013.8.27>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.minorOwnershipChange",
+      "nodes": [
+        "KR:decree:010817:20261209#200-5"
+      ],
+      "quote": "⑤ 법 제173조제1항 전단에서 \"대통령령으로 정하는 경미한 소유상황의 변동\"이란 증권선물위원회가 정하여 고시하는 바에 따라 산정된 특정증권등의 변동 수량이 1천주 미만이고, 그 취득 또는 처분금액이 1천만원 미만인 경우를 말한다. 다만, 직전 보고일 이후 증권선물위원회가 정하여 고시하는 바에 따라 산정된 특정증권등의 변동 수량의 합계가 1천주 이상이거나 그 취득 또는 처분금액의 합계액이 1천만원 이상인 경우는 제외한다. <신설 2013.8.27>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.UnavoidableFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#200-6",
+        "KR:decree:010817:20261209#200-6-1",
+        "KR:decree:010817:20261209#200-6-2",
+        "KR:decree:010817:20261209#200-6-3",
+        "KR:decree:010817:20261209#200-6-4"
+      ],
+      "quote": "⑥ 법 제173조제1항 후단에서 \"대통령령으로 정하는 부득이한 사유\"란 다음 각 호의 어느 하나에 해당하는 사유를 말한다. <신설 2013.8.27>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.unavoidableReason",
+      "nodes": [
+        "KR:decree:010817:20261209#200-6",
+        "KR:decree:010817:20261209#200-6-1",
+        "KR:decree:010817:20261209#200-6-2",
+        "KR:decree:010817:20261209#200-6-3",
+        "KR:decree:010817:20261209#200-6-4"
+      ],
+      "quote": "⑥ 법 제173조제1항 후단에서 \"대통령령으로 정하는 부득이한 사유\"란 다음 각 호의 어느 하나에 해당하는 사유를 말한다. <신설 2013.8.27>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.DesignatedInvestorFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#200-7",
+        "KR:decree:010817:20261209#200-7-1",
+        "KR:decree:010817:20261209#200-7-2"
+      ],
+      "quote": "⑦ 법 제173조제1항 후단에서 \"대통령령으로 정하는 자\"란 다음 각 호의 어느 하나에 해당하는 자로서 특정증권등의 보유 목적이 해당 법인의 경영권에 영향을 주기 위한 것(제154조제1항에 따른 것을 말한다)이 아닌 자를 말한다. <신설 2013.8.27, 2016.6.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.designatedInvestor",
+      "nodes": [
+        "KR:decree:010817:20261209#200-7",
+        "KR:decree:010817:20261209#200-7-1",
+        "KR:decree:010817:20261209#200-7-2"
+      ],
+      "quote": "⑦ 법 제173조제1항 후단에서 \"대통령령으로 정하는 자\"란 다음 각 호의 어느 하나에 해당하는 자로서 특정증권등의 보유 목적이 해당 법인의 경영권에 영향을 주기 위한 것(제154조제1항에 따른 것을 말한다)이 아닌 자를 말한다. <신설 2013.8.27, 2016.6.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.withinFollowingMonthTenth",
+      "nodes": [
+        "KR:decree:010817:20261209#200-8",
+        "KR:decree:010817:20261209#200-9-1",
+        "KR:decree:010817:20261209#200-9-2"
+      ],
+      "quote": "⑧ 법 제173조제1항 후단에 따라 주권상장법인의 임원 또는 주요주주는 제6항에 따른 사유로 특정증권등의 소유상황에 변동이 있는 경우 그 변동이 있었던 달의 다음 달 10일까지 그 변동내용을 보고할 수 있다. <신설 2013.8.27>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.unavoidableExtensionEligible",
+      "nodes": [
+        "KR:decree:010817:20261209#200-8",
+        "KR:decree:010817:20261209#200-6",
+        "KR:act:010513:20261209#173-1"
+      ],
+      "quote": "⑧ 법 제173조제1항 후단에 따라 주권상장법인의 임원 또는 주요주주는 제6항에 따른 사유로 특정증권등의 소유상황에 변동이 있는 경우 그 변동이 있었던 달의 다음 달 10일까지 그 변동내용을 보고할 수 있다. <신설 2013.8.27>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.unavoidableExtensionTimely",
+      "nodes": [
+        "KR:decree:010817:20261209#200-8"
+      ],
+      "quote": "⑧ 법 제173조제1항 후단에 따라 주권상장법인의 임원 또는 주요주주는 제6항에 따른 사유로 특정증권등의 소유상황에 변동이 있는 경우 그 변동이 있었던 달의 다음 달 10일까지 그 변동내용을 보고할 수 있다. <신설 2013.8.27>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.professionalExtensionEligible",
+      "nodes": [
+        "KR:decree:010817:20261209#200-9",
+        "KR:decree:010817:20261209#200-7",
+        "KR:act:010513:20261209#173-1"
+      ],
+      "quote": "⑨ 법 제173조제1항 후단에 따라 제7항에 해당하는 자는 특정증권등의 소유상황에 변동이 있는 경우 다음 각 호의 구분에 따른 날까지 그 변동내용을 보고할 수 있다. <신설 2013.8.27, 2020.1.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.professionalDeadlineReferenceMonth",
+      "nodes": [
+        "KR:decree:010817:20261209#200-9",
+        "KR:decree:010817:20261209#200-9-1",
+        "KR:decree:010817:20261209#200-9-2"
+      ],
+      "quote": "⑨ 법 제173조제1항 후단에 따라 제7항에 해당하는 자는 특정증권등의 소유상황에 변동이 있는 경우 다음 각 호의 구분에 따른 날까지 그 변동내용을 보고할 수 있다. <신설 2013.8.27, 2020.1.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.professionalExtensionTimely",
+      "nodes": [
+        "KR:decree:010817:20261209#200-9",
+        "KR:decree:010817:20261209#200-9-1",
+        "KR:decree:010817:20261209#200-9-2"
+      ],
+      "quote": "⑨ 법 제173조제1항 후단에 따라 제7항에 해당하는 자는 특정증권등의 소유상황에 변동이 있는 경우 다음 각 호의 구분에 따른 날까지 그 변동내용을 보고할 수 있다. <신설 2013.8.27, 2020.1.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.ReportingSubject",
+      "nodes": [
+        "KR:act:010513:20261209#173-1",
+        "KR:decree:010817:20261209#200-2",
+        "KR:decree:010817:20261209#200-3"
+      ],
+      "quote": "① 주권상장법인의 임원 또는 주요주주는 임원 또는 주요주주가 된 날부터 5일(대통령령으로 정하는 날은 산입하지 아니한다. 이하 이 조에서 같다) 이내에 누구의 명의로 하든지 자기의 계산으로 소유하고 있는 특정증권등의 소유상황을, 그 특정증권등의 소유상황에 변동이 있는 경우(대통령령으로 정하는 경미한 소유상황의 변동은 제외한다. 이하 이 조에서 같다)에는 그 변동이 있는 날부터 5일까지 그 내용을 대통령령으로 정하는 방법에 따라 각각 증권선물위원회와 거래소에 보고하여야 한다. 이 경우 대통령령으로 정하는 부득이한 사유에 따라 특정증권등의 소유상황에 변동이 있는 경우와 전문투자자 중 대통령령으로 정하는 자에 대하여는 그 보고 내용 및 시기를 대통령령으로 달리 정할 수 있다. <개정 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.reportingSubject",
+      "nodes": [
+        "KR:act:010513:20261209#173-1",
+        "KR:decree:010817:20261209#200-2"
+      ],
+      "quote": "① 주권상장법인의 임원 또는 주요주주는 임원 또는 주요주주가 된 날부터 5일(대통령령으로 정하는 날은 산입하지 아니한다. 이하 이 조에서 같다) 이내에 누구의 명의로 하든지 자기의 계산으로 소유하고 있는 특정증권등의 소유상황을, 그 특정증권등의 소유상황에 변동이 있는 경우(대통령령으로 정하는 경미한 소유상황의 변동은 제외한다. 이하 이 조에서 같다)에는 그 변동이 있는 날부터 5일까지 그 내용을 대통령령으로 정하는 방법에 따라 각각 증권선물위원회와 거래소에 보고하여야 한다. 이 경우 대통령령으로 정하는 부득이한 사유에 따라 특정증권등의 소유상황에 변동이 있는 경우와 전문투자자 중 대통령령으로 정하는 자에 대하여는 그 보고 내용 및 시기를 대통령령으로 달리 정할 수 있다. <개정 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.InitialReportFacts",
+      "nodes": [
+        "KR:act:010513:20261209#173-1"
+      ],
+      "quote": "① 주권상장법인의 임원 또는 주요주주는 임원 또는 주요주주가 된 날부터 5일(대통령령으로 정하는 날은 산입하지 아니한다. 이하 이 조에서 같다) 이내에 누구의 명의로 하든지 자기의 계산으로 소유하고 있는 특정증권등의 소유상황을, 그 특정증권등의 소유상황에 변동이 있는 경우(대통령령으로 정하는 경미한 소유상황의 변동은 제외한다. 이하 이 조에서 같다)에는 그 변동이 있는 날부터 5일까지 그 내용을 대통령령으로 정하는 방법에 따라 각각 증권선물위원회와 거래소에 보고하여야 한다. 이 경우 대통령령으로 정하는 부득이한 사유에 따라 특정증권등의 소유상황에 변동이 있는 경우와 전문투자자 중 대통령령으로 정하는 자에 대하여는 그 보고 내용 및 시기를 대통령령으로 달리 정할 수 있다. <개정 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.initialReportingRequired",
+      "nodes": [
+        "KR:act:010513:20261209#173-1",
+        "KR:decree:010817:20261209#200-3"
+      ],
+      "quote": "① 주권상장법인의 임원 또는 주요주주는 임원 또는 주요주주가 된 날부터 5일(대통령령으로 정하는 날은 산입하지 아니한다. 이하 이 조에서 같다) 이내에 누구의 명의로 하든지 자기의 계산으로 소유하고 있는 특정증권등의 소유상황을, 그 특정증권등의 소유상황에 변동이 있는 경우(대통령령으로 정하는 경미한 소유상황의 변동은 제외한다. 이하 이 조에서 같다)에는 그 변동이 있는 날부터 5일까지 그 내용을 대통령령으로 정하는 방법에 따라 각각 증권선물위원회와 거래소에 보고하여야 한다. 이 경우 대통령령으로 정하는 부득이한 사유에 따라 특정증권등의 소유상황에 변동이 있는 경우와 전문투자자 중 대통령령으로 정하는 자에 대하여는 그 보고 내용 및 시기를 대통령령으로 달리 정할 수 있다. <개정 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.OwnershipChangeFacts",
+      "nodes": [
+        "KR:act:010513:20261209#173-1"
+      ],
+      "quote": "① 주권상장법인의 임원 또는 주요주주는 임원 또는 주요주주가 된 날부터 5일(대통령령으로 정하는 날은 산입하지 아니한다. 이하 이 조에서 같다) 이내에 누구의 명의로 하든지 자기의 계산으로 소유하고 있는 특정증권등의 소유상황을, 그 특정증권등의 소유상황에 변동이 있는 경우(대통령령으로 정하는 경미한 소유상황의 변동은 제외한다. 이하 이 조에서 같다)에는 그 변동이 있는 날부터 5일까지 그 내용을 대통령령으로 정하는 방법에 따라 각각 증권선물위원회와 거래소에 보고하여야 한다. 이 경우 대통령령으로 정하는 부득이한 사유에 따라 특정증권등의 소유상황에 변동이 있는 경우와 전문투자자 중 대통령령으로 정하는 자에 대하여는 그 보고 내용 및 시기를 대통령령으로 달리 정할 수 있다. <개정 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.changeReportingRequired",
+      "nodes": [
+        "KR:act:010513:20261209#173-1",
+        "KR:decree:010817:20261209#200-5"
+      ],
+      "quote": "① 주권상장법인의 임원 또는 주요주주는 임원 또는 주요주주가 된 날부터 5일(대통령령으로 정하는 날은 산입하지 아니한다. 이하 이 조에서 같다) 이내에 누구의 명의로 하든지 자기의 계산으로 소유하고 있는 특정증권등의 소유상황을, 그 특정증권등의 소유상황에 변동이 있는 경우(대통령령으로 정하는 경미한 소유상황의 변동은 제외한다. 이하 이 조에서 같다)에는 그 변동이 있는 날부터 5일까지 그 내용을 대통령령으로 정하는 방법에 따라 각각 증권선물위원회와 거래소에 보고하여야 한다. 이 경우 대통령령으로 정하는 부득이한 사유에 따라 특정증권등의 소유상황에 변동이 있는 경우와 전문투자자 중 대통령령으로 정하는 자에 대하여는 그 보고 내용 및 시기를 대통령령으로 달리 정할 수 있다. <개정 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.changeReportingRequiredFromAmounts",
+      "nodes": [
+        "KR:act:010513:20261209#173-1",
+        "KR:decree:010817:20261209#200-5"
+      ],
+      "quote": "① 주권상장법인의 임원 또는 주요주주는 임원 또는 주요주주가 된 날부터 5일(대통령령으로 정하는 날은 산입하지 아니한다. 이하 이 조에서 같다) 이내에 누구의 명의로 하든지 자기의 계산으로 소유하고 있는 특정증권등의 소유상황을, 그 특정증권등의 소유상황에 변동이 있는 경우(대통령령으로 정하는 경미한 소유상황의 변동은 제외한다. 이하 이 조에서 같다)에는 그 변동이 있는 날부터 5일까지 그 내용을 대통령령으로 정하는 방법에 따라 각각 증권선물위원회와 거래소에 보고하여야 한다. 이 경우 대통령령으로 정하는 부득이한 사유에 따라 특정증권등의 소유상황에 변동이 있는 경우와 전문투자자 중 대통령령으로 정하는 자에 대하여는 그 보고 내용 및 시기를 대통령령으로 달리 정할 수 있다. <개정 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.ChangeTimingFacts",
+      "nodes": [
+        "KR:act:010513:20261209#173-1",
+        "KR:decree:010817:20261209#200-8",
+        "KR:decree:010817:20261209#200-9"
+      ],
+      "quote": "① 주권상장법인의 임원 또는 주요주주는 임원 또는 주요주주가 된 날부터 5일(대통령령으로 정하는 날은 산입하지 아니한다. 이하 이 조에서 같다) 이내에 누구의 명의로 하든지 자기의 계산으로 소유하고 있는 특정증권등의 소유상황을, 그 특정증권등의 소유상황에 변동이 있는 경우(대통령령으로 정하는 경미한 소유상황의 변동은 제외한다. 이하 이 조에서 같다)에는 그 변동이 있는 날부터 5일까지 그 내용을 대통령령으로 정하는 방법에 따라 각각 증권선물위원회와 거래소에 보고하여야 한다. 이 경우 대통령령으로 정하는 부득이한 사유에 따라 특정증권등의 소유상황에 변동이 있는 경우와 전문투자자 중 대통령령으로 정하는 자에 대하여는 그 보고 내용 및 시기를 대통령령으로 달리 정할 수 있다. <개정 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.changeReportTimely",
+      "nodes": [
+        "KR:act:010513:20261209#173-1",
+        "KR:decree:010817:20261209#200-8",
+        "KR:decree:010817:20261209#200-9"
+      ],
+      "quote": "① 주권상장법인의 임원 또는 주요주주는 임원 또는 주요주주가 된 날부터 5일(대통령령으로 정하는 날은 산입하지 아니한다. 이하 이 조에서 같다) 이내에 누구의 명의로 하든지 자기의 계산으로 소유하고 있는 특정증권등의 소유상황을, 그 특정증권등의 소유상황에 변동이 있는 경우(대통령령으로 정하는 경미한 소유상황의 변동은 제외한다. 이하 이 조에서 같다)에는 그 변동이 있는 날부터 5일까지 그 내용을 대통령령으로 정하는 방법에 따라 각각 증권선물위원회와 거래소에 보고하여야 한다. 이 경우 대통령령으로 정하는 부득이한 사유에 따라 특정증권등의 소유상황에 변동이 있는 경우와 전문투자자 중 대통령령으로 정하는 자에 대하여는 그 보고 내용 및 시기를 대통령령으로 달리 정할 수 있다. <개정 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.ReportSubmissionFacts",
+      "nodes": [
+        "KR:act:010513:20261209#173-1",
+        "KR:decree:010817:20261209#200-2",
+        "KR:decree:010817:20261209#200-10"
+      ],
+      "quote": "① 주권상장법인의 임원 또는 주요주주는 임원 또는 주요주주가 된 날부터 5일(대통령령으로 정하는 날은 산입하지 아니한다. 이하 이 조에서 같다) 이내에 누구의 명의로 하든지 자기의 계산으로 소유하고 있는 특정증권등의 소유상황을, 그 특정증권등의 소유상황에 변동이 있는 경우(대통령령으로 정하는 경미한 소유상황의 변동은 제외한다. 이하 이 조에서 같다)에는 그 변동이 있는 날부터 5일까지 그 내용을 대통령령으로 정하는 방법에 따라 각각 증권선물위원회와 거래소에 보고하여야 한다. 이 경우 대통령령으로 정하는 부득이한 사유에 따라 특정증권등의 소유상황에 변동이 있는 경우와 전문투자자 중 대통령령으로 정하는 자에 대하여는 그 보고 내용 및 시기를 대통령령으로 달리 정할 수 있다. <개정 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.reportSubmissionComplete",
+      "nodes": [
+        "KR:act:010513:20261209#173-1",
+        "KR:decree:010817:20261209#200-2",
+        "KR:decree:010817:20261209#200-10"
+      ],
+      "quote": "① 주권상장법인의 임원 또는 주요주주는 임원 또는 주요주주가 된 날부터 5일(대통령령으로 정하는 날은 산입하지 아니한다. 이하 이 조에서 같다) 이내에 누구의 명의로 하든지 자기의 계산으로 소유하고 있는 특정증권등의 소유상황을, 그 특정증권등의 소유상황에 변동이 있는 경우(대통령령으로 정하는 경미한 소유상황의 변동은 제외한다. 이하 이 조에서 같다)에는 그 변동이 있는 날부터 5일까지 그 내용을 대통령령으로 정하는 방법에 따라 각각 증권선물위원회와 거래소에 보고하여야 한다. 이 경우 대통령령으로 정하는 부득이한 사유에 따라 특정증권등의 소유상황에 변동이 있는 경우와 전문투자자 중 대통령령으로 정하는 자에 대하여는 그 보고 내용 및 시기를 대통령령으로 달리 정할 수 있다. <개정 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.retentionDurationSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#173-2"
+      ],
+      "quote": "② 증권선물위원회와 거래소는 제1항의 보고서를 3년간 갖추어 두고, 인터넷 홈페이지 등을 이용하여 공시하여야 한다. <개정 2009.2.3>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.RegistryFacts",
+      "nodes": [
+        "KR:act:010513:20261209#173-2"
+      ],
+      "quote": "② 증권선물위원회와 거래소는 제1항의 보고서를 3년간 갖추어 두고, 인터넷 홈페이지 등을 이용하여 공시하여야 한다. <개정 2009.2.3>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.registryRequirementsSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#173-2"
+      ],
+      "quote": "② 증권선물위원회와 거래소는 제1항의 보고서를 3년간 갖추어 두고, 인터넷 홈페이지 등을 이용하여 공시하여야 한다. <개정 2009.2.3>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.changeReportTimelyFromRules",
+      "nodes": [
+        "KR:act:010513:20261209#173-1",
+        "KR:decree:010817:20261209#200-1",
+        "KR:decree:010817:20261209#200-6",
+        "KR:decree:010817:20261209#200-7",
+        "KR:decree:010817:20261209#200-8",
+        "KR:decree:010817:20261209#200-9",
+        "KR:decree:010817:20261209#200-9-1",
+        "KR:decree:010817:20261209#200-9-2"
+      ],
+      "quote": "① 주권상장법인의 임원 또는 주요주주는 임원 또는 주요주주가 된 날부터 5일(대통령령으로 정하는 날은 산입하지 아니한다. 이하 이 조에서 같다) 이내에 누구의 명의로 하든지 자기의 계산으로 소유하고 있는 특정증권등의 소유상황을, 그 특정증권등의 소유상황에 변동이 있는 경우(대통령령으로 정하는 경미한 소유상황의 변동은 제외한다. 이하 이 조에서 같다)에는 그 변동이 있는 날부터 5일까지 그 내용을 대통령령으로 정하는 방법에 따라 각각 증권선물위원회와 거래소에 보고하여야 한다. 이 경우 대통령령으로 정하는 부득이한 사유에 따라 특정증권등의 소유상황에 변동이 있는 경우와 전문투자자 중 대통령령으로 정하는 자에 대하여는 그 보고 내용 및 시기를 대통령령으로 달리 정할 수 있다. <개정 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.OwnershipReportFields.reporter",
+      "nodes": [
+        "KR:decree:010817:20261209#200-2-1"
+      ],
+      "quote": "1. 보고자"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.OwnershipReportFields.listedIssuer",
+      "nodes": [
+        "KR:decree:010817:20261209#200-2-2"
+      ],
+      "quote": "2. 해당 주권상장법인"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.OwnershipReportFields.holdingsAndChangesByType",
+      "nodes": [
+        "KR:decree:010817:20261209#200-2-3"
+      ],
+      "quote": "3. 특정증권등의 종류별 소유현황 및 그 변동에 관한 사항"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.UnavoidableFacts.stockDividend",
+      "nodes": [
+        "KR:decree:010817:20261209#200-6-1"
+      ],
+      "quote": "1. 주식배당"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.UnavoidableFacts.reserveCapitalization",
+      "nodes": [
+        "KR:decree:010817:20261209#200-6-2"
+      ],
+      "quote": "2. 준비금의 자본전입"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.UnavoidableFacts.stockSplitOrConsolidation",
+      "nodes": [
+        "KR:decree:010817:20261209#200-6-3"
+      ],
+      "quote": "3. 주식의 분할 또는 병합"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.UnavoidableFacts.capitalReduction",
+      "nodes": [
+        "KR:decree:010817:20261209#200-6-4"
+      ],
+      "quote": "4. 자본의 감소"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.DesignatedInvestorFacts.art10Para1Item1Or2",
+      "nodes": [
+        "KR:decree:010817:20261209#200-7-1"
+      ],
+      "quote": "1. 제10조제1항제1호ㆍ제2호의 어느 하나에 해당하는 자"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.DesignatedInvestorFacts.art10Para3Item1Through14Except5And13",
+      "nodes": [
+        "KR:decree:010817:20261209#200-7-2"
+      ],
+      "quote": "2. 제10조제3항제1호부터 제14호까지(제5호 및 제13호는 제외한다)의 어느 하나에 해당하는 자"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.InitialEvent.electedAtGeneralMeeting",
+      "nodes": [
+        "KR:decree:010817:20261209#200-3-1"
+      ],
+      "quote": "1. 주권상장법인의 임원이 아니었던 자가 해당 주주총회에서 임원으로 선임된 경우: 그 선임일"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.InitialEvent.commercialActPosition",
+      "nodes": [
+        "KR:decree:010817:20261209#200-3-2"
+      ],
+      "quote": "2. 「상법」 제401조의2제1항 각 호의 자인 경우: 해당 지위를 갖게 된 날"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.InitialEvent.becameMajorByAcquisition",
+      "nodes": [
+        "KR:decree:010817:20261209#200-3-3"
+      ],
+      "quote": "3. 주권상장법인이 발행한 주식의 취득 등으로 해당 법인의 주요주주가 된 경우: 그 취득 등을 한 날"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.InitialEvent.issuerListed",
+      "nodes": [
+        "KR:decree:010817:20261209#200-3-4"
+      ],
+      "quote": "4. 주권비상장법인이 발행한 주권이 증권시장에 상장된 경우: 그 상장일"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.InitialEvent.unlistedOfficerOrMajorByReorganization",
+      "nodes": [
+        "KR:decree:010817:20261209#200-3-5"
+      ],
+      "quote": "5. 주권비상장법인의 임원(「상법」 제401조의2제1항 각 호의 자를 포함한다. 이하 이 조에서 같다) 또는 주요주주가 합병, 분할합병 또는 주식의 포괄적 교환ㆍ이전으로 주권상장법인의 임원이나 주요주주가 된 경우: 그 합병, 분할합병 또는 주식의 포괄적 교환ㆍ이전으로 인하여 발행된 주식의 상장일"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.ChangeEvent.marketTrade",
+      "nodes": [
+        "KR:decree:010817:20261209#200-4-1"
+      ],
+      "quote": "1. 증권시장(다자간매매체결회사에서의 거래를 포함한다. 이하 이 항에서 같다)이나 파생상품시장에서 특정증권등을 매매한 경우에는 그 결제일"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.ChangeEvent.offMarketBuy",
+      "nodes": [
+        "KR:decree:010817:20261209#200-4-2"
+      ],
+      "quote": "2. 증권시장이나 파생상품시장 외에서 특정증권등을 매수한 경우에는 대금을 지급하는 날과 특정증권등을 인도받는 날 중 먼저 도래하는 날"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.ChangeEvent.offMarketSell",
+      "nodes": [
+        "KR:decree:010817:20261209#200-4-3"
+      ],
+      "quote": "3. 증권시장이나 파생상품시장 외에서 특정증권등을 매도한 경우에는 대금을 수령하는 날과 특정증권등을 인도하는 날 중 먼저 도래하는 날"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.ChangeEvent.paidCapitalIncrease",
+      "nodes": [
+        "KR:decree:010817:20261209#200-4-4"
+      ],
+      "quote": "4. 유상증자로 배정되는 신주를 취득하는 경우에는 주금납입일의 다음날"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.ChangeEvent.borrow",
+      "nodes": [
+        "KR:decree:010817:20261209#200-4-5"
+      ],
+      "quote": "5. 특정증권등을 차입하는 경우에는 그 특정증권등을 인도받는 날, 상환하는 경우에는 그 특정증권등을 인도하는 날"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.ChangeEvent.repay",
+      "nodes": [
+        "KR:decree:010817:20261209#200-4-5"
+      ],
+      "quote": "5. 특정증권등을 차입하는 경우에는 그 특정증권등을 인도받는 날, 상환하는 경우에는 그 특정증권등을 인도하는 날"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.ChangeEvent.receiveGift",
+      "nodes": [
+        "KR:decree:010817:20261209#200-4-6"
+      ],
+      "quote": "6. 특정증권등을 증여받는 경우에는 그 특정증권등을 인도받는 날, 증여하는 경우에는 그 특정증권등을 인도하는 날"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.ChangeEvent.giveGift",
+      "nodes": [
+        "KR:decree:010817:20261209#200-4-6"
+      ],
+      "quote": "6. 특정증권등을 증여받는 경우에는 그 특정증권등을 인도받는 날, 증여하는 경우에는 그 특정증권등을 인도하는 날"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.ChangeEvent.inheritance",
+      "nodes": [
+        "KR:decree:010817:20261209#200-4-7"
+      ],
+      "quote": "7. 상속으로 특정증권등을 취득하는 경우로서 상속인이 1인인 경우에는 단순승인이나 한정승인에 따라 상속이 확정되는 날, 상속인이 2인 이상인 경우에는 그 특정증권등과 관계되는 재산분할이 종료되는 날"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.ChangeEvent.other",
+      "nodes": [
+        "KR:decree:010817:20261209#200-4-8"
+      ],
+      "quote": "8. 제1호부터 제7호까지 외의 경우에는 「민법」ㆍ「상법」 등 관련 법률에 따라 해당 법률행위 등의 효력이 발생하는 날"
+    }
+  ],
+  "assumptions": [
+    {
+      "lean_name": "KR.Act_010513.Art_173.excludedReportDay",
+      "node": "KR:decree:010817:20261209#200-1",
+      "what": "각 날짜가 시행령 제153조제1항 각 호에 해당하는지는 외부에서 판정한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.reportableDayCount",
+      "node": "KR:act:010513:20261209#173-1",
+      "what": "기준일부터 실제 보고일까지 법정 기간 계산에 포함될 날짜들의 목록(각 값은 제외일 해당성)을 입력받는다. 기산일 산정은 외부."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.InitialEvent",
+      "node": "KR:decree:010817:20261209#200-3",
+      "what": "사건 유형을 해당 호의 사실관계로 분류하고 날짜는 연속된 일련번호(Nat)로 입력한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.InitialEvent",
+      "node": "KR:decree:010817:20261209#200-3-2",
+      "what": "상법 제401조의2제1항 각 호 해당성은 외부 판단."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.ChangeEvent",
+      "node": "KR:decree:010817:20261209#200-4",
+      "what": "해당 호의 사실관계를 분류하고 같은 기준의 연속 일련번호로 날짜를 입력한다. 제1호는 다자간매매체결회사 거래를 포함."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.inheritanceChangeDate",
+      "node": "KR:decree:010817:20261209#200-4-7",
+      "what": "단순승인·한정승인에 따른 확정일 및 관련 재산분할 종료일을 입력."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.ChangeEvent",
+      "node": "KR:decree:010817:20261209#200-4-8",
+      "what": "민법·상법 등 관련 법률에 따른 효력발생일은 외부 계산."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.ChangeAmounts",
+      "node": "KR:decree:010817:20261209#200-5",
+      "what": "고시의 산정 방법에 따른 비음수 변동 수량, 취득·처분금액(원), 직전 보고일부터 해당 변동까지의 합계 결과를 입력."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.DesignatedInvestorFacts",
+      "node": "KR:decree:010817:20261209#200-7-1",
+      "what": "제10조제1항제1호·제2호 해당성은 외부 판정."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.DesignatedInvestorFacts",
+      "node": "KR:decree:010817:20261209#200-7-2",
+      "what": "제10조제3항의 열거 범위 및 제외 호 적용 후 해당성은 외부 판정."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.DesignatedInvestorFacts",
+      "node": "KR:decree:010817:20261209#200-7",
+      "what": "경영권 영향 목적은 제154조제1항에 따른 해당성을 입력."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.professionalDeadlineReferenceMonth",
+      "node": "KR:decree:010817:20261209#200-9-1",
+      "what": "해당 분기의 마지막 달과 변동 월을 동일한 연속 월 일련번호로 입력한다. 단순투자 목적은 외부 사실."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.withinFollowingMonthTenth",
+      "node": "KR:decree:010817:20261209#200-8",
+      "what": "변동 월과 해당 보고 월은 연도 경계를 포함하는 연속 월 일련번호, 보고 일자는 유효한 달력상 일자. 해당 변동을 보고하는 날만 비교."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.ReportingSubject",
+      "node": "KR:act:010513:20261209#173-1",
+      "what": "임원·주요주주 및 상법상 포함 임원에 해당하는 사실을 외부에서 입력."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.InitialReportFacts",
+      "node": "KR:act:010513:20261209#173-1",
+      "what": "임원 또는 주요주주가 된 사건의 발생을 입력. 소유 수량이 0인 경우를 제외한다는 조건은 추가하지 않음."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.OwnershipChangeFacts",
+      "node": "KR:act:010513:20261209#173-1",
+      "what": "특정증권등 해당 여부 및 누구의 명의든 자기 계산으로 소유하는 상황의 변동을 사실로 입력."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.ChangeTimingFacts",
+      "node": "KR:act:010513:20261209#173-1",
+      "what": "regularTimely, unavoidableEligible, unavoidableTimely, professionalEligible, professionalTimely에는 각각 대응 판정의 결과를 입력. 특례는 각각 독립된 허용 경로."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.ReportSubmissionFacts",
+      "node": "KR:decree:010817:20261209#200-10",
+      "what": "고시의 서식·작성방법 충족 여부는 외부 입력."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.retentionDurationSatisfied",
+      "node": "KR:act:010513:20261209#173-2",
+      "what": "보고서의 실제 보존 기간을 완전히 경과한 연수로 외부 계산한다. 계속 보존 중인 보고서의 미래 보존을 예단하지 않는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.RegistryFacts",
+      "node": "KR:act:010513:20261209#173-2",
+      "what": "각 기관의 3년 보존 충족 여부(완료 기간에는 retentionDurationSatisfied 결과) 및 홈페이지 등 공시 사실을 입력."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.changeReportTimelyFromRules",
+      "node": "KR:act:010513:20261209#173-1",
+      "what": "All timing inputs refer to the same required ownership-change report; calendar period computation and externally defined classifications are supplied by the caller."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_173.changeReportTimelyFromRules",
+      "node": "KR:decree:010817:20261209#200-9",
+      "what": "제9항의 「제7항에 해당하는 자」에 법 제173조제1항 전단의 주체 칸(subject)을 함께 걸었다. 제8항 글에는 「주권상장법인의 임원 또는 주요주주는」이 있고 제9항 글에는 그 구절이 없다. 나 쪽 본문은 제9항에 주체 칸을 걸지 않았다."
+    }
+  ],
+  "numbers_not_from_text": [],
+  "review_queue": [
+    {
+      "type": "deadline_mismatch",
+      "status": "검토 대기",
+      "nodes": [
+        "KR:decree:010817:20261209#200-8",
+        "KR:decree:010817:20261209#200-9-1"
+      ],
+      "quotes": [
+        "⑧ 법 제173조제1항 후단에 따라 주권상장법인의 임원 또는 주요주주는 제6항에 따른 사유로 특정증권등의 소유상황에 변동이 있는 경우 그 변동이 있었던 달의 다음 달 10일까지 그 변동내용을 보고할 수 있다. <신설 2013.8.27>",
+        "1. 단순투자 목적인 경우: 그 변동이 있었던 분기의 마지막 달의 다음 달 10일"
+      ]
+    },
+    {
+      "type": "scope_gap",
+      "status": "검토 대기",
+      "nodes": [
+        "KR:decree:010817:20261209#200-8",
+        "KR:decree:010817:20261209#200-9"
+      ],
+      "quotes": [
+        "⑧ 법 제173조제1항 후단에 따라 주권상장법인의 임원 또는 주요주주는 제6항에 따른 사유로 특정증권등의 소유상황에 변동이 있는 경우 그 변동이 있었던 달의 다음 달 10일까지 그 변동내용을 보고할 수 있다. <신설 2013.8.27>",
+        "⑨ 법 제173조제1항 후단에 따라 제7항에 해당하는 자는 특정증권등의 소유상황에 변동이 있는 경우 다음 각 호의 구분에 따른 날까지 그 변동내용을 보고할 수 있다. <신설 2013.8.27, 2020.1.29>"
+      ],
+      "found_by": "따로 옮겨 비교(가 쪽과 나 쪽의 본문이 subject=false 입력에서 갈림: KR.Act_010513.Art_173.changeReportTimelyFromRules)"
+    }
+  ],
+  "test_inputs": [],
+  "field_spans": [
+    {
+      "field": "OwnershipReportFields.reporter",
+      "node": "KR:decree:010817:20261209#200-2-1",
+      "span": "보고자"
+    },
+    {
+      "field": "OwnershipReportFields.listedIssuer",
+      "node": "KR:decree:010817:20261209#200-2-2",
+      "span": "해당 주권상장법인"
+    },
+    {
+      "field": "OwnershipReportFields.holdingsAndChangesByType",
+      "node": "KR:decree:010817:20261209#200-2-3",
+      "span": "특정증권등의 종류별 소유현황 및 그 변동에 관한 사항"
+    },
+    {
+      "field": "ChangeAmounts.specificSecuritiesChangeQuantityCalculatedUnderNotice",
+      "node": "KR:decree:010817:20261209#200-5",
+      "span": "증권선물위원회가 정하여 고시하는 바에 따라 산정된 특정증권등의 변동 수량"
+    },
+    {
+      "field": "ChangeAmounts.amountWon",
+      "node": "KR:decree:010817:20261209#200-5",
+      "span": "그 취득 또는 처분금액"
+    },
+    {
+      "field": "ChangeAmounts.cumulativeSpecificSecuritiesChangeQuantityCalculatedUnderNoticeSinceLastReport",
+      "node": "KR:decree:010817:20261209#200-5",
+      "span": "직전 보고일 이후 증권선물위원회가 정하여 고시하는 바에 따라 산정된 특정증권등의 변동 수량의 합계"
+    },
+    {
+      "field": "ChangeAmounts.cumulativeAmountWonSinceLastReport",
+      "node": "KR:decree:010817:20261209#200-5",
+      "span": "직전 보고일 이후 증권선물위원회가 정하여 고시하는 바에 따라 산정된 특정증권등의 변동 수량의 합계가 1천주 이상이거나 그 취득 또는 처분금액의 합계액이 1천만원 이상인 경우"
+    },
+    {
+      "field": "UnavoidableFacts.stockDividend",
+      "node": "KR:decree:010817:20261209#200-6-1",
+      "span": "주식배당"
+    },
+    {
+      "field": "UnavoidableFacts.reserveCapitalization",
+      "node": "KR:decree:010817:20261209#200-6-2",
+      "span": "준비금의 자본전입"
+    },
+    {
+      "field": "UnavoidableFacts.stockSplitOrConsolidation",
+      "node": "KR:decree:010817:20261209#200-6-3",
+      "span": "주식의 분할 또는 병합"
+    },
+    {
+      "field": "UnavoidableFacts.capitalReduction",
+      "node": "KR:decree:010817:20261209#200-6-4",
+      "span": "자본의 감소"
+    },
+    {
+      "field": "DesignatedInvestorFacts.art10Para1Item1Or2",
+      "node": "KR:decree:010817:20261209#200-7-1",
+      "span": "제10조제1항제1호ㆍ제2호의 어느 하나에 해당하는 자"
+    },
+    {
+      "field": "DesignatedInvestorFacts.art10Para3Item1Through14Except5And13",
+      "node": "KR:decree:010817:20261209#200-7-2",
+      "span": "제10조제3항제1호부터 제14호까지(제5호 및 제13호는 제외한다)의 어느 하나에 해당하는 자"
+    },
+    {
+      "field": "DesignatedInvestorFacts.controlInfluencePurposeArt154",
+      "node": "KR:decree:010817:20261209#200-7",
+      "span": "해당 법인의 경영권에 영향을 주기 위한 것(제154조제1항에 따른 것을 말한다)"
+    },
+    {
+      "field": "ReportingSubject.listedIssuer",
+      "node": "KR:act:010513:20261209#173-1",
+      "span": "주권상장법인"
+    },
+    {
+      "field": "ReportingSubject.officer",
+      "node": "KR:decree:010817:20261209#200-2",
+      "span": "주권상장법인의 임원(「상법」 제401조의2제1항 각 호의 자를 포함한다)"
+    },
+    {
+      "field": "ReportingSubject.commercialActArt401TwoPara1ItemPerson",
+      "node": "KR:decree:010817:20261209#200-2",
+      "span": "「상법」 제401조의2제1항 각 호의 자"
+    },
+    {
+      "field": "ReportingSubject.majorShareholder",
+      "node": "KR:act:010513:20261209#173-1",
+      "span": "주권상장법인의 임원 또는 주요주주"
+    },
+    {
+      "field": "InitialReportFacts.subject",
+      "node": "KR:decree:010817:20261209#200-2",
+      "span": "주권상장법인의 임원(「상법」 제401조의2제1항 각 호의 자를 포함한다) 또는 주요주주"
+    },
+    {
+      "field": "InitialReportFacts.becameOfficerOrMajor",
+      "node": "KR:act:010513:20261209#173-1",
+      "span": "임원 또는 주요주주가 된 날"
+    },
+    {
+      "field": "OwnershipChangeFacts.subject",
+      "node": "KR:decree:010817:20261209#200-2",
+      "span": "주권상장법인의 임원(「상법」 제401조의2제1항 각 호의 자를 포함한다) 또는 주요주주"
+    },
+    {
+      "field": "OwnershipChangeFacts.specificSecuritiesOwnAccountChanged",
+      "node": "KR:act:010513:20261209#173-1",
+      "span": "누구의 명의로 하든지 자기의 계산으로 소유하고 있는 특정증권등의 소유상황"
+    },
+    {
+      "field": "OwnershipChangeFacts.specificSecuritiesOwnAccountChanged",
+      "node": "KR:act:010513:20261209#173-1",
+      "span": "그 특정증권등의 소유상황에 변동이 있는 경우(대통령령으로 정하는 경미한 소유상황의 변동은 제외한다. 이하 이 조에서 같다)"
+    },
+    {
+      "field": "ChangeTimingFacts.regularTimely",
+      "node": "KR:act:010513:20261209#173-1",
+      "span": "5일(대통령령으로 정하는 날은 산입하지 아니한다. 이하 이 조에서 같다)"
+    },
+    {
+      "field": "ChangeTimingFacts.regularTimely",
+      "node": "KR:act:010513:20261209#173-1",
+      "span": "그 변동이 있는 날부터 5일까지"
+    },
+    {
+      "field": "ChangeTimingFacts.regularTimely",
+      "node": "KR:decree:010817:20261209#200-1",
+      "span": "제153조제1항 각 호의 날"
+    },
+    {
+      "field": "ChangeTimingFacts.unavoidableEligible",
+      "node": "KR:act:010513:20261209#173-1",
+      "span": "대통령령으로 정하는 부득이한 사유에 따라 특정증권등의 소유상황에 변동이 있는 경우"
+    },
+    {
+      "field": "ChangeTimingFacts.unavoidableEligible",
+      "node": "KR:decree:010817:20261209#200-8",
+      "span": "주권상장법인의 임원 또는 주요주주는 제6항에 따른 사유로 특정증권등의 소유상황에 변동이 있는 경우"
+    },
+    {
+      "field": "ChangeTimingFacts.unavoidableTimely",
+      "node": "KR:decree:010817:20261209#200-8",
+      "span": "그 변동이 있었던 달의 다음 달 10일까지"
+    },
+    {
+      "field": "ChangeTimingFacts.professionalEligible",
+      "node": "KR:act:010513:20261209#173-1",
+      "span": "전문투자자 중 대통령령으로 정하는 자"
+    },
+    {
+      "field": "ChangeTimingFacts.professionalEligible",
+      "node": "KR:decree:010817:20261209#200-7",
+      "span": "다음 각 호의 어느 하나에 해당하는 자로서 특정증권등의 보유 목적이 해당 법인의 경영권에 영향을 주기 위한 것(제154조제1항에 따른 것을 말한다)이 아닌 자"
+    },
+    {
+      "field": "ChangeTimingFacts.professionalEligible",
+      "node": "KR:decree:010817:20261209#200-9",
+      "span": "제7항에 해당하는 자는 특정증권등의 소유상황에 변동이 있는 경우"
+    },
+    {
+      "field": "ChangeTimingFacts.professionalTimely",
+      "node": "KR:decree:010817:20261209#200-9",
+      "span": "다음 각 호의 구분에 따른 날까지"
+    },
+    {
+      "field": "ChangeTimingFacts.professionalTimely",
+      "node": "KR:decree:010817:20261209#200-9-1",
+      "span": "단순투자 목적인 경우: 그 변동이 있었던 분기의 마지막 달의 다음 달 10일"
+    },
+    {
+      "field": "ChangeTimingFacts.professionalTimely",
+      "node": "KR:decree:010817:20261209#200-9-2",
+      "span": "단순투자 목적이 아닌 경우: 그 변동이 있었던 달의 다음 달 10일"
+    },
+    {
+      "field": "ReportSubmissionFacts.sentToSecuritiesFuturesCommission",
+      "node": "KR:act:010513:20261209#173-1",
+      "span": "각각 증권선물위원회와 거래소에 보고하여야 한다"
+    },
+    {
+      "field": "ReportSubmissionFacts.sentToExchange",
+      "node": "KR:act:010513:20261209#173-1",
+      "span": "각각 증권선물위원회와 거래소에 보고하여야 한다"
+    },
+    {
+      "field": "ReportSubmissionFacts.includesOwnAccountSpecificSecuritiesSituationOrChange",
+      "node": "KR:act:010513:20261209#173-1",
+      "span": "누구의 명의로 하든지 자기의 계산으로 소유하고 있는 특정증권등의 소유상황"
+    },
+    {
+      "field": "ReportSubmissionFacts.includesOwnAccountSpecificSecuritiesSituationOrChange",
+      "node": "KR:act:010513:20261209#173-1",
+      "span": "그 특정증권등의 소유상황에 변동이 있는 경우(대통령령으로 정하는 경미한 소유상황의 변동은 제외한다. 이하 이 조에서 같다)에는 그 변동이 있는 날부터 5일까지 그 내용을"
+    },
+    {
+      "field": "ReportSubmissionFacts.noticeMethodSatisfied",
+      "node": "KR:act:010513:20261209#173-1",
+      "span": "대통령령으로 정하는 방법에 따라"
+    },
+    {
+      "field": "ReportSubmissionFacts.noticeMethodSatisfied",
+      "node": "KR:decree:010817:20261209#200-10",
+      "span": "제2항에 따른 보고서의 서식과 작성방법 등에 관하여 필요한 사항은 증권선물위원회가 정하여 고시한다"
+    },
+    {
+      "field": "RegistryFacts.commissionRetainedForRequiredPeriod",
+      "node": "KR:act:010513:20261209#173-2",
+      "span": "증권선물위원회와 거래소는 제1항의 보고서를 3년간 갖추어 두고"
+    },
+    {
+      "field": "RegistryFacts.exchangeRetainedForRequiredPeriod",
+      "node": "KR:act:010513:20261209#173-2",
+      "span": "증권선물위원회와 거래소는 제1항의 보고서를 3년간 갖추어 두고"
+    },
+    {
+      "field": "RegistryFacts.commissionDisclosedViaWebsiteOrSimilar",
+      "node": "KR:act:010513:20261209#173-2",
+      "span": "증권선물위원회와 거래소는 제1항의 보고서를 3년간 갖추어 두고, 인터넷 홈페이지 등을 이용하여 공시하여야 한다"
+    },
+    {
+      "field": "RegistryFacts.exchangeDisclosedViaWebsiteOrSimilar",
+      "node": "KR:act:010513:20261209#173-2",
+      "span": "증권선물위원회와 거래소는 제1항의 보고서를 3년간 갖추어 두고, 인터넷 홈페이지 등을 이용하여 공시하여야 한다"
+    }
+  ]
+}

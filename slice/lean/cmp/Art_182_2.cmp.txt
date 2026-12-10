@@ -1,0 +1,22 @@
+CMP crossSaleAgreement inputs=8 diff=0 exhaustive=true
+CMP crossSaleRegistrationScope inputs=32 diff=0 exhaustive=true
+CMP equityAtLeastMillionUsd inputs=9 diff=0 exhaustive=false
+CMP designatedPersonnelAtLeastOne inputs=7 diff=0 exhaustive=false
+CMP managedAssetsAtLeastFiveHundredMillionUsd inputs=9 diff=0 exhaustive=false
+CMP personnelRequirements inputs=8 diff=0 exhaustive=true
+CMP equityRequirements inputs=32 diff=0 exhaustive=true
+CMP decreeOperatorRequirements inputs=256 diff=1 exhaustive=true
+DIFF decreeOperatorRequirements A=false B=true input=f={isManagerOfTrustOrSilentPartnershipOrInvestmentCompanyEtcOperatingCrossSaleFund=false, equityAtLeastMillionUsd=true, equityMeetsFscNotifiedAmount=true, lastFiscalYearEndManagedAssetsAtLeastFiveHundredMillionUsdCalculatedByFscMethod=true, meetsFscNotifiedOrganizationAndEstablishmentAndOperationStandards=true}; p={representativeDirectorOrInsideDirectorOrEquivalentOfficerOfRelevantTrustOrSilentPartnershipFundManagerOrInvestmentCompanyEtcHasFinancialServicesExperience=true, atLeastOneOfficerOrInvestmentManagementPersonnelWithFinancialServicesExperienceDesignatedWithCrossSaleFundInvestmentDecisionAuthorityOrSupervisoryResponsibility=true, meetsFscNotifiedOfficerAndManagementPersonnelNumberAndExperienceStandards=true}
+CMP goldCertificate inputs=4 diff=0 exhaustive=true
+CMP permittedAssetOrMethod inputs=512 diff=0 exhaustive=true
+CMP decreeFundRequirements inputs=8 diff=0 exhaustive=true
+CMP crossSaleRegistrationRequirements inputs=4096 diff=0 exhaustive=true
+CMP crossSaleRegistrationEligible inputs=308 diff=0 exhaustive=false
+CMP decreeChangeException inputs=4 diff=0 exhaustive=true
+CMP withinTwoWeeks inputs=5 diff=0 exhaustive=false
+CMP changeRegistrationRequired inputs=128 diff=0 exhaustive=true
+CMP changeRegistrationDutySatisfied inputs=128 diff=0 exhaustive=true
+CMP decreeApplicationProcedureSatisfied inputs=32 diff=0 exhaustive=true
+CMP crossSaleProcedureSatisfied inputs=32 diff=0 exhaustive=true
+CMP uniqueRegistrationNumberDutySatisfied inputs=4 diff=0 exhaustive=true
+CMP_TOTAL functions=20 compared=20 skipped=0 with_diff=1

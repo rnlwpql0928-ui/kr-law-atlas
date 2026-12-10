@@ -1,0 +1,91 @@
+field	node	span
+ProductFacts.listedSecurity	KR:act:010513:20261209#178_2-1	증권시장에 상장된 증권(제174조제1항에 따른 상장예정법인등이 발행한 증권을 포함한다)
+ProductFacts.listedSecurity	KR:act:010513:20261209#178_2-2	상장증권
+ProductFacts.securityIssuedByPlannedListingEntityEtcUnderArticle174Para1	KR:act:010513:20261209#178_2-1	제174조제1항에 따른 상장예정법인등이 발행한 증권
+ProductFacts.exchangeTradedDerivative	KR:act:010513:20261209#178_2-1	장내파생상품
+ProductFacts.exchangeTradedDerivative	KR:act:010513:20261209#178_2-2	장내파생상품
+ProductFacts.derivativeUnderlyingListedSecurityOrSecurityIssuedByPlannedListingEntityEtc	KR:act:010513:20261209#178_2-1	증권시장에 상장된 증권(제174조제1항에 따른 상장예정법인등이 발행한 증권을 포함한다)이나 장내파생상품 또는 이를 기초자산으로 하는 파생상품
+ProductFacts.derivativeUnderlyingExchangeTradedDerivative	KR:act:010513:20261209#178_2-1	증권시장에 상장된 증권(제174조제1항에 따른 상장예정법인등이 발행한 증권을 포함한다)이나 장내파생상품 또는 이를 기초자산으로 하는 파생상품
+InformationFacts.possibleMaterialEffectOnDecisionWhetherToTradeDesignatedProduct	KR:act:010513:20261209#178_2-1-2-1	그 정보가 지정 금융투자상품의 매매등 여부 또는 매매등의 조건에 중대한 영향을 줄 가능성이 있을 것
+InformationFacts.possibleMaterialEffectOnTermsOfDesignatedProductTrade	KR:act:010513:20261209#178_2-1-2-1	그 정보가 지정 금융투자상품의 매매등 여부 또는 매매등의 조건에 중대한 영향을 줄 가능성이 있을 것
+InformationFacts.factUnknownToInvestors	KR:act:010513:20261209#178_2-1-2-2	투자자들이 알지 못하는 사실에 관한 정보
+InformationFacts.beforeDisclosureAccessibleToUnspecifiedMany	KR:act:010513:20261209#178_2-1-2-2	불특정 다수인이 알 수 있도록 공개되기 전일 것
+ActorFacts.fromPersonUnderAnyItemOfArticle174	KR:act:010513:20261209#178_2-1-1-1	제174조 각 항 각 호의 어느 하나에 해당하는 자로부터 나온 미공개중요정보 또는 미공개정보
+ActorFacts.isUndisclosedMaterialInformation	KR:act:010513:20261209#178_2-1-1-1	제174조 각 항 각 호의 어느 하나에 해당하는 자로부터 나온 미공개중요정보 또는 미공개정보
+ActorFacts.isUndisclosedInformation	KR:act:010513:20261209#178_2-1-1-1	제174조 각 항 각 호의 어느 하나에 해당하는 자로부터 나온 미공개중요정보 또는 미공개정보
+ActorFacts.knowsThatOriginAndNature	KR:act:010513:20261209#178_2-1-1-1	제174조 각 항 각 호의 어느 하나에 해당하는 자로부터 나온 미공개중요정보 또는 미공개정보인 정을 알면서
+ActorFacts.knowsThatOriginAndNature	KR:act:010513:20261209#178_2-1-1-4	나목 또는 다목의 어느 하나에 해당하는 자로부터 나온 정보인 정을 알면서
+ActorFacts.received	KR:act:010513:20261209#178_2-1-1-1	제174조 각 항 각 호의 어느 하나에 해당하는 자로부터 나온 미공개중요정보 또는 미공개정보인 정을 알면서 이를 받거나 전득(轉得)한 자
+ActorFacts.received	KR:act:010513:20261209#178_2-1-1-4	나목 또는 다목의 어느 하나에 해당하는 자로부터 나온 정보인 정을 알면서 이를 받거나 전득한 자
+ActorFacts.acquiredIndirectly	KR:act:010513:20261209#178_2-1-1-1	제174조 각 항 각 호의 어느 하나에 해당하는 자로부터 나온 미공개중요정보 또는 미공개정보인 정을 알면서 이를 받거나 전득(轉得)한 자
+ActorFacts.acquiredIndirectly	KR:act:010513:20261209#178_2-1-1-4	나목 또는 다목의 어느 하나에 해당하는 자로부터 나온 정보인 정을 알면서 이를 받거나 전득한 자
+ActorFacts.relatedToOwnDuties	KR:act:010513:20261209#178_2-1-1-2	자신의 직무와 관련하여
+ActorFacts.producedInformation	KR:act:010513:20261209#178_2-1-1-2	자신의 직무와 관련하여 제2호에 해당하는 정보(이하 이 호에서 "정보"라 한다)를 생산하거나 알게 된 자
+ActorFacts.learnedInformation	KR:act:010513:20261209#178_2-1-1-2	자신의 직무와 관련하여 제2호에 해당하는 정보(이하 이 호에서 "정보"라 한다)를 생산하거나 알게 된 자
+ActorFacts.learnedByHacking	KR:act:010513:20261209#178_2-1-1-3	해킹, 절취(竊取), 기망(欺罔), 협박, 그 밖의 부정한 방법으로 정보를 알게 된 자
+ActorFacts.learnedByTheft	KR:act:010513:20261209#178_2-1-1-3	해킹, 절취(竊取), 기망(欺罔), 협박, 그 밖의 부정한 방법으로 정보를 알게 된 자
+ActorFacts.learnedByDeception	KR:act:010513:20261209#178_2-1-1-3	해킹, 절취(竊取), 기망(欺罔), 협박, 그 밖의 부정한 방법으로 정보를 알게 된 자
+ActorFacts.learnedByThreat	KR:act:010513:20261209#178_2-1-1-3	해킹, 절취(竊取), 기망(欺罔), 협박, 그 밖의 부정한 방법으로 정보를 알게 된 자
+ActorFacts.learnedByOtherImproperMeans	KR:act:010513:20261209#178_2-1-1-3	해킹, 절취(竊取), 기망(欺罔), 협박, 그 밖의 부정한 방법으로 정보를 알게 된 자
+ActorFacts.fromPersonUnderItemB	KR:act:010513:20261209#178_2-1-1-4	나목 또는 다목의 어느 하나에 해당하는 자로부터 나온 정보
+ActorFacts.fromPersonUnderItemB	KR:act:010513:20261209#178_2-1-1-2	자신의 직무와 관련하여 제2호에 해당하는 정보(이하 이 호에서 "정보"라 한다)를 생산하거나 알게 된 자
+ActorFacts.fromPersonUnderItemC	KR:act:010513:20261209#178_2-1-1-4	나목 또는 다목의 어느 하나에 해당하는 자로부터 나온 정보
+ActorFacts.fromPersonUnderItemC	KR:act:010513:20261209#178_2-1-1-3	해킹, 절취(竊取), 기망(欺罔), 협박, 그 밖의 부정한 방법으로 정보를 알게 된 자
+PriorActFacts.concludedContractForDesignatedProduct	KR:decree:010817:20261209#207_2-0-1-1	지정 금융투자상품에 관한 계약을 체결하는 행위
+PriorActFacts.submittedApplicationForDesignatedProductTrade	KR:decree:010817:20261209#207_2-0-1-2	투자매매업자 또는 투자중개업자에게 지정 금융투자상품의 매매등에 관한 청약 또는 주문을 제출하는 행위
+PriorActFacts.submittedOrderForDesignatedProductTrade	KR:decree:010817:20261209#207_2-0-1-2	투자매매업자 또는 투자중개업자에게 지정 금융투자상품의 매매등에 관한 청약 또는 주문을 제출하는 행위
+PriorActFacts.submittedToInvestmentDealer	KR:decree:010817:20261209#207_2-0-1-2	투자매매업자 또는 투자중개업자에게 지정 금융투자상품의 매매등에 관한 청약 또는 주문을 제출하는 행위
+PriorActFacts.submittedToInvestmentBroker	KR:decree:010817:20261209#207_2-0-1-2	투자매매업자 또는 투자중개업자에게 지정 금융투자상품의 매매등에 관한 청약 또는 주문을 제출하는 행위
+PriorActFacts.actAnalogousToItemAOrBAndDesignatedByFscNotice	KR:decree:010817:20261209#207_2-0-1-3	가목 또는 나목에 준하는 행위로서 금융위원회가 정하여 고시하는 행위
+PriorActFacts.actBeforeLearningUndisclosedMaterialInformationOrArticle174Para2Or3UndisclosedInformation	KR:decree:010817:20261209#207_2-0-1	법 제178조의2제1항제1호가목에 해당하는 자가 미공개중요정보 또는 미공개정보(법 제174조제2항 각 호 외의 부분 본문 또는 같은 조 제3항 각 호 외의 부분 본문에 따른 각 미공개정보를 말한다. 이하 같다)를 알게 되기 전에 다음 각 목의 어느 하나에 해당하는 행위를 함으로써
+PriorActFacts.actBeforeProducingOrLearningItem2Information	KR:decree:010817:20261209#207_2-0-2	법 제178조의2제1항제1호나목부터 라목까지의 규정에 해당하는 자가 법 제178조의2제1항제2호에 해당하는 정보를 생산하거나 그러한 정보를 알게 되기 전에 제1호 각 목에 해당하는 행위를 함으로써
+PriorActFacts.tradeToExerciseRightsArisingFromPriorAct	KR:decree:010817:20261209#207_2-0-1	다음 각 목의 어느 하나에 해당하는 행위를 함으로써 그에 따른 권리를 행사하거나 의무를 이행하기 위하여 지정 금융투자상품(법 제178조의2제1항 각 호 외의 부분 본문에 따른 지정 금융투자상품을 말한다. 이하 이 조에서 같다)의 매매, 그 밖의 거래(이하 이 조에서 "매매등"이라 한다)를 하는 경우
+PriorActFacts.tradeToExerciseRightsArisingFromPriorAct	KR:decree:010817:20261209#207_2-0-2	제1호 각 목에 해당하는 행위를 함으로써 그에 따른 권리를 행사하거나 의무를 이행하기 위하여 지정 금융투자상품의 매매등을 하는 경우
+PriorActFacts.tradeToFulfillObligationsArisingFromPriorAct	KR:decree:010817:20261209#207_2-0-1	다음 각 목의 어느 하나에 해당하는 행위를 함으로써 그에 따른 권리를 행사하거나 의무를 이행하기 위하여 지정 금융투자상품(법 제178조의2제1항 각 호 외의 부분 본문에 따른 지정 금융투자상품을 말한다. 이하 이 조에서 같다)의 매매, 그 밖의 거래(이하 이 조에서 "매매등"이라 한다)를 하는 경우
+PriorActFacts.tradeToFulfillObligationsArisingFromPriorAct	KR:decree:010817:20261209#207_2-0-2	제1호 각 목에 해당하는 행위를 함으로써 그에 따른 권리를 행사하거나 의무를 이행하기 위하여 지정 금융투자상품의 매매등을 하는 경우
+DecreeFacts.madeTradeOfDesignatedProduct	KR:decree:010817:20261209#207_2-0-1	지정 금융투자상품(법 제178조의2제1항 각 호 외의 부분 본문에 따른 지정 금융투자상품을 말한다. 이하 이 조에서 같다)의 매매, 그 밖의 거래(이하 이 조에서 "매매등"이라 한다)를 하는 경우
+DecreeFacts.madeTradeOfDesignatedProduct	KR:decree:010817:20261209#207_2-0-2	지정 금융투자상품의 매매등을 하는 경우
+DecreeFacts.madeTradeOfDesignatedProduct	KR:decree:010817:20261209#207_2-0-3	지정 금융투자상품의 매매등을 하는 경우
+DecreeFacts.pursuantToLawOrRegulation	KR:decree:010817:20261209#207_2-0-3	법령 또는 정부의 시정명령ㆍ중지명령 등에 따라
+DecreeFacts.pursuantToGovernmentCorrectionOrder	KR:decree:010817:20261209#207_2-0-3	정부의 시정명령ㆍ중지명령 등에 따라
+DecreeFacts.pursuantToGovernmentStopOrder	KR:decree:010817:20261209#207_2-0-3	정부의 시정명령ㆍ중지명령 등에 따라
+DecreeFacts.pursuantToSimilarGovernmentOrder	KR:decree:010817:20261209#207_2-0-3	정부의 시정명령ㆍ중지명령 등에 따라
+DecreeFacts.unavoidableTrade	KR:decree:010817:20261209#207_2-0-3	불가피하게 지정 금융투자상품의 매매등을 하는 경우
+DecreeFacts.noRiskToInvestorProtection	KR:act:010513:20261209#178_2-1	투자자 보호 및 건전한 시장질서를 해할 우려가 없는 행위
+DecreeFacts.noRiskToInvestorProtection	KR:decree:010817:20261209#207_2-0-4	투자자 보호 및 건전한 거래질서를 저해할 우려가 없는 경우
+DecreeFacts.noRiskToSoundTradingOrder	KR:decree:010817:20261209#207_2-0-4	투자자 보호 및 건전한 거래질서를 저해할 우려가 없는 경우
+DecreeFacts.otherCaseDesignatedByFscNotice	KR:decree:010817:20261209#207_2-0-4	그 밖에 투자자 보호 및 건전한 거래질서를 저해할 우려가 없는 경우로서 금융위원회가 정하여 고시하는 경우
+ParagraphOneFacts.usesInformationInTradeOfDesignatedProduct	KR:act:010513:20261209#178_2-1	제2호에 해당하는 정보를 증권시장에 상장된 증권(제174조제1항에 따른 상장예정법인등이 발행한 증권을 포함한다)이나 장내파생상품 또는 이를 기초자산으로 하는 파생상품(이를 모두 포괄하여 이하 이 항에서 "지정 금융투자상품"이라 한다)의 매매, 그 밖의 거래(이하 이 조에서 "매매등"이라 한다)에 이용하거나 타인에게 이용하게 하는 행위
+ParagraphOneFacts.causesAnotherToUseInformationInTradeOfDesignatedProduct	KR:act:010513:20261209#178_2-1	제2호에 해당하는 정보를 증권시장에 상장된 증권(제174조제1항에 따른 상장예정법인등이 발행한 증권을 포함한다)이나 장내파생상품 또는 이를 기초자산으로 하는 파생상품(이를 모두 포괄하여 이하 이 항에서 "지정 금융투자상품"이라 한다)의 매매, 그 밖의 거래(이하 이 조에서 "매매등"이라 한다)에 이용하거나 타인에게 이용하게 하는 행위
+ParagraphOneFacts.noRiskToSoundMarketOrder	KR:act:010513:20261209#178_2-1	투자자 보호 및 건전한 시장질서를 해할 우려가 없는 행위
+ParagraphOneFacts.conductFallsUnderArticle173_2Para2	KR:act:010513:20261209#178_2-1	그 행위가 제173조의2제2항, 제174조 또는 제178조에 해당하는 경우
+ParagraphOneFacts.conductFallsUnderArticle174	KR:act:010513:20261209#178_2-1	그 행위가 제173조의2제2항, 제174조 또는 제178조에 해당하는 경우
+ParagraphOneFacts.conductFallsUnderArticle178	KR:act:010513:20261209#178_2-1	그 행위가 제173조의2제2항, 제174조 또는 제178조에 해당하는 경우
+OrderConductFacts.bulkSubmittedOrders	KR:act:010513:20261209#178_2-2-1	거래 성립 가능성이 희박한 호가를 대량으로 제출하거나
+OrderConductFacts.ordersHadLowExecutionLikelihood	KR:act:010513:20261209#178_2-2-1	거래 성립 가능성이 희박한 호가
+OrderConductFacts.submittedOrder	KR:act:010513:20261209#178_2-2-1	호가를 제출한 후
+OrderConductFacts.repeatedlyCorrectedOrCancelledThatOrder	KR:act:010513:20261209#178_2-2-1	호가를 제출한 후 해당 호가를 반복적으로 정정ㆍ취소하여
+OrderConductFacts.therebyUndulyAffectedMarketQuote	KR:act:010513:20261209#178_2-2-1	시세에 부당한 영향을 주거나 줄 우려가 있는 행위
+OrderConductFacts.therebyRiskOfUndulyAffectingMarketQuote	KR:act:010513:20261209#178_2-2-1	시세에 부당한 영향을 주거나 줄 우려가 있는 행위
+FictitiousTradeFacts.purposeToTransferRights	KR:act:010513:20261209#178_2-2-2	권리의 이전을 목적으로 하지 아니함에도 불구하고
+FictitiousTradeFacts.madeFictitiousTrade	KR:act:010513:20261209#178_2-2-2	거짓으로 꾸민 매매를 하여
+FictitiousTradeFacts.therebyUndulyAffectedMarketQuote	KR:act:010513:20261209#178_2-2-2	시세에 부당한 영향을 주거나 줄 우려가 있는 행위
+FictitiousTradeFacts.therebyRiskOfUndulyAffectingMarketQuote	KR:act:010513:20261209#178_2-2-2	시세에 부당한 영향을 주거나 줄 우려가 있는 행위
+ConcertedTradeFacts.purposeToTransferProfitOrLoss	KR:act:010513:20261209#178_2-2-3	손익이전 또는 조세회피 목적으로
+ConcertedTradeFacts.purposeToAvoidTax	KR:act:010513:20261209#178_2-2-3	손익이전 또는 조세회피 목적으로
+ConcertedTradeFacts.agreedInAdvanceWithOtherToBuySameListedSecurityOrExchangeTradedDerivative	KR:act:010513:20261209#178_2-2-3	자기가 매매하는 것과 같은 시기에 그와 같은 가격 또는 약정수치로 타인이 그 상장증권 또는 장내파생상품을 매수할 것을 사전에 그 자와 서로 짠 후
+ConcertedTradeFacts.agreedSameTimeAsOwnTrade	KR:act:010513:20261209#178_2-2-3	자기가 매매하는 것과 같은 시기에
+ConcertedTradeFacts.agreedSamePriceAsOwnTrade	KR:act:010513:20261209#178_2-2-3	자기가 매매하는 것과 같은 시기에 그와 같은 가격 또는 약정수치로
+ConcertedTradeFacts.agreedSameContractedFigureAsOwnTrade	KR:act:010513:20261209#178_2-2-3	자기가 매매하는 것과 같은 시기에 그와 같은 가격 또는 약정수치로
+ConcertedTradeFacts.madeOwnTradeAfterAgreement	KR:act:010513:20261209#178_2-2-3	자기가 매매하는 것과 같은 시기에 그와 같은 가격 또는 약정수치로 타인이 그 상장증권 또는 장내파생상품을 매수할 것을 사전에 그 자와 서로 짠 후 매매를 하여
+ConcertedTradeFacts.therebyUndulyAffectedMarketQuote	KR:act:010513:20261209#178_2-2-3	시세에 부당한 영향을 주거나 영향을 줄 우려가 있는 행위
+ConcertedTradeFacts.therebyRiskOfUndulyAffectingMarketQuote	KR:act:010513:20261209#178_2-2-3	시세에 부당한 영향을 주거나 영향을 줄 우려가 있는 행위
+RumorConductFacts.spreadRumor	KR:act:010513:20261209#178_2-2-4	풍문을 유포하거나
+RumorConductFacts.devisedFalseScheme	KR:act:010513:20261209#178_2-2-4	거짓으로 계책을 꾸미는
+RumorConductFacts.similarConduct	KR:act:010513:20261209#178_2-2-4	풍문을 유포하거나 거짓으로 계책을 꾸미는 등으로
+RumorConductFacts.therebyCausedWrongJudgmentOfOthersAboutSupplyDemandOrPrice	KR:act:010513:20261209#178_2-2-4	상장증권 또는 장내파생상품의 수요ㆍ공급 상황이나 그 가격에 대하여 타인에게 잘못된 판단이나 오해를 유발하거나
+RumorConductFacts.therebyCausedMisunderstandingOfOthersAboutSupplyDemandOrPrice	KR:act:010513:20261209#178_2-2-4	상장증권 또는 장내파생상품의 수요ㆍ공급 상황이나 그 가격에 대하여 타인에게 잘못된 판단이나 오해를 유발하거나
+RumorConductFacts.therebyRiskOfDistortingPrice	KR:act:010513:20261209#178_2-2-4	상장증권 또는 장내파생상품의 가격을 왜곡할 우려가 있는 행위
+ParagraphTwoFacts.relatedToTradeOfListedSecurityOrExchangeTradedDerivative	KR:act:010513:20261209#178_2-2	상장증권 또는 장내파생상품에 관한 매매등과 관련하여
+ParagraphTwoFacts.conductFallsUnderArticle176	KR:act:010513:20261209#178_2-2	그 행위가 제176조 또는 제178조에 해당하는 경우
+ParagraphTwoFacts.conductFallsUnderArticle178	KR:act:010513:20261209#178_2-2	그 행위가 제176조 또는 제178조에 해당하는 경우

@@ -1,0 +1,32 @@
+CMP decreeListedSecurity inputs=2 diff=0 exhaustive=true
+CMP corporateMeasuresRequired inputs=8 diff=0 exhaustive=true
+CMP corporateCategoryOne inputs=32 diff=0 exhaustive=true
+CMP preTransferExemption inputs=32 diff=3 exhaustive=true
+DIFF preTransferExemption A=false B=true input=f=(netPositionReportingCorporation=false, doesDecree208_2Para1Item2Trade=false, doesDecree208_2Para1Item3Trade=false, listedSharesIntendedForBorrowedShortSaleTransferredToAccountBeforeBorrowedShortSale=true, listedSharesIntendedForBorrowedShortSaleTransferredToAccountBeforeEntrustingBorrowedShortSale=true)
+DIFF preTransferExemption A=false B=true input=f=(netPositionReportingCorporation=false, doesDecree208_2Para1Item2Trade=false, doesDecree208_2Para1Item3Trade=false, listedSharesIntendedForBorrowedShortSaleTransferredToAccountBeforeBorrowedShortSale=true, listedSharesIntendedForBorrowedShortSaleTransferredToAccountBeforeEntrustingBorrowedShortSale=false)
+DIFF preTransferExemption A=false B=true input=f=(netPositionReportingCorporation=false, doesDecree208_2Para1Item2Trade=false, doesDecree208_2Para1Item3Trade=false, listedSharesIntendedForBorrowedShortSaleTransferredToAccountBeforeBorrowedShortSale=false, listedSharesIntendedForBorrowedShortSaleTransferredToAccountBeforeEntrustingBorrowedShortSale=true)
+CMP shortSaleRecordTermAtLeastFiveYears inputs=10 diff=0 exhaustive=false
+CMP basicProcedures inputs=256 diff=0 exhaustive=true
+CMP fullProcedures inputs=256 diff=0 exhaustive=true
+CMP systemRequirements inputs=16 diff=0 exhaustive=true
+CMP verificationRequestSatisfied inputs=4 diff=0 exhaustive=true
+CMP withinNextTwoBusinessDays inputs=4 diff=0 exhaustive=false
+CMP dailySubmissionRequirements inputs=32 diff=0 exhaustive=true
+CMP reporterNotificationSatisfied inputs=4 diff=0 exhaustive=true
+CMP categoryOneMeasures inputs=704 diff=0 exhaustive=false
+CMP categoryTwoMeasures inputs=32768 diff=0 exhaustive=true
+CMP decreeCorporateMeasures inputs=704 diff=0 exhaustive=false
+CMP corporateDecreeMeasuresDutySatisfied inputs=872 diff=0 exhaustive=false
+CMP brokerMeasuresRequired inputs=8 diff=0 exhaustive=true
+CMP brokerVerificationRequired inputs=8 diff=1 exhaustive=true
+DIFF brokerVerificationRequired A=false B=true input=f=(isInvestmentBroker=true, entrustedShortSaleByCorporation=false, entrustedBorrowedShortSaleByCorporation=true)
+CMP verificationCycleIsTwelveMonths inputs=13 diff=0 exhaustive=false
+CMP resultSubmissionWithinOneMonth inputs=13 diff=0 exhaustive=false
+CMP brokerVerificationRequirements inputs=16 diff=0 exhaustive=true
+CMP brokerDecreeVerificationDutySatisfied inputs=128 diff=15 exhaustive=true
+DIFF brokerDecreeVerificationDutySatisfied A=true B=false input=subject=(isInvestmentBroker=true, entrustedShortSaleByCorporation=false, entrustedBorrowedShortSaleByCorporation=true), f=(checkedWhetherCorporationImplementedDecreeMeasures=true, verifiedEveryTwelveMonths=true, verificationResultSubmittedToFssGovernor=true, resultSubmittedWithinOneMonthAfterVerification=false)
+DIFF brokerDecreeVerificationDutySatisfied A=true B=false input=subject=(isInvestmentBroker=true, entrustedShortSaleByCorporation=false, entrustedBorrowedShortSaleByCorporation=true), f=(checkedWhetherCorporationImplementedDecreeMeasures=true, verifiedEveryTwelveMonths=true, verificationResultSubmittedToFssGovernor=false, resultSubmittedWithinOneMonthAfterVerification=true)
+DIFF brokerDecreeVerificationDutySatisfied A=true B=false input=subject=(isInvestmentBroker=true, entrustedShortSaleByCorporation=false, entrustedBorrowedShortSaleByCorporation=true), f=(checkedWhetherCorporationImplementedDecreeMeasures=true, verifiedEveryTwelveMonths=true, verificationResultSubmittedToFssGovernor=false, resultSubmittedWithinOneMonthAfterVerification=false)
+DIFF brokerDecreeVerificationDutySatisfied A=true B=false input=subject=(isInvestmentBroker=true, entrustedShortSaleByCorporation=false, entrustedBorrowedShortSaleByCorporation=true), f=(checkedWhetherCorporationImplementedDecreeMeasures=true, verifiedEveryTwelveMonths=false, verificationResultSubmittedToFssGovernor=true, resultSubmittedWithinOneMonthAfterVerification=true)
+DIFF brokerDecreeVerificationDutySatisfied A=true B=false input=subject=(isInvestmentBroker=true, entrustedShortSaleByCorporation=false, entrustedBorrowedShortSaleByCorporation=true), f=(checkedWhetherCorporationImplementedDecreeMeasures=true, verifiedEveryTwelveMonths=false, verificationResultSubmittedToFssGovernor=true, resultSubmittedWithinOneMonthAfterVerification=false)
+CMP_TOTAL functions=22 compared=22 skipped=0 with_diff=3

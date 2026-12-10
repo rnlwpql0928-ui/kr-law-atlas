@@ -1,0 +1,31 @@
+{
+  "schema": 2,
+  "lean_file": "Fields.lean",
+  "namespace": "TestLaw",
+  "sources": [
+    {
+      "law_id": "999001",
+      "mst": "123",
+      "ef_yd": "20261209",
+      "article": "1",
+      "block_sha256": "unused"
+    }
+  ],
+  "slots": [],
+  "definitions": [],
+  "assumptions": [],
+  "numbers_not_from_text": [],
+  "review_queue": [],
+  "field_spans": [
+    {
+      "field": "Facts.a",
+      "node": "KR:act:999001:20261209#1-1",
+      "span": "상장법인의 임직원"
+    },
+    {
+      "field": "Facts.b",
+      "node": "KR:act:999001:20261209#1-2",
+      "span": "가나다"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+    Finished `release` profile [optimized] target(s) in 0.03s
+     Running `target\release\lawgate.exe progress --graph-root C:\_compute\workspaces\lawatlas_root\data\graph --sources C:\_compute\workspaces\lawatlas_root\slice\lean\sources --out C:\_compute\workspaces\lawatlas_root\data\progress.csv --articles-out C:\_compute\workspaces\lawatlas_root\data\progress_articles.csv --wave W1 --build 통과 --numbers 통과 --sample 1/45 --date 2026-12-10`
+progress laws=3 articles=17

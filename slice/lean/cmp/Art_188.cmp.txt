@@ -1,0 +1,12 @@
+CMP decree215RequiredMattersRecorded inputs=32768 diff=0 exhaustive=true
+CMP trustContractFormationSatisfied inputs=704 diff=0 exhaustive=false
+CMP twoOrMoreCollectiveInvestmentSchemesThreshold inputs=10 diff=0 exhaustive=false
+CMP decree216TrusteeChangeExemption inputs=256 diff=0 exhaustive=true
+CMP decree217ManagerChangeException inputs=8 diff=0 exhaustive=true
+CMP closedEndInvestmentTrust inputs=4 diff=0 exhaustive=true
+CMP decree217AdditionalResolutionMatter inputs=382 diff=0 exhaustive=false
+CMP priorBeneficiaryMeetingResolutionRequired inputs=1334 diff=0 exhaustive=false
+CMP trustContractChangeSatisfied inputs=1334 diff=0 exhaustive=false
+CMP trustContractChangeDisclosureSatisfied inputs=32 diff=0 exhaustive=true
+CMP trustPrincipalPaymentSatisfied inputs=4 diff=0 exhaustive=true
+CMP_TOTAL functions=11 compared=11 skipped=0 with_diff=0

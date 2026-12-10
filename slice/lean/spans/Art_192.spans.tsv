@@ -1,0 +1,62 @@
+field	node	span
+SmallTrustFacts.nonPrivateInvestmentTrust	KR:decree:010817:20261209#223-0-3	사모집합투자기구가 아닌 투자신탁
+SmallTrustFacts.canAdditionallyRaiseInvestmentWhileExisting	KR:decree:010817:20261209#223-0-3	존속하는 동안 투자금을 추가로 모집할 수 있는 투자신탁으로 한정한다
+SmallTrustFacts.principalBelowFiftyEokOnApplicableFirstOrSecondAnniversary	KR:decree:010817:20261209#223-0-3	설정한 후 1년(제81조제3항제1호의 집합투자기구의 경우에는 설정 이후 2년)이 되는 날에 원본액이 50억원 미만인 경우
+SmallTrustFacts.principalContinuouslyBelowFiftyEokForOneMonthAfterApplicableFirstOrSecondAnniversary	KR:decree:010817:20261209#223-0-4	사모집합투자기구가 아닌 투자신탁을 설정하고 1년(제81조제3항제1호의 집합투자기구의 경우에는 설정 이후 2년)이 지난 후 1개월간 계속하여 투자신탁의 원본액이 50억원 미만인 경우
+ApprovalExemptionFacts.allBeneficiariesConsented	KR:decree:010817:20261209#223-0-1	수익자 전원이 동의한 경우
+ApprovalExemptionFacts.receivedRedemptionClaimsForAllBeneficiarySecuritiesOfThatTrustAndIntendsToTerminateTrustContract	KR:decree:010817:20261209#223-0-2	해당 투자신탁의 수익증권 전부에 대한 환매의 청구를 받아 신탁계약을 해지하려는 경우
+ApprovalExemptionFacts.satisfiesFscNotifiedCriteria	KR:decree:010817:20261209#223-0	금융위원회가 정하여 고시하는 기준을 충족
+VoluntaryTerminationFacts.managerEstablishedInvestmentTrust	KR:act:010513:20261209#192-1	투자신탁을 설정한 집합투자업자
+VoluntaryTerminationFacts.obtainedFscApprovalToTerminateInvestmentTrust	KR:act:010513:20261209#192-1	금융위원회의 승인을 받아 투자신탁을 해지
+VoluntaryTerminationFacts.noRiskOfHarmingBeneficiariesInterests	KR:act:010513:20261209#192-1	수익자의 이익을 해할 우려가 없는 경우
+VoluntaryTerminationFacts.terminatedInvestmentTrustWithoutFscApproval	KR:act:010513:20261209#192-1	금융위원회의 승인을 받지 아니하고 투자신탁을 해지
+VoluntaryTerminationFacts.reportedThatTerminationToFscWithoutDelay	KR:act:010513:20261209#192-1	그 해지사실을 지체 없이 금융위원회에 보고
+SpecialBeneficiaryFacts.beneficiaryIsSchoolCorporationUnderPrivateSchoolAct2_2	KR:decree:010817:20261209#224_2-0-1_2-1	「사립학교법」 제2조제2호에 따른 학교법인
+SpecialBeneficiaryFacts.beneficiaryIsPublicInterestCorporationUnderPublicInterestCorporationAct2	KR:decree:010817:20261209#224_2-0-1_2-2	「공익법인 설립ㆍ운영에 관한 법률」 제2조에 따른 공익법인
+SpecialBeneficiaryFacts.beneficiaryIsInHouseLaborWelfareFundCorporationUnderLaborWelfareAct52_2	KR:decree:010817:20261209#224_2-0-1_2-3	「근로복지기본법」 제52조제2항에 따른 사내근로복지기금법인
+SpecialBeneficiaryFacts.beneficiaryIsPersonUnderDecree10_3_13	KR:decree:010817:20261209#224_2-0-1_2-4	제10조제3항제13호에 해당하는 자
+SpecialBeneficiaryFacts.beneficiaryIsPersonNotifiedByFsc	KR:decree:010817:20261209#224_2-0-1_2-5	그 밖에 자금 운용의 공공성 등을 고려하여 금융위원회가 정하여 고시하는 자
+SpecialBeneficiaryFacts.beneficiaryInvestsInTrustEstablishedUnderFscNotifiedStandardsOnInvestmentStructureManagementEtc	KR:decree:010817:20261209#224_2-0-1_2	자금의 효율적이고 투명한 운용을 위하여 투자구조, 관리주체 등에 관하여 금융위원회가 정하여 고시하는 기준에 따라 설정된 투자신탁에 투자하는 경우
+MandatoryExemptionFacts.beneficiaryIsPersonUnderAnyItemOfAct6_6	KR:decree:010817:20261209#224_2-0-1	수익자가 법 제6조제6항 각 호의 어느 하나에 해당하는 자인 경우
+MandatoryExemptionFacts.beneficiaryIsInvestmentTrustUnderItem1_2	KR:decree:010817:20261209#224_2-0-1_3	수익자가 제1호의2에 따른 투자신탁인 경우
+MandatoryExemptionFacts.beneficiaryIsInvestmentCompanyEstablishedUnder231_2Item1_2	KR:decree:010817:20261209#224_2-0-1_4	수익자가 제231조의2제1호의2에 따라 설립된 투자회사인 경우
+MandatoryExemptionFacts.oneMonthNotElapsedSinceInitialInvestmentTrustEstablishment	KR:decree:010817:20261209#224_2-0-3	투자신탁이 최초 설정일부터 1개월이 지나지 아니한 경우
+MandatoryExemptionFacts.oneMonthNotElapsedSinceInvestmentTrustBeneficiaryCountBecameOne	KR:decree:010817:20261209#224_2-0-4	투자신탁의 수익자 총수가 1인이 된 날부터 1개월이 지나지 아니한 경우
+MandatoryTerminationFacts.managerEstablishedInvestmentTrust	KR:act:010513:20261209#192-2	투자신탁을 설정한 집합투자업자
+MandatoryTerminationFacts.trustContractPeriodSpecifiedInTrustContractEnded	KR:act:010513:20261209#192-2-1	신탁계약에서 정한 신탁계약기간의 종료
+MandatoryTerminationFacts.beneficiaryMeetingResolvedInvestmentTrustTermination	KR:act:010513:20261209#192-2-2	수익자총회의 투자신탁 해지 결의
+MandatoryTerminationFacts.investmentTrustAbsorbedByMerger	KR:act:010513:20261209#192-2-3	투자신탁의 피흡수합병
+MandatoryTerminationFacts.investmentTrustRegistrationRevoked	KR:act:010513:20261209#192-2-4	투자신탁의 등록 취소
+MandatoryTerminationFacts.beneficiaryCountBecameOne	KR:act:010513:20261209#192-2-5	수익자의 총수가 1인이 되는 경우
+MandatoryTerminationFacts.recognizedUnderAct6_6	KR:act:010513:20261209#192-2-5	제6조제6항에 따라 인정
+MandatoryTerminationFacts.noRiskOfHarmingSoundTradingOrder	KR:act:010513:20261209#192-2-5	건전한 거래질서를 해할 우려가 없는 경우
+MandatoryTerminationFacts.receivedTerminationOrderUnder249_9_1ForGeneralPrivateFundThatIsInvestmentTrust	KR:act:010513:20261209#192-2-6	제249조의9제1항에 따라 투자신탁인 일반 사모집합투자기구의 해지 명령을 받은 경우
+MandatoryTerminationFacts.terminatedInvestmentTrustWithoutDelay	KR:act:010513:20261209#192-2	지체 없이 투자신탁을 해지
+MandatoryTerminationFacts.reportedThatTerminationToFscWithoutDelay	KR:act:010513:20261209#192-2	그 해지사실을 지체 없이 금융위원회에 보고
+AssetDistributionFacts.managerEstablishedInvestmentTrust	KR:act:010513:20261209#192-3	투자신탁을 설정한 집합투자업자
+AssetDistributionFacts.terminatesUnderParagraph1	KR:act:010513:20261209#192-3	제1항 또는 제2항(제3호를 제외한다)에 따라 투자신탁을 해지하는 경우
+AssetDistributionFacts.terminatesUnderParagraph2OtherThanItem3	KR:act:010513:20261209#192-3	제2항(제3호를 제외한다)에 따라 투자신탁을 해지하는 경우
+AssetDistributionFacts.paysInvestmentTrustPropertyAssetsToRelevantBeneficiaryAccordingToTrustContract	KR:act:010513:20261209#192-3	신탁계약이 정하는 바에 따라 투자신탁재산에 속하는 자산을 해당 수익자에게 지급
+TerminationApplicationFacts.applicantSeekingInvestmentTrustTerminationApprovalUnder192_1	KR:decree:010817:20261209#224-1	법 제192조제1항에 따라 투자신탁의 해지 승인을 신청하려는 자
+TerminationApplicationFacts.submittedTerminationApprovalApplicationToFsc	KR:decree:010817:20261209#224-1	해지승인신청서를 금융위원회에 제출
+TerminationApplicationFacts.statesTargetInvestmentTrustDetails	KR:decree:010817:20261209#224-1-1	해지대상 투자신탁에 관한 사항
+TerminationApplicationFacts.statesInvestmentTrustTerminationReason	KR:decree:010817:20261209#224-1-2	투자신탁의 해지사유
+TerminationApplicationFacts.statesTargetTrustManagerAndTrusteeAndInvestmentTraderAndBrokerDetails	KR:decree:010817:20261209#224-1-3	해지대상 투자신탁의 집합투자업자, 신탁업자, 투자매매업자 및 투자중개업자에 관한 사항
+TerminationApplicationFacts.statesBeneficiaryDetails	KR:decree:010817:20261209#224-1-4	수익자에 관한 사항
+TerminationApplicationFacts.statesOtherFscNotifiedMatters	KR:decree:010817:20261209#224-1-5	그 밖에 수익자를 보호하기 위하여 필요한 사항으로서 금융위원회가 정하여 고시하는 사항
+TerminationApplicationFacts.attachedDocumentsProvingManagersTerminationDecision	KR:decree:010817:20261209#224-2-1	집합투자업자의 해지결정을 증명할 수 있는 서류
+TerminationApplicationFacts.attachedFundPropertyStatementAsOfDayBeforeApprovalApplication	KR:decree:010817:20261209#224-2-2	승인신청일 전날의 집합투자재산명세서
+TerminationApplicationFacts.attachedOtherFscNotifiedDocuments	KR:decree:010817:20261209#224-2-3	그 밖에 해지승인의 심사에 필요한 서류로서 금융위원회가 정하여 고시하는 서류
+ReceivableTransferFacts.managerTerminatesTrustUnder192_1Or2	KR:decree:010817:20261209#224-3	집합투자업자는 법 제192조제1항 또는 제2항에 따라 투자신탁을 해지하는 경우
+ReceivableTransferFacts.hasReceivableClaim	KR:decree:010817:20261209#224-3	미수금 채권이 있는 때
+ReceivableTransferFacts.acquiredThatReceivableClaimOnTrustTerminationDayAtFscNotifiedFairValue	KR:decree:010817:20261209#224-3	금융위원회가 정하여 고시하는 공정가액으로 투자신탁을 해지하는 날에 그 미수금 채권을 양수
+ReceivableTransferFacts.tradesThatReceivableClaimUnder87_1_3	KR:decree:010817:20261209#224-3	그 미수금 채권을 제87조제1항제3호에 따라 거래하는 경우
+PayableTransferFacts.managerTerminatesTrustUnder192_1Or2	KR:decree:010817:20261209#224-4	집합투자업자는 법 제192조제1항 또는 제2항에 따라 투자신탁을 해지하는 경우
+PayableTransferFacts.hasPayableDebt	KR:decree:010817:20261209#224-4	미지급금 채무가 있는 때
+PayableTransferFacts.assumedThatPayableDebtOnTrustTerminationDayAtFscNotifiedFairValue	KR:decree:010817:20261209#224-4	금융위원회가 정하여 고시하는 공정가액으로 투자신탁을 해지하는 날에 그 미지급금 채무를 양수
+PayableTransferFacts.thatPayableDebtIsFinalized	KR:decree:010817:20261209#224-4	그 미지급금 채무가 확정된 경우
+PayableTransferFacts.tradesThatPayableDebtUnder87_1_3	KR:decree:010817:20261209#224-4	제87조제1항제3호에 따라 거래하는 경우
+PartialTerminationFacts.managerEstablishedInvestmentTrust	KR:act:010513:20261209#192-5	투자신탁을 설정한 집합투자업자
+PartialTerminationFacts.issuedBeneficiarySecuritiesRemainUnsold	KR:decree:010817:20261209#225-0-1	발행한 수익증권이 판매되지 아니한 경우
+PartialTerminationFacts.beneficiaryRequestedRedemptionOfBeneficiarySecurities	KR:decree:010817:20261209#225-0-2	수익자가 수익증권의 환매를 청구한 경우
+PartialTerminationFacts.beneficiaryClaimedPurchaseOfBeneficiarySecuritiesUnder191_1	KR:decree:010817:20261209#225-0-3	법 제191조제1항에 따라 수익자가 수익증권의 매수를 청구한 경우

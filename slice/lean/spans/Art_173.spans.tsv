@@ -1,0 +1,46 @@
+field	node	span
+OwnershipReportFields.reporter	KR:decree:010817:20261209#200-2-1	보고자
+OwnershipReportFields.listedIssuer	KR:decree:010817:20261209#200-2-2	해당 주권상장법인
+OwnershipReportFields.holdingsAndChangesByType	KR:decree:010817:20261209#200-2-3	특정증권등의 종류별 소유현황 및 그 변동에 관한 사항
+ChangeAmounts.specificSecuritiesChangeQuantityCalculatedUnderNotice	KR:decree:010817:20261209#200-5	증권선물위원회가 정하여 고시하는 바에 따라 산정된 특정증권등의 변동 수량
+ChangeAmounts.amountWon	KR:decree:010817:20261209#200-5	그 취득 또는 처분금액
+ChangeAmounts.cumulativeSpecificSecuritiesChangeQuantityCalculatedUnderNoticeSinceLastReport	KR:decree:010817:20261209#200-5	직전 보고일 이후 증권선물위원회가 정하여 고시하는 바에 따라 산정된 특정증권등의 변동 수량의 합계
+ChangeAmounts.cumulativeAmountWonSinceLastReport	KR:decree:010817:20261209#200-5	직전 보고일 이후 증권선물위원회가 정하여 고시하는 바에 따라 산정된 특정증권등의 변동 수량의 합계가 1천주 이상이거나 그 취득 또는 처분금액의 합계액이 1천만원 이상인 경우
+UnavoidableFacts.stockDividend	KR:decree:010817:20261209#200-6-1	주식배당
+UnavoidableFacts.reserveCapitalization	KR:decree:010817:20261209#200-6-2	준비금의 자본전입
+UnavoidableFacts.stockSplitOrConsolidation	KR:decree:010817:20261209#200-6-3	주식의 분할 또는 병합
+UnavoidableFacts.capitalReduction	KR:decree:010817:20261209#200-6-4	자본의 감소
+DesignatedInvestorFacts.art10Para1Item1Or2	KR:decree:010817:20261209#200-7-1	제10조제1항제1호ㆍ제2호의 어느 하나에 해당하는 자
+DesignatedInvestorFacts.art10Para3Item1Through14Except5And13	KR:decree:010817:20261209#200-7-2	제10조제3항제1호부터 제14호까지(제5호 및 제13호는 제외한다)의 어느 하나에 해당하는 자
+DesignatedInvestorFacts.controlInfluencePurposeArt154	KR:decree:010817:20261209#200-7	해당 법인의 경영권에 영향을 주기 위한 것(제154조제1항에 따른 것을 말한다)
+ReportingSubject.listedIssuer	KR:act:010513:20261209#173-1	주권상장법인
+ReportingSubject.officer	KR:decree:010817:20261209#200-2	주권상장법인의 임원(「상법」 제401조의2제1항 각 호의 자를 포함한다)
+ReportingSubject.commercialActArt401TwoPara1ItemPerson	KR:decree:010817:20261209#200-2	「상법」 제401조의2제1항 각 호의 자
+ReportingSubject.majorShareholder	KR:act:010513:20261209#173-1	주권상장법인의 임원 또는 주요주주
+InitialReportFacts.subject	KR:decree:010817:20261209#200-2	주권상장법인의 임원(「상법」 제401조의2제1항 각 호의 자를 포함한다) 또는 주요주주
+InitialReportFacts.becameOfficerOrMajor	KR:act:010513:20261209#173-1	임원 또는 주요주주가 된 날
+OwnershipChangeFacts.subject	KR:decree:010817:20261209#200-2	주권상장법인의 임원(「상법」 제401조의2제1항 각 호의 자를 포함한다) 또는 주요주주
+OwnershipChangeFacts.specificSecuritiesOwnAccountChanged	KR:act:010513:20261209#173-1	누구의 명의로 하든지 자기의 계산으로 소유하고 있는 특정증권등의 소유상황
+OwnershipChangeFacts.specificSecuritiesOwnAccountChanged	KR:act:010513:20261209#173-1	그 특정증권등의 소유상황에 변동이 있는 경우(대통령령으로 정하는 경미한 소유상황의 변동은 제외한다. 이하 이 조에서 같다)
+ChangeTimingFacts.regularTimely	KR:act:010513:20261209#173-1	5일(대통령령으로 정하는 날은 산입하지 아니한다. 이하 이 조에서 같다)
+ChangeTimingFacts.regularTimely	KR:act:010513:20261209#173-1	그 변동이 있는 날부터 5일까지
+ChangeTimingFacts.regularTimely	KR:decree:010817:20261209#200-1	제153조제1항 각 호의 날
+ChangeTimingFacts.unavoidableEligible	KR:act:010513:20261209#173-1	대통령령으로 정하는 부득이한 사유에 따라 특정증권등의 소유상황에 변동이 있는 경우
+ChangeTimingFacts.unavoidableEligible	KR:decree:010817:20261209#200-8	주권상장법인의 임원 또는 주요주주는 제6항에 따른 사유로 특정증권등의 소유상황에 변동이 있는 경우
+ChangeTimingFacts.unavoidableTimely	KR:decree:010817:20261209#200-8	그 변동이 있었던 달의 다음 달 10일까지
+ChangeTimingFacts.professionalEligible	KR:act:010513:20261209#173-1	전문투자자 중 대통령령으로 정하는 자
+ChangeTimingFacts.professionalEligible	KR:decree:010817:20261209#200-7	다음 각 호의 어느 하나에 해당하는 자로서 특정증권등의 보유 목적이 해당 법인의 경영권에 영향을 주기 위한 것(제154조제1항에 따른 것을 말한다)이 아닌 자
+ChangeTimingFacts.professionalEligible	KR:decree:010817:20261209#200-9	제7항에 해당하는 자는 특정증권등의 소유상황에 변동이 있는 경우
+ChangeTimingFacts.professionalTimely	KR:decree:010817:20261209#200-9	다음 각 호의 구분에 따른 날까지
+ChangeTimingFacts.professionalTimely	KR:decree:010817:20261209#200-9-1	단순투자 목적인 경우: 그 변동이 있었던 분기의 마지막 달의 다음 달 10일
+ChangeTimingFacts.professionalTimely	KR:decree:010817:20261209#200-9-2	단순투자 목적이 아닌 경우: 그 변동이 있었던 달의 다음 달 10일
+ReportSubmissionFacts.sentToSecuritiesFuturesCommission	KR:act:010513:20261209#173-1	각각 증권선물위원회와 거래소에 보고하여야 한다
+ReportSubmissionFacts.sentToExchange	KR:act:010513:20261209#173-1	각각 증권선물위원회와 거래소에 보고하여야 한다
+ReportSubmissionFacts.includesOwnAccountSpecificSecuritiesSituationOrChange	KR:act:010513:20261209#173-1	누구의 명의로 하든지 자기의 계산으로 소유하고 있는 특정증권등의 소유상황
+ReportSubmissionFacts.includesOwnAccountSpecificSecuritiesSituationOrChange	KR:act:010513:20261209#173-1	그 특정증권등의 소유상황에 변동이 있는 경우(대통령령으로 정하는 경미한 소유상황의 변동은 제외한다. 이하 이 조에서 같다)에는 그 변동이 있는 날부터 5일까지 그 내용을
+ReportSubmissionFacts.noticeMethodSatisfied	KR:act:010513:20261209#173-1	대통령령으로 정하는 방법에 따라
+ReportSubmissionFacts.noticeMethodSatisfied	KR:decree:010817:20261209#200-10	제2항에 따른 보고서의 서식과 작성방법 등에 관하여 필요한 사항은 증권선물위원회가 정하여 고시한다
+RegistryFacts.commissionRetainedForRequiredPeriod	KR:act:010513:20261209#173-2	증권선물위원회와 거래소는 제1항의 보고서를 3년간 갖추어 두고
+RegistryFacts.exchangeRetainedForRequiredPeriod	KR:act:010513:20261209#173-2	증권선물위원회와 거래소는 제1항의 보고서를 3년간 갖추어 두고
+RegistryFacts.commissionDisclosedViaWebsiteOrSimilar	KR:act:010513:20261209#173-2	증권선물위원회와 거래소는 제1항의 보고서를 3년간 갖추어 두고, 인터넷 홈페이지 등을 이용하여 공시하여야 한다
+RegistryFacts.exchangeDisclosedViaWebsiteOrSimilar	KR:act:010513:20261209#173-2	증권선물위원회와 거래소는 제1항의 보고서를 3년간 갖추어 두고, 인터넷 홈페이지 등을 이용하여 공시하여야 한다

@@ -1,0 +1,178 @@
+{
+  "schema": 2,
+  "lean_file": "LawSlice/KR/Act_010513/Art_179.lean",
+  "namespace": "KR.Act_010513.Art_179",
+  "sources": [
+    {
+      "law_id": "010513",
+      "mst": "289411",
+      "ef_yd": "20261209",
+      "article": "179",
+      "block_sha256": "5d6a91cce2ca6174866a2a2e77ed62107aca600e6218c895c2dd3fd17994e640"
+    }
+  ],
+  "slots": [
+    {
+      "node": "KR:act:010513:20261209#179-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_179.CompensationFacts",
+        "KR.Act_010513.Art_179.compensationRequirements"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#179-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_179.LimitationFacts",
+        "KR.Act_010513.Art_179.knowledgeTwoYearsElapsed",
+        "KR.Act_010513.Art_179.actFiveYearsElapsed",
+        "KR.Act_010513.Art_179.knowledgeLimitation",
+        "KR.Act_010513.Art_179.actLimitation",
+        "KR.Act_010513.Art_179.limitationExpired"
+      ],
+      "reason": "안 때 및 행위 때부터 경과한 완전한 연수는 각각 계산 결과를 입력받고, 각 기간 내 권리 불행사 여부는 별도 사실로 입력받음."
+    }
+  ],
+  "definitions": [
+    {
+      "lean_name": "KR.Act_010513.Art_179.CompensationFacts",
+      "nodes": [
+        "KR:act:010513:20261209#179-1"
+      ],
+      "quote": "① 제178조를 위반한 자는 그 위반행위로 인하여 금융투자상품의 매매, 그 밖의 거래를 한 자가 그 매매, 그 밖의 거래와 관련하여 입은 손해를 배상할 책임을 진다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_179.compensationRequirements",
+      "nodes": [
+        "KR:act:010513:20261209#179-1"
+      ],
+      "quote": "① 제178조를 위반한 자는 그 위반행위로 인하여 금융투자상품의 매매, 그 밖의 거래를 한 자가 그 매매, 그 밖의 거래와 관련하여 입은 손해를 배상할 책임을 진다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_179.knowledgeTwoYearsElapsed",
+      "nodes": [
+        "KR:act:010513:20261209#179-2"
+      ],
+      "quote": "② 제1항에 따른 손해배상청구권은 청구권자가 제178조를 위반한 행위가 있었던 사실을 안 때부터 2년간 또는 그 행위가 있었던 때부터 5년간 이를 행사하지 아니한 경우에는 시효로 인하여 소멸한다. <개정 2018.3.27>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_179.actFiveYearsElapsed",
+      "nodes": [
+        "KR:act:010513:20261209#179-2"
+      ],
+      "quote": "② 제1항에 따른 손해배상청구권은 청구권자가 제178조를 위반한 행위가 있었던 사실을 안 때부터 2년간 또는 그 행위가 있었던 때부터 5년간 이를 행사하지 아니한 경우에는 시효로 인하여 소멸한다. <개정 2018.3.27>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_179.LimitationFacts",
+      "nodes": [
+        "KR:act:010513:20261209#179-2"
+      ],
+      "quote": "② 제1항에 따른 손해배상청구권은 청구권자가 제178조를 위반한 행위가 있었던 사실을 안 때부터 2년간 또는 그 행위가 있었던 때부터 5년간 이를 행사하지 아니한 경우에는 시효로 인하여 소멸한다. <개정 2018.3.27>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_179.knowledgeLimitation",
+      "nodes": [
+        "KR:act:010513:20261209#179-2"
+      ],
+      "quote": "② 제1항에 따른 손해배상청구권은 청구권자가 제178조를 위반한 행위가 있었던 사실을 안 때부터 2년간 또는 그 행위가 있었던 때부터 5년간 이를 행사하지 아니한 경우에는 시효로 인하여 소멸한다. <개정 2018.3.27>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_179.actLimitation",
+      "nodes": [
+        "KR:act:010513:20261209#179-2"
+      ],
+      "quote": "② 제1항에 따른 손해배상청구권은 청구권자가 제178조를 위반한 행위가 있었던 사실을 안 때부터 2년간 또는 그 행위가 있었던 때부터 5년간 이를 행사하지 아니한 경우에는 시효로 인하여 소멸한다. <개정 2018.3.27>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_179.limitationExpired",
+      "nodes": [
+        "KR:act:010513:20261209#179-2"
+      ],
+      "quote": "② 제1항에 따른 손해배상청구권은 청구권자가 제178조를 위반한 행위가 있었던 사실을 안 때부터 2년간 또는 그 행위가 있었던 때부터 5년간 이를 행사하지 아니한 경우에는 시효로 인하여 소멸한다. <개정 2018.3.27>"
+    }
+  ],
+  "assumptions": [
+    {
+      "lean_name": "KR.Act_010513.Art_179.compensationRequirements",
+      "node": "KR:act:010513:20261209#179-1",
+      "what": "제178조제1항 괄호(「이하 이 조 및 제179조에서 같다」)에 따라 증권 모집ㆍ사모ㆍ매출을 매매에 포함함. 제178조 해당 여부는 외부 판정 입력으로 받음."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_179.limitationExpired",
+      "node": "KR:act:010513:20261209#179-2",
+      "what": "각 기간의 기산ㆍ만료일 계산 및 그 기간 안의 청구권 행사 여부를 별도 입력으로 받음. 기간 경과와 그 기간 내 불행사를 같은 기간끼리 결합함."
+    }
+  ],
+  "numbers_not_from_text": [],
+  "review_queue": [],
+  "test_inputs": [],
+  "field_spans": [
+    {
+      "field": "CompensationFacts.actorViolatedArticle178",
+      "node": "KR:act:010513:20261209#179-1",
+      "span": "제178조를 위반한 자"
+    },
+    {
+      "field": "CompensationFacts.financialInvestmentProductSaleOrPurchase",
+      "node": "KR:act:010513:20261209#179-1",
+      "span": "금융투자상품의 매매"
+    },
+    {
+      "field": "CompensationFacts.otherFinancialInvestmentProductTransaction",
+      "node": "KR:act:010513:20261209#179-1",
+      "span": "금융투자상품의 매매, 그 밖의 거래"
+    },
+    {
+      "field": "CompensationFacts.transactionCausedByViolation",
+      "node": "KR:act:010513:20261209#179-1",
+      "span": "그 위반행위로 인하여 금융투자상품의 매매, 그 밖의 거래를 한 자"
+    },
+    {
+      "field": "CompensationFacts.lossRelatedToThatTransaction",
+      "node": "KR:act:010513:20261209#179-1",
+      "span": "그 매매, 그 밖의 거래와 관련하여 입은 손해"
+    },
+    {
+      "field": "LimitationFacts.claimUnderParagraphOne",
+      "node": "KR:act:010513:20261209#179-2",
+      "span": "제1항에 따른 손해배상청구권"
+    },
+    {
+      "field": "LimitationFacts.twoYearsSinceKnowledgeElapsed",
+      "node": "KR:act:010513:20261209#179-2",
+      "span": "청구권자가 제178조를 위반한 행위가 있었던 사실을 안 때부터 2년간"
+    },
+    {
+      "field": "LimitationFacts.notExercisedWithinKnowledgePeriod",
+      "node": "KR:act:010513:20261209#179-2",
+      "span": "청구권자가 제178조를 위반한 행위가 있었던 사실을 안 때부터 2년간 또는 그 행위가 있었던 때부터 5년간 이를 행사하지 아니한 경우"
+    },
+    {
+      "field": "LimitationFacts.fiveYearsSinceActElapsed",
+      "node": "KR:act:010513:20261209#179-2",
+      "span": "청구권자가 제178조를 위반한 행위가 있었던 사실을 안 때부터 2년간 또는 그 행위가 있었던 때부터 5년간"
+    },
+    {
+      "field": "LimitationFacts.notExercisedWithinActPeriod",
+      "node": "KR:act:010513:20261209#179-2",
+      "span": "청구권자가 제178조를 위반한 행위가 있었던 사실을 안 때부터 2년간 또는 그 행위가 있었던 때부터 5년간 이를 행사하지 아니한 경우"
+    },
+    {
+      "field": "CompensationFacts.securityPublicOffering",
+      "node": "KR:act:010513:20261209#179-1",
+      "span": "금융투자상품의 매매"
+    },
+    {
+      "field": "CompensationFacts.securityPrivatePlacement",
+      "node": "KR:act:010513:20261209#179-1",
+      "span": "금융투자상품의 매매"
+    },
+    {
+      "field": "CompensationFacts.securitySaleOffering",
+      "node": "KR:act:010513:20261209#179-1",
+      "span": "금융투자상품의 매매"
+    }
+  ]
+}

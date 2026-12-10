@@ -1,0 +1,1756 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>법령 관계 지도</title>
+<link rel="icon" href="data:,">
+<style>
+:root{
+  --bg:#f3f5f8;
+  --surface:#ffffff;
+  --surface-alt:#f8fafc;
+  --border:#d5dce6;
+  --border-strong:#94a3b8;
+  --ink:#111827;
+  --ink-sub:#475569;
+  --ink-muted:#64748b;
+  --delegation:#1d4ed8;
+  --reference:#9a3412;
+  --notice:#6d28d9;
+  --ext-bg:#f1f5f9;
+  --ext-border:#64748b;
+  --sel-bg:#1e3a8a;
+  --sel-ink:#ffffff;
+  --conn-bg:#dbeafe;
+  --conn-border:#1d4ed8;
+  --hit-bg:#fef3c7;
+  --hit-border:#b45309;
+  --bar-base:#cbd5e1;
+  --bar-seg:#e2e8f0;
+  --bar-seg-alt:#d4dde8;
+  --review:#b91c1c;
+  --col-count:6;
+  --font:system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;height:100%;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:13px;line-height:1.45}
+body{display:flex;flex-direction:column;overflow:hidden}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--delegation);outline-offset:1px}
+
+/* 파일 직접 열기 안내 띠 */
+.file-banner{display:none;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 14px;background:#fefce8;border-bottom:1px solid #ca8a04;color:#713f12;font-size:12px}
+.file-banner.is-open{display:flex}
+.file-banner input[type="file"]{font-size:12px}
+.file-status{display:flex;gap:6px;flex-wrap:wrap;margin-left:auto}
+.file-pill{padding:2px 6px;border-radius:3px;border:1px solid #d4d4d8;background:#fff;color:var(--ink-sub);font-family:var(--mono);font-size:11px}
+.file-pill.is-loaded{border-color:#15803d;background:#dcfce7;color:#14532d}
+
+/* 상단 도구 막대 */
+.topbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 14px;background:var(--surface);border-bottom:1px solid var(--border);flex-shrink:0}
+.brand{display:flex;align-items:baseline;gap:6px;margin-right:4px}
+.brand h1{margin:0;font-size:15px;font-weight:700;letter-spacing:-0.02em}
+.brand-sub{font-size:12px;color:var(--ink-muted)}
+.tool-group{display:flex;align-items:center;gap:6px}
+.tool-input{height:28px;padding:0 8px;border:1px solid var(--border-strong);border-radius:4px;background:#fff;font-size:12px;min-width:150px}
+.tool-input.is-case{min-width:130px}
+.tool-btn{height:28px;padding:0 10px;border:1px solid var(--border-strong);border-radius:4px;background:var(--surface-alt);font-size:12px;font-weight:600;color:var(--ink)}
+.tool-btn:hover{background:#e2e8f0}
+.tool-btn.is-primary{background:#1e293b;border-color:#1e293b;color:#fff}
+.tool-btn.is-primary:hover{background:#0f172a}
+.tool-btn[aria-pressed="true"]{background:#fee2e2;border-color:var(--review);color:#7f1d1d}
+.count-badge{font-size:12px;color:var(--ink-sub);font-weight:600;min-width:28px}
+.spacer{flex:1}
+
+/* 범례 줄 */
+.legend-bar{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:5px 14px;background:var(--surface-alt);border-bottom:1px solid var(--border);font-size:11.5px;color:var(--ink-sub);flex-shrink:0}
+.legend-item{display:inline-flex;align-items:center;gap:5px}
+.legend-swatch-hatch{display:inline-block;width:16px;height:10px;border:1px solid #64748b;background:repeating-linear-gradient(-45deg,#e2e8f0,#e2e8f0 3px,#94a3b8 3px,#94a3b8 5px)}
+.legend-chip{display:inline-block;padding:0 5px;border:1px solid var(--ext-border);border-radius:9px;background:var(--ext-bg);color:var(--ink);font-size:10.5px;line-height:1.5}
+.legend-hint{margin-left:auto;color:var(--ink-muted);font-size:11px}
+
+/* 지도 본체 영역 */
+.map-viewport{flex:1;min-height:0;overflow:auto;position:relative;background:var(--bg)}
+.board-wrap{position:relative;min-width:calc(var(--col-count,6) * 240px + 24px);padding:32px 48px 12px 12px;height:100%;min-height:140px}
+.edge-layer{position:absolute;top:0;left:0;pointer-events:none;z-index:1;overflow:hidden}
+.columns-grid{display:grid;grid-template-columns:repeat(var(--col-count,6),minmax(190px,1fr));column-gap:42px;align-items:stretch;height:100%;position:relative;z-index:2;pointer-events:none}
+
+/* 열과 법령 카드 */
+.col{display:flex;flex-direction:column;gap:8px;min-width:0;min-height:0;pointer-events:auto}
+.col-head{display:flex;align-items:center;justify-content:space-between;padding:6px 8px;background:#e8edf4;border:1px solid var(--border);border-radius:5px;font-weight:700;font-size:12px;color:var(--ink)}
+.col-count{font-weight:600;font-size:11px;color:var(--ink-muted)}
+.col-body{display:flex;flex-direction:column;gap:8px;flex:1;min-height:0}
+.col-empty{padding:20px 8px;text-align:center;border:1px dashed var(--border-strong);border-radius:5px;color:var(--ink-muted);font-size:12px;background:rgba(255,255,255,0.45)}
+
+.law-card{display:flex;flex-direction:column;flex:1;min-height:0;background:transparent;border:1px solid var(--border);border-radius:6px;box-shadow:0 1px 2px rgba(15,23,42,0.05)}
+.law-head{width:100%;text-align:left;padding:7px 8px;border:0;border-bottom:1px solid var(--border);border-radius:5px 5px 0 0;background:var(--surface-alt);display:flex;flex-direction:column;gap:3px}
+.law-head:hover{background:#eef2f7}
+.law-name{font-size:12px;font-weight:700;color:var(--ink);word-break:keep-all;line-height:1.3}
+.law-meta{display:flex;align-items:center;gap:5px;flex-wrap:wrap;font-size:10.5px;color:var(--ink-sub)}
+.kind-tag{padding:0 4px;border-radius:3px;background:#e2e8f0;color:#1e293b;font-weight:600}
+.law-articles{position:relative;flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;scrollbar-width:thin;overflow-anchor:none}
+.virtual-content{position:relative;width:100%}
+.range-head{position:absolute;left:4px;right:4px;height:36px;display:flex;align-items:center;padding:0 6px;font-size:11px;font-weight:700;color:var(--ink-sub);background:#e8edf4;border-bottom:1px solid var(--border)}
+.law-empty{padding:8px 4px;text-align:center;color:var(--ink-muted);font-size:11px}
+
+/* 조 막대 행 */
+.art-row{position:absolute;left:3px;right:3px;height:36px;display:flex;flex-direction:column;gap:2px;padding:2px 3px;border-radius:4px;border:1px solid transparent}
+.art-head{flex:0 0 17px;min-width:0;width:100%;text-align:left;padding:1px 2px;border:0;background:var(--bg);display:flex;align-items:center;gap:4px;line-height:1.2}
+.art-head:hover .art-label{text-decoration:underline}
+.art-label{flex-shrink:0;font-size:11px;font-weight:700;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.art-title{min-width:0;font-size:10px;color:var(--ink-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.review-tri{position:absolute;right:3px;top:2px;width:16px;height:16px;padding:0;border:0;background:var(--bg);display:none;align-items:center;justify-content:center}
+.review-on .review-tri.has-review{display:inline-flex}
+.review-on .art-row.has-review .art-head{padding-right:20px}
+.art-track{height:9px;display:flex;align-items:center}
+.art-bar{height:9px;display:block;border:1px solid #94a3b8;border-radius:2px;background:var(--bar-base);min-width:18px;max-width:100%;padding:0}
+
+/* 삭제 빗금 */
+.is-deleted{background:repeating-linear-gradient(-45deg,#e2e8f0,#e2e8f0 3px,#94a3b8 3px,#94a3b8 5px) !important}
+
+/* 강조 및 흐림 상태 */
+.board-wrap.has-focus .law-card{opacity:0.32}
+.board-wrap.has-focus .law-card.is-lit{opacity:1}
+.board-wrap.has-focus .law-card.is-lit .art-row{opacity:0.28}
+.board-wrap.has-focus .law-card.is-lit .art-row.is-lit{opacity:1}
+.law-card.is-selected{border-color:var(--sel-bg);box-shadow:0 0 0 2px rgba(30,58,138,0.22)}
+.art-row.is-selected{border-color:var(--delegation)}
+.art-row.is-connected{border-color:#64748b;border-style:dashed}
+.art-row.is-search-hit{border-color:var(--hit-border);border-style:dotted}
+.art-row.is-selected .art-head{background:#dbeafe}
+.art-row.is-search-hit .art-head{background:var(--hit-bg)}
+.art-bar.is-selected{border-color:var(--sel-bg);border-width:1.5px}
+.art-bar.is-connected{border-color:var(--conn-border);border-width:1.5px}
+.art-bar.is-search-hit{border-color:var(--hit-border);border-width:1.5px}
+
+/* 하단 상세·사건·검토 패널 */
+.inspector{display:none;flex-direction:column;max-height:38vh;min-height:190px;background:var(--surface);border-top:2px solid var(--border-strong);box-shadow:0 -2px 8px rgba(15,23,42,0.08);flex-shrink:0;z-index:10}
+.inspector.is-open{display:flex}
+.insp-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:6px 14px;background:var(--surface-alt);border-bottom:1px solid var(--border)}
+.insp-title{font-size:13px;font-weight:700;color:var(--ink)}
+.insp-close{height:24px;padding:0 8px;border:1px solid var(--border-strong);border-radius:4px;background:#fff;font-size:11.5px}
+.insp-body{flex:1;overflow:auto;padding:10px 14px;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:14px}
+.insp-body.is-single{grid-template-columns:1fr}
+.pane-section{display:flex;flex-direction:column;gap:8px;min-width:0}
+.pane-label{font-size:11.5px;font-weight:700;color:var(--ink-sub);margin:0}
+.meta-list{display:flex;flex-wrap:wrap;gap:6px 12px;padding:6px 8px;background:var(--surface-alt);border:1px solid var(--border);border-radius:4px;font-size:11.5px}
+.meta-pair{display:inline-flex;gap:4px;align-items:baseline}
+.meta-k{color:var(--ink-muted);font-weight:600}
+.meta-v{color:var(--ink);word-break:break-all}
+.meta-v.is-mono{font-family:var(--mono);font-size:11px}
+.src-link{color:var(--delegation);text-decoration:underline;font-weight:600}
+
+.text-block{padding:8px 10px;background:#fff;border:1px solid var(--border);border-radius:4px;white-space:pre-wrap;font-size:12.5px;line-height:1.55}
+.text-line{margin:0 0 5px 0}
+.text-line:last-child{margin-bottom:0}
+.text-line.d-1{padding-left:0}
+.text-line.d-2{padding-left:14px}
+.text-line.d-3{padding-left:28px}
+.text-line.d-4{padding-left:40px}
+.text-line.is-del{color:var(--ink-muted);text-decoration:line-through}
+.text-line.text-node{display:block;width:100%;text-align:left;white-space:pre-wrap;border:0;background:transparent;cursor:pointer;color:inherit}
+.text-line.text-node:hover,.text-line.text-node.is-selected{background:#dbeafe}
+.text-line.text-node.is-del{color:var(--ink-muted)}
+.edge-count{font-size:10px;font-weight:700;paint-order:stroke;stroke:var(--bg);stroke-width:3px;stroke-linejoin:round}
+
+.chip-wrap{display:flex;flex-wrap:wrap;gap:5px}
+.chip{display:inline-flex;align-items:center;gap:4px;padding:2px 7px;border-radius:10px;border:1px solid var(--border-strong);background:var(--surface-alt);font-size:11.5px;color:var(--ink)}
+.chip-btn{border-color:var(--delegation);background:#eff6ff;color:#1e3a8a}
+.chip-btn:hover{background:#dbeafe}
+.chip-missing{border-style:dashed;border-color:#94a3b8;background:#f8fafc;color:var(--ink-sub)}
+.chip-tag{font-size:10px;padding:0 4px;border-radius:3px;background:#e2e8f0;color:#334155;font-weight:700}
+
+.edge-list{display:flex;flex-direction:column;gap:4px}
+.edge-item{display:flex;align-items:center;gap:6px;width:100%;text-align:left;padding:4px 7px;border:1px solid var(--border);border-radius:4px;background:#fff;font-size:11.5px}
+.edge-item:hover{background:#eff6ff;border-color:var(--delegation)}
+.edge-item.is-static{cursor:default;background:var(--surface-alt)}
+.edge-item.is-static:hover{background:var(--surface-alt);border-color:var(--border)}
+.edge-kind{flex:0 0 auto;padding:1px 5px;border-radius:3px;font-size:10.5px;font-weight:700}
+.ek-delegation{background:#dbeafe;color:#1e40af;border:1px solid #93c5fd}
+.ek-reference{background:#ffedd5;color:#9a3412;border:1px solid #fdba74}
+.ek-notice_delegation{background:#ede9fe;color:#5b21b6;border:1px solid #c4b5fd}
+.ek-external_reference{background:#f1f5f9;color:#334155;border:1px solid #cbd5e1}
+
+/* 검토 대기 원문 나란히 */
+.review-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.quote-box{padding:8px 10px;border:1px solid var(--border);border-radius:4px;background:var(--surface-alt);white-space:pre-wrap;font-size:12px;line-height:1.5}
+.empty-note{color:var(--ink-muted);font-size:12px;margin:0}
+
+@media (max-width:900px){
+  .insp-body{grid-template-columns:1fr}
+  .review-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<div id="file-banner" class="file-banner" role="region" aria-label="파일 선택 안내">
+  <span>파일로 직접 열어 자료를 읽지 못했습니다. 아래에서 이 폴더의 jurisdiction.json과 data 폴더의 graph.json·precedent.json·review_queue.json을 고르세요(두 번에 나눠 골라도 됩니다).</span>
+  <input id="file-picker" type="file" multiple accept=".json,application/json" aria-label="JSON 파일 네 개 선택">
+  <div id="file-status" class="file-status"></div>
+</div>
+
+<header class="topbar">
+  <div class="brand">
+    <h1>법령 관계 지도</h1>
+    <span id="juris-name" class="brand-sub"></span>
+  </div>
+  <div class="tool-group">
+    <label for="search-input" class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)">조문 검색</label>
+    <input id="search-input" class="tool-input" type="search" placeholder="조 번호·글자 검색" autocomplete="off">
+    <span id="search-count" class="count-badge" aria-live="polite"></span>
+  </div>
+  <div class="tool-group">
+    <label for="case-input" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)">사건번호 입력</label>
+    <input id="case-input" class="tool-input is-case" type="text" placeholder="사건번호" autocomplete="off">
+    <button id="case-btn" type="button" class="tool-btn is-primary">경로 보기</button>
+  </div>
+  <div class="tool-group">
+    <button id="review-toggle" type="button" class="tool-btn" aria-pressed="false">검토 대기 건</button>
+    <span id="review-count" class="count-badge"></span>
+  </div>
+  <div class="spacer"></div>
+  <button id="reset-btn" type="button" class="tool-btn">선택 해제</button>
+</header>
+
+<div class="legend-bar" aria-label="선 모양 범례">
+  <span class="legend-item">
+    <svg width="26" height="10" aria-hidden="true"><line x1="0" y1="5" x2="20" y2="5" stroke="#1d4ed8" stroke-width="2.4"/><polygon points="20,2 26,5 20,8" fill="#1d4ed8"/></svg>
+    <span>위임 (실선)</span>
+  </span>
+  <span class="legend-item">
+    <svg width="26" height="10" aria-hidden="true"><line x1="0" y1="5" x2="20" y2="5" stroke="#9a3412" stroke-width="1.8" stroke-dasharray="4 3"/><polyline points="19,2 25,5 19,8" fill="none" stroke="#9a3412" stroke-width="1.6"/></svg>
+    <span>참조 (점선)</span>
+  </span>
+  <span class="legend-item">
+    <svg width="26" height="10" aria-hidden="true"><line x1="0" y1="5" x2="26" y2="5" stroke="#475569" stroke-width="1.5" stroke-dasharray="3 2"/></svg>
+    <span>참조·위임 혼합</span>
+  </span>
+  <span class="legend-item">
+    <svg width="34" height="12" aria-hidden="true"><line x1="1" y1="6" x2="21" y2="6" stroke="#6d28d9" stroke-width="2"/><text x="24" y="9" font-size="9" fill="#6d28d9">2</text></svg>
+    <span>고시 위임</span>
+  </span>
+  <span class="legend-item">
+    <span class="legend-chip">외부 조문</span>
+    <span>외부 참조 (원문 패널)</span>
+  </span>
+  <span class="legend-item">
+    <span class="legend-swatch-hatch" aria-hidden="true"></span>
+    <span>삭제</span>
+  </span>
+  <span id="status-hint" class="legend-hint" role="status">자료 읽는 중</span>
+</div>
+
+<main id="map-viewport" class="map-viewport">
+  <div id="board-wrap" class="board-wrap">
+    <svg id="edge-layer" class="edge-layer" aria-hidden="true"></svg>
+    <div id="columns-grid" class="columns-grid"></div>
+  </div>
+</main>
+
+<section id="inspector" class="inspector" aria-label="상세 정보 패널">
+  <div class="insp-head">
+    <span id="insp-title" class="insp-title"></span>
+    <button id="insp-close" type="button" class="insp-close">닫기</button>
+  </div>
+  <div id="insp-body" class="insp-body"></div>
+</section>
+
+<script>
+(function () {
+  "use strict";
+
+  // 전역 오류 수 기록 초기화
+  document.documentElement.dataset.jsErrors = "0";
+  function recordJsError() {
+    var cur = Number(document.documentElement.dataset.jsErrors || "0");
+    document.documentElement.dataset.jsErrors = String(cur + 1);
+  }
+  window.addEventListener("error", recordJsError);
+  window.addEventListener("unhandledrejection", recordJsError);
+
+  var SVG_NS = "http://www.w3.org/2000/svg";
+  var ROW_HEIGHT = 36;
+  var RANGE_SIZE = 50;
+  var OVERSCAN = 2;
+  var RESULT_LIMIT = 200;
+  var REQUIRED_FILES = ["jurisdiction.json", "graph.json", "precedent.json", "review_queue.json"];
+  var KIND_LABEL = {
+    delegation: "위임",
+    reference: "참조",
+    notice_delegation: "고시 위임",
+    external_reference: "외부 참조"
+  };
+
+  // 전역 상태
+  var state = {
+    jurisdiction: null,
+    graph: null,
+    precedents: [],
+    reviewQueue: [],
+    loadedFiles: {},
+    lawMap: new Map(),
+    nodeMap: new Map(),
+    childrenMap: new Map(),
+    subtreeCharsMap: new Map(),
+    lawOfNodeMap: new Map(),
+    articleOfNodeMap: new Map(),
+    articleNodesMap: new Map(),
+    articlesByLaw: new Map(),
+    articlePositions: new Map(),
+    searchTextMap: new Map(),
+    maxArtChars: 1,
+    colIndexOfLaw: new Map(),
+    colIndexOfTier: new Map(),
+    adminColIndex: -1,
+    edgesByFrom: new Map(),
+    edgesByTo: new Map(),
+    reviewsByArticle: new Map(),
+    // DOM 색인
+    lawCardEls: new Map(),
+    artRowEls: new Map(),
+    artBarEls: new Map(),
+    views: [],
+    viewByLaw: new Map(),
+    colEls: [],
+    context: null,
+    bootId: 0,
+    // 화면 상호작용 상태
+    mode: "idle", // idle | node | search | case | review
+    selectedNodeId: null,
+    searchQuery: "",
+    activeCase: null,
+    activeCaseParsed: null,
+    activeReviewItems: null,
+    reviewOn: false,
+    rafId: 0
+  };
+
+  // 주요 요소 참조
+  var elFileBanner = document.getElementById("file-banner");
+  var elFilePicker = document.getElementById("file-picker");
+  var elFileStatus = document.getElementById("file-status");
+  var elJurisName = document.getElementById("juris-name");
+  var elSearchInput = document.getElementById("search-input");
+  var elSearchCount = document.getElementById("search-count");
+  var elCaseInput = document.getElementById("case-input");
+  var elCaseBtn = document.getElementById("case-btn");
+  var elReviewToggle = document.getElementById("review-toggle");
+  var elReviewCount = document.getElementById("review-count");
+  var elResetBtn = document.getElementById("reset-btn");
+  var elStatusHint = document.getElementById("status-hint");
+  var elViewport = document.getElementById("map-viewport");
+  var elBoardWrap = document.getElementById("board-wrap");
+  var elSvg = document.getElementById("edge-layer");
+  var elColumnsGrid = document.getElementById("columns-grid");
+  var elInspector = document.getElementById("inspector");
+  var elInspTitle = document.getElementById("insp-title");
+  var elInspClose = document.getElementById("insp-close");
+  var elInspBody = document.getElementById("insp-body");
+
+  // 안전한 DOM 생성 도우미
+  function makeEl(tag, className, text) {
+    var el = document.createElement(tag);
+    if (className) el.className = className;
+    if (text !== undefined && text !== null) el.textContent = String(text);
+    return el;
+  }
+
+  function makeSvg(tag, attrs) {
+    var el = document.createElementNS(SVG_NS, tag);
+    if (attrs) {
+      var keys = Object.keys(attrs);
+      for (var i = 0; i < keys.length; i++) {
+        el.setAttribute(keys[i], String(attrs[keys[i]]));
+      }
+    }
+    return el;
+  }
+
+  function isSafeHttpUrl(url) {
+    return typeof url === "string" && (url.indexOf("https://") === 0 || url.indexOf("http://") === 0);
+  }
+
+  // 파일 직접 열기 배너 표시
+  function updateFileStatusPills() {
+    elFileStatus.replaceChildren();
+    for (var i = 0; i < REQUIRED_FILES.length; i++) {
+      var fname = REQUIRED_FILES[i];
+      var loaded = Boolean(state.loadedFiles[fname]);
+      var pill = makeEl("span", "file-pill" + (loaded ? " is-loaded" : ""), fname + (loaded ? " ✓" : ""));
+      elFileStatus.appendChild(pill);
+    }
+  }
+
+  function showFileBanner() {
+    elFileBanner.classList.add("is-open");
+    updateFileStatusPills();
+  }
+
+  // 자료 색인 구축
+  function buildIndexes() {
+    state.lawMap.clear();
+    state.nodeMap.clear();
+    state.childrenMap.clear();
+    state.subtreeCharsMap.clear();
+    state.lawOfNodeMap.clear();
+    state.articleOfNodeMap.clear();
+    state.articleNodesMap.clear();
+    state.articlesByLaw.clear();
+    state.articlePositions.clear();
+    state.searchTextMap.clear();
+    state.maxArtChars = 1;
+    state.colIndexOfLaw.clear();
+    state.colIndexOfTier.clear();
+    state.edgesByFrom.clear();
+    state.edgesByTo.clear();
+    state.reviewsByArticle.clear();
+    state.adminColIndex = -1;
+
+    var cols = (state.jurisdiction && Array.isArray(state.jurisdiction.columns)) ? state.jurisdiction.columns : [];
+    for (var ci = 0; ci < cols.length; ci++) {
+      var tiers = Array.isArray(cols[ci].tiers) ? cols[ci].tiers : [];
+      for (var ti = 0; ti < tiers.length; ti++) {
+        state.colIndexOfTier.set(tiers[ti], ci);
+        if (tiers[ti] === "admin_rule") {
+          state.adminColIndex = ci;
+        }
+      }
+    }
+
+    var laws = (state.graph && Array.isArray(state.graph.laws)) ? state.graph.laws : [];
+    for (var li = 0; li < laws.length; li++) {
+      var law = laws[li];
+      state.lawMap.set(law.id, law);
+      var colIdx = state.colIndexOfTier.has(law.tier) ? state.colIndexOfTier.get(law.tier) : -1;
+      state.colIndexOfLaw.set(law.id, colIdx);
+    }
+
+    var nodes = (state.graph && Array.isArray(state.graph.nodes)) ? state.graph.nodes : [];
+    for (var ni = 0; ni < nodes.length; ni++) {
+      var n = nodes[ni];
+      state.nodeMap.set(n.id, n);
+      state.childrenMap.set(n.id, []);
+    }
+    for (var ni2 = 0; ni2 < nodes.length; ni2++) {
+      var node = nodes[ni2];
+      if (node.parent && state.childrenMap.has(node.parent)) {
+        state.childrenMap.get(node.parent).push(node);
+      }
+    }
+
+    // 하위 글자 수 및 소속 법령·조 캐시
+    function calcChars(id) {
+      if (state.subtreeCharsMap.has(id)) return state.subtreeCharsMap.get(id);
+      var cur = state.nodeMap.get(id);
+      if (!cur) return 0;
+      var total = typeof cur.chars === "number" ? cur.chars : 0;
+      var kids = state.childrenMap.get(id) || [];
+      for (var k = 0; k < kids.length; k++) {
+        total += calcChars(kids[k].id);
+      }
+      state.subtreeCharsMap.set(id, total);
+      return total;
+    }
+
+    for (var ni3 = 0; ni3 < nodes.length; ni3++) {
+      var nd = nodes[ni3];
+      calcChars(nd.id);
+      state.searchTextMap.set(nd.id, ((nd.label || "") + " " + (nd.title || "") + " " + (nd.text || "")).toLowerCase());
+      var p = nd;
+      var foundArt = null;
+      var foundLaw = null;
+      var guard = 0;
+      while (p && guard < 20) {
+        if (!foundArt && p.kind === "article") foundArt = p.id;
+        if (p.kind === "law" || state.lawMap.has(p.id)) {
+          foundLaw = p.id;
+          break;
+        }
+        p = p.parent ? state.nodeMap.get(p.parent) : null;
+        guard++;
+      }
+      if (!foundLaw) {
+        var hashPos = nd.id.indexOf("#");
+        var prefix = hashPos >= 0 ? nd.id.slice(0, hashPos) : nd.id;
+        if (state.lawMap.has(prefix)) foundLaw = prefix;
+      }
+      if (foundLaw) state.lawOfNodeMap.set(nd.id, foundLaw);
+      if (foundArt) {
+        state.articleOfNodeMap.set(nd.id, foundArt);
+        if (!state.articleNodesMap.has(foundArt)) state.articleNodesMap.set(foundArt, []);
+        state.articleNodesMap.get(foundArt).push(nd.id);
+      }
+      if (nd.kind === "article") {
+        if (!state.articlesByLaw.has(foundLaw)) state.articlesByLaw.set(foundLaw, []);
+        state.articlesByLaw.get(foundLaw).push(nd);
+        state.maxArtChars = Math.max(state.maxArtChars, state.subtreeCharsMap.get(nd.id) || 0);
+      }
+    }
+
+    var edges = (state.graph && Array.isArray(state.graph.edges)) ? state.graph.edges : [];
+    for (var ei = 0; ei < edges.length; ei++) {
+      var e = edges[ei];
+      if (e.from) {
+        if (!state.edgesByFrom.has(e.from)) state.edgesByFrom.set(e.from, []);
+        state.edgesByFrom.get(e.from).push(e);
+      }
+      if (e.to) {
+        if (!state.edgesByTo.has(e.to)) state.edgesByTo.set(e.to, []);
+        state.edgesByTo.get(e.to).push(e);
+      }
+    }
+
+    // 검토 대기 건을 조 단위로 색인
+    var rq = Array.isArray(state.reviewQueue) ? state.reviewQueue : [];
+    for (var ri = 0; ri < rq.length; ri++) {
+      var item = rq[ri];
+      var rNodes = Array.isArray(item.nodes) ? item.nodes : [];
+      var seenArts = new Set();
+      for (var rni = 0; rni < rNodes.length; rni++) {
+        var rId = rNodes[rni];
+        var artId = state.articleOfNodeMap.get(rId) || (state.nodeMap.has(rId) && state.nodeMap.get(rId).kind === "article" ? rId : null);
+        if (artId && !seenArts.has(artId)) {
+          seenArts.add(artId);
+          if (!state.reviewsByArticle.has(artId)) state.reviewsByArticle.set(artId, []);
+          state.reviewsByArticle.get(artId).push(item);
+        }
+      }
+    }
+    return { nodes: nodes.length, edges: edges.length, articles: state.articleNodesMap.size };
+  }
+
+  // 노드 하위 집합 수집
+  function collectSubtreeIds(rootId, outSet) {
+    if (!rootId || outSet.has(rootId)) return;
+    outSet.add(rootId);
+    var kids = state.childrenMap.get(rootId);
+    if (!kids) return;
+    for (var i = 0; i < kids.length; i++) {
+      collectSubtreeIds(kids[i].id, outSet);
+    }
+  }
+
+  // 표시용 노드 라벨 조합
+  function formatNodeDisplay(nodeId) {
+    var n = state.nodeMap.get(nodeId);
+    if (!n) return nodeId;
+    var lawId = state.lawOfNodeMap.get(nodeId);
+    var law = lawId ? state.lawMap.get(lawId) : null;
+    var parts = [];
+    var cur = n;
+    var guard = 0;
+    while (cur && cur.kind !== "law" && guard < 10) {
+      if (cur.label) parts.unshift(cur.label);
+      cur = cur.parent ? state.nodeMap.get(cur.parent) : null;
+      guard++;
+    }
+    var prefix = law ? law.name : "";
+    if (parts.length === 0) return prefix || n.label || n.id;
+    return (prefix ? prefix + " " : "") + parts.join(" ");
+  }
+
+  // 지도 화면 그리기
+  function renderMap() {
+    elColumnsGrid.replaceChildren();
+    state.lawCardEls.clear();
+    state.artRowEls.clear();
+    state.artBarEls.clear();
+    state.articlePositions.clear();
+    state.views = [];
+    state.viewByLaw.clear();
+    state.colEls = [];
+    var cols = state.jurisdiction.columns || [];
+    var lawsByCol = cols.map(function () { return []; });
+    state.lawMap.forEach(function (law) {
+      var ci = state.colIndexOfLaw.get(law.id);
+      if (lawsByCol[ci]) lawsByCol[ci].push(law);
+    });
+    elJurisName.textContent = state.jurisdiction.name || "";
+    elBoardWrap.style.setProperty("--col-count", String(Math.max(1, cols.length)));
+    elColumnsGrid.style.setProperty("--col-count", String(Math.max(1, cols.length)));
+
+    cols.forEach(function (spec, ci) {
+      var col = makeEl("section", "col");
+      col.dataset.colKey = spec.key || "";
+      col.setAttribute("aria-label", spec.label || spec.key || "");
+      var head = makeEl("div", "col-head");
+      head.appendChild(makeEl("span", "", spec.label || spec.key || ""));
+      head.appendChild(makeEl("span", "col-count", lawsByCol[ci].length));
+      col.appendChild(head);
+      var body = makeEl("div", "col-body");
+      if (!lawsByCol[ci].length) body.appendChild(makeEl("div", "col-empty", "자료 없음"));
+      lawsByCol[ci].forEach(function (law) { body.appendChild(renderLawCard(law)); });
+      col.appendChild(body);
+      elColumnsGrid.appendChild(col);
+      state.colEls.push(col);
+    });
+    document.documentElement.dataset.cards = String(state.lawCardEls.size);
+    applyReviewClass();
+  }
+
+  // 법령마다 고정 높이의 가상 목록: 범위 머리도 같은 슬롯을 사용한다.
+  function renderLawCard(law) {
+    var card = makeEl("article", "law-card");
+    card.dataset.nodeId = law.id;
+    state.lawCardEls.set(law.id, card);
+    var head = makeEl("button", "law-head");
+    head.type = "button";
+    head.setAttribute("aria-label", law.name + " " + (law.kind_name || ""));
+    head.appendChild(makeEl("span", "law-name", law.name));
+    var meta = makeEl("span", "law-meta");
+    if (law.kind_name) meta.appendChild(makeEl("span", "kind-tag", law.kind_name));
+    if (law.effective) meta.appendChild(makeEl("span", "", "시행 " + law.effective));
+    head.appendChild(meta);
+    head.addEventListener("click", function () { selectNode(law.id, true); });
+    card.appendChild(head);
+
+    var scroller = makeEl("div", "law-articles");
+    scroller.setAttribute("aria-label", law.name + " 조문 목록");
+    var articles = state.articlesByLaw.get(law.id) || [];
+    if (!articles.length) {
+      scroller.appendChild(makeEl("div", "law-empty", "자료 없음"));
+      card.appendChild(scroller);
+      return card;
+    }
+    var entries = [];
+    var content = makeEl("div", "virtual-content");
+    var view = { law: law, head: head, scroller: scroller, content: content, entries: entries, mounted: new Map(), start: -1, end: -1 };
+    for (var i = 0; i < articles.length; i++) {
+      if (i % RANGE_SIZE === 0) {
+        var last = articles[Math.min(articles.length - 1, i + RANGE_SIZE - 1)];
+        entries.push({ range: articles[i].label + "~" + last.label });
+      }
+      state.articlePositions.set(articles[i].id, { view: view, index: entries.length });
+      entries.push({ article: articles[i] });
+    }
+    content.style.height = String(entries.length * ROW_HEIGHT) + "px";
+    scroller.appendChild(content);
+    card.appendChild(scroller);
+    state.views.push(view);
+    state.viewByLaw.set(law.id, view);
+    scroller.addEventListener("scroll", scheduleRedraw, { passive: true });
+    return card;
+  }
+
+  function renderArticleRow(law, art) {
+    var reviews = state.reviewsByArticle.get(art.id);
+    var row = makeEl("div", "art-row" + (reviews && reviews.length ? " has-review" : ""));
+    row.dataset.nodeId = art.id;
+    state.artRowEls.set(art.id, row);
+    var label = (art.label || "") + (art.title ? " " + art.title : "");
+    var fullTitle = law.name + " " + label;
+    var head = makeEl("button", "art-head");
+    head.type = "button";
+    head.title = label;
+    head.setAttribute("aria-label", fullTitle);
+    head.appendChild(makeEl("span", "art-label", art.label || ""));
+    if (art.title) head.appendChild(makeEl("span", "art-title", art.title));
+    head.addEventListener("click", function () { selectNode(art.id, true); });
+    row.appendChild(head);
+    if (reviews && reviews.length) {
+      var tri = makeEl("button", "review-tri has-review");
+      tri.type = "button";
+      tri.setAttribute("aria-label", fullTitle + " 검토 대기 건");
+      var icon = makeSvg("svg", { width: 12, height: 12, viewBox: "0 0 12 12", "aria-hidden": "true" });
+      icon.appendChild(makeSvg("polygon", { points: "6,1 11,11 1,11", fill: "#b91c1c" }));
+      tri.appendChild(icon);
+      tri.addEventListener("click", function () { openReviewPanel(art.id, reviews); });
+      row.appendChild(tri);
+    }
+    var track = makeEl("div", "art-track");
+    var chars = state.subtreeCharsMap.get(art.id) || 0;
+    var bar = makeEl("button", "art-bar" + (art.deleted ? " is-deleted" : ""));
+    bar.type = "button";
+    bar.dataset.nodeId = art.id;
+    bar.title = fullTitle + " (" + chars + "자)";
+    bar.setAttribute("aria-label", fullTitle);
+    bar.style.width = (20 + Math.min(1, chars / state.maxArtChars) * 80).toFixed(1) + "%";
+    bar.addEventListener("click", function () { selectNode(art.id, true); });
+    state.artBarEls.set(art.id, bar);
+    track.appendChild(bar);
+    row.appendChild(track);
+    return row;
+  }
+
+  function renderWindow(view) {
+    var top = view.scroller.scrollTop;
+    var height = view.scroller.clientHeight;
+    var start = Math.max(0, Math.floor(top / ROW_HEIGHT) - OVERSCAN);
+    var end = Math.min(view.entries.length, Math.ceil((top + height) / ROW_HEIGHT) + OVERSCAN);
+    if (start === view.start && end === view.end) return;
+    view.start = start;
+    view.end = end;
+    view.mounted.forEach(function (el, index) {
+      if (index >= start && index < end) return;
+      var art = view.entries[index].article;
+      if (art) {
+        state.artRowEls.delete(art.id);
+        state.artBarEls.delete(art.id);
+      }
+      el.remove();
+      view.mounted.delete(index);
+    });
+    // 역순 삽입으로 DOM 순서와 키보드 탐색 순서를 유지한다.
+    var next = null;
+    for (var i = end - 1; i >= start; i--) {
+      var el = view.mounted.get(i);
+      if (!el) {
+        var entry = view.entries[i];
+        el = entry.article ? renderArticleRow(view.law, entry.article) : makeEl("div", "range-head", entry.range);
+        el.style.top = String(i * ROW_HEIGHT) + "px";
+        view.content.insertBefore(el, next);
+        view.mounted.set(i, el);
+      }
+      next = el;
+    }
+  }
+
+  function renderWindows() {
+    state.views.forEach(renderWindow);
+    document.documentElement.dataset.bars = String(state.artRowEls.size);
+    applyVisibleState();
+  }
+
+  // 하위 집합에서 실제 접속 선만 읽는다. 한 선이 양끝에서 발견되어도 한 번 센다.
+  function incidentEdges(rootIds) {
+    var ids = new Set(), out = new Set(), incoming = new Set(), all = new Set();
+    rootIds.forEach(function (id) {
+      var articleNodes = state.articleNodesMap.get(id);
+      if (articleNodes) articleNodes.forEach(function (nid) { ids.add(nid); });
+      else collectSubtreeIds(id, ids);
+    });
+    ids.forEach(function (id) {
+      (state.edgesByFrom.get(id) || []).forEach(function (e) { out.add(e); all.add(e); });
+      (state.edgesByTo.get(id) || []).forEach(function (e) { incoming.add(e); all.add(e); });
+    });
+    return { all: Array.from(all), out: Array.from(out), incoming: Array.from(incoming).filter(function (e) { return !out.has(e); }) };
+  }
+
+  // 두 조 사이의 모든 실제 선을 방향·종류와 무관하게 한 묶음으로 센다.
+  function groupArticleEdges(edges) {
+    var groups = new Map();
+    edges.forEach(function (e) {
+      if (!state.nodeMap.has(e.from)) return;
+      var from = state.articleOfNodeMap.get(e.from) || e.from;
+      var notice = e.kind === "notice_delegation" && !e.to;
+      if (!notice && (!e.resolved || !state.nodeMap.has(e.to) || e.kind === "external_reference")) return;
+      var to = notice ? null : (state.articleOfNodeMap.get(e.to) || e.to);
+      var a = to !== null && from > to ? to : from;
+      var b = to === null ? null : (from === a ? to : from);
+      var key = JSON.stringify([a, b]);
+      var g = groups.get(key);
+      if (!g) {
+        g = { a: a, b: b, count: 0, forward: 0, reverse: 0, kinds: new Map() };
+        groups.set(key, g);
+      }
+      g.count++;
+      if (from === a) g.forward++;
+      else g.reverse++;
+      g.kinds.set(e.kind, (g.kinds.get(e.kind) || 0) + 1);
+    });
+    return Array.from(groups.values());
+  }
+
+  function computeActiveContext() {
+    var ctx = {
+      hasFocus: false, selectedIds: new Set(), selectedArticles: new Set(),
+      connectedArticles: new Set(), searchArticles: new Set(), selectedLaws: new Set(),
+      litLaws: new Set(), groups: [], searchResults: [], searchTotal: 0
+    };
+    function mark(id, articles) {
+      var law = state.lawOfNodeMap.get(id);
+      if (law) ctx.litLaws.add(law);
+      var art = state.articleOfNodeMap.get(id);
+      if (art) articles.add(art);
+    }
+    if (state.mode === "search") {
+      var q = state.searchQuery.trim().toLowerCase();
+      var seen = new Set();
+      ctx.hasFocus = Boolean(q);
+      if (!q) return ctx;
+      state.searchTextMap.forEach(function (hay, id) {
+        if (hay.indexOf(q) === -1) return;
+        var key = state.articleOfNodeMap.get(id) || id;
+        if (seen.has(key)) return;
+        seen.add(key);
+        if (ctx.searchResults.length < RESULT_LIMIT) {
+          ctx.searchResults.push({ nodeId: id, key: key });
+          mark(id, ctx.searchArticles);
+        }
+      });
+      ctx.searchTotal = seen.size;
+      return ctx;
+    }
+    var roots = [];
+    if (state.mode === "case" && state.activeCaseParsed) {
+      state.activeCaseParsed.forEach(function (p) { if (p.resolved) roots.push(p.nodeId); });
+    }
+    if (state.selectedNodeId) roots.push(state.selectedNodeId);
+    if (!roots.length) return ctx;
+    ctx.hasFocus = true;
+    roots.forEach(function (id) {
+      ctx.selectedIds.add(id);
+      mark(id, ctx.selectedArticles);
+      if (state.lawMap.has(id)) ctx.selectedLaws.add(id);
+    });
+    var incident = incidentEdges(roots);
+    incident.all.forEach(function (e) {
+      if (state.nodeMap.has(e.from)) mark(e.from, ctx.connectedArticles);
+      if (state.nodeMap.has(e.to)) mark(e.to, ctx.connectedArticles);
+    });
+    ctx.groups = groupArticleEdges(incident.all);
+    return ctx;
+  }
+
+  function applyVisibleState() {
+    var ctx = state.context;
+    if (!ctx) return;
+    elBoardWrap.classList.toggle("has-focus", ctx.hasFocus);
+    state.lawCardEls.forEach(function (card, id) {
+      card.classList.toggle("is-lit", ctx.litLaws.has(id));
+      card.classList.toggle("is-selected", ctx.selectedLaws.has(id));
+    });
+    state.artRowEls.forEach(function (row, id) {
+      var selected = ctx.selectedArticles.has(id) || ctx.selectedLaws.has(state.lawOfNodeMap.get(id));
+      var connected = !selected && ctx.connectedArticles.has(id);
+      var search = ctx.searchArticles.has(id);
+      var bar = state.artBarEls.get(id);
+      row.classList.toggle("is-lit", selected || connected || search);
+      [row, bar].forEach(function (el) {
+        el.classList.toggle("is-selected", selected);
+        el.classList.toggle("is-connected", connected);
+        el.classList.toggle("is-search-hit", search);
+      });
+    });
+  }
+
+  function applyVisualState() {
+    state.context = computeActiveContext();
+    applyVisibleState();
+    if (state.mode === "search") elSearchCount.textContent = state.context.searchTotal + "건";
+    else if (!state.searchQuery) elSearchCount.textContent = "";
+  }
+
+  function scrollArticleIntoView(articleId) {
+    var pos = state.articlePositions.get(articleId);
+    if (!pos) return;
+    var scroller = pos.view.scroller;
+    var top = pos.index * ROW_HEIGHT;
+    if (top < scroller.scrollTop || top + ROW_HEIGHT > scroller.scrollTop + scroller.clientHeight) {
+      scroller.scrollTop = Math.max(0, top - (scroller.clientHeight - ROW_HEIGHT) / 2);
+    }
+    renderWindow(pos.view);
+  }
+
+  // 다른 법령에 보이는 연결 조가 없다면 해당 열의 첫 연결 조로 옮긴다.
+  function revealRelated(primaryId) {
+    var ctx = state.context;
+    if (!ctx) return;
+    var primaryLaw = state.lawOfNodeMap.get(primaryId);
+    var choices = new Map(), visible = new Set(), selectedChoices = new Map(), selectedVisible = new Set(), intervals = new Map();
+    function consider(id, selected) {
+      var pos = state.articlePositions.get(id);
+      if (!pos || pos.view.law.id === primaryLaw) return;
+      var law = pos.view.law.id, scroller = pos.view.scroller;
+      if (!choices.has(law)) choices.set(law, id);
+      if (selected && !selectedChoices.has(law)) selectedChoices.set(law, id);
+      if (!intervals.has(law)) intervals.set(law, [scroller.scrollTop, scroller.scrollTop + scroller.clientHeight]);
+      var interval = intervals.get(law);
+      var y = pos.index * ROW_HEIGHT;
+      if (y >= interval[0] && y + ROW_HEIGHT <= interval[1]) {
+        visible.add(law);
+        if (selected) selectedVisible.add(law);
+      }
+    }
+    ctx.selectedArticles.forEach(function (id) { consider(id, true); });
+    ctx.connectedArticles.forEach(function (id) { consider(id, false); });
+    choices.forEach(function (id, law) {
+      if (selectedChoices.has(law)) {
+        if (!selectedVisible.has(law)) scrollArticleIntoView(selectedChoices.get(law));
+      } else if (!visible.has(law)) scrollArticleIntoView(id);
+    });
+  }
+
+  // 좌표는 보이는 막대마다 한 번만 읽고, 이후 SVG를 한 번에 붙인다.
+  function drawEdges() {
+    var board = elBoardWrap.getBoundingClientRect();
+    var w = elBoardWrap.clientWidth, h = elBoardWrap.clientHeight;
+    var anchors = new Map(), clips = new Map(), colRects = state.colEls.map(function (col) { return col.getBoundingClientRect(); });
+    var groups = state.context ? state.context.groups : [];
+    elSvg.setAttribute("width", String(w));
+    elSvg.setAttribute("height", String(h));
+    elSvg.setAttribute("viewBox", "0 0 " + w + " " + h);
+    if (!groups.length) {
+      elSvg.replaceChildren();
+      document.documentElement.dataset.drawnEdges = "0";
+      document.documentElement.dataset.edgeGroups = "0";
+      return;
+    }
+    state.views.forEach(function (view) { clips.set(view.law.id, view.scroller.getBoundingClientRect()); });
+    function anchor(id, el, clip) {
+      var r = el.getBoundingClientRect();
+      var cy = (r.top + r.bottom) / 2;
+      if (!r.width || !r.height || (clip && (cy < clip.top || cy > clip.bottom))) return;
+      var law = state.lawOfNodeMap.get(id);
+      var ci = state.colIndexOfLaw.get(law);
+      var col = colRects[ci];
+      if (!col) return;
+      anchors.set(id, { left: r.left - board.left, right: r.right - board.left, y: cy - board.top,
+        col: ci, colLeft: col.left - board.left, colRight: col.right - board.left });
+    }
+    state.artBarEls.forEach(function (bar, id) { anchor(id, bar, clips.get(state.lawOfNodeMap.get(id))); });
+    state.lawCardEls.forEach(function (card, id) { anchor(id, card.firstElementChild, null); });
+    var fragment = document.createDocumentFragment();
+    var defs = makeSvg("defs");
+    var styles = {
+      delegation: { color: "#1d4ed8", dash: "" },
+      reference: { color: "#9a3412", dash: "5 4" },
+      mixed: { color: "#475569", dash: "3 2" },
+      notice: { color: "#6d28d9", dash: "" }
+    };
+    Object.keys(styles).forEach(function (key) {
+      var marker = makeSvg("marker", { id: "mk-" + key, viewBox: "0 0 8 8", refX: 7, refY: 4, markerWidth: 6, markerHeight: 6, orient: "auto-start-reverse" });
+      marker.appendChild(makeSvg("path", { d: "M 0 1 L 7 4 L 0 7", fill: key === "delegation" ? styles[key].color : "none", stroke: styles[key].color }));
+      defs.appendChild(marker);
+    });
+    fragment.appendChild(defs);
+    var drawn = 0;
+    groups.forEach(function (g, index) {
+      var a = anchors.get(g.a), b = g.b ? anchors.get(g.b) : null;
+      if (!a || (g.b && !b)) return;
+      var lane = 10 + (index % 4) * 3;
+      var x1, x2, y1 = a.y, y2 = b ? b.y : a.y, d, tx, ty;
+      var kind = !g.b ? "notice" : (g.kinds.size > 1 ? "mixed" : (g.kinds.has("delegation") ? "delegation" : "reference"));
+      if (!b) {
+        x1 = a.right; x2 = a.colRight + lane;
+        d = "M " + x1 + " " + y1 + " H " + x2;
+        tx = x2 + 3; ty = y1 - 3;
+      } else if (a.col === b.col) {
+        x1 = a.right; x2 = b.right;
+        var gx = a.colRight + lane;
+        if (g.a === g.b) { y1 -= 2.5; y2 += 2.5; }
+        d = "M " + x1 + " " + y1 + " H " + gx + " V " + y2 + " H " + x2;
+        tx = gx + 3; ty = (y1 + y2) / 2 - 3;
+      } else {
+        var dir = a.col < b.col ? 1 : -1;
+        x1 = dir > 0 ? a.right : a.left;
+        x2 = dir > 0 ? b.left : b.right;
+        var ga = dir > 0 ? a.colRight + lane : a.colLeft - lane;
+        var gb = dir > 0 ? b.colLeft - lane : b.colRight + lane;
+        if (Math.abs(a.col - b.col) === 1) {
+          var mid = (ga + gb) / 2 + (index % 3 - 1) * 3;
+          d = "M " + x1 + " " + y1 + " H " + mid + " V " + y2 + " H " + x2;
+          tx = mid + 3; ty = (y1 + y2) / 2 - 3;
+        } else {
+          var routeY = 8 + (index % 4) * 5;
+          d = "M " + x1 + " " + y1 + " H " + ga + " V " + routeY + " H " + gb + " V " + y2 + " H " + x2;
+          tx = (ga + gb) / 2; ty = routeY - 2;
+        }
+      }
+      var style = styles[kind];
+      var attrs = { d: d, fill: "none", stroke: style.color, "stroke-width": 1.5, opacity: 0.86, "data-count": g.count };
+      if (style.dash) attrs["stroke-dasharray"] = style.dash;
+      if (g.b && g.forward) attrs["marker-end"] = "url(#mk-" + kind + ")";
+      if (g.b && g.reverse) attrs["marker-start"] = "url(#mk-" + kind + ")";
+      var path = makeSvg("path", attrs);
+      fragment.appendChild(path);
+      var label = makeSvg("text", { x: tx, y: Math.max(9, ty), class: "edge-count", fill: style.color });
+      label.textContent = String(g.count);
+      fragment.appendChild(label);
+      drawn++;
+    });
+    elSvg.replaceChildren(fragment);
+    document.documentElement.dataset.drawnEdges = String(drawn);
+    document.documentElement.dataset.edgeGroups = String(groups.length);
+  }
+
+  function refreshMap() {
+    renderWindows();
+    drawEdges();
+  }
+
+  function scheduleRedraw() {
+    if (state.rafId) return;
+    state.rafId = window.requestAnimationFrame(function () {
+      state.rafId = 0;
+      if (state.graph && state.context) refreshMap();
+    });
+  }
+
+  // 노드 선택 및 원문 패널 열기
+  function selectNode(nodeId, updateHash) {
+    if (!state.nodeMap.has(nodeId)) return;
+    var started = performance.now();
+    if (state.mode !== "case") {
+      state.mode = "node";
+    }
+    state.selectedNodeId = nodeId;
+    state.activeReviewItems = null;
+    applyVisualState();
+    renderNodeInspector(nodeId);
+    scrollNodeIntoView(nodeId);
+    revealRelated(nodeId);
+    refreshMap();
+    if (updateHash && state.mode === "node") {
+      try {
+        history.replaceState(null, "", "#node=" + encodeURIComponent(nodeId));
+      } catch (err) {
+        // file:// 환경 등에서 replaceState 제한 시 무시
+      }
+    }
+    elSvg.getBoundingClientRect();
+    document.documentElement.dataset.selectMs = (performance.now() - started).toFixed(2);
+  }
+
+  function scrollNodeIntoView(nodeId) {
+    var articleId = state.articleOfNodeMap.get(nodeId);
+    if (articleId) scrollArticleIntoView(articleId);
+    var lawId = state.lawOfNodeMap.get(nodeId);
+    var el = state.lawCardEls.get(lawId);
+    if (!el) return;
+    var r = el.getBoundingClientRect(), viewport = elViewport.getBoundingClientRect();
+    if (r.left < viewport.left) elViewport.scrollLeft -= viewport.left - r.left;
+    else if (r.right > viewport.right) elViewport.scrollLeft += r.right - viewport.right;
+  }
+
+  // 원문 및 하위 호·목 패널 그리기
+  function renderNodeInspector(nodeId) {
+    var node = state.nodeMap.get(nodeId);
+    if (!node) return;
+    var lawId = state.lawOfNodeMap.get(nodeId);
+    var law = lawId ? state.lawMap.get(lawId) : null;
+
+    elInspTitle.textContent = formatNodeDisplay(nodeId) + (node.title ? " (" + node.title + ")" : "");
+    elInspBody.className = "insp-body";
+    elInspBody.replaceChildren();
+
+    // 왼쪽 칸: 사건 정보(사건 모드일 때) + 원문
+    var leftPane = makeEl("div", "pane-section");
+    if (state.mode === "case" && state.activeCase) {
+      leftPane.appendChild(buildCaseSummaryBlock(state.activeCase, state.activeCaseParsed));
+    }
+
+    leftPane.appendChild(makeEl("h2", "pane-label", "원문"));
+    var textBox = makeEl("div", "text-block");
+    var linesAdded = 0;
+
+    function appendNodeText(cur, depth) {
+      if (cur.text && cur.text.trim()) {
+        var p = makeEl("button", "text-line text-node d-" + Math.min(4, depth) + (cur.deleted ? " is-del" : "") + (cur.id === nodeId ? " is-selected" : ""), cur.text);
+        p.type = "button";
+        p.dataset.nodeId = cur.id;
+        p.setAttribute("aria-label", formatNodeDisplay(cur.id) + " " + cur.text);
+        p.addEventListener("click", function () { selectNode(cur.id, true); });
+        textBox.appendChild(p);
+        linesAdded++;
+      } else if (cur.kind !== "law" && (cur.label || cur.title)) {
+        var headLine = (cur.label || "") + (cur.title ? " (" + cur.title + ")" : "");
+        var artButton = makeEl("button", "text-line text-node d-" + Math.min(4, depth) + (cur.deleted ? " is-del" : "") + (cur.id === nodeId ? " is-selected" : ""), headLine);
+        artButton.type = "button";
+        artButton.dataset.nodeId = cur.id;
+        artButton.addEventListener("click", function () { selectNode(cur.id, true); });
+        textBox.appendChild(artButton);
+        linesAdded++;
+      }
+      var kids = state.childrenMap.get(cur.id) || [];
+      for (var i = 0; i < kids.length; i++) {
+        if (cur.kind === "law") break;
+        appendNodeText(kids[i], depth + 1);
+      }
+    }
+
+    var articleId = state.articleOfNodeMap.get(nodeId);
+    appendNodeText(articleId ? state.nodeMap.get(articleId) : node, 1);
+    if (linesAdded === 0) {
+      textBox.appendChild(makeEl("p", "empty-note", "자료 없음"));
+    }
+    leftPane.appendChild(textBox);
+
+    // 오른쪽 칸: 메타정보 + 외부 참조 칩 + 나가는/들어오는 선 목록
+    var rightPane = makeEl("div", "pane-section");
+    rightPane.appendChild(makeEl("h2", "pane-label", "노드 정보"));
+    var meta = makeEl("div", "meta-list");
+
+    function addMeta(k, v, mono) {
+      var pair = makeEl("span", "meta-pair");
+      pair.appendChild(makeEl("span", "meta-k", k));
+      pair.appendChild(makeEl("span", "meta-v" + (mono ? " is-mono" : ""), v));
+      meta.appendChild(pair);
+    }
+
+    addMeta("ID", node.id, true);
+    if (law && isSafeHttpUrl(law.source_url)) {
+      var lp = makeEl("span", "meta-pair");
+      lp.appendChild(makeEl("span", "meta-k", "출처"));
+      var a = makeEl("a", "src-link", "국가법령정보센터");
+      a.href = law.source_url;
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
+      lp.appendChild(a);
+      meta.appendChild(lp);
+    }
+    if (node.source && node.source.file) {
+      if (node.source.start != null) {
+        var lineRange = node.source.start === node.source.end
+          ? String(node.source.start)
+          : String(node.source.start) + "-" + String(node.source.end);
+        addMeta("입력 파일·줄", node.source.file + ":" + lineRange, true);
+      } else {
+        addMeta("입력 파일·경로", node.source.file + (node.source.pointer ? "#" + node.source.pointer : ""), true);
+      }
+    }
+    if (node.text_sha256) {
+      addMeta("SHA-256", String(node.text_sha256).slice(0, 12), true);
+    }
+    rightPane.appendChild(meta);
+
+    // 이 노드와 하위 노드에 걸린 선 수집
+    var incident = incidentEdges([nodeId]);
+    var outEdges = incident.out;
+    var inEdges = incident.incoming;
+    var chipEdges = outEdges.filter(function (e) {
+      return e.kind === "external_reference" || (!e.resolved && e.kind !== "notice_delegation");
+    });
+
+    // 외부 참조 및 미해결 선 글자 칩
+    if (chipEdges.length > 0) {
+      rightPane.appendChild(makeEl("h3", "pane-label", "외부 참조·그래프 밖 선 (" + chipEdges.length + ")"));
+      var chips = makeEl("div", "chip-wrap");
+      for (var ci = 0; ci < Math.min(chipEdges.length, RESULT_LIMIT); ci++) {
+        var ce = chipEdges[ci];
+        var ch = makeEl("span", "chip");
+        ch.appendChild(makeEl("span", "chip-tag", KIND_LABEL[ce.kind] || ce.kind));
+        ch.appendChild(makeEl("span", "", ce.target_label || ce.evidence || ce.to || ""));
+        chips.appendChild(ch);
+      }
+      if (chipEdges.length > RESULT_LIMIT) chips.appendChild(makeEl("span", "chip", "외 " + (chipEdges.length - RESULT_LIMIT) + "건 (나가는 선 목록)"));
+      rightPane.appendChild(chips);
+    }
+
+    rightPane.appendChild(makeEl("h3", "pane-label", "나가는 선 (" + outEdges.length + ")"));
+    rightPane.appendChild(buildEdgeList(outEdges, "out"));
+
+    rightPane.appendChild(makeEl("h3", "pane-label", "들어오는 선 (" + inEdges.length + ")"));
+    rightPane.appendChild(buildEdgeList(inEdges, "in"));
+
+    elInspBody.appendChild(leftPane);
+    elInspBody.appendChild(rightPane);
+    elInspector.classList.add("is-open");
+    scheduleRedraw();
+  }
+
+  function buildEdgeList(edges, dir) {
+    if (edges.length === 0) return makeEl("p", "empty-note", "없음");
+    var list = makeEl("div", "edge-list");
+    var nextIndex = 0;
+    function appendPage() {
+      var end = Math.min(edges.length, nextIndex + RESULT_LIMIT);
+      for (var i = nextIndex; i < end; i++) {
+      var e = edges[i];
+      var otherId = dir === "out" ? e.to : e.from;
+      var canJump = Boolean(otherId && state.nodeMap.has(otherId));
+      var row = makeEl(canJump ? "button" : "div", "edge-item" + (canJump ? "" : " is-static"));
+      if (canJump) row.type = "button";
+      row.appendChild(makeEl("span", "edge-kind ek-" + e.kind, KIND_LABEL[e.kind] || e.kind));
+      var text = canJump
+        ? formatNodeDisplay(otherId) + (e.target_label ? " [" + e.target_label + "]" : "")
+        : (e.target_label || e.evidence || otherId || "");
+      row.appendChild(makeEl("span", "", text));
+      if (canJump) {
+        (function (tid) {
+          row.addEventListener("click", function () { selectNode(tid, true); });
+        })(otherId);
+      }
+        list.appendChild(row);
+      }
+      nextIndex = end;
+      if (nextIndex < edges.length) {
+        var more = makeEl("button", "tool-btn", "외 " + (edges.length - nextIndex) + "건 · 다음 " + Math.min(RESULT_LIMIT, edges.length - nextIndex) + "건");
+        more.type = "button";
+        more.addEventListener("click", function () { more.remove(); appendPage(); });
+        list.appendChild(more);
+      }
+    }
+    appendPage();
+    return list;
+  }
+
+  // 판례 참조조문 파서
+  function parseRefArticles(refText) {
+    var laws = (state.graph && Array.isArray(state.graph.laws)) ? state.graph.laws.slice() : [];
+    // 긴 법령 이름부터 비교(시행령·시행규칙 오인식 방지)
+    laws.sort(function (a, b) { return (b.name || "").length - (a.name || "").length; });
+
+    // 쉼표·가운뎃점, 그리고 뒤에 「제N…」이 오는 「및」「또는」에서 나눈다(법령 이름 안의 「및」은 나누지 않음)
+    var rawParts = String(refText || "").split(/\s*(?:,|ㆍ|·)\s*|\s+(?:및|또는)\s+(?=(?:같은\s*(?:법|조|항)\s*)?제\s*\d)/);
+    var results = [];
+    var curLaw = null;
+    var curArt = null;
+    var curPara = null;
+
+    for (var i = 0; i < rawParts.length; i++) {
+      var part = rawParts[i].trim();
+      if (!part) continue;
+
+      var rest = part;
+      var matchedLaw = null;
+      for (var li = 0; li < laws.length; li++) {
+        var lname = laws[li].name;
+        if (!lname) continue;
+        if (rest.indexOf(lname) === 0) {
+          matchedLaw = laws[li];
+          rest = rest.slice(lname.length).trim();
+          break;
+        }
+        var quoted = "「" + lname + "」";
+        if (rest.indexOf(quoted) === 0) {
+          matchedLaw = laws[li];
+          rest = rest.slice(quoted.length).trim();
+          break;
+        }
+      }
+
+      // 「같은 법」「같은 조」「같은 항」은 앞 조각의 법령·조·항을 이어받는다
+      var keepCtx = false;
+      var sameM = matchedLaw ? null : rest.match(/^같은\s*(법|조|항)\s*/);
+      if (sameM) {
+        rest = rest.slice(sameM[0].length);
+        keepCtx = true;
+        // 「같은 법 시행령」「같은 법 시행규칙」은 앞 법령 이름에 그 꼬리를 붙인 이름을 자료에서 찾는다
+        var subM = rest.match(/^시행(령|규칙)\s*/);
+        if (subM) {
+          rest = rest.slice(subM[0].length);
+          var wantName = curLaw ? curLaw.name.replace(/\s*시행(령|규칙)$/, "") + " 시행" + subM[1] : null;
+          curLaw = null;
+          curArt = null;
+          curPara = null;
+          for (var sk = 0; sk < laws.length; sk++) {
+            if (wantName && laws[sk].name === wantName) { matchedLaw = laws[sk]; break; }
+          }
+        }
+      }
+
+      if (matchedLaw) {
+        curLaw = matchedLaw;
+        curArt = null;
+        curPara = null;
+      } else if (!keepCtx && !/^제\s*\d+/.test(rest)) {
+        // 그래프에 없는 다른 법령 이름이 앞에 있으면 이전 법령을 이어받지 않음
+        curLaw = null;
+        curArt = null;
+        curPara = null;
+      }
+
+      var artM = rest.match(/제\s*(\d+)\s*조(?:\s*의\s*(\d+))?/);
+      var paraM = rest.match(/제\s*(\d+)\s*항/);
+      var itemM = rest.match(/제\s*(\d+)\s*호/);
+
+      if (artM) {
+        curArt = artM[2] ? (artM[1] + "_" + artM[2]) : artM[1];
+        curPara = null;
+      }
+      if (paraM) {
+        curPara = paraM[1];
+      }
+      var itemNum = itemM ? itemM[1] : null;
+
+      var nodeId = null;
+      if (curLaw && curArt) {
+        if (itemNum) {
+          // 호는 그 항(항 없는 조는 0) 아래에서만 찾는다. 없으면 다른 노드로 바꿔 잇지 않는다
+          nodeId = curLaw.id + "#" + curArt + "-" + (curPara || "0") + "-" + itemNum;
+        } else if (curPara) {
+          nodeId = curLaw.id + "#" + curArt + "-" + curPara;
+        } else {
+          nodeId = curLaw.id + "#" + curArt;
+        }
+      }
+
+      var resolved = Boolean(nodeId && state.nodeMap.has(nodeId));
+      results.push({ raw: part, nodeId: nodeId, resolved: resolved });
+    }
+    return results;
+  }
+
+  // 사건 정보 블록 생성
+  function buildCaseSummaryBlock(prec, parsed) {
+    var box = makeEl("div", "pane-section");
+    box.appendChild(makeEl("h2", "pane-label", "사건 정보"));
+
+    var meta = makeEl("div", "meta-list");
+    function add(k, v) {
+      var p = makeEl("span", "meta-pair");
+      p.appendChild(makeEl("span", "meta-k", k));
+      p.appendChild(makeEl("span", "meta-v", v));
+      meta.appendChild(p);
+    }
+    add("사건번호", prec.case_no || "");
+    add("법원", prec.court || "");
+    add("선고일", prec.decided || "");
+    add("사건명", prec.case_name || "");
+    if (isSafeHttpUrl(prec.source_url)) {
+      var lp = makeEl("span", "meta-pair");
+      lp.appendChild(makeEl("span", "meta-k", "출처"));
+      var a = makeEl("a", "src-link", "판례 원문");
+      a.href = prec.source_url;
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
+      lp.appendChild(a);
+      meta.appendChild(lp);
+    }
+    box.appendChild(meta);
+
+    var refBox = makeEl("div", "text-block", prec.ref_articles_text || "");
+    box.appendChild(refBox);
+
+    if (Array.isArray(parsed) && parsed.length > 0) {
+      var chips = makeEl("div", "chip-wrap");
+      for (var i = 0; i < parsed.length; i++) {
+        var p = parsed[i];
+        if (p.resolved) {
+          var btn = makeEl("button", "chip chip-btn", p.raw);
+          btn.type = "button";
+          (function (nid) {
+            btn.addEventListener("click", function () { selectNode(nid, false); });
+          })(p.nodeId);
+          chips.appendChild(btn);
+        } else {
+          var miss = makeEl("span", "chip chip-missing");
+          miss.appendChild(makeEl("span", "", p.raw));
+          miss.appendChild(makeEl("span", "chip-tag", "이 시안 자료에 없음"));
+          chips.appendChild(miss);
+        }
+      }
+      box.appendChild(chips);
+    }
+    return box;
+  }
+
+  // 사건번호로 경로 열기
+  function openCase(caseNoRaw, updateHash) {
+    var query = String(caseNoRaw || "").trim();
+    elCaseInput.value = query;
+    if (!query) return;
+
+    var found = null;
+    var normQ = query.replace(/\s+/g, "");
+    for (var i = 0; i < state.precedents.length; i++) {
+      var p = state.precedents[i];
+      if (p.case_no === query || String(p.case_no || "").replace(/\s+/g, "") === normQ) {
+        found = p;
+        break;
+      }
+    }
+
+    state.selectedNodeId = null;
+    state.activeReviewItems = null;
+
+    if (!found) {
+      state.mode = "idle";
+      state.activeCase = null;
+      state.activeCaseParsed = null;
+      applyVisualState();
+      elInspTitle.textContent = "사건번호: " + query;
+      elInspBody.className = "insp-body is-single";
+      elInspBody.replaceChildren(makeEl("p", "empty-note", "이 시안에는 이 사건번호의 자료가 없습니다."));
+      elInspector.classList.add("is-open");
+      scheduleRedraw();
+      return;
+    }
+
+    var parsed = parseRefArticles(found.ref_articles_text);
+    state.mode = "case";
+    state.activeCase = found;
+    state.activeCaseParsed = parsed;
+    applyVisualState();
+
+    elInspTitle.textContent = (found.case_no || "") + " " + (found.case_name || "");
+    elInspBody.className = "insp-body is-single";
+    elInspBody.replaceChildren(buildCaseSummaryBlock(found, parsed));
+    elInspector.classList.add("is-open");
+
+    for (var j = 0; j < parsed.length; j++) {
+      if (parsed[j].resolved) {
+        scrollNodeIntoView(parsed[j].nodeId);
+        revealRelated(parsed[j].nodeId);
+        break;
+      }
+    }
+    refreshMap();
+
+    if (updateHash) {
+      try {
+        history.replaceState(null, "", "#case=" + encodeURIComponent(found.case_no));
+      } catch (err) {
+        // 무시
+      }
+    }
+  }
+
+  function reviewArticleIds(item) {
+    var ids = new Set();
+    (Array.isArray(item.nodes) ? item.nodes : []).forEach(function (id) {
+      var articleId = state.articleOfNodeMap.get(id);
+      if (articleId) ids.add(articleId);
+    });
+    return Array.from(ids);
+  }
+
+  function buildReviewList() {
+    var pane = makeEl("div", "pane-section");
+    pane.appendChild(makeEl("h2", "pane-label", "검토 대기 건 (" + state.reviewQueue.length + "건)"));
+    state.reviewQueue.forEach(function (item) {
+      var ids = reviewArticleIds(item);
+      var label = ids.length ? ids.map(formatNodeDisplay).join(" · ") : (Array.isArray(item.nodes) ? item.nodes.join(" · ") : "");
+      var btn = makeEl("button", "edge-item", (item.type || "") + " · " + label);
+      btn.type = "button";
+      btn.addEventListener("click", function () { openReviewPanel(ids[0] || null, [item]); });
+      pane.appendChild(btn);
+    });
+    return pane;
+  }
+
+  function openReviewList() {
+    state.mode = "review";
+    state.selectedNodeId = null;
+    state.activeCase = null;
+    state.activeCaseParsed = null;
+    state.activeReviewItems = null;
+    state.searchQuery = "";
+    elSearchInput.value = "";
+    applyVisualState();
+    elInspTitle.textContent = "검토 대기 건";
+    elInspBody.className = "insp-body is-single";
+    elInspBody.replaceChildren(buildReviewList());
+    elInspector.classList.add("is-open");
+    refreshMap();
+  }
+
+  // 검토 대기 건 패널 열기
+  function openReviewPanel(articleId, items) {
+    var started = performance.now();
+    state.mode = "review";
+    state.selectedNodeId = articleId;
+    state.activeCase = null;
+    state.activeCaseParsed = null;
+    state.activeReviewItems = items;
+    applyVisualState();
+
+    elInspTitle.textContent = (articleId ? formatNodeDisplay(articleId) + " — " : "") + "검토 대기 건 (" + items.length + "건)";
+    elInspBody.className = "insp-body";
+    elInspBody.replaceChildren(buildReviewList());
+
+    var wrap = makeEl("div", "pane-section");
+    for (var i = 0; i < items.length; i++) {
+      var it = items[i];
+      var meta = makeEl("div", "meta-list");
+      var p1 = makeEl("span", "meta-pair");
+      p1.appendChild(makeEl("span", "meta-k", "유형"));
+      p1.appendChild(makeEl("span", "meta-v", it.type || ""));
+      meta.appendChild(p1);
+
+      var p2 = makeEl("span", "meta-pair");
+      p2.appendChild(makeEl("span", "meta-k", "상태"));
+      p2.appendChild(makeEl("span", "meta-v", it.status || ""));
+      meta.appendChild(p2);
+      ["source", "found_by"].forEach(function (key) {
+        if (it[key] == null) return;
+        var pair = makeEl("span", "meta-pair");
+        pair.appendChild(makeEl("span", "meta-k", key === "source" ? "출처" : "found_by"));
+        pair.appendChild(makeEl("span", "meta-v", String(it[key])));
+        meta.appendChild(pair);
+      });
+      wrap.appendChild(meta);
+
+      var paths = makeEl("div", "chip-wrap");
+      reviewArticleIds(it).forEach(function (id) {
+        var btn = makeEl("button", "chip chip-btn", formatNodeDisplay(id));
+        btn.type = "button";
+        btn.addEventListener("click", function () { openReviewPanel(id, [it]); });
+        paths.appendChild(btn);
+      });
+      wrap.appendChild(paths);
+
+      var quotes = Array.isArray(it.quotes) ? it.quotes : [];
+      var grid = makeEl("div", "review-grid");
+      for (var qi = 0; qi < quotes.length; qi++) {
+        grid.appendChild(makeEl("div", "quote-box", quotes[qi]));
+      }
+      wrap.appendChild(grid);
+    }
+    elInspBody.appendChild(wrap);
+    elInspector.classList.add("is-open");
+    if (articleId) {
+      scrollNodeIntoView(articleId);
+      revealRelated(articleId);
+    }
+    refreshMap();
+    if (articleId) document.documentElement.dataset.selectMs = (performance.now() - started).toFixed(2);
+  }
+
+  function applyReviewClass() {
+    elBoardWrap.classList.toggle("review-on", state.reviewOn);
+    elReviewToggle.setAttribute("aria-pressed", state.reviewOn ? "true" : "false");
+  }
+
+  // 선택·검색·사건 상태 초기화
+  function clearSelection() {
+    state.mode = "idle";
+    state.selectedNodeId = null;
+    state.searchQuery = "";
+    state.activeCase = null;
+    state.activeCaseParsed = null;
+    state.activeReviewItems = null;
+    elSearchInput.value = "";
+    elSearchCount.textContent = "";
+    elInspector.classList.remove("is-open");
+    elInspTitle.textContent = "";
+    elInspBody.replaceChildren();
+    applyVisualState();
+    scheduleRedraw();
+    if (window.location.hash) {
+      try {
+        history.replaceState(null, "", window.location.pathname + window.location.search);
+      } catch (err) {
+        // 무시
+      }
+    }
+  }
+
+  // 주소 해시(#case=... / #node=...) 적용
+  function applyHash() {
+    var raw = window.location.hash ? window.location.hash.slice(1) : "";
+    if (!raw) return;
+    var val = "";
+    if (raw.indexOf("case=") === 0) {
+      try { val = decodeURIComponent(raw.slice(5)); } catch (e) { val = raw.slice(5); }
+      openCase(val, false);
+    } else if (raw.indexOf("node=") === 0) {
+      try { val = decodeURIComponent(raw.slice(5)); } catch (e) { val = raw.slice(5); }
+      if (state.nodeMap.has(val)) {
+        state.mode = "node";
+        state.activeCase = null;
+        state.activeCaseParsed = null;
+        selectNode(val, false);
+      }
+    }
+  }
+
+  // 자료 준비 완료 후 전체 초기화
+  function bootWithData() {
+    if (!state.jurisdiction || !state.graph) return;
+    var started = performance.now();
+    var bootId = ++state.bootId;
+    var dataset = document.documentElement.dataset;
+    dataset.ready = "0";
+    delete dataset.selectMs;
+    var counts = buildIndexes();
+    dataset.indexMs = (performance.now() - started).toFixed(2);
+    dataset.nodes = String(counts.nodes);
+    dataset.edges = String(counts.edges);
+    dataset.articles = String(counts.articles);
+    elReviewCount.textContent = state.reviewQueue.length + "건";
+    state.mode = "idle";
+    state.selectedNodeId = null;
+    state.activeCase = null;
+    state.activeCaseParsed = null;
+    state.activeReviewItems = null;
+    state.searchQuery = "";
+    elSearchInput.value = "";
+    elInspector.classList.remove("is-open");
+    renderMap();
+    applyVisualState();
+    if (window.location.hash) applyHash();
+    else if (state.graph.focus && state.nodeMap.has(state.graph.focus)) selectNode(state.graph.focus, false);
+    refreshMap();
+    elStatusHint.textContent = "빈 곳 클릭 또는 Esc로 해제";
+    // 두 번째 프레임 콜백은 첫 화면을 그릴 기회가 지난 뒤 실행된다.
+    window.requestAnimationFrame(function () {
+      window.requestAnimationFrame(function () {
+        if (bootId !== state.bootId) return;
+        dataset.firstPaintMs = (performance.now() - started).toFixed(2);
+        dataset.dom = String(document.querySelectorAll("*").length);
+        dataset.ready = "1";
+      });
+    });
+  }
+
+  // 기본 fetch 불러오기
+  function fetchJson(path) {
+    return fetch(path, { cache: "no-store" }).then(function (res) {
+      if (!res.ok) throw new Error(path + " " + res.status);
+      return res.json();
+    });
+  }
+
+  function loadInitialData() {
+    if (window.location.protocol === "file:") {
+      showFileBanner();
+      elStatusHint.textContent = "JSON 파일 네 개 선택";
+      return;
+    }
+    Promise.all([
+      fetchJson("jurisdiction.json"),
+      fetchJson("data/graph.json"),
+      fetchJson("data/precedent.json"),
+      fetchJson("data/review_queue.json")
+    ]).then(function (res) {
+      state.jurisdiction = res[0];
+      state.graph = res[1];
+      state.precedents = Array.isArray(res[2]) ? res[2] : [];
+      state.reviewQueue = Array.isArray(res[3]) ? res[3] : [];
+      state.loadedFiles["jurisdiction.json"] = true;
+      state.loadedFiles["graph.json"] = true;
+      state.loadedFiles["precedent.json"] = true;
+      state.loadedFiles["review_queue.json"] = true;
+      elFileBanner.classList.remove("is-open");
+      bootWithData();
+    }).catch(function () {
+      if (state.graph && state.jurisdiction) recordJsError();
+      showFileBanner();
+      elStatusHint.textContent = "JSON 파일 네 개 선택";
+    });
+  }
+
+  // 로컬 파일 선택기 처리
+  elFilePicker.addEventListener("change", function () {
+    var files = elFilePicker.files;
+    if (!files || files.length === 0) return;
+    elStatusHint.textContent = "자료 읽는 중";
+    var tasks = [];
+    for (var i = 0; i < files.length; i++) {
+      (function (file) {
+        tasks.push(file.text().then(function (txt) {
+          var parsed = JSON.parse(txt);
+          var name = file.name.toLowerCase();
+          if (name === "jurisdiction.json") {
+            state.jurisdiction = parsed;
+            state.loadedFiles["jurisdiction.json"] = true;
+          } else if (name === "graph.json") {
+            state.graph = parsed;
+            state.loadedFiles["graph.json"] = true;
+          } else if (name === "precedent.json") {
+            state.precedents = Array.isArray(parsed) ? parsed : [];
+            state.loadedFiles["precedent.json"] = true;
+          } else if (name === "review_queue.json") {
+            state.reviewQueue = Array.isArray(parsed) ? parsed : [];
+            state.loadedFiles["review_queue.json"] = true;
+          }
+        }));
+      })(files[i]);
+    }
+    Promise.all(tasks).then(function () {
+      updateFileStatusPills();
+      if (REQUIRED_FILES.every(function (name) { return state.loadedFiles[name]; })) {
+        elFileBanner.classList.remove("is-open");
+        bootWithData();
+      } else {
+        elStatusHint.textContent = "JSON 파일 네 개 선택";
+      }
+      elFilePicker.value = "";
+    }).catch(function () {
+      elStatusHint.textContent = "선택한 JSON 파일 형식을 확인하세요.";
+    });
+  });
+
+  function renderSearchResults() {
+    var ctx = state.context;
+    elInspTitle.textContent = "검색 " + ctx.searchTotal + "건";
+    elInspBody.className = "insp-body is-single";
+    var list = makeEl("div", "edge-list");
+    ctx.searchResults.forEach(function (result) {
+      var art = state.nodeMap.get(result.key);
+      var label = formatNodeDisplay(result.nodeId) + (art && art.title ? " (" + art.title + ")" : "");
+      var btn = makeEl("button", "edge-item", label);
+      btn.type = "button";
+      btn.addEventListener("click", function () { selectNode(result.nodeId, true); });
+      list.appendChild(btn);
+    });
+    if (!ctx.searchResults.length) list.appendChild(makeEl("p", "empty-note", "자료 없음"));
+    if (ctx.searchTotal > RESULT_LIMIT) list.appendChild(makeEl("p", "empty-note", "외 " + (ctx.searchTotal - RESULT_LIMIT) + "건"));
+    elInspBody.replaceChildren(list);
+    elInspector.classList.add("is-open");
+    if (ctx.searchResults.length) scrollNodeIntoView(ctx.searchResults[0].nodeId);
+    refreshMap();
+  }
+
+  // 검색 입력 이벤트
+  elSearchInput.addEventListener("input", function () {
+    var q = elSearchInput.value.trim();
+    state.searchQuery = q;
+    if (!q) {
+      if (state.mode === "search") {
+        clearSelection();
+      }
+      elSearchCount.textContent = "";
+      return;
+    }
+    state.mode = "search";
+    state.selectedNodeId = null;
+    state.activeCase = null;
+    state.activeCaseParsed = null;
+    state.activeReviewItems = null;
+    applyVisualState();
+    renderSearchResults();
+  });
+
+  // 사건 경로 보기 이벤트
+  elCaseBtn.addEventListener("click", function () {
+    openCase(elCaseInput.value, true);
+  });
+  elCaseInput.addEventListener("keydown", function (ev) {
+    if (ev.key === "Enter") {
+      ev.preventDefault();
+      openCase(elCaseInput.value, true);
+    }
+  });
+
+  // 검토 대기 건 토글
+  elReviewToggle.addEventListener("click", function () {
+    state.reviewOn = !state.reviewOn;
+    applyReviewClass();
+    if (state.reviewOn) openReviewList();
+    else if (state.mode === "review") clearSelection();
+    else scheduleRedraw();
+  });
+
+  // 선택 해제 및 닫기
+  elResetBtn.addEventListener("click", clearSelection);
+  elInspClose.addEventListener("click", clearSelection);
+
+  // 빈 곳 클릭 시 해제
+  elViewport.addEventListener("click", function (ev) {
+    if (ev.target === elViewport || ev.target === elBoardWrap || ev.target === elColumnsGrid || ev.target.classList.contains("col") || ev.target.classList.contains("col-body") || ev.target.classList.contains("virtual-content") || ev.target.classList.contains("law-articles")) {
+      if (state.mode !== "idle" || elInspector.classList.contains("is-open")) {
+        clearSelection();
+      }
+    }
+  });
+
+  // Esc 키로 해제
+  window.addEventListener("keydown", function (ev) {
+    if (ev.key === "Escape") {
+      clearSelection();
+    }
+  });
+
+  // 창 크기 변경·스크롤·해시 변경 시 선 다시 그리기
+  window.addEventListener("resize", scheduleRedraw);
+  elViewport.addEventListener("scroll", scheduleRedraw, { passive: true });
+  window.addEventListener("hashchange", function () {
+    if (state.graph) applyHash();
+  });
+  if (typeof ResizeObserver === "function") {
+    var ro = new ResizeObserver(scheduleRedraw);
+    ro.observe(elBoardWrap);
+  }
+
+  loadInitialData();
+})();
+</script>
+</body>
+</html>

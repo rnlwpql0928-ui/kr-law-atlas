@@ -1,0 +1,686 @@
+{
+  "schema": 2,
+  "lean_file": "LawSlice/KR/Act_010513/Art_180_6.lean",
+  "namespace": "KR.Act_010513.Art_180_6",
+  "sources": [
+    {
+      "law_id": "010513",
+      "mst": "289411",
+      "ef_yd": "20261209",
+      "article": "180_6",
+      "block_sha256": "53d72270edc8e978f2bfe2dae6ebc5be388e62f96cf3936580c1d37e9a045313"
+    },
+    {
+      "law_id": "010817",
+      "mst": "292487",
+      "ef_yd": "20261209",
+      "article": "208_7",
+      "block_sha256": "c777505e1745e40e1057beff8ab407c6f0bdce447e4f983814d9dd647fd8a50f"
+    }
+  ],
+  "slots": [
+    {
+      "node": "KR:act:010513:20261209#180_6-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_180_6.corporateMeasuresRequired",
+        "KR.Act_010513.Art_180_6.corporateDecreeMeasuresDutySatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#180_6-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_180_6.brokerMeasuresRequired",
+        "KR.Act_010513.Art_180_6.brokerVerificationRequired",
+        "KR.Act_010513.Art_180_6.brokerDecreeVerificationDutySatisfied"
+      ],
+      "reason": "법의 공매도 위탁과 영의 차입공매도 위탁을 별도 요건으로 유지함."
+    },
+    {
+      "node": "KR:act:010513:20261209#180_6-3",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_180_6.corporateDecreeMeasuresDutySatisfied",
+        "KR.Act_010513.Art_180_6.decreeCorporateMeasures"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#208_7-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_180_6.decreeListedSecurity"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#208_7-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_180_6.decreeCorporateMeasures"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#208_7-2-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_180_6.corporateCategoryOne",
+        "KR.Act_010513.Art_180_6.preTransferExemption",
+        "KR.Act_010513.Art_180_6.categoryOneMeasures"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#208_7-2-1-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_180_6.shortSaleRecordTermAtLeastFiveYears",
+        "KR.Act_010513.Art_180_6.basicProcedures",
+        "KR.Act_010513.Art_180_6.fullProcedures"
+      ],
+      "reason": "금융위원회 고시 사항의 기록 및 보관 기준은 외부 입력으로 연결."
+    },
+    {
+      "node": "KR:decree:010817:20261209#208_7-2-1-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_180_6.systemRequirements"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#208_7-2-1-3",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_180_6.verificationRequestSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#208_7-2-1-4",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_180_6.withinNextTwoBusinessDays",
+        "KR.Act_010513.Art_180_6.dailySubmissionRequirements"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#208_7-2-1-5",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_180_6.reporterNotificationSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#208_7-2-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_180_6.categoryTwoMeasures"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#208_7-3",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_180_6.brokerVerificationRequired",
+        "KR.Act_010513.Art_180_6.verificationCycleIsTwelveMonths",
+        "KR.Act_010513.Art_180_6.resultSubmissionWithinOneMonth",
+        "KR.Act_010513.Art_180_6.brokerVerificationRequirements",
+        "KR.Act_010513.Art_180_6.brokerDecreeVerificationDutySatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#208_7-4",
+      "status": "unlinked",
+      "lean": [],
+      "reason": "금융위원회 고시의 조치 내용·방법·절차 세부사항이 범위 사본에 없음."
+    }
+  ],
+  "definitions": [
+    {
+      "lean_name": "KR.Act_010513.Art_180_6.decreeListedSecurity",
+      "nodes": [
+        "KR:decree:010817:20261209#208_7-1"
+      ],
+      "quote": "① 법 제180조의6제1항에서 \"대통령령으로 정하는 상장증권\"이란 상장주권을 말한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_6.CorporationSubjectFacts",
+      "nodes": [
+        "KR:act:010513:20261209#180_6-1",
+        "KR:decree:010817:20261209#208_7-1"
+      ],
+      "quote": "① 대통령령으로 정하는 상장증권을 차입공매도하려는 법인은 임직원이 공매도 관련 직무를 수행할 때 준수하여야 할 기준 및 절차를 마련하고 전산설비를 갖추는 등 제180조제1항 각 호 외의 부분 단서에 따른 차입공매도에 해당하지 아니하는 공매도(이하 \"무차입공매도\"라 한다)를 방지하기 위하여 필요한 조치를 하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_6.corporateMeasuresRequired",
+      "nodes": [
+        "KR:act:010513:20261209#180_6-1",
+        "KR:decree:010817:20261209#208_7-1"
+      ],
+      "quote": "① 대통령령으로 정하는 상장증권을 차입공매도하려는 법인은 임직원이 공매도 관련 직무를 수행할 때 준수하여야 할 기준 및 절차를 마련하고 전산설비를 갖추는 등 제180조제1항 각 호 외의 부분 단서에 따른 차입공매도에 해당하지 아니하는 공매도(이하 \"무차입공매도\"라 한다)를 방지하기 위하여 필요한 조치를 하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_6.CategoryFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#208_7-2-1",
+        "KR:decree:010817:20261209#208_7-2-2"
+      ],
+      "quote": "1. 차입공매도를 하려는 법인 중 법 제180조의2제1항에 따라 순보유잔고의 보고를 해야 하는 법인(이하 \"순보유잔고보고법인\"이라 한다) 및 제208조의2제1항제2호ㆍ제3호에 해당하는 거래를 하는 법인은 다음 각 목에 따른 조치를 해야 한다. 다만, 차입공매도를 하기 전 또는 차입공매도를 위탁하기 전에 차입공매도를 하려는 상장주권을 계좌에 대체한 법인에 대해서는 가목4), 나목 및 라목을 적용하지 않는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_6.corporateCategoryOne",
+      "nodes": [
+        "KR:decree:010817:20261209#208_7-2-1"
+      ],
+      "quote": "1. 차입공매도를 하려는 법인 중 법 제180조의2제1항에 따라 순보유잔고의 보고를 해야 하는 법인(이하 \"순보유잔고보고법인\"이라 한다) 및 제208조의2제1항제2호ㆍ제3호에 해당하는 거래를 하는 법인은 다음 각 목에 따른 조치를 해야 한다. 다만, 차입공매도를 하기 전 또는 차입공매도를 위탁하기 전에 차입공매도를 하려는 상장주권을 계좌에 대체한 법인에 대해서는 가목4), 나목 및 라목을 적용하지 않는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_6.preTransferExemption",
+      "nodes": [
+        "KR:decree:010817:20261209#208_7-2-1"
+      ],
+      "quote": "1. 차입공매도를 하려는 법인 중 법 제180조의2제1항에 따라 순보유잔고의 보고를 해야 하는 법인(이하 \"순보유잔고보고법인\"이라 한다) 및 제208조의2제1항제2호ㆍ제3호에 해당하는 거래를 하는 법인은 다음 각 목에 따른 조치를 해야 한다. 다만, 차입공매도를 하기 전 또는 차입공매도를 위탁하기 전에 차입공매도를 하려는 상장주권을 계좌에 대체한 법인에 대해서는 가목4), 나목 및 라목을 적용하지 않는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_6.shortSaleRecordTermAtLeastFiveYears",
+      "nodes": [
+        "KR:decree:010817:20261209#208_7-2-1-1"
+      ],
+      "quote": "가. 다음의 사항을 포함하여 임직원이 공매도 관련 직무를 수행할 때 준수해야 할 기준 및 절차를 마련할 것       1) 공매도 관련 직무를 수행하는 임직원의 역할과 책임에 관한 사항       2) 종목별 잔고의 관리에 관한 사항       3) 공매도 거래내역, 대차거래정보(제208조의5제1항 각 호의 거래정보를 말한다. 이하 이 조에서 같다) 및 그 밖에 금융위원회가 정하여 고시하는 사항의 기록 및 보관에 관한 사항. 이 경우 공매도 거래내역의 보관기간은 5년 이상으로 해야 한다.       4) 나목에 따른 전산설비의 구축ㆍ운영에 관한 사항"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_6.ProcedureFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#208_7-2-1-1"
+      ],
+      "quote": "가. 다음의 사항을 포함하여 임직원이 공매도 관련 직무를 수행할 때 준수해야 할 기준 및 절차를 마련할 것       1) 공매도 관련 직무를 수행하는 임직원의 역할과 책임에 관한 사항       2) 종목별 잔고의 관리에 관한 사항       3) 공매도 거래내역, 대차거래정보(제208조의5제1항 각 호의 거래정보를 말한다. 이하 이 조에서 같다) 및 그 밖에 금융위원회가 정하여 고시하는 사항의 기록 및 보관에 관한 사항. 이 경우 공매도 거래내역의 보관기간은 5년 이상으로 해야 한다.       4) 나목에 따른 전산설비의 구축ㆍ운영에 관한 사항"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_6.basicProcedures",
+      "nodes": [
+        "KR:decree:010817:20261209#208_7-2-1-1",
+        "KR:decree:010817:20261209#208_7-2-2"
+      ],
+      "quote": "가. 다음의 사항을 포함하여 임직원이 공매도 관련 직무를 수행할 때 준수해야 할 기준 및 절차를 마련할 것       1) 공매도 관련 직무를 수행하는 임직원의 역할과 책임에 관한 사항       2) 종목별 잔고의 관리에 관한 사항       3) 공매도 거래내역, 대차거래정보(제208조의5제1항 각 호의 거래정보를 말한다. 이하 이 조에서 같다) 및 그 밖에 금융위원회가 정하여 고시하는 사항의 기록 및 보관에 관한 사항. 이 경우 공매도 거래내역의 보관기간은 5년 이상으로 해야 한다.       4) 나목에 따른 전산설비의 구축ㆍ운영에 관한 사항"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_6.fullProcedures",
+      "nodes": [
+        "KR:decree:010817:20261209#208_7-2-1-1"
+      ],
+      "quote": "가. 다음의 사항을 포함하여 임직원이 공매도 관련 직무를 수행할 때 준수해야 할 기준 및 절차를 마련할 것       1) 공매도 관련 직무를 수행하는 임직원의 역할과 책임에 관한 사항       2) 종목별 잔고의 관리에 관한 사항       3) 공매도 거래내역, 대차거래정보(제208조의5제1항 각 호의 거래정보를 말한다. 이하 이 조에서 같다) 및 그 밖에 금융위원회가 정하여 고시하는 사항의 기록 및 보관에 관한 사항. 이 경우 공매도 거래내역의 보관기간은 5년 이상으로 해야 한다.       4) 나목에 따른 전산설비의 구축ㆍ운영에 관한 사항"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_6.SystemFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#208_7-2-1-2"
+      ],
+      "quote": "나. 종목별로 잔고를 관리하고 차입공매도에 해당하지 않는 공매도(이하 \"무차입공매도\"라 한다)를 차단할 수 있는 전산설비를 구축ㆍ운영할 것"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_6.systemRequirements",
+      "nodes": [
+        "KR:decree:010817:20261209#208_7-2-1-2"
+      ],
+      "quote": "나. 종목별로 잔고를 관리하고 차입공매도에 해당하지 않는 공매도(이하 \"무차입공매도\"라 한다)를 차단할 수 있는 전산설비를 구축ㆍ운영할 것"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_6.VerificationRequestFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#208_7-2-1-3"
+      ],
+      "quote": "다. 차입공매도를 위탁받은 투자중개업자가 제3항에 따른 확인을 위하여 요청한 경우 해당 자료를 제출할 것"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_6.verificationRequestSatisfied",
+      "nodes": [
+        "KR:decree:010817:20261209#208_7-2-1-3"
+      ],
+      "quote": "다. 차입공매도를 위탁받은 투자중개업자가 제3항에 따른 확인을 위하여 요청한 경우 해당 자료를 제출할 것"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_6.withinNextTwoBusinessDays",
+      "nodes": [
+        "KR:decree:010817:20261209#208_7-2-1-4"
+      ],
+      "quote": "라. 매 영업일의 종목별 잔고 정보, 대차거래정보 및 그 밖에 한국거래소가 요구하는 정보를 해당 영업일의 다음 2영업일까지 한국거래소에 제출할 것"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_6.DailySubmissionFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#208_7-2-1-4"
+      ],
+      "quote": "라. 매 영업일의 종목별 잔고 정보, 대차거래정보 및 그 밖에 한국거래소가 요구하는 정보를 해당 영업일의 다음 2영업일까지 한국거래소에 제출할 것"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_6.dailySubmissionRequirements",
+      "nodes": [
+        "KR:decree:010817:20261209#208_7-2-1-4"
+      ],
+      "quote": "라. 매 영업일의 종목별 잔고 정보, 대차거래정보 및 그 밖에 한국거래소가 요구하는 정보를 해당 영업일의 다음 2영업일까지 한국거래소에 제출할 것"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_6.ReporterNotificationFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#208_7-2-1-5"
+      ],
+      "quote": "마. 순보유잔고의 변동 등으로 순보유잔고보고법인에 해당하게 된 때에는 그 사실을 투자중개업자에게 알릴 것"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_6.reporterNotificationSatisfied",
+      "nodes": [
+        "KR:decree:010817:20261209#208_7-2-1-5"
+      ],
+      "quote": "마. 순보유잔고의 변동 등으로 순보유잔고보고법인에 해당하게 된 때에는 그 사실을 투자중개업자에게 알릴 것"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_6.categoryOneMeasures",
+      "nodes": [
+        "KR:decree:010817:20261209#208_7-2-1",
+        "KR:decree:010817:20261209#208_7-2-1-1",
+        "KR:decree:010817:20261209#208_7-2-1-2",
+        "KR:decree:010817:20261209#208_7-2-1-3",
+        "KR:decree:010817:20261209#208_7-2-1-4",
+        "KR:decree:010817:20261209#208_7-2-1-5"
+      ],
+      "quote": "1. 차입공매도를 하려는 법인 중 법 제180조의2제1항에 따라 순보유잔고의 보고를 해야 하는 법인(이하 \"순보유잔고보고법인\"이라 한다) 및 제208조의2제1항제2호ㆍ제3호에 해당하는 거래를 하는 법인은 다음 각 목에 따른 조치를 해야 한다. 다만, 차입공매도를 하기 전 또는 차입공매도를 위탁하기 전에 차입공매도를 하려는 상장주권을 계좌에 대체한 법인에 대해서는 가목4), 나목 및 라목을 적용하지 않는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_6.categoryTwoMeasures",
+      "nodes": [
+        "KR:decree:010817:20261209#208_7-2-2",
+        "KR:decree:010817:20261209#208_7-2-1-1",
+        "KR:decree:010817:20261209#208_7-2-1-3"
+      ],
+      "quote": "2. 차입공매도를 하려는 법인 중 제1호 각 목 외의 부분 본문에 따른 법인에 해당하지 않는 법인은 제1호가목[같은 목 4)는 제외한다] 및 다목에 따른 조치를 해야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_6.decreeCorporateMeasures",
+      "nodes": [
+        "KR:decree:010817:20261209#208_7-2",
+        "KR:decree:010817:20261209#208_7-2-1",
+        "KR:decree:010817:20261209#208_7-2-2"
+      ],
+      "quote": "② 차입공매도를 하려는 법인은 법 제180조의6제1항에 따라 다음 각 호의 구분에 따른 조치를 해야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_6.corporateDecreeMeasuresDutySatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#180_6-1",
+        "KR:act:010513:20261209#180_6-3",
+        "KR:decree:010817:20261209#208_7-1",
+        "KR:decree:010817:20261209#208_7-2"
+      ],
+      "quote": "① 대통령령으로 정하는 상장증권을 차입공매도하려는 법인은 임직원이 공매도 관련 직무를 수행할 때 준수하여야 할 기준 및 절차를 마련하고 전산설비를 갖추는 등 제180조제1항 각 호 외의 부분 단서에 따른 차입공매도에 해당하지 아니하는 공매도(이하 \"무차입공매도\"라 한다)를 방지하기 위하여 필요한 조치를 하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_6.BrokerSubjectFacts",
+      "nodes": [
+        "KR:act:010513:20261209#180_6-2",
+        "KR:decree:010817:20261209#208_7-3"
+      ],
+      "quote": "② 투자중개업자는 법인으로부터 공매도의 위탁을 받는 경우 그 법인이 제1항에 따른 조치를 하였는지 확인하는 등 대통령령으로 정하는 방법에 따라 무차입공매도를 방지하기 위한 조치를 하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_6.brokerMeasuresRequired",
+      "nodes": [
+        "KR:act:010513:20261209#180_6-2"
+      ],
+      "quote": "② 투자중개업자는 법인으로부터 공매도의 위탁을 받는 경우 그 법인이 제1항에 따른 조치를 하였는지 확인하는 등 대통령령으로 정하는 방법에 따라 무차입공매도를 방지하기 위한 조치를 하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_6.brokerVerificationRequired",
+      "nodes": [
+        "KR:act:010513:20261209#180_6-2",
+        "KR:decree:010817:20261209#208_7-3"
+      ],
+      "quote": "② 투자중개업자는 법인으로부터 공매도의 위탁을 받는 경우 그 법인이 제1항에 따른 조치를 하였는지 확인하는 등 대통령령으로 정하는 방법에 따라 무차입공매도를 방지하기 위한 조치를 하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_6.verificationCycleIsTwelveMonths",
+      "nodes": [
+        "KR:decree:010817:20261209#208_7-3"
+      ],
+      "quote": "③ 법인으로부터 차입공매도의 위탁을 받은 투자중개업자는 법 제180조의6제2항에 따라 12개월마다 해당 법인이 제2항에 따른 조치를 하였는지 확인해야 하며, 이를 확인한 날부터 1개월 이내에 그 결과를 금융감독원장에게 제출해야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_6.resultSubmissionWithinOneMonth",
+      "nodes": [
+        "KR:decree:010817:20261209#208_7-3"
+      ],
+      "quote": "③ 법인으로부터 차입공매도의 위탁을 받은 투자중개업자는 법 제180조의6제2항에 따라 12개월마다 해당 법인이 제2항에 따른 조치를 하였는지 확인해야 하며, 이를 확인한 날부터 1개월 이내에 그 결과를 금융감독원장에게 제출해야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_6.BrokerVerificationFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#208_7-3"
+      ],
+      "quote": "③ 법인으로부터 차입공매도의 위탁을 받은 투자중개업자는 법 제180조의6제2항에 따라 12개월마다 해당 법인이 제2항에 따른 조치를 하였는지 확인해야 하며, 이를 확인한 날부터 1개월 이내에 그 결과를 금융감독원장에게 제출해야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_6.brokerVerificationRequirements",
+      "nodes": [
+        "KR:decree:010817:20261209#208_7-3"
+      ],
+      "quote": "③ 법인으로부터 차입공매도의 위탁을 받은 투자중개업자는 법 제180조의6제2항에 따라 12개월마다 해당 법인이 제2항에 따른 조치를 하였는지 확인해야 하며, 이를 확인한 날부터 1개월 이내에 그 결과를 금융감독원장에게 제출해야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_6.brokerDecreeVerificationDutySatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#180_6-2",
+        "KR:decree:010817:20261209#208_7-3"
+      ],
+      "quote": "② 투자중개업자는 법인으로부터 공매도의 위탁을 받는 경우 그 법인이 제1항에 따른 조치를 하였는지 확인하는 등 대통령령으로 정하는 방법에 따라 무차입공매도를 방지하기 위한 조치를 하여야 한다."
+    }
+  ],
+  "assumptions": [
+    {
+      "lean_name": "KR.Act_010513.Art_180_6.corporateMeasuresRequired",
+      "node": "KR:act:010513:20261209#180_6-1",
+      "what": "법에서 가리키는 제180조제1항 각 호 외의 부분 단서의 차입공매도 해당 여부와 법인 여부를 외부 사실로 받는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_6.corporateCategoryOne",
+      "node": "KR:decree:010817:20261209#208_7-2-1",
+      "what": "「순보유잔고의 보고를 해야 하는 법인 및 … 거래를 하는 법인」은 법인 두 부류의 열거로 두고, 보고법인 또는 열거된 거래 중 하나를 하는 법인인지 입력받는다. 해당 거래의 세부 요건은 이 묶음에서 전개하지 않는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_6.preTransferExemption",
+      "node": "KR:decree:010817:20261209#208_7-2-1",
+      "what": "제1호 적용 법인에 한하여 공매도 전 또는 위탁 전 해당 상장주권을 계좌에 대체한 경우를 받는다. 가목4), 나목, 라목만 제외한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_6.basicProcedures",
+      "node": "KR:decree:010817:20261209#208_7-2-1-1",
+      "what": "공매도 거래내역의 보관기간과 기록·보관에 관한 기준·절차를 별도로 입력한다. 대차거래정보는 제208조의5제1항 각 호의 정보이고, 그 밖의 고시 정보는 외부 입력이다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_6.shortSaleRecordTermAtLeastFiveYears",
+      "node": "KR:decree:010817:20261209#208_7-2-1-1",
+      "what": "calendarYears는 정해진 보관기간에 들어가는 완전한 달력 연수이다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_6.dailySubmissionRequirements",
+      "node": "KR:decree:010817:20261209#208_7-2-1-4",
+      "what": "매 영업일 단위로 적용한다. 한국거래소 추가 요구 정보는 해당 요구가 없으면 참으로 둔다. 해당 영업일부터 다음 제2영업일까지의 기한은 외부 영업일 달력으로 계산한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_6.withinNextTwoBusinessDays",
+      "node": "KR:decree:010817:20261209#208_7-2-1-4",
+      "what": "elapsedBusinessDays는 해당 영업일을 기준으로 실제 제출일까지의 비음수 영업일 경과수를 외부에서 산정한 값이다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_6.reporterNotificationSatisfied",
+      "node": "KR:decree:010817:20261209#208_7-2-1-5",
+      "what": "보고법인이 되었다는 전이 사실이 발생한 경우의 통지 의무로 둔다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_6.brokerVerificationRequired",
+      "node": "KR:decree:010817:20261209#208_7-3",
+      "what": "법 제2항의 공매도 위탁과 영 제3항의 차입공매도 위탁을 분리한다. 영 제3항의 요건을 평가하지 않는 경우 법 제2항의 전체 충족 여부를 추론하지 않는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_6.verificationCycleIsTwelveMonths",
+      "node": "KR:decree:010817:20261209#208_7-3",
+      "what": "12개월은 법정 반복 확인 주기 자체의 달력 개월 수이다. 별도 조기 확인을 제한하지 않으며 각 주기의 실제 이행 여부는 외부에서 산정한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_6.resultSubmissionWithinOneMonth",
+      "node": "KR:decree:010817:20261209#208_7-3",
+      "what": "확인일 기준 달력상 1개월 기한을 넘긴 잔여일은 다음 개월로 올려 입력한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_6.brokerVerificationRequirements",
+      "node": "KR:decree:010817:20261209#208_7-3",
+      "what": "법인이 조치를 하였는지 확인하는 의무와 해당 법인이 실제 조치를 마쳤는지의 사실을 분리한다. 확인 결과 제출 여부를 별도로 받는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_6.corporateDecreeMeasuresDutySatisfied",
+      "node": "KR:decree:010817:20261209#208_7-4",
+      "what": "제4항 고시의 별도 세부사항 충족 여부는 이 판정으로 정하지 않는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_6.preTransferExemption",
+      "node": "KR:decree:010817:20261209#208_7-2-1",
+      "what": "단서(「다만, … 계좌에 대체한 법인에 대해서는 …」)의 주체를 본문의 주체(순보유잔고보고법인 및 제208조의2제1항제2호ㆍ제3호 거래를 하는 법인)로 보고 corporateCategoryOne을 함께 걸었다. 나 쪽 본문은 주체 칸을 걸지 않았다. 이 함수를 부르는 categoryOneMeasures는 corporateCategoryOne을 따로 건다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_6.brokerVerificationRequired",
+      "node": "KR:decree:010817:20261209#208_7-3",
+      "what": "차입공매도 위탁을 받은 입력이라도 공매도 위탁 칸(entrustedShortSaleByCorporation)이 거짓이면 거짓을 돌려주게 썼다(brokerMeasuresRequired를 함께 검). 나 쪽 본문은 공매도 위탁 칸을 걸지 않았다. 두 칸이 서로 맞는 입력에서는 같은 값이다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_6.categoryOneMeasures",
+      "node": "KR:decree:010817:20261209#208_7-2-1",
+      "what": "계기를 안에 품는 && 꼴로 둠(2026-12-10 코디 규칙: 의무 함수는 계기가 없으면 참, 방법·요건 함수는 고치지 않고 까닭을 적음). decreeCorporateMeasures에서 categoryOneMeasures || categoryTwoMeasures로 갈리는 범주 선택 조건이라 계기가 아니라 경우 나눔. 함의 꼴로 바꾸면 범주가 아닌 쪽도 참이 되어 || 가 늘 참이 됨."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_6.categoryTwoMeasures",
+      "node": "KR:decree:010817:20261209#208_7-2-2",
+      "what": "계기를 안에 품는 && 꼴로 둠(2026-12-10 코디 규칙: 의무 함수는 계기가 없으면 참, 방법·요건 함수는 고치지 않고 까닭을 적음). categoryOneMeasures와 같은 까닭(범주 선택)."
+    }
+  ],
+  "numbers_not_from_text": [],
+  "review_queue": [
+    {
+      "type": "scope_gap",
+      "status": "검토 대기",
+      "nodes": [
+        "KR:act:010513:20261209#180_6-2",
+        "KR:decree:010817:20261209#208_7-3"
+      ],
+      "quotes": [
+        "② 투자중개업자는 법인으로부터 공매도의 위탁을 받는 경우 그 법인이 제1항에 따른 조치를 하였는지 확인하는 등 대통령령으로 정하는 방법에 따라 무차입공매도를 방지하기 위한 조치를 하여야 한다.",
+        "③ 법인으로부터 차입공매도의 위탁을 받은 투자중개업자는 법 제180조의6제2항에 따라 12개월마다 해당 법인이 제2항에 따른 조치를 하였는지 확인해야 하며, 이를 확인한 날부터 1개월 이내에 그 결과를 금융감독원장에게 제출해야 한다."
+      ]
+    },
+    {
+      "type": "scope_ambiguity",
+      "status": "검토 대기",
+      "nodes": [
+        "KR:decree:010817:20261209#208_7-2-1",
+        "KR:decree:010817:20261209#208_7-2-2"
+      ],
+      "quotes": [
+        "1. 차입공매도를 하려는 법인 중 법 제180조의2제1항에 따라 순보유잔고의 보고를 해야 하는 법인(이하 \"순보유잔고보고법인\"이라 한다) 및 제208조의2제1항제2호ㆍ제3호에 해당하는 거래를 하는 법인은 다음 각 목에 따른 조치를 해야 한다. 다만, 차입공매도를 하기 전 또는 차입공매도를 위탁하기 전에 차입공매도를 하려는 상장주권을 계좌에 대체한 법인에 대해서는 가목4), 나목 및 라목을 적용하지 않는다.",
+        "2. 차입공매도를 하려는 법인 중 제1호 각 목 외의 부분 본문에 따른 법인에 해당하지 않는 법인은 제1호가목[같은 목 4)는 제외한다] 및 다목에 따른 조치를 해야 한다."
+      ]
+    }
+  ],
+  "test_inputs": [],
+  "field_spans": [
+    {
+      "field": "CorporationSubjectFacts.isCorporation",
+      "node": "KR:act:010513:20261209#180_6-1",
+      "span": "대통령령으로 정하는 상장증권을 차입공매도하려는 법인"
+    },
+    {
+      "field": "CorporationSubjectFacts.intendsBorrowedShortSale",
+      "node": "KR:act:010513:20261209#180_6-1",
+      "span": "대통령령으로 정하는 상장증권을 차입공매도하려는 법인"
+    },
+    {
+      "field": "CorporationSubjectFacts.listedShareCertificate",
+      "node": "KR:act:010513:20261209#180_6-1",
+      "span": "대통령령으로 정하는 상장증권"
+    },
+    {
+      "field": "CorporationSubjectFacts.listedShareCertificate",
+      "node": "KR:decree:010817:20261209#208_7-1",
+      "span": "상장주권"
+    },
+    {
+      "field": "CategoryFacts.netPositionReportingCorporation",
+      "node": "KR:decree:010817:20261209#208_7-2-1",
+      "span": "차입공매도를 하려는 법인 중 법 제180조의2제1항에 따라 순보유잔고의 보고를 해야 하는 법인(이하 \"순보유잔고보고법인\"이라 한다)"
+    },
+    {
+      "field": "CategoryFacts.doesDecree208_2Para1Item2Trade",
+      "node": "KR:decree:010817:20261209#208_7-2-1",
+      "span": "제208조의2제1항제2호ㆍ제3호에 해당하는 거래를 하는 법인"
+    },
+    {
+      "field": "CategoryFacts.doesDecree208_2Para1Item3Trade",
+      "node": "KR:decree:010817:20261209#208_7-2-1",
+      "span": "제208조의2제1항제2호ㆍ제3호에 해당하는 거래를 하는 법인"
+    },
+    {
+      "field": "CategoryFacts.listedSharesIntendedForBorrowedShortSaleTransferredToAccountBeforeBorrowedShortSale",
+      "node": "KR:decree:010817:20261209#208_7-2-1",
+      "span": "차입공매도를 하기 전 또는 차입공매도를 위탁하기 전에 차입공매도를 하려는 상장주권을 계좌에 대체한 법인"
+    },
+    {
+      "field": "CategoryFacts.listedSharesIntendedForBorrowedShortSaleTransferredToAccountBeforeEntrustingBorrowedShortSale",
+      "node": "KR:decree:010817:20261209#208_7-2-1",
+      "span": "차입공매도를 하기 전 또는 차입공매도를 위탁하기 전에 차입공매도를 하려는 상장주권을 계좌에 대체한 법인"
+    },
+    {
+      "field": "ProcedureFacts.personnelStandardsAndProceduresEstablished",
+      "node": "KR:decree:010817:20261209#208_7-2-1-1",
+      "span": "다음의 사항을 포함하여 임직원이 공매도 관련 직무를 수행할 때 준수해야 할 기준 및 절차를 마련할 것"
+    },
+    {
+      "field": "ProcedureFacts.rolesAndResponsibilitiesCovered",
+      "node": "KR:decree:010817:20261209#208_7-2-1-1",
+      "span": "공매도 관련 직무를 수행하는 임직원의 역할과 책임에 관한 사항"
+    },
+    {
+      "field": "ProcedureFacts.balancesByIssueManagementCovered",
+      "node": "KR:decree:010817:20261209#208_7-2-1-1",
+      "span": "종목별 잔고의 관리에 관한 사항"
+    },
+    {
+      "field": "ProcedureFacts.shortSaleTransactionsRecordingAndRetentionCovered",
+      "node": "KR:decree:010817:20261209#208_7-2-1-1",
+      "span": "공매도 거래내역, 대차거래정보(제208조의5제1항 각 호의 거래정보를 말한다. 이하 이 조에서 같다) 및 그 밖에 금융위원회가 정하여 고시하는 사항의 기록 및 보관에 관한 사항"
+    },
+    {
+      "field": "ProcedureFacts.lendingInfoRecordingAndRetentionCovered",
+      "node": "KR:decree:010817:20261209#208_7-2-1-1",
+      "span": "공매도 거래내역, 대차거래정보(제208조의5제1항 각 호의 거래정보를 말한다. 이하 이 조에서 같다) 및 그 밖에 금융위원회가 정하여 고시하는 사항의 기록 및 보관에 관한 사항"
+    },
+    {
+      "field": "ProcedureFacts.otherFscNotifiedMattersRecordingAndRetentionCovered",
+      "node": "KR:decree:010817:20261209#208_7-2-1-1",
+      "span": "공매도 거래내역, 대차거래정보(제208조의5제1항 각 호의 거래정보를 말한다. 이하 이 조에서 같다) 및 그 밖에 금융위원회가 정하여 고시하는 사항의 기록 및 보관에 관한 사항"
+    },
+    {
+      "field": "ProcedureFacts.shortSaleRecordTermAtLeastFiveYears",
+      "node": "KR:decree:010817:20261209#208_7-2-1-1",
+      "span": "공매도 거래내역의 보관기간은 5년 이상으로 해야 한다"
+    },
+    {
+      "field": "ProcedureFacts.systemEstablishmentAndOperationCovered",
+      "node": "KR:decree:010817:20261209#208_7-2-1-1",
+      "span": "나목에 따른 전산설비의 구축ㆍ운영에 관한 사항"
+    },
+    {
+      "field": "SystemFacts.computerSystemEstablished",
+      "node": "KR:decree:010817:20261209#208_7-2-1-2",
+      "span": "종목별로 잔고를 관리하고 차입공매도에 해당하지 않는 공매도(이하 \"무차입공매도\"라 한다)를 차단할 수 있는 전산설비를 구축ㆍ운영할 것"
+    },
+    {
+      "field": "SystemFacts.computerSystemOperated",
+      "node": "KR:decree:010817:20261209#208_7-2-1-2",
+      "span": "종목별로 잔고를 관리하고 차입공매도에 해당하지 않는 공매도(이하 \"무차입공매도\"라 한다)를 차단할 수 있는 전산설비를 구축ㆍ운영할 것"
+    },
+    {
+      "field": "SystemFacts.managesBalancesByIssue",
+      "node": "KR:decree:010817:20261209#208_7-2-1-2",
+      "span": "종목별로 잔고를 관리하고"
+    },
+    {
+      "field": "SystemFacts.canBlockNakedShortSales",
+      "node": "KR:decree:010817:20261209#208_7-2-1-2",
+      "span": "차입공매도에 해당하지 않는 공매도(이하 \"무차입공매도\"라 한다)를 차단할 수 있는 전산설비"
+    },
+    {
+      "field": "VerificationRequestFacts.investmentBrokerEntrustedWithBorrowedShortSaleRequestedForParagraphThreeVerification",
+      "node": "KR:decree:010817:20261209#208_7-2-1-3",
+      "span": "차입공매도를 위탁받은 투자중개업자가 제3항에 따른 확인을 위하여 요청한 경우"
+    },
+    {
+      "field": "VerificationRequestFacts.requestedMaterialsSubmitted",
+      "node": "KR:decree:010817:20261209#208_7-2-1-3",
+      "span": "차입공매도를 위탁받은 투자중개업자가 제3항에 따른 확인을 위하여 요청한 경우 해당 자료를 제출할 것"
+    },
+    {
+      "field": "DailySubmissionFacts.balancesByIssueInfoSubmitted",
+      "node": "KR:decree:010817:20261209#208_7-2-1-4",
+      "span": "매 영업일의 종목별 잔고 정보"
+    },
+    {
+      "field": "DailySubmissionFacts.lendingInfoSubmitted",
+      "node": "KR:decree:010817:20261209#208_7-2-1-4",
+      "span": "매 영업일의 종목별 잔고 정보, 대차거래정보 및 그 밖에 한국거래소가 요구하는 정보를 해당 영업일의 다음 2영업일까지 한국거래소에 제출할 것"
+    },
+    {
+      "field": "DailySubmissionFacts.otherKrxRequestedInfoSubmitted",
+      "node": "KR:decree:010817:20261209#208_7-2-1-4",
+      "span": "그 밖에 한국거래소가 요구하는 정보"
+    },
+    {
+      "field": "DailySubmissionFacts.submittedToKrx",
+      "node": "KR:decree:010817:20261209#208_7-2-1-4",
+      "span": "매 영업일의 종목별 잔고 정보, 대차거래정보 및 그 밖에 한국거래소가 요구하는 정보를 해당 영업일의 다음 2영업일까지 한국거래소에 제출할 것"
+    },
+    {
+      "field": "DailySubmissionFacts.bySecondNextBusinessDay",
+      "node": "KR:decree:010817:20261209#208_7-2-1-4",
+      "span": "해당 영업일의 다음 2영업일까지"
+    },
+    {
+      "field": "ReporterNotificationFacts.becameNetPositionReportingCorporation",
+      "node": "KR:decree:010817:20261209#208_7-2-1-5",
+      "span": "순보유잔고의 변동 등으로 순보유잔고보고법인에 해당하게 된 때"
+    },
+    {
+      "field": "ReporterNotificationFacts.investmentBrokerNotifiedOfBecomingNetPositionReportingCorporation",
+      "node": "KR:decree:010817:20261209#208_7-2-1-5",
+      "span": "순보유잔고의 변동 등으로 순보유잔고보고법인에 해당하게 된 때에는 그 사실을 투자중개업자에게 알릴 것"
+    },
+    {
+      "field": "BrokerSubjectFacts.isInvestmentBroker",
+      "node": "KR:act:010513:20261209#180_6-2",
+      "span": "투자중개업자"
+    },
+    {
+      "field": "BrokerSubjectFacts.entrustedShortSaleByCorporation",
+      "node": "KR:act:010513:20261209#180_6-2",
+      "span": "법인으로부터 공매도의 위탁을 받는 경우"
+    },
+    {
+      "field": "BrokerSubjectFacts.entrustedBorrowedShortSaleByCorporation",
+      "node": "KR:decree:010817:20261209#208_7-3",
+      "span": "법인으로부터 차입공매도의 위탁을 받은 투자중개업자"
+    },
+    {
+      "field": "BrokerVerificationFacts.checkedWhetherCorporationImplementedDecreeMeasures",
+      "node": "KR:decree:010817:20261209#208_7-3",
+      "span": "해당 법인이 제2항에 따른 조치를 하였는지 확인해야 하며"
+    },
+    {
+      "field": "BrokerVerificationFacts.verifiedEveryTwelveMonths",
+      "node": "KR:decree:010817:20261209#208_7-3",
+      "span": "12개월마다 해당 법인이 제2항에 따른 조치를 하였는지 확인해야 하며"
+    },
+    {
+      "field": "BrokerVerificationFacts.verificationResultSubmittedToFssGovernor",
+      "node": "KR:decree:010817:20261209#208_7-3",
+      "span": "이를 확인한 날부터 1개월 이내에 그 결과를 금융감독원장에게 제출해야 한다"
+    },
+    {
+      "field": "BrokerVerificationFacts.resultSubmittedWithinOneMonthAfterVerification",
+      "node": "KR:decree:010817:20261209#208_7-3",
+      "span": "이를 확인한 날부터 1개월 이내에 그 결과를 금융감독원장에게 제출해야 한다"
+    }
+  ]
+}

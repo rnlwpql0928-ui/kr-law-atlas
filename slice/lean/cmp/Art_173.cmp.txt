@@ -1,0 +1,23 @@
+CMP excludedReportDay inputs=2 diff=0 exhaustive=true
+CMP withinFiveDays inputs=10 diff=0 exhaustive=false
+CMP regularReportTimely inputs=10 diff=0 exhaustive=false
+CMP ownershipReportFieldsComplete inputs=8 diff=0 exhaustive=true
+CMP minorOwnershipChange inputs=4956 diff=0 exhaustive=false
+CMP unavoidableReason inputs=16 diff=0 exhaustive=true
+CMP designatedInvestor inputs=8 diff=0 exhaustive=true
+CMP withinFollowingMonthTenth inputs=8000 diff=0 exhaustive=false
+CMP unavoidableExtensionEligible inputs=64 diff=0 exhaustive=true
+CMP unavoidableExtensionTimely inputs=6859 diff=0 exhaustive=false
+CMP professionalExtensionEligible inputs=32 diff=0 exhaustive=true
+CMP professionalExtensionTimely inputs=6720 diff=0 exhaustive=false
+CMP reportingSubject inputs=16 diff=0 exhaustive=true
+CMP initialReportingRequired inputs=4 diff=0 exhaustive=true
+CMP changeReportingRequired inputs=8 diff=0 exhaustive=true
+CMP changeReportingRequiredFromAmounts inputs=7496 diff=0 exhaustive=false
+CMP changeReportTimely inputs=32 diff=0 exhaustive=true
+CMP changeReportTimelyFromRules inputs=18014 diff=1 exhaustive=false
+DIFF changeReportTimelyFromRules A=false B=true input=subject=false, changed=true, professionalInvestor=true, simpleInvestment=true, unavoidable.stockDividend=true, unavoidable.reserveCapitalization=true, unavoidable.stockSplitOrConsolidation=true, unavoidable.capitalReduction=true, investor.art10Para1Item1Or2=true, investor.art10Para3Item1Through14Except5And13=true, investor.controlInfluencePurposeArt154=false, days=[false, false, false, false, false, false], changeMonth=0, quarterLastMonth=0, reportMonth=0, reportDay=0
+CMP reportSubmissionComplete inputs=128 diff=0 exhaustive=true
+CMP retentionDurationSatisfied inputs=8 diff=0 exhaustive=false
+CMP registryRequirementsSatisfied inputs=16 diff=0 exhaustive=true
+CMP_TOTAL functions=21 compared=21 skipped=0 with_diff=1

@@ -1,0 +1,12 @@
+CMP beneficiaryCertificateIssuanceByEqualDivisionSatisfied inputs=8 diff=0 exhaustive=true
+CMP beneficiaryProportionalEqualRightsSatisfied inputs=4 diff=0 exhaustive=true
+CMP electronicBeneficiaryRightsIssuanceSatisfied inputs=16 diff=0 exhaustive=true
+CMP beneficiaryCertificateFormSatisfied inputs=4 diff=0 exhaustive=true
+CMP beneficiaryCertificateRegistrationMattersSatisfied inputs=16 diff=0 exhaustive=true
+CMP decree218RepresentativeConfirmationProcedureSatisfied inputs=8 diff=0 exhaustive=true
+CMP beneficiaryCertificateRegistrationAndConfirmationSatisfied inputs=1024 diff=0 exhaustive=true
+CMP beneficiaryRegisterPreparationEntrustmentSatisfied inputs=4 diff=0 exhaustive=true
+CMP beneficiaryRegisterPreparationAndKeepingSatisfied inputs=16 diff=0 exhaustive=true
+CMP decree219OtherPermittedProvision inputs=2 diff=0 exhaustive=true
+CMP beneficiaryRegisterInformationProvisionSatisfied inputs=16 diff=0 exhaustive=true
+CMP_TOTAL functions=11 compared=11 skipped=0 with_diff=0

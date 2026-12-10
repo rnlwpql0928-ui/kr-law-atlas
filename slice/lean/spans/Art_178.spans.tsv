@@ -1,0 +1,24 @@
+field	node	span
+TradeFacts.financialInvestmentProductSaleOrPurchase	KR:act:010513:20261209#178-1	금융투자상품의 매매(증권의 경우 모집ㆍ사모ㆍ매출을 포함한다. 이하 이 조 및 제179조에서 같다)
+TradeFacts.otherFinancialInvestmentProductTransaction	KR:act:010513:20261209#178-1	금융투자상품의 매매(증권의 경우 모집ㆍ사모ㆍ매출을 포함한다. 이하 이 조 및 제179조에서 같다), 그 밖의 거래
+TradeFacts.securityPublicOffering	KR:act:010513:20261209#178-1	증권의 경우 모집ㆍ사모ㆍ매출을 포함한다. 이하 이 조 및 제179조에서 같다
+TradeFacts.securityPrivatePlacement	KR:act:010513:20261209#178-1	증권의 경우 모집ㆍ사모ㆍ매출을 포함한다. 이하 이 조 및 제179조에서 같다
+TradeFacts.securitySaleOffering	KR:act:010513:20261209#178-1	증권의 경우 모집ㆍ사모ㆍ매출을 포함한다. 이하 이 조 및 제179조에서 같다
+FraudulentMeansFacts.usesFraudulentMeans	KR:act:010513:20261209#178-1-1	부정한 수단, 계획 또는 기교를 사용하는 행위
+FraudulentMeansFacts.usesFraudulentPlan	KR:act:010513:20261209#178-1-1	부정한 수단, 계획 또는 기교를 사용하는 행위
+FraudulentMeansFacts.usesFraudulentDevice	KR:act:010513:20261209#178-1-1	부정한 수단, 계획 또는 기교를 사용하는 행위
+MisstatementFacts.falseStatementOrMarkingOnMaterialMatter	KR:act:010513:20261209#178-1-2	중요사항에 관하여 거짓의 기재 또는 표시
+MisstatementFacts.omittedMaterialStatementOrMarkingNeededToAvoidMisleadingAnother	KR:act:010513:20261209#178-1-2	타인에게 오해를 유발시키지 아니하기 위하여 필요한 중요사항의 기재 또는 표시가 누락된 문서, 그 밖의 기재 또는 표시
+MisstatementFacts.usesDocumentOrOtherStatementOrMarking	KR:act:010513:20261209#178-1-2	중요사항에 관하여 거짓의 기재 또는 표시를 하거나 타인에게 오해를 유발시키지 아니하기 위하여 필요한 중요사항의 기재 또는 표시가 누락된 문서, 그 밖의 기재 또는 표시를 사용하여
+MisstatementFacts.purposeOfMonetaryGain	KR:act:010513:20261209#178-1-2	금전, 그 밖의 재산상의 이익을 얻고자 하는 행위
+MisstatementFacts.purposeOfOtherPropertyGain	KR:act:010513:20261209#178-1-2	금전, 그 밖의 재산상의 이익을 얻고자 하는 행위
+FalseQuoteFacts.purposeToInduceCoveredTrade	KR:act:010513:20261209#178-1	증권의 경우 모집ㆍ사모ㆍ매출을 포함한다. 이하 이 조 및 제179조에서 같다
+FalseQuoteFacts.purposeToInduceCoveredTrade	KR:act:010513:20261209#178-1-3	금융투자상품의 매매, 그 밖의 거래를 유인할 목적으로
+FalseQuoteFacts.usesFalseMarketQuote	KR:act:010513:20261209#178-1-3	거짓의 시세를 이용하는 행위
+ParagraphTwoFacts.purposeToMakeCoveredTrade	KR:act:010513:20261209#178-1	증권의 경우 모집ㆍ사모ㆍ매출을 포함한다. 이하 이 조 및 제179조에서 같다
+ParagraphTwoFacts.purposeToMakeCoveredTrade	KR:act:010513:20261209#178-2	금융투자상품의 매매, 그 밖의 거래를 할 목적
+ParagraphTwoFacts.purposeToChangeMarketQuoteOfFinancialInvestmentProduct	KR:act:010513:20261209#178-2	금융투자상품의 매매, 그 밖의 거래를 할 목적이나 그 시세의 변동을 도모할 목적으로
+ParagraphTwoFacts.spreadsRumor	KR:act:010513:20261209#178-2	풍문의 유포
+ParagraphTwoFacts.usesDeceptiveScheme	KR:act:010513:20261209#178-2	위계(僞計)의 사용
+ParagraphTwoFacts.usesViolence	KR:act:010513:20261209#178-2	폭행
+ParagraphTwoFacts.makesThreat	KR:act:010513:20261209#178-2	협박

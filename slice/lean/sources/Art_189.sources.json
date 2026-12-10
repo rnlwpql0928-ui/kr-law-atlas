@@ -1,0 +1,464 @@
+{
+  "schema": 2,
+  "lean_file": "LawSlice/KR/Act_010513/Art_189.lean",
+  "namespace": "KR.Act_010513.Art_189",
+  "sources": [
+    {
+      "law_id": "010513",
+      "mst": "289411",
+      "ef_yd": "20261209",
+      "article": "189",
+      "block_sha256": "a41be866272ed920f5426aa74742f338b447e56da5d3ffba6871694c8e5f2fbe"
+    },
+    {
+      "law_id": "010817",
+      "mst": "292487",
+      "ef_yd": "20261209",
+      "article": "218",
+      "block_sha256": "edc58d0bfadd0116c3c79e1ee2a1896d9a4b119a2e9e114261e0f4f8f1f167ff"
+    },
+    {
+      "law_id": "010817",
+      "mst": "292487",
+      "ef_yd": "20261209",
+      "article": "219",
+      "block_sha256": "ad9fa038efbf50671154c4e3fdac5c2bf4b53bc0a094df923eb75aca84433ed2"
+    }
+  ],
+  "slots": [
+    {
+      "node": "KR:act:010513:20261209#189-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_189.beneficiaryCertificateIssuanceByEqualDivisionSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#189-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_189.beneficiaryProportionalEqualRightsSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#189-3",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_189.ElectronicIssuanceFacts",
+        "KR.Act_010513.Art_189.electronicBeneficiaryRightsIssuanceSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#189-4",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_189.beneficiaryCertificateFormSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#189-5",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_189.ElectronicRegistrationOrRecordFactsUnderElectronicRegistrationAct",
+        "KR.Act_010513.Art_189.beneficiaryCertificateRegistrationMattersSatisfied",
+        "KR.Act_010513.Art_189.beneficiaryCertificateRegistrationAndConfirmationSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#189-5-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_189.ElectronicRegistrationOrRecordFactsUnderElectronicRegistrationAct",
+        "KR.Act_010513.Art_189.beneficiaryCertificateRegistrationMattersSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#189-5-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_189.ElectronicRegistrationOrRecordFactsUnderElectronicRegistrationAct",
+        "KR.Act_010513.Art_189.beneficiaryCertificateRegistrationMattersSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#189-5-3",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_189.ElectronicRegistrationOrRecordFactsUnderElectronicRegistrationAct",
+        "KR.Act_010513.Art_189.beneficiaryCertificateRegistrationMattersSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#189-5-4",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_189.ElectronicRegistrationOrRecordFactsUnderElectronicRegistrationAct",
+        "KR.Act_010513.Art_189.beneficiaryCertificateRegistrationMattersSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#189-5-5",
+      "status": "deleted",
+      "lean": [],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#189-6",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_189.beneficiaryRegisterPreparationEntrustmentSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#189-7",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_189.BeneficiaryRegisterFacts",
+        "KR.Act_010513.Art_189.beneficiaryRegisterPreparationAndKeepingSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#189-7-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_189.BeneficiaryRegisterFacts",
+        "KR.Act_010513.Art_189.beneficiaryRegisterPreparationAndKeepingSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#189-7-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_189.BeneficiaryRegisterFacts",
+        "KR.Act_010513.Art_189.beneficiaryRegisterPreparationAndKeepingSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#189-7-3",
+      "status": "deleted",
+      "lean": [],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#189-8",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_189.BeneficiaryRegisterInformationProvisionFacts",
+        "KR.Act_010513.Art_189.beneficiaryRegisterInformationProvisionSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#189-9",
+      "status": "unlinked",
+      "lean": [],
+      "reason": "「상법」 제337조ㆍ제339조ㆍ제340조ㆍ제353조ㆍ제354조 및 「주식ㆍ사채 등의 전자등록에 관한 법률」 제35조제3항 후단 원문이 사본에 없음."
+    },
+    {
+      "node": "KR:decree:010817:20261209#218-0",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_189.Decree218RepresentativeConfirmationFacts",
+        "KR.Act_010513.Art_189.decree218RepresentativeConfirmationProcedureSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#219-0",
+      "status": "unlinked",
+      "lean": [],
+      "reason": "「금융실명거래 및 비밀보장에 관한 법률」 제4조제1항 단서 원문이 사본에 없음. 해당 단서에 따른 제공인지 여부만 입력으로 받음."
+    }
+  ],
+  "definitions": [
+    {
+      "lean_name": "KR.Act_010513.Art_189.beneficiaryCertificateIssuanceByEqualDivisionSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#189-1"
+      ],
+      "quote": "① 투자신탁을 설정한 집합투자업자는 투자신탁의 수익권을 균등하게 분할하여 수익증권을 발행한다. <개정 2016.3.22>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_189.beneficiaryProportionalEqualRightsSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#189-2"
+      ],
+      "quote": "② 수익자는 신탁원본의 상환 및 이익의 분배 등에 관하여 수익증권의 좌수에 따라 균등한 권리를 가진다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_189.ElectronicIssuanceFacts",
+      "nodes": [
+        "KR:act:010513:20261209#189-3"
+      ],
+      "quote": "③투자신탁을 설정한 집합투자업자는 신탁계약에서 정한 신탁원본 전액이 납입된 경우 신탁업자의 확인을 받아 「주식ㆍ사채 등의 전자등록에 관한 법률」에 따른 전자등록의 방법으로 투자신탁의 수익권을 발행하여야 한다. <개정 2016.3.22>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_189.electronicBeneficiaryRightsIssuanceSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#189-3"
+      ],
+      "quote": "③투자신탁을 설정한 집합투자업자는 신탁계약에서 정한 신탁원본 전액이 납입된 경우 신탁업자의 확인을 받아 「주식ㆍ사채 등의 전자등록에 관한 법률」에 따른 전자등록의 방법으로 투자신탁의 수익권을 발행하여야 한다. <개정 2016.3.22>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_189.beneficiaryCertificateFormSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#189-4"
+      ],
+      "quote": "④ 수익증권은 무액면 기명식으로 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_189.ElectronicRegistrationOrRecordFactsUnderElectronicRegistrationAct",
+      "nodes": [
+        "KR:act:010513:20261209#189-5-1",
+        "KR:act:010513:20261209#189-5",
+        "KR:act:010513:20261209#189-5-2",
+        "KR:act:010513:20261209#189-5-3",
+        "KR:act:010513:20261209#189-5-4"
+      ],
+      "quote": "1. 집합투자업자 및 신탁업자의 상호"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_189.beneficiaryCertificateRegistrationMattersSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#189-5",
+        "KR:act:010513:20261209#189-5-1",
+        "KR:act:010513:20261209#189-5-2",
+        "KR:act:010513:20261209#189-5-3",
+        "KR:act:010513:20261209#189-5-4"
+      ],
+      "quote": "⑤ 투자신탁을 설정한 집합투자업자는 제3항에 따른 수익증권을 발행하는 경우에는 다음 각 호의 사항이 「주식ㆍ사채 등의 전자등록에 관한 법률」에 따라 전자등록 또는 기록되도록 하여야 한다. 이 경우 그 집합투자업자 및 그 투자신탁재산을 보관ㆍ관리하는 신탁업자의 대표이사(집행임원 설치회사의 경우 대표집행임원을 말한다)로부터 대통령령으로 정하는 방법과 절차에 따라 확인을 받아야 한다. <개정 2013.5.28, 2016.3.22>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_189.Decree218RepresentativeConfirmationFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#218-0"
+      ],
+      "quote": "법 제189조제5항 각 호 외의 부분 후단에 따라 투자신탁을 설정한 집합투자업자 및 그 투자신탁재산을 보관ㆍ관리하는 신탁업자의 대표이사(집행임원 설치회사의 경우 대표집행임원을 말한다)는 전자등록기관에 전자등록 또는 기록된 같은 항 각 호의 사항이 실제 수익증권 발행 내역과 일치하는지 여부를 확인한 후 그 결과를 전자등록기관을 통해서 투자신탁을 설정한 집합투자업자에게 통보해야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_189.decree218RepresentativeConfirmationProcedureSatisfied",
+      "nodes": [
+        "KR:decree:010817:20261209#218-0"
+      ],
+      "quote": "법 제189조제5항 각 호 외의 부분 후단에 따라 투자신탁을 설정한 집합투자업자 및 그 투자신탁재산을 보관ㆍ관리하는 신탁업자의 대표이사(집행임원 설치회사의 경우 대표집행임원을 말한다)는 전자등록기관에 전자등록 또는 기록된 같은 항 각 호의 사항이 실제 수익증권 발행 내역과 일치하는지 여부를 확인한 후 그 결과를 전자등록기관을 통해서 투자신탁을 설정한 집합투자업자에게 통보해야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_189.beneficiaryCertificateRegistrationAndConfirmationSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#189-5"
+      ],
+      "quote": "⑤ 투자신탁을 설정한 집합투자업자는 제3항에 따른 수익증권을 발행하는 경우에는 다음 각 호의 사항이 「주식ㆍ사채 등의 전자등록에 관한 법률」에 따라 전자등록 또는 기록되도록 하여야 한다. 이 경우 그 집합투자업자 및 그 투자신탁재산을 보관ㆍ관리하는 신탁업자의 대표이사(집행임원 설치회사의 경우 대표집행임원을 말한다)로부터 대통령령으로 정하는 방법과 절차에 따라 확인을 받아야 한다. <개정 2013.5.28, 2016.3.22>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_189.beneficiaryRegisterPreparationEntrustmentSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#189-6"
+      ],
+      "quote": "⑥ 투자신탁을 설정한 집합투자업자는 수익자명부의 작성에 관한 업무를 「주식ㆍ사채 등의 전자등록에 관한 법률」 제2조제6호에 따른 전자등록기관(이하 \"전자등록기관\"이라 한다)에 위탁하여야 한다. <개정 2016.3.22>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_189.BeneficiaryRegisterFacts",
+      "nodes": [
+        "KR:act:010513:20261209#189-7",
+        "KR:act:010513:20261209#189-7-1",
+        "KR:act:010513:20261209#189-7-2"
+      ],
+      "quote": "⑦ 전자등록기관은 제6항에 따라 위탁을 받은 경우 다음 각 호의 사항을 기재한 수익자명부를 작성ㆍ비치하여야 한다. <개정 2016.3.22>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_189.beneficiaryRegisterPreparationAndKeepingSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#189-7",
+        "KR:act:010513:20261209#189-7-1",
+        "KR:act:010513:20261209#189-7-2"
+      ],
+      "quote": "⑦ 전자등록기관은 제6항에 따라 위탁을 받은 경우 다음 각 호의 사항을 기재한 수익자명부를 작성ㆍ비치하여야 한다. <개정 2016.3.22>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_189.decree219OtherPermittedProvision",
+      "nodes": [
+        "KR:decree:010817:20261209#219-0"
+      ],
+      "quote": "법 제189조제8항 단서에서 \"대통령령으로 정하는 경우\"란 「금융실명거래 및 비밀보장에 관한 법률」 제4조제1항 단서에 따라 제공하는 경우를 말한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_189.BeneficiaryRegisterInformationProvisionFacts",
+      "nodes": [
+        "KR:act:010513:20261209#189-8",
+        "KR:decree:010817:20261209#219-0"
+      ],
+      "quote": "⑧ 전자등록기관은 제7항 각 호에 관한 정보를 타인에게 제공해서는 아니 된다. 다만, 수익자총회 개최를 위하여 집합투자업자에게 제공하는 경우, 그 밖에 대통령령으로 정하는 경우에는 이를 제공할 수 있다. <개정 2016.3.22>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_189.beneficiaryRegisterInformationProvisionSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#189-8"
+      ],
+      "quote": "⑧ 전자등록기관은 제7항 각 호에 관한 정보를 타인에게 제공해서는 아니 된다. 다만, 수익자총회 개최를 위하여 집합투자업자에게 제공하는 경우, 그 밖에 대통령령으로 정하는 경우에는 이를 제공할 수 있다. <개정 2016.3.22>"
+    }
+  ],
+  "assumptions": [
+    {
+      "lean_name": "KR.Act_010513.Art_189.electronicBeneficiaryRightsIssuanceSatisfied",
+      "node": "KR:act:010513:20261209#189-3",
+      "what": "전자등록에 관한 법률의 세부 절차를 만들지 않고 해당 법률에 따른 발행 여부를 사실로 입력함."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_189.decree218RepresentativeConfirmationProcedureSatisfied",
+      "node": "KR:decree:010817:20261209#218-0",
+      "what": "일치하는지 여부를 확인한 행위와 그 확인 결과의 통보가 요구됨. 실제 일치를 별도의 요건으로 추가하지 않음."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_189.beneficiaryRegisterInformationProvisionSatisfied",
+      "node": "KR:act:010513:20261209#189-8",
+      "what": "제7항 각 호 정보의 타인 제공 여부와 각 단서 사유를 사실 입력으로 받음."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_189.beneficiaryCertificateRegistrationMattersSatisfied",
+      "node": "KR:act:010513:20261209#189-5-3",
+      "what": "신탁계약을 체결할 당시의라는 시점 한정이 신탁원본 가액과 수익증권 총좌수의 나열에 함께 걸리는 것으로 둠."
+    }
+  ],
+  "numbers_not_from_text": [],
+  "review_queue": [],
+  "field_spans": [
+    {
+      "field": "ElectronicIssuanceFacts.managerEstablishedInvestmentTrust",
+      "node": "KR:act:010513:20261209#189-3",
+      "span": "투자신탁을 설정한 집합투자업자"
+    },
+    {
+      "field": "ElectronicIssuanceFacts.fullTrustPrincipalSpecifiedInTrustContractPaid",
+      "node": "KR:act:010513:20261209#189-3",
+      "span": "신탁계약에서 정한 신탁원본 전액이 납입된 경우"
+    },
+    {
+      "field": "ElectronicIssuanceFacts.confirmationObtainedFromTrustee",
+      "node": "KR:act:010513:20261209#189-3",
+      "span": "신탁업자의 확인을 받아"
+    },
+    {
+      "field": "ElectronicIssuanceFacts.investmentTrustBeneficiaryRightsIssuedByElectronicRegistrationUnderElectronicRegistrationAct",
+      "node": "KR:act:010513:20261209#189-3",
+      "span": "「주식ㆍ사채 등의 전자등록에 관한 법률」에 따른 전자등록의 방법으로 투자신탁의 수익권을 발행하여야 한다"
+    },
+    {
+      "field": "ElectronicRegistrationOrRecordFactsUnderElectronicRegistrationAct.managerAndTrusteeTradeNamesRegisteredOrRecorded",
+      "node": "KR:act:010513:20261209#189-5-1",
+      "span": "집합투자업자 및 신탁업자의 상호"
+    },
+    {
+      "field": "ElectronicRegistrationOrRecordFactsUnderElectronicRegistrationAct.managerAndTrusteeTradeNamesRegisteredOrRecorded",
+      "node": "KR:act:010513:20261209#189-5",
+      "span": "「주식ㆍ사채 등의 전자등록에 관한 법률」에 따라 전자등록 또는 기록되도록 하여야 한다"
+    },
+    {
+      "field": "ElectronicRegistrationOrRecordFactsUnderElectronicRegistrationAct.beneficiaryNameOrDesignationRegisteredOrRecorded",
+      "node": "KR:act:010513:20261209#189-5-2",
+      "span": "수익자의 성명 또는 명칭"
+    },
+    {
+      "field": "ElectronicRegistrationOrRecordFactsUnderElectronicRegistrationAct.beneficiaryNameOrDesignationRegisteredOrRecorded",
+      "node": "KR:act:010513:20261209#189-5",
+      "span": "「주식ㆍ사채 등의 전자등록에 관한 법률」에 따라 전자등록 또는 기록되도록 하여야 한다"
+    },
+    {
+      "field": "ElectronicRegistrationOrRecordFactsUnderElectronicRegistrationAct.trustPrincipalValueAndTotalBeneficiaryCertificateUnitsAtTrustContractConclusionRegisteredOrRecorded",
+      "node": "KR:act:010513:20261209#189-5-3",
+      "span": "신탁계약을 체결할 당시의 신탁원본의 가액 및 수익증권의 총좌수"
+    },
+    {
+      "field": "ElectronicRegistrationOrRecordFactsUnderElectronicRegistrationAct.trustPrincipalValueAndTotalBeneficiaryCertificateUnitsAtTrustContractConclusionRegisteredOrRecorded",
+      "node": "KR:act:010513:20261209#189-5",
+      "span": "「주식ㆍ사채 등의 전자등록에 관한 법률」에 따라 전자등록 또는 기록되도록 하여야 한다"
+    },
+    {
+      "field": "ElectronicRegistrationOrRecordFactsUnderElectronicRegistrationAct.beneficiaryCertificateIssuanceDateRegisteredOrRecorded",
+      "node": "KR:act:010513:20261209#189-5-4",
+      "span": "수익증권의 발행일"
+    },
+    {
+      "field": "ElectronicRegistrationOrRecordFactsUnderElectronicRegistrationAct.beneficiaryCertificateIssuanceDateRegisteredOrRecorded",
+      "node": "KR:act:010513:20261209#189-5",
+      "span": "「주식ㆍ사채 등의 전자등록에 관한 법률」에 따라 전자등록 또는 기록되도록 하여야 한다"
+    },
+    {
+      "field": "Decree218RepresentativeConfirmationFacts.establishingManagerRepresentativeDirectorOrRepresentativeExecutiveOfficerIfExecutiveOfficerCompanyVerifiedWhetherRegisteredOrRecordedItemsMatchActualIssuanceDetails",
+      "node": "KR:decree:010817:20261209#218-0",
+      "span": "투자신탁을 설정한 집합투자업자 및 그 투자신탁재산을 보관ㆍ관리하는 신탁업자의 대표이사(집행임원 설치회사의 경우 대표집행임원을 말한다)는 전자등록기관에 전자등록 또는 기록된 같은 항 각 호의 사항이 실제 수익증권 발행 내역과 일치하는지 여부를 확인한 후"
+    },
+    {
+      "field": "Decree218RepresentativeConfirmationFacts.trusteeKeepingAndManagingThatInvestmentTrustPropertyRepresentativeDirectorOrRepresentativeExecutiveOfficerIfExecutiveOfficerCompanyVerifiedWhetherRegisteredOrRecordedItemsMatchActualIssuanceDetails",
+      "node": "KR:decree:010817:20261209#218-0",
+      "span": "투자신탁을 설정한 집합투자업자 및 그 투자신탁재산을 보관ㆍ관리하는 신탁업자의 대표이사(집행임원 설치회사의 경우 대표집행임원을 말한다)는 전자등록기관에 전자등록 또는 기록된 같은 항 각 호의 사항이 실제 수익증권 발행 내역과 일치하는지 여부를 확인한 후"
+    },
+    {
+      "field": "Decree218RepresentativeConfirmationFacts.bothRepresentativesNotifiedEstablishingManagerOfVerificationResultsThroughElectronicRegistrationInstitutionAfterVerification",
+      "node": "KR:decree:010817:20261209#218-0",
+      "span": "확인한 후 그 결과를 전자등록기관을 통해서 투자신탁을 설정한 집합투자업자에게 통보해야 한다"
+    },
+    {
+      "field": "BeneficiaryRegisterFacts.electronicRegistrationInstitutionReceivedEntrustmentUnderPara6",
+      "node": "KR:act:010513:20261209#189-7",
+      "span": "전자등록기관은 제6항에 따라 위탁을 받은 경우"
+    },
+    {
+      "field": "BeneficiaryRegisterFacts.beneficiaryAddressAndNameRecorded",
+      "node": "KR:act:010513:20261209#189-7-1",
+      "span": "수익자의 주소 및 성명"
+    },
+    {
+      "field": "BeneficiaryRegisterFacts.beneficiaryAddressAndNameRecorded",
+      "node": "KR:act:010513:20261209#189-7",
+      "span": "다음 각 호의 사항을 기재한 수익자명부를 작성ㆍ비치하여야 한다"
+    },
+    {
+      "field": "BeneficiaryRegisterFacts.beneficiaryCertificateUnitsOwnedByBeneficiaryRecorded",
+      "node": "KR:act:010513:20261209#189-7-2",
+      "span": "수익자가 소유하는 수익증권의 좌수"
+    },
+    {
+      "field": "BeneficiaryRegisterFacts.beneficiaryCertificateUnitsOwnedByBeneficiaryRecorded",
+      "node": "KR:act:010513:20261209#189-7",
+      "span": "다음 각 호의 사항을 기재한 수익자명부를 작성ㆍ비치하여야 한다"
+    },
+    {
+      "field": "BeneficiaryRegisterFacts.beneficiaryRegisterPreparedAndKept",
+      "node": "KR:act:010513:20261209#189-7",
+      "span": "다음 각 호의 사항을 기재한 수익자명부를 작성ㆍ비치하여야 한다"
+    },
+    {
+      "field": "BeneficiaryRegisterInformationProvisionFacts.electronicRegistrationInstitution",
+      "node": "KR:act:010513:20261209#189-8",
+      "span": "전자등록기관"
+    },
+    {
+      "field": "BeneficiaryRegisterInformationProvisionFacts.informationConcerningPara7ItemsProvidedToOtherPersons",
+      "node": "KR:act:010513:20261209#189-8",
+      "span": "제7항 각 호에 관한 정보를 타인에게 제공해서는 아니 된다"
+    },
+    {
+      "field": "BeneficiaryRegisterInformationProvisionFacts.providedToCollectiveInvestmentManagerForHoldingBeneficiaryMeeting",
+      "node": "KR:act:010513:20261209#189-8",
+      "span": "수익자총회 개최를 위하여 집합투자업자에게 제공하는 경우"
+    },
+    {
+      "field": "BeneficiaryRegisterInformationProvisionFacts.providedUnderFinancialRealNameTransactionAndConfidentialityActArt4Para1Proviso",
+      "node": "KR:decree:010817:20261209#219-0",
+      "span": "「금융실명거래 및 비밀보장에 관한 법률」 제4조제1항 단서에 따라 제공하는 경우"
+    }
+  ]
+}

@@ -1,0 +1,1820 @@
+{
+  "schema": 2,
+  "lean_file": "LawSlice/KR/Act_010513/Art_172.lean",
+  "namespace": "KR.Act_010513.Art_172",
+  "sources": [
+    {
+      "law_id": "010513",
+      "mst": "289411",
+      "ef_yd": "20261209",
+      "article": "172",
+      "block_sha256": "dff5a37dbef248b3d8d238eb25b93a982debe9dbeabc31930d006c3fbeab080c"
+    },
+    {
+      "law_id": "010817",
+      "mst": "292487",
+      "ef_yd": "20261209",
+      "article": "194",
+      "block_sha256": "9a08dd88d160e93c7fc0a819989979e716322973d1ea0b1e8c5d86c6425a5538"
+    },
+    {
+      "law_id": "010817",
+      "mst": "292487",
+      "ef_yd": "20261209",
+      "article": "195",
+      "block_sha256": "540fe76ebb558b02feb90a677f974f3f2e2de72e24862e7629fd3ecb1cc3ef3e"
+    },
+    {
+      "law_id": "010817",
+      "mst": "292487",
+      "ef_yd": "20261209",
+      "article": "196",
+      "block_sha256": "3e5e1451ff0cf665039a9929245b4ae5c84c8771c520070d0acc81fdd1ca53df"
+    },
+    {
+      "law_id": "010817",
+      "mst": "292487",
+      "ef_yd": "20261209",
+      "article": "197",
+      "block_sha256": "4e67a8f550497bc56d68b842d369893312e0d0ed701b88abd8a5c20d1b78dc7c"
+    },
+    {
+      "law_id": "010817",
+      "mst": "292487",
+      "ef_yd": "20261209",
+      "article": "198",
+      "block_sha256": "72770fd63535fec27fcf5894fb3d7f41a31840e04c0be32ad59fcdb5e55f8694"
+    },
+    {
+      "law_id": "010817",
+      "mst": "292487",
+      "ef_yd": "20261209",
+      "article": "199",
+      "block_sha256": "4f34ef8a3889e8f40ab2887f92ef3a280f36986eb27f672960d919b25b3bcca0"
+    }
+  ],
+  "slots": [
+    {
+      "node": "KR:act:010513:20261209#172-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_172.claimRequirements",
+        "KR.Act_010513.Art_172.subjectEligible",
+        "KR.Act_010513.Art_172.oppositeWithinSixMonths",
+        "KR.Act_010513.Art_172.calculatedProfit"
+      ],
+      "reason": "반환절차의 세부 원문은 범위 사본에 없음."
+    },
+    {
+      "node": "KR:act:010513:20261209#172-1-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_172.specificSecurity",
+        "KR.Act_010513.Art_172.excludedBy196"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#172-1-2",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_172.SecurityFacts.depositaryRelatedToItem1"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#172-1-3",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_172.SecurityFacts.otherIssuerExchangeBondForItem1Or2"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#172-1-4",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_172.SecurityFacts.financialProductOnlyUnderlyingItems123"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#172-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_172.shareholderDemand",
+        "KR.Act_010513.Art_172.shareholderSubrogation"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#172-3",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_172.notificationRequired",
+        "KR.Act_010513.Art_172.disclosureRequired",
+        "KR.Act_010513.Art_172.disclosureViaWebsiteOrSimilar"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#172-4",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_172.litigationCostsClaimable"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#172-5",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_172.rightExtinguished"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#172-6",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_172.excludedFromParagraph1",
+        "KR.Act_010513.Art_172.majorShareholderExcluded"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#172-7",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_172.dealerClaimRequirements",
+        "KR.Act_010513.Art_172.dealerShareholderDemand",
+        "KR.Act_010513.Art_172.dealerShareholderSubrogation"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#194-0",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_172.employeeEligible"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#194-0-1",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_172.EmployeeFacts.engagedInIssuerArticle161Paragraph1MatterPreparationChangePromotionDisclosureOrRelatedWork"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#194-0-2",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_172.EmployeeFacts.engagedInIssuerFinanceAccountingPlanningOrResearchAndDevelopmentWork"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#195-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_172.calculatedProfit"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#195-1-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_172.profitAmount",
+        "KR.Act_010513.Art_172.hasProfit",
+        "KR.Act_010513.Art_172.oppositeWithinSixMonths"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#195-1-2",
+      "status": "computed_input",
+      "lean": [
+        "KR.Act_010513.Art_172.ProfitCalculation.pairsMatchedWithinSixMonthsEarliestFirstForMultipleOppositeTradesWithResidualRematching"
+      ],
+      "reason": "거래 시기순 대응 및 잔여 수량 분리 결과는 입력."
+    },
+    {
+      "node": "KR:decree:010817:20261209#195-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_172.unitPrices"
+      ],
+      "reason": "제2호 고시 환산 결과는 supplied 입력."
+    },
+    {
+      "node": "KR:decree:010817:20261209#195-2-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_172.sameKindDifferentIssuePrices",
+        "KR.Act_010513.Art_172.PriceBasis.sameKindDifferentIssue"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#195-2-2",
+      "status": "unlinked",
+      "lean": [],
+      "reason": "증권선물위원회가 정하여 고시하는 지분증권 환산 방법의 고시 원문이 사본에 없음."
+    },
+    {
+      "node": "KR:decree:010817:20261209#195-3",
+      "status": "computed_input",
+      "lean": [
+        "KR.Act_010513.Art_172.ProfitFacts.buyQuantityConvertedForKindAndAdjustedForExRightsBySfcMethod",
+        "KR.Act_010513.Art_172.ProfitFacts.sellQuantityConvertedForKindAndAdjustedForExRightsBySfcMethod"
+      ],
+      "reason": "종류가 다른 경우의 수량 계산 고시 원문이 없어 계산 결과만 입력."
+    },
+    {
+      "node": "KR:decree:010817:20261209#195-4",
+      "status": "computed_input",
+      "lean": [
+        "KR.Act_010513.Art_172.PriceBasis.supplied",
+        "KR.Act_010513.Art_172.ProfitFacts.buyQuantityConvertedForKindAndAdjustedForExRightsBySfcMethod",
+        "KR.Act_010513.Art_172.ProfitFacts.sellQuantityConvertedForKindAndAdjustedForExRightsBySfcMethod"
+      ],
+      "reason": "고시 사유 및 환산 가격·수량은 외부 계산 결과로 입력."
+    },
+    {
+      "node": "KR:decree:010817:20261209#195-5",
+      "status": "deleted",
+      "lean": [],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#195-6",
+      "status": "unlinked",
+      "lean": [],
+      "reason": "단기매매차익 계산의 구체적인 기준·방법 및 세부사항의 고시 원문이 사본에 없음."
+    },
+    {
+      "node": "KR:decree:010817:20261209#196-0",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_172.excludedBy196"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#196-0-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_172.excludedBy196",
+        "KR.Act_010513.Art_172.SecurityForm.debt"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#196-0-1-1",
+      "status": "value",
+      "lean": [
+        "KR.Act_010513.Art_172.DebtForm.convertible"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#196-0-1-2",
+      "status": "value",
+      "lean": [
+        "KR.Act_010513.Art_172.DebtForm.warrant"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#196-0-1-3",
+      "status": "value",
+      "lean": [
+        "KR.Act_010513.Art_172.DebtForm.profitParticipation"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#196-0-1-4",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_172.DebtForm.exchangeable"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#196-0-2",
+      "status": "value",
+      "lean": [
+        "KR.Act_010513.Art_172.SecurityForm.beneficiary"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#196-0-3",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_172.excludedBy196",
+        "KR.Act_010513.Art_172.SecurityForm.derivativeLinked"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#197-0",
+      "status": "open_predicate",
+      "lean": [
+        "KR.Act_010513.Art_172.disclosureRequirements",
+        "KR.Act_010513.Art_172.DisclosureFacts.withoutDelay"
+      ],
+      "reason": "「지체 없이」의 시간 기준이 원문에 없어 충족 여부를 입력으로 받음. 공시 항목의 결합은 disclosureRequirements에 둠."
+    },
+    {
+      "node": "KR:decree:010817:20261209#197-0-1",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_172.DisclosureFacts.position",
+        "KR.Act_010513.Art_172.DisclosurePosition"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#197-0-2",
+      "status": "computed_input",
+      "lean": [
+        "KR.Act_010513.Art_172.DisclosureFacts.aggregatedAmountByPerson"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#197-0-3",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_172.DisclosureFacts.noticeReceivedDate"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#197-0-4",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_172.DisclosureFacts.companyClaimPlan"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#197-0-5",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_172.DisclosureFacts.statesShareholderIncludingNonShareEquityOrDepositaryHoldersDemandForShortSwingProfitReturnAndSubrogationIfIssuerDoesNotClaimWithinTwoMonthsOfDemandReceipt"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#198-0",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_172.excludedBy198"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#198-0-1",
+      "status": "open_predicate",
+      "lean": [
+        "KR.Act_010513.Art_172.ExceptionFacts.inevitableByLaw",
+        "KR.Act_010513.Art_172.ExceptionCase.inevitableByLaw"
+      ],
+      "reason": "「불가피하게」의 기준을 정하지 않고 법령에 따른 불가피성 여부를 입력으로 받음."
+    },
+    {
+      "node": "KR:decree:010817:20261209#198-0-2",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_172.ExceptionFacts.tradePursuantToGovernmentApprovalOrWrittenGuidanceOrRecommendation",
+        "KR.Act_010513.Art_172.ExceptionCase.tradePursuantToGovernmentApprovalOrWrittenGuidanceOrRecommendation"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#198-0-3",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_172.ExceptionFacts.stabilizationOrMarketMaking",
+        "KR.Act_010513.Art_172.ExceptionCase.stabilizationOrMarketMaking"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#198-0-4",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_172.ExceptionFacts.underwritingAcquisitionOrDisposal",
+        "KR.Act_010513.Art_172.ExceptionCase.underwritingAcquisitionOrDisposal"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#198-0-5",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_172.ExceptionFacts.stockAcquiredByExerciseOfStockOption",
+        "KR.Act_010513.Art_172.ExceptionCase.stockAcquiredByExerciseOfStockOption"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#198-0-6",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_172.ExceptionFacts.stockAcquiredByExerciseOfOwnedEquitySecuritiesSubscriptionRightsConvertibleBondsOrBondsWithWarrants",
+        "KR.Act_010513.Art_172.ExceptionCase.stockAcquiredByExerciseOfOwnedEquitySecuritiesSubscriptionRightsConvertibleBondsOrBondsWithWarrants"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#198-0-7",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_172.ExceptionFacts.item1SecuritiesAcquiredByTerminationOfItem2DepositaryAgreement",
+        "KR.Act_010513.Art_172.ExceptionCase.item1SecuritiesAcquiredByTerminationOfItem2DepositaryAgreement"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#198-0-8",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_172.ExceptionFacts.securitiesAcquiredByExerciseOfItem1Decree196Item1dOrItem3ExchangeBonds",
+        "KR.Act_010513.Art_172.ExceptionCase.securitiesAcquiredByExerciseOfItem1Decree196Item1dOrItem3ExchangeBonds"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#198-0-9",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_172.ExceptionFacts.specificSecuritiesAcquiredBySubscriptionToPublicOrSecondaryOffering",
+        "KR.Act_010513.Art_172.ExceptionCase.specificSecuritiesAcquiredBySubscriptionToPublicOrSecondaryOffering"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#198-0-10",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_172.exceptionCaseHolds",
+        "KR.Act_010513.Art_172.ExceptionFacts.companySharesAcquiredByEmployeeShareAssociationMemberThroughAssociationUnderLaborWelfareActArticles36To39Or44",
+        "KR.Act_010513.Art_172.ExceptionFacts.employeeSharesHeldThroughTrusteeUnderLaborWelfareActArticle43",
+        "KR.Act_010513.Art_172.ExceptionCase.employeeShareholding"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#198-0-11",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_172.ExceptionFacts.appraisalRights",
+        "KR.Act_010513.Art_172.ExceptionCase.appraisalRights"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#198-0-12",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_172.ExceptionFacts.stockEtcDisposedByTenderingInTenderOffer",
+        "KR.Act_010513.Art_172.ExceptionCase.stockEtcDisposedByTenderingInTenderOffer"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#198-0-13",
+      "status": "open_predicate",
+      "lean": [
+        "KR.Act_010513.Art_172.ExceptionFacts.noRiskOfUsingMaterialUndisclosedInformation",
+        "KR.Act_010513.Art_172.ExceptionFacts.recognizedBySfc",
+        "KR.Act_010513.Art_172.ExceptionCase.sfcRecognizedNoRisk"
+      ],
+      "reason": "「미공개중요정보를 이용할 염려가 없는」 기준 및 증권선물위원회의 인정 여부를 각각 입력으로 받음."
+    },
+    {
+      "node": "KR:decree:010817:20261209#199-0",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_172.dealerExtension",
+        "KR.Act_010513.Art_172.dealerClaimRequirements",
+        "KR.Act_010513.Art_172.dealerShareholderDemand",
+        "KR.Act_010513.Art_172.dealerShareholderSubrogation"
+      ],
+      "reason": ""
+    }
+  ],
+  "definitions": [
+    {
+      "lean_name": "KR.Act_010513.Art_172.claimRequirements",
+      "nodes": [
+        "KR:act:010513:20261209#172-1"
+      ],
+      "quote": "① 주권상장법인의 임원(「상법」 제401조의2제1항 각 호의 자를 포함한다. 이하 이 장에서 같다), 직원(직무상 제174조제1항의 미공개중요정보를 알 수 있는 자로서 대통령령으로 정하는 자에 한한다. 이하 이 조에서 같다) 또는 주요주주가 다음 각 호의 어느 하나에 해당하는 금융투자상품(이하 \"특정증권등\"이라 한다)을 매수(권리 행사의 상대방이 되는 경우로서 매수자의 지위를 가지게 되는 특정증권등의 매도를 포함한다. 이하 이 조에서 같다)한 후 6개월 이내에 매도(권리를 행사할 수 있는 경우로서 매도자의 지위를 가지게 되는 특정증권등의 매수를 포함한다. 이하 이 조에서 같다)하거나 특정증권등을 매도한 후 6개월 이내에 매수하여 이익을 얻은 경우에는 그 법인은 그 임직원 또는 주요주주에게 그 이익(이하 \"단기매매차익\"이라 한다)을 그 법인에게 반환할 것을 청구할 수 있다. 이 경우 이익의 산정기준ㆍ반환절차 등에 관하여 필요한 사항은 대통령령으로 정한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.subjectEligible",
+      "nodes": [
+        "KR:act:010513:20261209#172-1"
+      ],
+      "quote": "① 주권상장법인의 임원(「상법」 제401조의2제1항 각 호의 자를 포함한다. 이하 이 장에서 같다), 직원(직무상 제174조제1항의 미공개중요정보를 알 수 있는 자로서 대통령령으로 정하는 자에 한한다. 이하 이 조에서 같다) 또는 주요주주가 다음 각 호의 어느 하나에 해당하는 금융투자상품(이하 \"특정증권등\"이라 한다)을 매수(권리 행사의 상대방이 되는 경우로서 매수자의 지위를 가지게 되는 특정증권등의 매도를 포함한다. 이하 이 조에서 같다)한 후 6개월 이내에 매도(권리를 행사할 수 있는 경우로서 매도자의 지위를 가지게 되는 특정증권등의 매수를 포함한다. 이하 이 조에서 같다)하거나 특정증권등을 매도한 후 6개월 이내에 매수하여 이익을 얻은 경우에는 그 법인은 그 임직원 또는 주요주주에게 그 이익(이하 \"단기매매차익\"이라 한다)을 그 법인에게 반환할 것을 청구할 수 있다. 이 경우 이익의 산정기준ㆍ반환절차 등에 관하여 필요한 사항은 대통령령으로 정한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.oppositeWithinSixMonths",
+      "nodes": [
+        "KR:act:010513:20261209#172-1"
+      ],
+      "quote": "① 주권상장법인의 임원(「상법」 제401조의2제1항 각 호의 자를 포함한다. 이하 이 장에서 같다), 직원(직무상 제174조제1항의 미공개중요정보를 알 수 있는 자로서 대통령령으로 정하는 자에 한한다. 이하 이 조에서 같다) 또는 주요주주가 다음 각 호의 어느 하나에 해당하는 금융투자상품(이하 \"특정증권등\"이라 한다)을 매수(권리 행사의 상대방이 되는 경우로서 매수자의 지위를 가지게 되는 특정증권등의 매도를 포함한다. 이하 이 조에서 같다)한 후 6개월 이내에 매도(권리를 행사할 수 있는 경우로서 매도자의 지위를 가지게 되는 특정증권등의 매수를 포함한다. 이하 이 조에서 같다)하거나 특정증권등을 매도한 후 6개월 이내에 매수하여 이익을 얻은 경우에는 그 법인은 그 임직원 또는 주요주주에게 그 이익(이하 \"단기매매차익\"이라 한다)을 그 법인에게 반환할 것을 청구할 수 있다. 이 경우 이익의 산정기준ㆍ반환절차 등에 관하여 필요한 사항은 대통령령으로 정한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.calculatedProfit",
+      "nodes": [
+        "KR:act:010513:20261209#172-1"
+      ],
+      "quote": "① 주권상장법인의 임원(「상법」 제401조의2제1항 각 호의 자를 포함한다. 이하 이 장에서 같다), 직원(직무상 제174조제1항의 미공개중요정보를 알 수 있는 자로서 대통령령으로 정하는 자에 한한다. 이하 이 조에서 같다) 또는 주요주주가 다음 각 호의 어느 하나에 해당하는 금융투자상품(이하 \"특정증권등\"이라 한다)을 매수(권리 행사의 상대방이 되는 경우로서 매수자의 지위를 가지게 되는 특정증권등의 매도를 포함한다. 이하 이 조에서 같다)한 후 6개월 이내에 매도(권리를 행사할 수 있는 경우로서 매도자의 지위를 가지게 되는 특정증권등의 매수를 포함한다. 이하 이 조에서 같다)하거나 특정증권등을 매도한 후 6개월 이내에 매수하여 이익을 얻은 경우에는 그 법인은 그 임직원 또는 주요주주에게 그 이익(이하 \"단기매매차익\"이라 한다)을 그 법인에게 반환할 것을 청구할 수 있다. 이 경우 이익의 산정기준ㆍ반환절차 등에 관하여 필요한 사항은 대통령령으로 정한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.specificSecurity",
+      "nodes": [
+        "KR:act:010513:20261209#172-1-1"
+      ],
+      "quote": "1. 그 법인이 발행한 증권(대통령령으로 정하는 증권을 제외한다)"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.excludedBy196",
+      "nodes": [
+        "KR:act:010513:20261209#172-1-1"
+      ],
+      "quote": "1. 그 법인이 발행한 증권(대통령령으로 정하는 증권을 제외한다)"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.SecurityFacts.depositaryRelatedToItem1",
+      "nodes": [
+        "KR:act:010513:20261209#172-1-2"
+      ],
+      "quote": "2. 제1호의 증권과 관련된 증권예탁증권"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.SecurityFacts.otherIssuerExchangeBondForItem1Or2",
+      "nodes": [
+        "KR:act:010513:20261209#172-1-3"
+      ],
+      "quote": "3. 그 법인 외의 자가 발행한 것으로서 제1호 또는 제2호의 증권과 교환을 청구할 수 있는 교환사채권"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.SecurityFacts.financialProductOnlyUnderlyingItems123",
+      "nodes": [
+        "KR:act:010513:20261209#172-1-4"
+      ],
+      "quote": "4. 제1호부터 제3호까지의 증권만을 기초자산으로 하는 금융투자상품"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.shareholderDemand",
+      "nodes": [
+        "KR:act:010513:20261209#172-2"
+      ],
+      "quote": "② 해당 법인의 주주(주권 외의 지분증권 또는 증권예탁증권을 소유한 자를 포함한다. 이하 이 조에서 같다)는 그 법인으로 하여금 제1항에 따른 단기매매차익을 얻은 자에게 단기매매차익의 반환청구를 하도록 요구할 수 있으며, 그 법인이 그 요구를 받은 날부터 2개월 이내에 그 청구를 하지 아니하는 경우에는 그 주주는 그 법인을 대위(代位)하여 그 청구를 할 수 있다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.shareholderSubrogation",
+      "nodes": [
+        "KR:act:010513:20261209#172-2"
+      ],
+      "quote": "② 해당 법인의 주주(주권 외의 지분증권 또는 증권예탁증권을 소유한 자를 포함한다. 이하 이 조에서 같다)는 그 법인으로 하여금 제1항에 따른 단기매매차익을 얻은 자에게 단기매매차익의 반환청구를 하도록 요구할 수 있으며, 그 법인이 그 요구를 받은 날부터 2개월 이내에 그 청구를 하지 아니하는 경우에는 그 주주는 그 법인을 대위(代位)하여 그 청구를 할 수 있다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.notificationRequired",
+      "nodes": [
+        "KR:act:010513:20261209#172-3"
+      ],
+      "quote": "③ 증권선물위원회는 제1항에 따른 단기매매차익의 발생사실을 알게 된 경우에는 해당 법인에 이를 통보하여야 한다. 이 경우 그 법인은 통보받은 내용을 대통령령으로 정하는 방법에 따라 인터넷 홈페이지 등을 이용하여 공시하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.disclosureRequired",
+      "nodes": [
+        "KR:act:010513:20261209#172-3"
+      ],
+      "quote": "③ 증권선물위원회는 제1항에 따른 단기매매차익의 발생사실을 알게 된 경우에는 해당 법인에 이를 통보하여야 한다. 이 경우 그 법인은 통보받은 내용을 대통령령으로 정하는 방법에 따라 인터넷 홈페이지 등을 이용하여 공시하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.disclosureViaWebsiteOrSimilar",
+      "nodes": [
+        "KR:act:010513:20261209#172-3"
+      ],
+      "quote": "③ 증권선물위원회는 제1항에 따른 단기매매차익의 발생사실을 알게 된 경우에는 해당 법인에 이를 통보하여야 한다. 이 경우 그 법인은 통보받은 내용을 대통령령으로 정하는 방법에 따라 인터넷 홈페이지 등을 이용하여 공시하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.litigationCostsClaimable",
+      "nodes": [
+        "KR:act:010513:20261209#172-4"
+      ],
+      "quote": "④ 제2항의 청구에 관한 소를 제기한 주주가 승소한 경우에는 그 주주는 회사에 대하여 소송비용, 그 밖에 소송으로 인한 모든 비용의 지급을 청구할 수 있다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.rightExtinguished",
+      "nodes": [
+        "KR:act:010513:20261209#172-5"
+      ],
+      "quote": "⑤ 제1항 및 제2항에 따른 권리는 이익을 취득한 날부터 2년 이내에 행사하지 아니한 경우에는 소멸한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.excludedFromParagraph1",
+      "nodes": [
+        "KR:act:010513:20261209#172-6"
+      ],
+      "quote": "⑥ 제1항은 임직원 또는 주요주주로서 행한 매도 또는 매수의 성격, 그 밖의 사정 등을 고려하여 대통령령으로 정하는 경우 및 주요주주가 매도ㆍ매수한 시기 중 어느 한 시기에 있어서 주요주주가 아닌 경우에는 적용하지 아니한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.majorShareholderExcluded",
+      "nodes": [
+        "KR:act:010513:20261209#172-6"
+      ],
+      "quote": "⑥ 제1항은 임직원 또는 주요주주로서 행한 매도 또는 매수의 성격, 그 밖의 사정 등을 고려하여 대통령령으로 정하는 경우 및 주요주주가 매도ㆍ매수한 시기 중 어느 한 시기에 있어서 주요주주가 아닌 경우에는 적용하지 아니한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.dealerClaimRequirements",
+      "nodes": [
+        "KR:act:010513:20261209#172-7"
+      ],
+      "quote": "⑦ 제1항 및 제2항은 주권상장법인이 모집ㆍ사모ㆍ매출하는 특정증권등을 인수한 투자매매업자에게 대통령령으로 정하는 기간 동안 준용한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.dealerShareholderDemand",
+      "nodes": [
+        "KR:act:010513:20261209#172-7"
+      ],
+      "quote": "⑦ 제1항 및 제2항은 주권상장법인이 모집ㆍ사모ㆍ매출하는 특정증권등을 인수한 투자매매업자에게 대통령령으로 정하는 기간 동안 준용한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.dealerShareholderSubrogation",
+      "nodes": [
+        "KR:act:010513:20261209#172-7"
+      ],
+      "quote": "⑦ 제1항 및 제2항은 주권상장법인이 모집ㆍ사모ㆍ매출하는 특정증권등을 인수한 투자매매업자에게 대통령령으로 정하는 기간 동안 준용한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.employeeEligible",
+      "nodes": [
+        "KR:decree:010817:20261209#194-0"
+      ],
+      "quote": "법 제172조제1항 각 호 외의 부분 전단에서 \"대통령령으로 정하는 자\"란 다음 각 호의 어느 하나에 해당하는 자로서 증권선물위원회가 미공개중요정보를 알 수 있는 자로 인정하는 자를 말한다. <개정 2024.1.9>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.EmployeeFacts.engagedInIssuerArticle161Paragraph1MatterPreparationChangePromotionDisclosureOrRelatedWork",
+      "nodes": [
+        "KR:decree:010817:20261209#194-0-1"
+      ],
+      "quote": "1. 그 법인에서 법 제161조제1항 각 호의 어느 하나에 해당하는 사항의 수립ㆍ변경ㆍ추진ㆍ공시, 그 밖에 이에 관련된 업무에 종사하고 있는 직원"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.EmployeeFacts.engagedInIssuerFinanceAccountingPlanningOrResearchAndDevelopmentWork",
+      "nodes": [
+        "KR:decree:010817:20261209#194-0-2"
+      ],
+      "quote": "2. 그 법인의 재무ㆍ회계ㆍ기획ㆍ연구개발에 관련된 업무에 종사하고 있는 직원"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.calculatedProfit",
+      "nodes": [
+        "KR:decree:010817:20261209#195-1"
+      ],
+      "quote": "① 법 제172조제1항에 따른 이익은 다음 각 호의 방법으로 계산한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.profitAmount",
+      "nodes": [
+        "KR:decree:010817:20261209#195-1-1"
+      ],
+      "quote": "1. 해당 매수[권리 행사의 상대방이 되는 경우로서 매수자의 지위를 가지게 되는 특정증권등(법 제172조제1항 전단에 따른 특정증권등을 말한다. 이하 같다)의 매도를 포함한다. 이하 이 조부터 제199조까지의 규정에서 같다] 또는 매도(권리를 행사할 수 있는 경우로서 매도자의 지위를 가지게 되는 특정증권등의 매수를 포함한다. 이하 이 조부터 제199조까지의 규정에서 같다) 후 6개월(초일을 산입한다. 이하 이 조에서 같다) 이내에 매도 또는 매수한 경우에는 매도단가에서 매수단가를 뺀 금액에 매수수량과 매도수량 중 적은 수량(이하 이 조에서 \"매매일치수량\"이라 한다)을 곱하여 계산한 금액에서 해당 매매일치수량분에 관한 매매거래수수료와 증권거래세액 및 농어촌특별세액을 공제한 금액을 이익으로 계산하는 방법. 이 경우 그 금액이 0원 이하인 경우에는 이익이 없는 것으로 본다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.hasProfit",
+      "nodes": [
+        "KR:decree:010817:20261209#195-1-1"
+      ],
+      "quote": "1. 해당 매수[권리 행사의 상대방이 되는 경우로서 매수자의 지위를 가지게 되는 특정증권등(법 제172조제1항 전단에 따른 특정증권등을 말한다. 이하 같다)의 매도를 포함한다. 이하 이 조부터 제199조까지의 규정에서 같다] 또는 매도(권리를 행사할 수 있는 경우로서 매도자의 지위를 가지게 되는 특정증권등의 매수를 포함한다. 이하 이 조부터 제199조까지의 규정에서 같다) 후 6개월(초일을 산입한다. 이하 이 조에서 같다) 이내에 매도 또는 매수한 경우에는 매도단가에서 매수단가를 뺀 금액에 매수수량과 매도수량 중 적은 수량(이하 이 조에서 \"매매일치수량\"이라 한다)을 곱하여 계산한 금액에서 해당 매매일치수량분에 관한 매매거래수수료와 증권거래세액 및 농어촌특별세액을 공제한 금액을 이익으로 계산하는 방법. 이 경우 그 금액이 0원 이하인 경우에는 이익이 없는 것으로 본다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.oppositeWithinSixMonths",
+      "nodes": [
+        "KR:decree:010817:20261209#195-1-1"
+      ],
+      "quote": "1. 해당 매수[권리 행사의 상대방이 되는 경우로서 매수자의 지위를 가지게 되는 특정증권등(법 제172조제1항 전단에 따른 특정증권등을 말한다. 이하 같다)의 매도를 포함한다. 이하 이 조부터 제199조까지의 규정에서 같다] 또는 매도(권리를 행사할 수 있는 경우로서 매도자의 지위를 가지게 되는 특정증권등의 매수를 포함한다. 이하 이 조부터 제199조까지의 규정에서 같다) 후 6개월(초일을 산입한다. 이하 이 조에서 같다) 이내에 매도 또는 매수한 경우에는 매도단가에서 매수단가를 뺀 금액에 매수수량과 매도수량 중 적은 수량(이하 이 조에서 \"매매일치수량\"이라 한다)을 곱하여 계산한 금액에서 해당 매매일치수량분에 관한 매매거래수수료와 증권거래세액 및 농어촌특별세액을 공제한 금액을 이익으로 계산하는 방법. 이 경우 그 금액이 0원 이하인 경우에는 이익이 없는 것으로 본다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.ProfitCalculation.pairsMatchedWithinSixMonthsEarliestFirstForMultipleOppositeTradesWithResidualRematching",
+      "nodes": [
+        "KR:decree:010817:20261209#195-1-2"
+      ],
+      "quote": "2. 해당 매수 또는 매도 후 6개월 이내에 2회 이상 매도 또는 매수한 경우에는 가장 시기가 빠른 매수분과 가장 시기가 빠른 매도분을 대응하여 제1호에 따른 방법으로 계산한 금액을 이익으로 산정하고, 그 다음의 매수분과 매도분에 대하여는 대응할 매도분이나 매수분이 없어질 때까지 같은 방법으로 대응하여 제1호에 따른 방법으로 계산한 금액을 이익으로 산정하는 방법. 이 경우 대응된 매수분이나 매도분 중 매매일치수량을 초과하는 수량은 해당 매수 또는 매도와 별개의 매수 또는 매도로 보아 대응의 대상으로 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.unitPrices",
+      "nodes": [
+        "KR:decree:010817:20261209#195-2"
+      ],
+      "quote": "② 제1항제1호 및 제2호에 따라 이익을 계산하는 경우 매수가격ㆍ매도가격은 특정증권등의 종류 및 종목에 따라 다음 각 호에서 정하는 가격으로 한다. <개정 2009.2.3>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.sameKindDifferentIssuePrices",
+      "nodes": [
+        "KR:decree:010817:20261209#195-2-1"
+      ],
+      "quote": "1. 매수 특정증권등과 매도 특정증권등이 종류는 같으나 종목이 다른 경우: 매수 후 매도하여 이익을 얻은 경우에는 매도한 날의 매수 특정증권등의 최종가격을 매도 특정증권등의 매도가격으로 하고, 매도 후 매수하여 이익을 얻은 경우에는 매수한 날의 매도 특정증권등의 최종가격을 매수 특정증권등의 매수가격으로 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.PriceBasis.sameKindDifferentIssue",
+      "nodes": [
+        "KR:decree:010817:20261209#195-2-1"
+      ],
+      "quote": "1. 매수 특정증권등과 매도 특정증권등이 종류는 같으나 종목이 다른 경우: 매수 후 매도하여 이익을 얻은 경우에는 매도한 날의 매수 특정증권등의 최종가격을 매도 특정증권등의 매도가격으로 하고, 매도 후 매수하여 이익을 얻은 경우에는 매수한 날의 매도 특정증권등의 최종가격을 매수 특정증권등의 매수가격으로 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.ProfitFacts.buyQuantityConvertedForKindAndAdjustedForExRightsBySfcMethod",
+      "nodes": [
+        "KR:decree:010817:20261209#195-3"
+      ],
+      "quote": "③ 매수 특정증권등과 매도 특정증권등이 종류가 다른 경우 그 수량의 계산은 증권선물위원회가 정하여 고시하는 방법에 따라 계산된 수량으로 한다. <개정 2009.2.3>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.ProfitFacts.sellQuantityConvertedForKindAndAdjustedForExRightsBySfcMethod",
+      "nodes": [
+        "KR:decree:010817:20261209#195-3"
+      ],
+      "quote": "③ 매수 특정증권등과 매도 특정증권등이 종류가 다른 경우 그 수량의 계산은 증권선물위원회가 정하여 고시하는 방법에 따라 계산된 수량으로 한다. <개정 2009.2.3>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.PriceBasis.supplied",
+      "nodes": [
+        "KR:decree:010817:20261209#195-4"
+      ],
+      "quote": "④ 제1항부터 제3항까지의 규정에 따라 이익을 계산하는 경우에 매수 또는 매도 후 특정증권등의 권리락ㆍ배당락 또는 이자락, 그 밖에 이에 준하는 경우로서 증권선물위원회가 정하여 고시하는 사유가 있는 경우에는 이를 고려하여 환산한 가격 및 수량을 기준으로 이익을 계산한다. <개정 2009.2.3>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.ProfitFacts.buyQuantityConvertedForKindAndAdjustedForExRightsBySfcMethod",
+      "nodes": [
+        "KR:decree:010817:20261209#195-4"
+      ],
+      "quote": "④ 제1항부터 제3항까지의 규정에 따라 이익을 계산하는 경우에 매수 또는 매도 후 특정증권등의 권리락ㆍ배당락 또는 이자락, 그 밖에 이에 준하는 경우로서 증권선물위원회가 정하여 고시하는 사유가 있는 경우에는 이를 고려하여 환산한 가격 및 수량을 기준으로 이익을 계산한다. <개정 2009.2.3>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.ProfitFacts.sellQuantityConvertedForKindAndAdjustedForExRightsBySfcMethod",
+      "nodes": [
+        "KR:decree:010817:20261209#195-4"
+      ],
+      "quote": "④ 제1항부터 제3항까지의 규정에 따라 이익을 계산하는 경우에 매수 또는 매도 후 특정증권등의 권리락ㆍ배당락 또는 이자락, 그 밖에 이에 준하는 경우로서 증권선물위원회가 정하여 고시하는 사유가 있는 경우에는 이를 고려하여 환산한 가격 및 수량을 기준으로 이익을 계산한다. <개정 2009.2.3>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.excludedBy196",
+      "nodes": [
+        "KR:decree:010817:20261209#196-0"
+      ],
+      "quote": "법 제172조제1항제1호에서 \"대통령령으로 정하는 증권\"이란 다음 각 호의 증권을 말한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.excludedBy196",
+      "nodes": [
+        "KR:decree:010817:20261209#196-0-1"
+      ],
+      "quote": "1. 채무증권. 다만, 다음 각 목의 어느 하나에 해당하는 증권은 제외한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.SecurityForm.debt",
+      "nodes": [
+        "KR:decree:010817:20261209#196-0-1"
+      ],
+      "quote": "1. 채무증권. 다만, 다음 각 목의 어느 하나에 해당하는 증권은 제외한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.DebtForm.convertible",
+      "nodes": [
+        "KR:decree:010817:20261209#196-0-1-1"
+      ],
+      "quote": "가. 전환사채권"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.DebtForm.warrant",
+      "nodes": [
+        "KR:decree:010817:20261209#196-0-1-2"
+      ],
+      "quote": "나. 신주인수권부사채권"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.DebtForm.profitParticipation",
+      "nodes": [
+        "KR:decree:010817:20261209#196-0-1-3"
+      ],
+      "quote": "다. 이익참가부사채권"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.DebtForm.exchangeable",
+      "nodes": [
+        "KR:decree:010817:20261209#196-0-1-4"
+      ],
+      "quote": "라. 그 법인이 발행한 지분증권(이와 관련된 증권예탁증권을 포함한다) 또는 가목부터 다목까지의 증권(이와 관련된 증권예탁증권을 포함한다)과 교환을 청구할 수 있는 교환사채권"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.SecurityForm.beneficiary",
+      "nodes": [
+        "KR:decree:010817:20261209#196-0-2"
+      ],
+      "quote": "2. 수익증권"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.excludedBy196",
+      "nodes": [
+        "KR:decree:010817:20261209#196-0-3"
+      ],
+      "quote": "3. 파생결합증권(법 제172조제1항제4호에 해당하는 파생결합증권은 제외한다)"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.SecurityForm.derivativeLinked",
+      "nodes": [
+        "KR:decree:010817:20261209#196-0-3"
+      ],
+      "quote": "3. 파생결합증권(법 제172조제1항제4호에 해당하는 파생결합증권은 제외한다)"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.disclosureRequirements",
+      "nodes": [
+        "KR:decree:010817:20261209#197-0"
+      ],
+      "quote": "법 제172조제3항 후단에서 \"대통령령으로 정하는 방법\"이란 다음 각 호의 사항이 지체 없이 공시되도록 하는 것을 말한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.DisclosureFacts.withoutDelay",
+      "nodes": [
+        "KR:decree:010817:20261209#197-0"
+      ],
+      "quote": "법 제172조제3항 후단에서 \"대통령령으로 정하는 방법\"이란 다음 각 호의 사항이 지체 없이 공시되도록 하는 것을 말한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.DisclosureFacts.position",
+      "nodes": [
+        "KR:decree:010817:20261209#197-0-1"
+      ],
+      "quote": "1. 단기매매차익을 반환해야 할 자의 지위[임원(「상법」 제401조의2제1항 각 호의 자를 포함한다. 이하 이 조에서 같다), 직원 또는 주요주주를 말한다]"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.DisclosurePosition",
+      "nodes": [
+        "KR:decree:010817:20261209#197-0-1"
+      ],
+      "quote": "1. 단기매매차익을 반환해야 할 자의 지위[임원(「상법」 제401조의2제1항 각 호의 자를 포함한다. 이하 이 조에서 같다), 직원 또는 주요주주를 말한다]"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.DisclosureFacts.aggregatedAmountByPerson",
+      "nodes": [
+        "KR:decree:010817:20261209#197-0-2"
+      ],
+      "quote": "2. 단기매매차익 금액(임원별ㆍ직원별 또는 주요주주별로 합산한 금액을 말한다)"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.DisclosureFacts.noticeReceivedDate",
+      "nodes": [
+        "KR:decree:010817:20261209#197-0-3"
+      ],
+      "quote": "3. 증권선물위원회로부터 단기매매차익 발생사실을 통보받은 날"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.DisclosureFacts.companyClaimPlan",
+      "nodes": [
+        "KR:decree:010817:20261209#197-0-4"
+      ],
+      "quote": "4. 해당 법인의 단기매매차익 반환 청구 계획"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.DisclosureFacts.statesShareholderIncludingNonShareEquityOrDepositaryHoldersDemandForShortSwingProfitReturnAndSubrogationIfIssuerDoesNotClaimWithinTwoMonthsOfDemandReceipt",
+      "nodes": [
+        "KR:decree:010817:20261209#197-0-5"
+      ],
+      "quote": "5. 해당 법인의 주주(주권 외의 지분증권이나 증권예탁증권을 소유한 자를 포함한다. 이하 이 호에서 같다)는 그 법인으로 하여금 단기매매차익을 얻은 자에게 단기매매차익의 반환청구를 하도록 요구할 수 있으며, 그 법인이 요구를 받은 날부터 2개월 이내에 그 청구를 하지 아니하는 경우에는 그 주주는 그 법인을 대위(代位)하여 청구를 할 수 있다는 뜻"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.excludedBy198",
+      "nodes": [
+        "KR:decree:010817:20261209#198-0"
+      ],
+      "quote": "법 제172조제6항에서 \"대통령령으로 정하는 경우\"란 다음 각 호의 어느 하나에 해당하는 경우를 말한다. <개정 2010.12.7, 2013.8.27, 2019.6.25>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.ExceptionFacts.inevitableByLaw",
+      "nodes": [
+        "KR:decree:010817:20261209#198-0-1"
+      ],
+      "quote": "1. 법령에 따라 불가피하게 매수하거나 매도하는 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.ExceptionCase.inevitableByLaw",
+      "nodes": [
+        "KR:decree:010817:20261209#198-0-1"
+      ],
+      "quote": "1. 법령에 따라 불가피하게 매수하거나 매도하는 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.ExceptionFacts.tradePursuantToGovernmentApprovalOrWrittenGuidanceOrRecommendation",
+      "nodes": [
+        "KR:decree:010817:20261209#198-0-2"
+      ],
+      "quote": "2. 정부의 허가ㆍ인가ㆍ승인 등이나 문서에 의한 지도ㆍ권고에 따라 매수하거나 매도하는 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.ExceptionCase.tradePursuantToGovernmentApprovalOrWrittenGuidanceOrRecommendation",
+      "nodes": [
+        "KR:decree:010817:20261209#198-0-2"
+      ],
+      "quote": "2. 정부의 허가ㆍ인가ㆍ승인 등이나 문서에 의한 지도ㆍ권고에 따라 매수하거나 매도하는 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.ExceptionFacts.stabilizationOrMarketMaking",
+      "nodes": [
+        "KR:decree:010817:20261209#198-0-3"
+      ],
+      "quote": "3. 안정조작이나 시장조성을 위하여 매수ㆍ매도 또는 매도ㆍ매수하는 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.ExceptionCase.stabilizationOrMarketMaking",
+      "nodes": [
+        "KR:decree:010817:20261209#198-0-3"
+      ],
+      "quote": "3. 안정조작이나 시장조성을 위하여 매수ㆍ매도 또는 매도ㆍ매수하는 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.ExceptionFacts.underwritingAcquisitionOrDisposal",
+      "nodes": [
+        "KR:decree:010817:20261209#198-0-4"
+      ],
+      "quote": "4. 모집ㆍ사모ㆍ매출하는 특정증권등의 인수에 따라 취득하거나 인수한 특정증권등을 처분하는 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.ExceptionCase.underwritingAcquisitionOrDisposal",
+      "nodes": [
+        "KR:decree:010817:20261209#198-0-4"
+      ],
+      "quote": "4. 모집ㆍ사모ㆍ매출하는 특정증권등의 인수에 따라 취득하거나 인수한 특정증권등을 처분하는 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.ExceptionFacts.stockAcquiredByExerciseOfStockOption",
+      "nodes": [
+        "KR:decree:010817:20261209#198-0-5"
+      ],
+      "quote": "5. 주식매수선택권의 행사에 따라 주식을 취득하는 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.ExceptionCase.stockAcquiredByExerciseOfStockOption",
+      "nodes": [
+        "KR:decree:010817:20261209#198-0-5"
+      ],
+      "quote": "5. 주식매수선택권의 행사에 따라 주식을 취득하는 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.ExceptionFacts.stockAcquiredByExerciseOfOwnedEquitySecuritiesSubscriptionRightsConvertibleBondsOrBondsWithWarrants",
+      "nodes": [
+        "KR:decree:010817:20261209#198-0-6"
+      ],
+      "quote": "6. 이미 소유하고 있는 지분증권, 신주인수권이 표시된 것, 전환사채권 또는 신주인수권부사채권의 권리행사에 따라 주식을 취득하는 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.ExceptionCase.stockAcquiredByExerciseOfOwnedEquitySecuritiesSubscriptionRightsConvertibleBondsOrBondsWithWarrants",
+      "nodes": [
+        "KR:decree:010817:20261209#198-0-6"
+      ],
+      "quote": "6. 이미 소유하고 있는 지분증권, 신주인수권이 표시된 것, 전환사채권 또는 신주인수권부사채권의 권리행사에 따라 주식을 취득하는 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.ExceptionFacts.item1SecuritiesAcquiredByTerminationOfItem2DepositaryAgreement",
+      "nodes": [
+        "KR:decree:010817:20261209#198-0-7"
+      ],
+      "quote": "7. 법 제172조제1항제2호에 따른 증권예탁증권의 예탁계약 해지에 따라 법 제172조제1항제1호에 따른 증권을 취득하는 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.ExceptionCase.item1SecuritiesAcquiredByTerminationOfItem2DepositaryAgreement",
+      "nodes": [
+        "KR:decree:010817:20261209#198-0-7"
+      ],
+      "quote": "7. 법 제172조제1항제2호에 따른 증권예탁증권의 예탁계약 해지에 따라 법 제172조제1항제1호에 따른 증권을 취득하는 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.ExceptionFacts.securitiesAcquiredByExerciseOfItem1Decree196Item1dOrItem3ExchangeBonds",
+      "nodes": [
+        "KR:decree:010817:20261209#198-0-8"
+      ],
+      "quote": "8. 법 제172조제1항제1호에 따른 증권 중 제196조제1호라목에 따른 교환사채권 또는 법 제172조제1항제3호에 따른 교환사채권의 권리행사에 따라 증권을 취득하는 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.ExceptionCase.securitiesAcquiredByExerciseOfItem1Decree196Item1dOrItem3ExchangeBonds",
+      "nodes": [
+        "KR:decree:010817:20261209#198-0-8"
+      ],
+      "quote": "8. 법 제172조제1항제1호에 따른 증권 중 제196조제1호라목에 따른 교환사채권 또는 법 제172조제1항제3호에 따른 교환사채권의 권리행사에 따라 증권을 취득하는 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.ExceptionFacts.specificSecuritiesAcquiredBySubscriptionToPublicOrSecondaryOffering",
+      "nodes": [
+        "KR:decree:010817:20261209#198-0-9"
+      ],
+      "quote": "9. 모집ㆍ매출하는 특정증권등의 청약에 따라 취득하는 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.ExceptionCase.specificSecuritiesAcquiredBySubscriptionToPublicOrSecondaryOffering",
+      "nodes": [
+        "KR:decree:010817:20261209#198-0-9"
+      ],
+      "quote": "9. 모집ㆍ매출하는 특정증권등의 청약에 따라 취득하는 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.exceptionCaseHolds",
+      "nodes": [
+        "KR:decree:010817:20261209#198-0-10"
+      ],
+      "quote": "10. 「근로복지기본법」 제36조부터 제39조까지 또는 제44조에 따라 우리사주조합원이 우리사주조합을 통하여 회사의 주식을 취득하는 경우(그 취득한 주식을 같은 법 제43조에 따라 수탁기관을 통해서 보유하는 경우만 해당한다)"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.ExceptionFacts.companySharesAcquiredByEmployeeShareAssociationMemberThroughAssociationUnderLaborWelfareActArticles36To39Or44",
+      "nodes": [
+        "KR:decree:010817:20261209#198-0-10"
+      ],
+      "quote": "10. 「근로복지기본법」 제36조부터 제39조까지 또는 제44조에 따라 우리사주조합원이 우리사주조합을 통하여 회사의 주식을 취득하는 경우(그 취득한 주식을 같은 법 제43조에 따라 수탁기관을 통해서 보유하는 경우만 해당한다)"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.ExceptionFacts.employeeSharesHeldThroughTrusteeUnderLaborWelfareActArticle43",
+      "nodes": [
+        "KR:decree:010817:20261209#198-0-10"
+      ],
+      "quote": "10. 「근로복지기본법」 제36조부터 제39조까지 또는 제44조에 따라 우리사주조합원이 우리사주조합을 통하여 회사의 주식을 취득하는 경우(그 취득한 주식을 같은 법 제43조에 따라 수탁기관을 통해서 보유하는 경우만 해당한다)"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.ExceptionCase.employeeShareholding",
+      "nodes": [
+        "KR:decree:010817:20261209#198-0-10"
+      ],
+      "quote": "10. 「근로복지기본법」 제36조부터 제39조까지 또는 제44조에 따라 우리사주조합원이 우리사주조합을 통하여 회사의 주식을 취득하는 경우(그 취득한 주식을 같은 법 제43조에 따라 수탁기관을 통해서 보유하는 경우만 해당한다)"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.ExceptionFacts.appraisalRights",
+      "nodes": [
+        "KR:decree:010817:20261209#198-0-11"
+      ],
+      "quote": "11. 주식매수청구권의 행사에 따라 주식을 처분하는 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.ExceptionCase.appraisalRights",
+      "nodes": [
+        "KR:decree:010817:20261209#198-0-11"
+      ],
+      "quote": "11. 주식매수청구권의 행사에 따라 주식을 처분하는 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.ExceptionFacts.stockEtcDisposedByTenderingInTenderOffer",
+      "nodes": [
+        "KR:decree:010817:20261209#198-0-12"
+      ],
+      "quote": "12. 공개매수에 응모함에 따라 주식등을 처분하는 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.ExceptionCase.stockEtcDisposedByTenderingInTenderOffer",
+      "nodes": [
+        "KR:decree:010817:20261209#198-0-12"
+      ],
+      "quote": "12. 공개매수에 응모함에 따라 주식등을 처분하는 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.ExceptionFacts.noRiskOfUsingMaterialUndisclosedInformation",
+      "nodes": [
+        "KR:decree:010817:20261209#198-0-13"
+      ],
+      "quote": "13. 그 밖에 미공개중요정보를 이용할 염려가 없는 경우로서 증권선물위원회가 인정하는 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.ExceptionFacts.recognizedBySfc",
+      "nodes": [
+        "KR:decree:010817:20261209#198-0-13"
+      ],
+      "quote": "13. 그 밖에 미공개중요정보를 이용할 염려가 없는 경우로서 증권선물위원회가 인정하는 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.ExceptionCase.sfcRecognizedNoRisk",
+      "nodes": [
+        "KR:decree:010817:20261209#198-0-13"
+      ],
+      "quote": "13. 그 밖에 미공개중요정보를 이용할 염려가 없는 경우로서 증권선물위원회가 인정하는 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.dealerExtension",
+      "nodes": [
+        "KR:decree:010817:20261209#199-0"
+      ],
+      "quote": "법 제172조제7항에 규정된 내부자의 단기매매차익반환의 투자매매업자에 대한 준용규정은 투자매매업자가 인수계약을 체결한 날부터 3개월 이내에 매수 또는 매도하여 그 날부터 6개월 이내에 매도 또는 매수하는 경우(제198조제4호의 경우는 제외한다)에 준용한다. 다만, 투자매매업자가 안정조작이나 시장조성을 위하여 매매하는 경우에는 해당 안정조작이나 시장조성기간 내에 매수 또는 매도하여 그 날부터 6개월 이내에 매도 또는 매수하는 경우(제198조제3호의 경우는 제외한다)에 준용한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.dealerClaimRequirements",
+      "nodes": [
+        "KR:decree:010817:20261209#199-0"
+      ],
+      "quote": "법 제172조제7항에 규정된 내부자의 단기매매차익반환의 투자매매업자에 대한 준용규정은 투자매매업자가 인수계약을 체결한 날부터 3개월 이내에 매수 또는 매도하여 그 날부터 6개월 이내에 매도 또는 매수하는 경우(제198조제4호의 경우는 제외한다)에 준용한다. 다만, 투자매매업자가 안정조작이나 시장조성을 위하여 매매하는 경우에는 해당 안정조작이나 시장조성기간 내에 매수 또는 매도하여 그 날부터 6개월 이내에 매도 또는 매수하는 경우(제198조제3호의 경우는 제외한다)에 준용한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.dealerShareholderDemand",
+      "nodes": [
+        "KR:decree:010817:20261209#199-0"
+      ],
+      "quote": "법 제172조제7항에 규정된 내부자의 단기매매차익반환의 투자매매업자에 대한 준용규정은 투자매매업자가 인수계약을 체결한 날부터 3개월 이내에 매수 또는 매도하여 그 날부터 6개월 이내에 매도 또는 매수하는 경우(제198조제4호의 경우는 제외한다)에 준용한다. 다만, 투자매매업자가 안정조작이나 시장조성을 위하여 매매하는 경우에는 해당 안정조작이나 시장조성기간 내에 매수 또는 매도하여 그 날부터 6개월 이내에 매도 또는 매수하는 경우(제198조제3호의 경우는 제외한다)에 준용한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.dealerShareholderSubrogation",
+      "nodes": [
+        "KR:decree:010817:20261209#199-0"
+      ],
+      "quote": "법 제172조제7항에 규정된 내부자의 단기매매차익반환의 투자매매업자에 대한 준용규정은 투자매매업자가 인수계약을 체결한 날부터 3개월 이내에 매수 또는 매도하여 그 날부터 6개월 이내에 매도 또는 매수하는 경우(제198조제4호의 경우는 제외한다)에 준용한다. 다만, 투자매매업자가 안정조작이나 시장조성을 위하여 매매하는 경우에는 해당 안정조작이나 시장조성기간 내에 매수 또는 매도하여 그 날부터 6개월 이내에 매도 또는 매수하는 경우(제198조제3호의 경우는 제외한다)에 준용한다."
+    }
+  ],
+  "assumptions": [
+    {
+      "lean_name": "KR.Act_010513.Art_172.subjectEligible",
+      "node": "KR:act:010513:20261209#172-1",
+      "what": "상법 제401조의2제1항 각 호의 자 포함 임원, 직원, 주요주주 및 상장 여부는 사실 입력. 복수 지위의 우선순위는 정하지 않고 평가할 지위를 입력받는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.oppositeWithinSixMonths",
+      "node": "KR:act:010513:20261209#172-1",
+      "what": "권리 행사 상대방·권리 행사 가능성에 따른 매수자·매도자 지위를 포함해 거래 방향과 순서를 입력한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.claimRequirements",
+      "node": "KR:act:010513:20261209#172-1",
+      "what": "반환절차의 별도 세부 사항은 사본에 없어 구현하지 않는다. 두 증권, 거래 방향·기간, 대응된 계산 자료의 관계는 호출자가 맞추어 입력한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.specificSecurity",
+      "node": "KR:act:010513:20261209#172-1-1",
+      "what": "발행자 및 증권 분류는 사실 입력으로 받는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.SecurityFacts.depositaryRelatedToItem1",
+      "node": "KR:act:010513:20261209#172-1-2",
+      "what": "해당 원문에 해당하는 증권·업무·기초자산 등 사실은 입력으로 받는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.SecurityFacts.otherIssuerExchangeBondForItem1Or2",
+      "node": "KR:act:010513:20261209#172-1-3",
+      "what": "해당 원문에 해당하는 증권·업무·기초자산 등 사실은 입력으로 받는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.SecurityFacts.financialProductOnlyUnderlyingItems123",
+      "node": "KR:act:010513:20261209#172-1-4",
+      "what": "해당 원문에 해당하는 증권·업무·기초자산 등 사실은 입력으로 받는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.EmployeeFacts.engagedInIssuerArticle161Paragraph1MatterPreparationChangePromotionDisclosureOrRelatedWork",
+      "node": "KR:decree:010817:20261209#194-0-1",
+      "what": "해당 원문에 해당하는 증권·업무·기초자산 등 사실은 입력으로 받는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.EmployeeFacts.engagedInIssuerFinanceAccountingPlanningOrResearchAndDevelopmentWork",
+      "node": "KR:decree:010817:20261209#194-0-2",
+      "what": "해당 원문에 해당하는 증권·업무·기초자산 등 사실은 입력으로 받는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.DebtForm.exchangeable",
+      "node": "KR:decree:010817:20261209#196-0-1-4",
+      "what": "해당 원문에 해당하는 증권·업무·기초자산 등 사실은 입력으로 받는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.excludedBy196",
+      "node": "KR:decree:010817:20261209#196-0-3",
+      "what": "해당 원문에 해당하는 증권·업무·기초자산 등 사실은 입력으로 받는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.shareholderDemand",
+      "node": "KR:act:010513:20261209#172-2",
+      "what": "주권 외 지분증권·증권예탁증권 소유자를 포함한 주주 지위와 제1항 청구 기초를 입력으로 받는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.shareholderSubrogation",
+      "node": "KR:act:010513:20261209#172-2",
+      "what": "요구 도달 및 도달일부터 2개월 경과 여부, 기간 내 청구 여부를 입력으로 받는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.notificationRequired",
+      "node": "KR:act:010513:20261209#172-3",
+      "what": "증권선물위원회가 제1항 단기매매차익 발생사실을 알게 되었는지 입력으로 받는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.disclosureViaWebsiteOrSimilar",
+      "node": "KR:act:010513:20261209#172-3",
+      "what": "해당 법인의 통보 수령 여부와 인터넷 홈페이지 등 이용 여부는 각각 입력으로 받으며 공시 항목은 제197조 함수와 연결한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.litigationCostsClaimable",
+      "node": "KR:act:010513:20261209#172-4",
+      "what": "제2항 청구에 관한 소 제기 주주인지와 승소 여부를 입력으로 받는다. 소송비용 및 소송으로 인한 그 밖의 모든 비용의 개별 금액과 귀속은 별도 사실 입력으로 남긴다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.rightExtinguished",
+      "node": "KR:act:010513:20261209#172-5",
+      "what": "권리 존재, 이익 취득일부터 2년 경과 여부, 기간 내 행사 여부를 입력으로 받는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.majorShareholderExcluded",
+      "node": "KR:act:010513:20261209#172-6",
+      "what": "매수와 매도 각 시점의 주요주주 지위를 입력으로 받는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.dealerClaimRequirements",
+      "node": "KR:act:010513:20261209#172-7",
+      "what": "투자매매업자·인수·상장 여부와 제199조의 기간 및 제외 사실을 입력으로 받으며 제1항 함수의 거래·증권·이익 조건을 재사용한다. 제198조 중 제199조에서 명시한 제3호·제4호 이외의 준용 범위는 별도 판단하지 않는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.employeeEligible",
+      "node": "KR:decree:010817:20261209#194-0",
+      "what": "증권선물위원회의 미공개중요정보 인지 가능자 인정 여부를 입력으로 받는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.calculatedProfit",
+      "node": "KR:decree:010817:20261209#195-1",
+      "what": "입력된 대응 쌍마다 제1호 방식으로 계산한 이익을 합산한다. 제2호 대응과 잔여 수량의 검증은 이 함수 밖에 둔다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.oppositeWithinSixMonths",
+      "node": "KR:decree:010817:20261209#195-1-1",
+      "what": "초일 산입을 적용하여 계산한 6개월 이내 여부를 입력으로 받는다. 달 끝 처리 등 날짜 계산은 구현하지 않는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.profitAmount",
+      "node": "KR:decree:010817:20261209#195-1-1",
+      "what": "가격과 수량 및 매매일치수량분 거래수수료·증권거래세액·농어촌특별세액을 입력으로 받는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.ProfitCalculation.pairsMatchedWithinSixMonthsEarliestFirstForMultipleOppositeTradesWithResidualRematching",
+      "node": "KR:decree:010817:20261209#195-1-2",
+      "what": "가장 빠른 거래부터 대응하고 초과 수량을 분리한 계산 결과 목록을 입력으로 받는다. 원거래 시각, 중복 및 잔여 수량은 자동 검증하지 않는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.unitPrices",
+      "node": "KR:decree:010817:20261209#195-2",
+      "what": "종류·종목 분류와 적용할 가격 분기를 입력한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.sameKindDifferentIssuePrices",
+      "node": "KR:decree:010817:20261209#195-2-1",
+      "what": "매수·매도 순서, 원래 가격, 각 거래일의 상대 종목 최종가격은 입력으로 받는다. 이익 여부는 가격 선택 후 제1항 산식으로 계산한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.ProfitFacts",
+      "node": "KR:decree:010817:20261209#195-3",
+      "what": "고시 방식으로 계산한 수량을 입력으로 받는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.PriceBasis.supplied",
+      "node": "KR:decree:010817:20261209#195-4",
+      "what": "권리락·배당락·이자락 및 고시 사유에 따른 환산 가격·수량을 계산한 뒤 입력한다. 제2항제1호에 해당하는 가격 선택까지 환산에 반영할 경우 최종 환산 가격을 공급한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.ProfitCalculation",
+      "node": "KR:decree:010817:20261209#195-6",
+      "what": "고시의 구체적 기준·방법 및 세부사항 자체는 구현하지 않고 계산에 필요한 결과를 입력으로 받는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.disclosureRequirements",
+      "node": "KR:decree:010817:20261209#197-0",
+      "what": "다섯 공시 항목 및 「지체 없이」 여부를 각각 입력한다. 시간 기준은 정하지 않는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.DisclosureFacts.position",
+      "node": "KR:decree:010817:20261209#197-0-1",
+      "what": "반환 대상자의 지위는 사실 입력. 여러 사람의 공시는 각 사람별 항목 입력으로 다룬다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.DisclosureFacts.aggregatedAmountByPerson",
+      "node": "KR:decree:010817:20261209#197-0-2",
+      "what": "임원별·직원별·주요주주별로 합산한 금액은 계산 결과 입력."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.DisclosureFacts.noticeReceivedDate",
+      "node": "KR:decree:010817:20261209#197-0-3",
+      "what": "통보받은 날짜는 사실 입력이며 달력 유효성은 입력자가 확인한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.DisclosureFacts.companyClaimPlan",
+      "node": "KR:decree:010817:20261209#197-0-4",
+      "what": "법인의 반환 청구 계획을 입력한다. 기재된 계획의 적정성은 판단하지 않는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.DisclosureFacts.statesShareholderIncludingNonShareEquityOrDepositaryHoldersDemandForShortSwingProfitReturnAndSubrogationIfIssuerDoesNotClaimWithinTwoMonthsOfDemandReceipt",
+      "node": "KR:decree:010817:20261209#197-0-5",
+      "what": "요구 및 2개월 내 미청구 시 대위 청구 가능하다는 뜻을 기재했는지 입력한다. 문장 의미의 자동 검증은 하지 않는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.excludedBy198",
+      "node": "KR:decree:010817:20261209#198-0",
+      "what": "13개 호의 사실 입력으로 호별 술어를 평가하고 어느 하나에 해당하는지 결합한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.ExceptionFacts.inevitableByLaw",
+      "node": "KR:decree:010817:20261209#198-0-1",
+      "what": "해당 호의 원문에 열거된 사실 및 참조 조문 충족 여부를 입력한다. 원문에 없는 판정 기준은 정하지 않는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.ExceptionFacts.tradePursuantToGovernmentApprovalOrWrittenGuidanceOrRecommendation",
+      "node": "KR:decree:010817:20261209#198-0-2",
+      "what": "해당 호의 원문에 열거된 사실 및 참조 조문 충족 여부를 입력한다. 원문에 없는 판정 기준은 정하지 않는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.ExceptionFacts.stabilizationOrMarketMaking",
+      "node": "KR:decree:010817:20261209#198-0-3",
+      "what": "해당 호의 원문에 열거된 사실 및 참조 조문 충족 여부를 입력한다. 원문에 없는 판정 기준은 정하지 않는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.ExceptionFacts.underwritingAcquisitionOrDisposal",
+      "node": "KR:decree:010817:20261209#198-0-4",
+      "what": "해당 호의 원문에 열거된 사실 및 참조 조문 충족 여부를 입력한다. 원문에 없는 판정 기준은 정하지 않는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.ExceptionFacts.stockAcquiredByExerciseOfStockOption",
+      "node": "KR:decree:010817:20261209#198-0-5",
+      "what": "해당 호의 원문에 열거된 사실 및 참조 조문 충족 여부를 입력한다. 원문에 없는 판정 기준은 정하지 않는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.ExceptionFacts.stockAcquiredByExerciseOfOwnedEquitySecuritiesSubscriptionRightsConvertibleBondsOrBondsWithWarrants",
+      "node": "KR:decree:010817:20261209#198-0-6",
+      "what": "해당 호의 원문에 열거된 사실 및 참조 조문 충족 여부를 입력한다. 원문에 없는 판정 기준은 정하지 않는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.ExceptionFacts.item1SecuritiesAcquiredByTerminationOfItem2DepositaryAgreement",
+      "node": "KR:decree:010817:20261209#198-0-7",
+      "what": "해당 호의 원문에 열거된 사실 및 참조 조문 충족 여부를 입력한다. 원문에 없는 판정 기준은 정하지 않는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.ExceptionFacts.securitiesAcquiredByExerciseOfItem1Decree196Item1dOrItem3ExchangeBonds",
+      "node": "KR:decree:010817:20261209#198-0-8",
+      "what": "해당 호의 원문에 열거된 사실 및 참조 조문 충족 여부를 입력한다. 원문에 없는 판정 기준은 정하지 않는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.ExceptionFacts.specificSecuritiesAcquiredBySubscriptionToPublicOrSecondaryOffering",
+      "node": "KR:decree:010817:20261209#198-0-9",
+      "what": "해당 호의 원문에 열거된 사실 및 참조 조문 충족 여부를 입력한다. 원문에 없는 판정 기준은 정하지 않는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.ExceptionFacts.companySharesAcquiredByEmployeeShareAssociationMemberThroughAssociationUnderLaborWelfareActArticles36To39Or44",
+      "node": "KR:decree:010817:20261209#198-0-10",
+      "what": "조합원 취득 사실(참조 법률의 요건 포함)과 수탁기관 보유 사실을 별개로 입력."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.ExceptionFacts.appraisalRights",
+      "node": "KR:decree:010817:20261209#198-0-11",
+      "what": "해당 호의 원문에 열거된 사실 및 참조 조문 충족 여부를 입력한다. 원문에 없는 판정 기준은 정하지 않는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.ExceptionFacts.stockEtcDisposedByTenderingInTenderOffer",
+      "node": "KR:decree:010817:20261209#198-0-12",
+      "what": "해당 호의 원문에 열거된 사실 및 참조 조문 충족 여부를 입력한다. 원문에 없는 판정 기준은 정하지 않는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.ExceptionFacts.noRiskOfUsingMaterialUndisclosedInformation",
+      "node": "KR:decree:010817:20261209#198-0-13",
+      "what": "미공개중요정보 이용 염려가 없는지와 증권선물위원회 인정 여부는 별개 입력."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_172.dealerExtension",
+      "node": "KR:decree:010817:20261209#199-0",
+      "what": "인수계약 체결일부터 3개월, 최초 거래일부터 6개월, 안정조작·시장조성기간 내 여부는 계산 결과 입력. 제198조제3호 사실과 제199조 안정조작·시장조성 사실은 별개 입력으로 유지한다."
+    }
+  ],
+  "numbers_not_from_text": [
+    {
+      "lean_name": "KR.Act_010513.Art_172.calculatedProfit",
+      "value": "0",
+      "why": "대응 쌍의 합산을 시작하는 덧셈 항등원. 제195조제1항제1호의 0원 이하 기준과 별개인 구현 초기값."
+    }
+  ],
+  "test_inputs": ["KR.Act_010513.Art_172.exampleDealerClaim", "KR.Act_010513.Art_172.exampleDisclosure"],
+  "review_queue": [
+    {
+      "type": "condition_overlap",
+      "status": "검토 대기",
+      "nodes": [
+        "KR:decree:010817:20261209#199-0",
+        "KR:decree:010817:20261209#198-0-3"
+      ],
+      "quotes": [
+        "법 제172조제7항에 규정된 내부자의 단기매매차익반환의 투자매매업자에 대한 준용규정은 투자매매업자가 인수계약을 체결한 날부터 3개월 이내에 매수 또는 매도하여 그 날부터 6개월 이내에 매도 또는 매수하는 경우(제198조제4호의 경우는 제외한다)에 준용한다. 다만, 투자매매업자가 안정조작이나 시장조성을 위하여 매매하는 경우에는 해당 안정조작이나 시장조성기간 내에 매수 또는 매도하여 그 날부터 6개월 이내에 매도 또는 매수하는 경우(제198조제3호의 경우는 제외한다)에 준용한다.",
+        "3. 안정조작이나 시장조성을 위하여 매수ㆍ매도 또는 매도ㆍ매수하는 경우"
+      ],
+      "lean_names": [
+        "KR.Act_010513.Art_172.dealerExtension",
+        "KR.Act_010513.Art_172.ExceptionCase.stabilizationOrMarketMaking"
+      ]
+    }
+  ],
+  "field_spans": [
+    {
+      "field": "EmployeeFacts.engagedInIssuerArticle161Paragraph1MatterPreparationChangePromotionDisclosureOrRelatedWork",
+      "node": "KR:decree:010817:20261209#194-0-1",
+      "span": "그 법인에서 법 제161조제1항 각 호의 어느 하나에 해당하는 사항의 수립ㆍ변경ㆍ추진ㆍ공시, 그 밖에 이에 관련된 업무에 종사하고 있는 직원"
+    },
+    {
+      "field": "EmployeeFacts.engagedInIssuerFinanceAccountingPlanningOrResearchAndDevelopmentWork",
+      "node": "KR:decree:010817:20261209#194-0-2",
+      "span": "그 법인의 재무ㆍ회계ㆍ기획ㆍ연구개발에 관련된 업무에 종사하고 있는 직원"
+    },
+    {
+      "field": "EmployeeFacts.recognizedBySfc",
+      "node": "KR:decree:010817:20261209#194-0",
+      "span": "증권선물위원회가 미공개중요정보를 알 수 있는 자로 인정하는 자"
+    },
+    {
+      "field": "SecurityFacts.issuerIssuedSecurity",
+      "node": "KR:act:010513:20261209#172-1-1",
+      "span": "그 법인이 발행한 증권(대통령령으로 정하는 증권을 제외한다)"
+    },
+    {
+      "field": "SecurityFacts.form",
+      "node": "KR:decree:010817:20261209#196-0-1",
+      "span": "채무증권"
+    },
+    {
+      "field": "SecurityFacts.form",
+      "node": "KR:decree:010817:20261209#196-0-1-1",
+      "span": "전환사채권"
+    },
+    {
+      "field": "SecurityFacts.form",
+      "node": "KR:decree:010817:20261209#196-0-1-2",
+      "span": "신주인수권부사채권"
+    },
+    {
+      "field": "SecurityFacts.form",
+      "node": "KR:decree:010817:20261209#196-0-1-3",
+      "span": "이익참가부사채권"
+    },
+    {
+      "field": "SecurityFacts.form",
+      "node": "KR:decree:010817:20261209#196-0-1-4",
+      "span": "그 법인이 발행한 지분증권(이와 관련된 증권예탁증권을 포함한다) 또는 가목부터 다목까지의 증권(이와 관련된 증권예탁증권을 포함한다)과 교환을 청구할 수 있는 교환사채권"
+    },
+    {
+      "field": "SecurityFacts.form",
+      "node": "KR:decree:010817:20261209#196-0-2",
+      "span": "수익증권"
+    },
+    {
+      "field": "SecurityFacts.form",
+      "node": "KR:decree:010817:20261209#196-0-3",
+      "span": "파생결합증권(법 제172조제1항제4호에 해당하는 파생결합증권은 제외한다)"
+    },
+    {
+      "field": "SecurityFacts.depositaryRelatedToItem1",
+      "node": "KR:act:010513:20261209#172-1-2",
+      "span": "제1호의 증권과 관련된 증권예탁증권"
+    },
+    {
+      "field": "SecurityFacts.otherIssuerExchangeBondForItem1Or2",
+      "node": "KR:act:010513:20261209#172-1-3",
+      "span": "그 법인 외의 자가 발행한 것으로서 제1호 또는 제2호의 증권과 교환을 청구할 수 있는 교환사채권"
+    },
+    {
+      "field": "SecurityFacts.financialProductOnlyUnderlyingItems123",
+      "node": "KR:act:010513:20261209#172-1-4",
+      "span": "제1호부터 제3호까지의 증권만을 기초자산으로 하는 금융투자상품"
+    },
+    {
+      "field": "ProfitFacts.prices",
+      "node": "KR:decree:010817:20261209#195-1-1",
+      "span": "매도단가"
+    },
+    {
+      "field": "ProfitFacts.prices",
+      "node": "KR:decree:010817:20261209#195-1-1",
+      "span": "매수단가"
+    },
+    {
+      "field": "ProfitFacts.prices",
+      "node": "KR:decree:010817:20261209#195-2",
+      "span": "매수가격ㆍ매도가격은 특정증권등의 종류 및 종목에 따라 다음 각 호에서 정하는 가격으로 한다."
+    },
+    {
+      "field": "ProfitFacts.prices",
+      "node": "KR:decree:010817:20261209#195-2-1",
+      "span": "매수 특정증권등과 매도 특정증권등이 종류는 같으나 종목이 다른 경우: 매수 후 매도하여 이익을 얻은 경우에는 매도한 날의 매수 특정증권등의 최종가격을 매도 특정증권등의 매도가격으로 하고, 매도 후 매수하여 이익을 얻은 경우에는 매수한 날의 매도 특정증권등의 최종가격을 매수 특정증권등의 매수가격으로 한다."
+    },
+    {
+      "field": "ProfitFacts.prices",
+      "node": "KR:decree:010817:20261209#195-2-2",
+      "span": "매수 특정증권등과 매도 특정증권등이 종류가 다른 경우: 지분증권 외의 특정증권등의 가격은 증권선물위원회가 정하여 고시하는 방법에 따라 지분증권으로 환산하여 계산한 가격으로 한다."
+    },
+    {
+      "field": "ProfitFacts.prices",
+      "node": "KR:decree:010817:20261209#195-4",
+      "span": "매수 또는 매도 후 특정증권등의 권리락ㆍ배당락 또는 이자락, 그 밖에 이에 준하는 경우로서 증권선물위원회가 정하여 고시하는 사유가 있는 경우에는 이를 고려하여 환산한 가격 및 수량"
+    },
+    {
+      "field": "ProfitFacts.buyQuantityConvertedForKindAndAdjustedForExRightsBySfcMethod",
+      "node": "KR:decree:010817:20261209#195-1-1",
+      "span": "매수수량"
+    },
+    {
+      "field": "ProfitFacts.buyQuantityConvertedForKindAndAdjustedForExRightsBySfcMethod",
+      "node": "KR:decree:010817:20261209#195-3",
+      "span": "매수 특정증권등과 매도 특정증권등이 종류가 다른 경우 그 수량의 계산은 증권선물위원회가 정하여 고시하는 방법에 따라 계산된 수량으로 한다."
+    },
+    {
+      "field": "ProfitFacts.buyQuantityConvertedForKindAndAdjustedForExRightsBySfcMethod",
+      "node": "KR:decree:010817:20261209#195-4",
+      "span": "매수 또는 매도 후 특정증권등의 권리락ㆍ배당락 또는 이자락, 그 밖에 이에 준하는 경우로서 증권선물위원회가 정하여 고시하는 사유가 있는 경우에는 이를 고려하여 환산한 가격 및 수량"
+    },
+    {
+      "field": "ProfitFacts.sellQuantityConvertedForKindAndAdjustedForExRightsBySfcMethod",
+      "node": "KR:decree:010817:20261209#195-1-1",
+      "span": "매도수량"
+    },
+    {
+      "field": "ProfitFacts.sellQuantityConvertedForKindAndAdjustedForExRightsBySfcMethod",
+      "node": "KR:decree:010817:20261209#195-3",
+      "span": "매수 특정증권등과 매도 특정증권등이 종류가 다른 경우 그 수량의 계산은 증권선물위원회가 정하여 고시하는 방법에 따라 계산된 수량으로 한다."
+    },
+    {
+      "field": "ProfitFacts.sellQuantityConvertedForKindAndAdjustedForExRightsBySfcMethod",
+      "node": "KR:decree:010817:20261209#195-4",
+      "span": "매수 또는 매도 후 특정증권등의 권리락ㆍ배당락 또는 이자락, 그 밖에 이에 준하는 경우로서 증권선물위원회가 정하여 고시하는 사유가 있는 경우에는 이를 고려하여 환산한 가격 및 수량"
+    },
+    {
+      "field": "ProfitFacts.matchedQuantityTradingFees",
+      "node": "KR:decree:010817:20261209#195-1-1",
+      "span": "해당 매매일치수량분에 관한 매매거래수수료"
+    },
+    {
+      "field": "ProfitFacts.matchedQuantitySecuritiesTransactionTax",
+      "node": "KR:decree:010817:20261209#195-1-1",
+      "span": "해당 매매일치수량분에 관한 매매거래수수료와 증권거래세액 및 농어촌특별세액"
+    },
+    {
+      "field": "ProfitFacts.matchedQuantityRuralSpecialTax",
+      "node": "KR:decree:010817:20261209#195-1-1",
+      "span": "해당 매매일치수량분에 관한 매매거래수수료와 증권거래세액 및 농어촌특별세액"
+    },
+    {
+      "field": "ProfitCalculation.pairsMatchedWithinSixMonthsEarliestFirstForMultipleOppositeTradesWithResidualRematching",
+      "node": "KR:decree:010817:20261209#195-1-2",
+      "span": "해당 매수 또는 매도 후 6개월 이내에 2회 이상 매도 또는 매수한 경우에는 가장 시기가 빠른 매수분과 가장 시기가 빠른 매도분을 대응하여 제1호에 따른 방법으로 계산한 금액을 이익으로 산정하고, 그 다음의 매수분과 매도분에 대하여는 대응할 매도분이나 매수분이 없어질 때까지 같은 방법으로 대응하여 제1호에 따른 방법으로 계산한 금액을 이익으로 산정하는 방법. 이 경우 대응된 매수분이나 매도분 중 매매일치수량을 초과하는 수량은 해당 매수 또는 매도와 별개의 매수 또는 매도로 보아 대응의 대상으로 한다."
+    },
+    {
+      "field": "ExceptionFacts.inevitableByLaw",
+      "node": "KR:decree:010817:20261209#198-0-1",
+      "span": "법령에 따라 불가피하게 매수하거나 매도하는 경우"
+    },
+    {
+      "field": "ExceptionFacts.tradePursuantToGovernmentApprovalOrWrittenGuidanceOrRecommendation",
+      "node": "KR:decree:010817:20261209#198-0-2",
+      "span": "정부의 허가ㆍ인가ㆍ승인 등이나 문서에 의한 지도ㆍ권고에 따라 매수하거나 매도하는 경우"
+    },
+    {
+      "field": "ExceptionFacts.stabilizationOrMarketMaking",
+      "node": "KR:decree:010817:20261209#198-0-3",
+      "span": "안정조작이나 시장조성을 위하여 매수ㆍ매도 또는 매도ㆍ매수하는 경우"
+    },
+    {
+      "field": "ExceptionFacts.underwritingAcquisitionOrDisposal",
+      "node": "KR:decree:010817:20261209#198-0-4",
+      "span": "모집ㆍ사모ㆍ매출하는 특정증권등의 인수에 따라 취득하거나 인수한 특정증권등을 처분하는 경우"
+    },
+    {
+      "field": "ExceptionFacts.stockAcquiredByExerciseOfStockOption",
+      "node": "KR:decree:010817:20261209#198-0-5",
+      "span": "주식매수선택권의 행사에 따라 주식을 취득하는 경우"
+    },
+    {
+      "field": "ExceptionFacts.stockAcquiredByExerciseOfOwnedEquitySecuritiesSubscriptionRightsConvertibleBondsOrBondsWithWarrants",
+      "node": "KR:decree:010817:20261209#198-0-6",
+      "span": "이미 소유하고 있는 지분증권, 신주인수권이 표시된 것, 전환사채권 또는 신주인수권부사채권의 권리행사에 따라 주식을 취득하는 경우"
+    },
+    {
+      "field": "ExceptionFacts.item1SecuritiesAcquiredByTerminationOfItem2DepositaryAgreement",
+      "node": "KR:decree:010817:20261209#198-0-7",
+      "span": "법 제172조제1항제2호에 따른 증권예탁증권의 예탁계약 해지에 따라 법 제172조제1항제1호에 따른 증권을 취득하는 경우"
+    },
+    {
+      "field": "ExceptionFacts.securitiesAcquiredByExerciseOfItem1Decree196Item1dOrItem3ExchangeBonds",
+      "node": "KR:decree:010817:20261209#198-0-8",
+      "span": "법 제172조제1항제1호에 따른 증권 중 제196조제1호라목에 따른 교환사채권 또는 법 제172조제1항제3호에 따른 교환사채권의 권리행사에 따라 증권을 취득하는 경우"
+    },
+    {
+      "field": "ExceptionFacts.specificSecuritiesAcquiredBySubscriptionToPublicOrSecondaryOffering",
+      "node": "KR:decree:010817:20261209#198-0-9",
+      "span": "모집ㆍ매출하는 특정증권등의 청약에 따라 취득하는 경우"
+    },
+    {
+      "field": "ExceptionFacts.companySharesAcquiredByEmployeeShareAssociationMemberThroughAssociationUnderLaborWelfareActArticles36To39Or44",
+      "node": "KR:decree:010817:20261209#198-0-10",
+      "span": "「근로복지기본법」 제36조부터 제39조까지 또는 제44조에 따라 우리사주조합원이 우리사주조합을 통하여 회사의 주식을 취득하는 경우"
+    },
+    {
+      "field": "ExceptionFacts.employeeSharesHeldThroughTrusteeUnderLaborWelfareActArticle43",
+      "node": "KR:decree:010817:20261209#198-0-10",
+      "span": "(그 취득한 주식을 같은 법 제43조에 따라 수탁기관을 통해서 보유하는 경우만 해당한다)"
+    },
+    {
+      "field": "ExceptionFacts.appraisalRights",
+      "node": "KR:decree:010817:20261209#198-0-11",
+      "span": "주식매수청구권의 행사에 따라 주식을 처분하는 경우"
+    },
+    {
+      "field": "ExceptionFacts.stockEtcDisposedByTenderingInTenderOffer",
+      "node": "KR:decree:010817:20261209#198-0-12",
+      "span": "공개매수에 응모함에 따라 주식등을 처분하는 경우"
+    },
+    {
+      "field": "ExceptionFacts.noRiskOfUsingMaterialUndisclosedInformation",
+      "node": "KR:decree:010817:20261209#198-0-13",
+      "span": "그 밖에 미공개중요정보를 이용할 염려가 없는 경우"
+    },
+    {
+      "field": "ExceptionFacts.recognizedBySfc",
+      "node": "KR:decree:010817:20261209#198-0-13",
+      "span": "증권선물위원회가 인정하는 경우"
+    },
+    {
+      "field": "DealerFacts.isInvestmentDealer",
+      "node": "KR:decree:010817:20261209#199-0",
+      "span": "투자매매업자"
+    },
+    {
+      "field": "DealerFacts.underwroteOfferedSpecificSecurities",
+      "node": "KR:act:010513:20261209#172-7",
+      "span": "주권상장법인이 모집ㆍ사모ㆍ매출하는 특정증권등을 인수한 투자매매업자"
+    },
+    {
+      "field": "DealerFacts.withinThreeMonthsOfContract",
+      "node": "KR:decree:010817:20261209#199-0",
+      "span": "투자매매업자가 인수계약을 체결한 날부터 3개월 이내에 매수 또는 매도하여"
+    },
+    {
+      "field": "DealerFacts.stabilizationOrMarketMaking",
+      "node": "KR:decree:010817:20261209#199-0",
+      "span": "투자매매업자가 안정조작이나 시장조성을 위하여 매매하는 경우"
+    },
+    {
+      "field": "DealerFacts.withinStabilizationOrMarketMakingPeriod",
+      "node": "KR:decree:010817:20261209#199-0",
+      "span": "해당 안정조작이나 시장조성기간 내에 매수 또는 매도하여"
+    },
+    {
+      "field": "ClaimFacts.listedIssuer",
+      "node": "KR:act:010513:20261209#172-1",
+      "span": "주권상장법인"
+    },
+    {
+      "field": "ClaimFacts.listedIssuer",
+      "node": "KR:act:010513:20261209#172-7",
+      "span": "주권상장법인"
+    },
+    {
+      "field": "ClaimFacts.subject",
+      "node": "KR:act:010513:20261209#172-1",
+      "span": "주권상장법인의 임원(「상법」 제401조의2제1항 각 호의 자를 포함한다. 이하 이 장에서 같다), 직원(직무상 제174조제1항의 미공개중요정보를 알 수 있는 자로서 대통령령으로 정하는 자에 한한다. 이하 이 조에서 같다) 또는 주요주주"
+    },
+    {
+      "field": "ClaimFacts.subject",
+      "node": "KR:act:010513:20261209#172-7",
+      "span": "주권상장법인이 모집ㆍ사모ㆍ매출하는 특정증권등을 인수한 투자매매업자"
+    },
+    {
+      "field": "ClaimFacts.buySecurity",
+      "node": "KR:act:010513:20261209#172-1",
+      "span": "다음 각 호의 어느 하나에 해당하는 금융투자상품(이하 \"특정증권등\"이라 한다)"
+    },
+    {
+      "field": "ClaimFacts.buySecurity",
+      "node": "KR:decree:010817:20261209#195-2-1",
+      "span": "매수 특정증권등"
+    },
+    {
+      "field": "ClaimFacts.sellSecurity",
+      "node": "KR:act:010513:20261209#172-1",
+      "span": "다음 각 호의 어느 하나에 해당하는 금융투자상품(이하 \"특정증권등\"이라 한다)"
+    },
+    {
+      "field": "ClaimFacts.sellSecurity",
+      "node": "KR:decree:010817:20261209#195-2-1",
+      "span": "매도 특정증권등"
+    },
+    {
+      "field": "ClaimFacts.firstSideIncludingDeemedBuyFromRightsExerciseCounterpartySale",
+      "node": "KR:act:010513:20261209#172-1",
+      "span": "매수(권리 행사의 상대방이 되는 경우로서 매수자의 지위를 가지게 되는 특정증권등의 매도를 포함한다. 이하 이 조에서 같다)한 후"
+    },
+    {
+      "field": "ClaimFacts.firstSideIncludingDeemedBuyFromRightsExerciseCounterpartySale",
+      "node": "KR:act:010513:20261209#172-1",
+      "span": "특정증권등을 매도한 후"
+    },
+    {
+      "field": "ClaimFacts.firstSideIncludingDeemedBuyFromRightsExerciseCounterpartySale",
+      "node": "KR:decree:010817:20261209#199-0",
+      "span": "매수 또는 매도하여"
+    },
+    {
+      "field": "ClaimFacts.secondSideIncludingDeemedSellFromPurchaseWithExercisableRights",
+      "node": "KR:act:010513:20261209#172-1",
+      "span": "6개월 이내에 매도(권리를 행사할 수 있는 경우로서 매도자의 지위를 가지게 되는 특정증권등의 매수를 포함한다. 이하 이 조에서 같다)"
+    },
+    {
+      "field": "ClaimFacts.secondSideIncludingDeemedSellFromPurchaseWithExercisableRights",
+      "node": "KR:act:010513:20261209#172-1",
+      "span": "6개월 이내에 매수"
+    },
+    {
+      "field": "ClaimFacts.secondSideIncludingDeemedSellFromPurchaseWithExercisableRights",
+      "node": "KR:decree:010817:20261209#199-0",
+      "span": "그 날부터 6개월 이내에 매도 또는 매수하는 경우"
+    },
+    {
+      "field": "ClaimFacts.withinSixMonthsIncludingFirstDay",
+      "node": "KR:act:010513:20261209#172-1",
+      "span": "매수(권리 행사의 상대방이 되는 경우로서 매수자의 지위를 가지게 되는 특정증권등의 매도를 포함한다. 이하 이 조에서 같다)한 후 6개월 이내에 매도(권리를 행사할 수 있는 경우로서 매도자의 지위를 가지게 되는 특정증권등의 매수를 포함한다. 이하 이 조에서 같다)하거나 특정증권등을 매도한 후 6개월 이내에 매수"
+    },
+    {
+      "field": "ClaimFacts.withinSixMonthsIncludingFirstDay",
+      "node": "KR:decree:010817:20261209#195-1-1",
+      "span": "해당 매수[권리 행사의 상대방이 되는 경우로서 매수자의 지위를 가지게 되는 특정증권등(법 제172조제1항 전단에 따른 특정증권등을 말한다. 이하 같다)의 매도를 포함한다. 이하 이 조부터 제199조까지의 규정에서 같다] 또는 매도(권리를 행사할 수 있는 경우로서 매도자의 지위를 가지게 되는 특정증권등의 매수를 포함한다. 이하 이 조부터 제199조까지의 규정에서 같다) 후 6개월(초일을 산입한다. 이하 이 조에서 같다) 이내에 매도 또는 매수한 경우"
+    },
+    {
+      "field": "ClaimFacts.withinSixMonthsIncludingFirstDay",
+      "node": "KR:decree:010817:20261209#199-0",
+      "span": "그 날부터 6개월 이내에 매도 또는 매수하는 경우"
+    },
+    {
+      "field": "ClaimFacts.profit",
+      "node": "KR:act:010513:20261209#172-1",
+      "span": "그 이익(이하 \"단기매매차익\"이라 한다)"
+    },
+    {
+      "field": "ClaimFacts.profit",
+      "node": "KR:decree:010817:20261209#195-1",
+      "span": "법 제172조제1항에 따른 이익"
+    },
+    {
+      "field": "ClaimFacts.profit",
+      "node": "KR:decree:010817:20261209#195-1-1",
+      "span": "매도단가에서 매수단가를 뺀 금액에 매수수량과 매도수량 중 적은 수량(이하 이 조에서 \"매매일치수량\"이라 한다)을 곱하여 계산한 금액에서 해당 매매일치수량분에 관한 매매거래수수료와 증권거래세액 및 농어촌특별세액을 공제한 금액"
+    },
+    {
+      "field": "ClaimFacts.exceptions",
+      "node": "KR:act:010513:20261209#172-6",
+      "span": "임직원 또는 주요주주로서 행한 매도 또는 매수의 성격, 그 밖의 사정 등을 고려하여 대통령령으로 정하는 경우"
+    },
+    {
+      "field": "ClaimFacts.exceptions",
+      "node": "KR:decree:010817:20261209#198-0",
+      "span": "다음 각 호의 어느 하나에 해당하는 경우"
+    },
+    {
+      "field": "ClaimFacts.exceptions",
+      "node": "KR:decree:010817:20261209#199-0",
+      "span": "(제198조제4호의 경우는 제외한다)"
+    },
+    {
+      "field": "ClaimFacts.exceptions",
+      "node": "KR:decree:010817:20261209#199-0",
+      "span": "(제198조제3호의 경우는 제외한다)"
+    },
+    {
+      "field": "DisclosureFacts.position",
+      "node": "KR:decree:010817:20261209#197-0-1",
+      "span": "단기매매차익을 반환해야 할 자의 지위[임원(「상법」 제401조의2제1항 각 호의 자를 포함한다. 이하 이 조에서 같다), 직원 또는 주요주주를 말한다]"
+    },
+    {
+      "field": "DisclosureFacts.aggregatedAmountByPerson",
+      "node": "KR:decree:010817:20261209#197-0-2",
+      "span": "단기매매차익 금액(임원별ㆍ직원별 또는 주요주주별로 합산한 금액을 말한다)"
+    },
+    {
+      "field": "DisclosureFacts.noticeReceivedDate",
+      "node": "KR:decree:010817:20261209#197-0-3",
+      "span": "증권선물위원회로부터 단기매매차익 발생사실을 통보받은 날"
+    },
+    {
+      "field": "DisclosureFacts.companyClaimPlan",
+      "node": "KR:decree:010817:20261209#197-0-4",
+      "span": "해당 법인의 단기매매차익 반환 청구 계획"
+    },
+    {
+      "field": "DisclosureFacts.statesShareholderIncludingNonShareEquityOrDepositaryHoldersDemandForShortSwingProfitReturnAndSubrogationIfIssuerDoesNotClaimWithinTwoMonthsOfDemandReceipt",
+      "node": "KR:decree:010817:20261209#197-0-5",
+      "span": "해당 법인의 주주(주권 외의 지분증권이나 증권예탁증권을 소유한 자를 포함한다. 이하 이 호에서 같다)는 그 법인으로 하여금 단기매매차익을 얻은 자에게 단기매매차익의 반환청구를 하도록 요구할 수 있으며, 그 법인이 요구를 받은 날부터 2개월 이내에 그 청구를 하지 아니하는 경우에는 그 주주는 그 법인을 대위(代位)하여 청구를 할 수 있다는 뜻"
+    },
+    {
+      "field": "DisclosureFacts.withoutDelay",
+      "node": "KR:decree:010817:20261209#197-0",
+      "span": "다음 각 호의 사항이 지체 없이 공시되도록 하는 것"
+    }
+  ]
+}

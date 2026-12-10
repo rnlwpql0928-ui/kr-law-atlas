@@ -1,0 +1,67 @@
+field	node	span
+MergerMethodFacts.managerEstablishedInvestmentTrust	KR:act:010513:20261209#193-1	투자신탁을 설정한 집합투자업자
+MergerMethodFacts.mergesInvestmentTrustByAbsorbingAnotherInvestmentTrustManagedByThatManager	KR:act:010513:20261209#193-1	그 집합투자업자가 운용하는 다른 투자신탁을 흡수하는 방법으로 투자신탁을 합병
+DecreeMergerTerms.distributesProfitsDueToInvestmentTrustMerger	KR:decree:010817:20261209#226-1-1	투자신탁의 합병으로 인하여 이익금을 분배할 경우
+DecreeMergerTerms.includesProfitDistributionLimit	KR:decree:010817:20261209#226-1-1	투자신탁의 합병으로 인하여 이익금을 분배할 경우에는 그 한도액
+DecreeMergerTerms.changesInvestmentTrustContractPeriodOrAccountingPeriodDueToMerger	KR:decree:010817:20261209#226-1-2	투자신탁의 합병으로 인하여 투자신탁의 계약기간 또는 투자신탁의 회계기간을 변경하는 경우
+DecreeMergerTerms.includesThosePeriodChanges	KR:decree:010817:20261209#226-1-2	투자신탁의 합병으로 인하여 투자신탁의 계약기간 또는 투자신탁의 회계기간을 변경하는 경우에는 그 내용
+DecreeMergerTerms.changesRemunerationOrRedemptionFeesEtc	KR:decree:010817:20261209#226-1-3	보수 또는 환매수수료 등을 변경하는 경우
+DecreeMergerTerms.includesThoseRemunerationOrFeeChanges	KR:decree:010817:20261209#226-1-3	보수 또는 환매수수료 등을 변경하는 경우에는 그 내용
+DecreeMergerTerms.includesValuationOfInvestmentTrustPropertyForCalculatingBeneficiarySecurityMergerPrice	KR:decree:010817:20261209#226-1-4	수익증권의 합병가액을 계산하기 위한 투자신탁재산의 평가에 관한 사항
+DecreeMergerTerms.issuesBeneficiarySecuritiesDueToMerger	KR:decree:010817:20261209#226-1-5	합병으로 인하여 수익증권을 발행하는 경우
+DecreeMergerTerms.includesTreatmentOfFractionBelowOneUnit	KR:decree:010817:20261209#226-1-5	1좌에 미달하는 단수의 처리에 관한 사항
+ActMergerTerms.includesIncreasedTrustPrincipalValueAndBeneficiarySecurityUnitsOfSurvivingTrustDueToMerger	KR:act:010513:20261209#193-2-1	투자신탁의 합병으로 인하여 존속하는 투자신탁의 증가하는 신탁원본의 가액 및 수익증권의 좌수
+ActMergerTerms.includesAllocationOfBeneficiarySecuritiesIssuedToBeneficiariesOfExtinguishedTrustDueToMerger	KR:act:010513:20261209#193-2-2	투자신탁의 합병으로 인하여 소멸하는 투자신탁의 수익자에게 발행하는 수익증권의 배정에 관한 사항
+ActMergerTerms.paysCashToBeneficiariesOfExtinguishedTrustDueToMerger	KR:act:010513:20261209#193-2-3	투자신탁의 합병으로 인하여 소멸하는 투자신탁의 수익자에게 현금을 지급하는 경우
+ActMergerTerms.includesDetailsOfThatCashPayment	KR:act:010513:20261209#193-2-3	투자신탁의 합병으로 인하여 소멸하는 투자신탁의 수익자에게 현금을 지급하는 경우 그 내용
+ActMergerTerms.includesMeetingDateOfEachMergingInvestmentTrustBeneficiaryMeeting	KR:act:010513:20261209#193-2-4	합병하는 각 투자신탁의 수익자총회의 회일
+ActMergerTerms.includesMergerDate	KR:act:010513:20261209#193-2-5	합병을 할 날
+ActMergerTerms.changesTrustContractOfSurvivingTrustDueToMerger	KR:act:010513:20261209#193-2-6	투자신탁의 합병으로 인하여 존속하는 투자신탁의 신탁계약을 변경하는 경우
+ActMergerTerms.includesThoseTrustContractChanges	KR:act:010513:20261209#193-2-6	투자신탁의 합병으로 인하여 존속하는 투자신탁의 신탁계약을 변경하는 경우 그 내용
+SmallMergerFacts.managerEstablishedInvestmentTrust	KR:decree:010817:20261209#225_2-1	투자신탁을 설정한 집합투자업자
+SmallMergerFacts.atLeastOneMergingInvestmentTrustMeets223Item3Or4	KR:decree:010817:20261209#225_2-1-1	합병하려는 투자신탁 중 하나 이상이 제223조제3호 또는 제4호에 해당할 것
+SmallMergerFacts.sameFundTypeUnderAct229BetweenMergingInvestmentTrusts	KR:decree:010817:20261209#225_2-1-2	그 투자신탁 간에 법 제229조에 따른 집합투자기구의 종류가 동일할 것
+SmallMergerFacts.similarInvestmentTargetAssetsEtcUnderFundRulesBetweenMergingInvestmentTrusts	KR:decree:010817:20261209#225_2-1-3	그 투자신탁 간에 집합투자규약에 따른 투자대상자산 등이 유사할 것
+SmallMergerFacts.atLeastOneMergingInvestmentTrustMeetsNeither223Item3Nor4	KR:decree:010817:20261209#225_2-1	합병하려는 투자신탁 중 하나 이상이 제223조제3호 또는 제4호에 해당하지 아니하는 경우
+SmallMergerFacts.obtainedFscConfirmationBeforeMergerOnMergerRatioAdequacy	KR:decree:010817:20261209#225_2-1	합병비율의 적정성
+SmallMergerFacts.obtainedFscConfirmationBeforeMergerOnMergerRatioAdequacy	KR:decree:010817:20261209#225_2-1	합병 전까지 금융위원회의 확인을 받아야 한다
+SmallMergerFacts.obtainedFscConfirmationBeforeMergerOnOtherFscNotifiedMatters	KR:decree:010817:20261209#225_2-1	그 밖에 투자자 보호와 건전한 거래질서의 유지를 위하여 필요한 사항으로서 금융위원회가 정하여 고시하는 사항
+SmallMergerFacts.obtainedFscConfirmationBeforeMergerOnOtherFscNotifiedMatters	KR:decree:010817:20261209#225_2-1	합병 전까지 금융위원회의 확인을 받아야 한다
+MergerPlanProcedureFacts.managerEstablishedInvestmentTrust	KR:act:010513:20261209#193-2	투자신탁을 설정한 집합투자업자
+MergerPlanProcedureFacts.intendsToMergeInvestmentTrustUnderParagraph1	KR:act:010513:20261209#193-2	제1항에 따라 투자신탁을 합병하고자 하는 경우
+MergerPlanProcedureFacts.preparedMergerPlanStatingRequiredMatters	KR:act:010513:20261209#193-2	다음 각 호의 사항을 기재한 합병계획서를 작성
+MergerPlanProcedureFacts.obtainedResolutionOfEachMergingInvestmentTrustBeneficiaryMeeting	KR:act:010513:20261209#193-2	합병하는 각 투자신탁의 수익자총회의 결의를 거쳐야 한다
+MergerDocumentFacts.managerEstablishedInvestmentTrust	KR:act:010513:20261209#193-4	투자신탁을 설정한 집합투자업자
+MergerDocumentFacts.keptThroughoutTwoWeeksBeforeBeneficiaryMeetingUntilSixMonthsAfterMerger	KR:act:010513:20261209#193-4	수익자총회일의 2주 전부터 합병 후 6개월이 경과하는 날까지
+MergerDocumentFacts.keptAtHeadOfficeAndOfficesOfInvestmentTraderOrBroker	KR:act:010513:20261209#193-4	본점 및 투자매매업자 또는 투자중개업자의 영업소에 비치
+MergerDocumentFacts.keptFinalSettlementDocumentsOfEachMergingInvestmentTrust	KR:act:010513:20261209#193-4-1	합병하는 각 투자신탁의 최종의 결산서류
+MergerDocumentFacts.keptWrittenAllocationDetailsAndReasonsOfSecuritiesIssuedToBeneficiariesOfExtinguishedTrustDueToMerger	KR:act:010513:20261209#193-4-2	합병으로 인하여 소멸하는 투자신탁의 수익자에게 발행하는 수익증권의 배정에 관한 사항 및 그 이유를 기재한 서면
+MergerDocumentFacts.keptMergerPlan	KR:act:010513:20261209#193-4-3	합병계획서
+MergerDocumentAccessFacts.beneficiaryOfThatInvestmentTrust	KR:act:010513:20261209#193-4	그 투자신탁의 수익자 및 채권자
+MergerDocumentAccessFacts.creditorOfThatInvestmentTrust	KR:act:010513:20261209#193-4	그 투자신탁의 수익자 및 채권자
+MergerDocumentAccessFacts.duringBusinessHours	KR:act:010513:20261209#193-4	영업시간 중 언제든지
+MergerDocumentAccessFacts.requestsInspectionOfThoseDocuments	KR:act:010513:20261209#193-4	그 서류를 열람
+MergerDocumentAccessFacts.requestsCopyOrExtractOfThoseDocuments	KR:act:010513:20261209#193-4	그 서류의 등본 또는 초본의 교부를 청구
+MergerReportFacts.managerEstablishedInvestmentTrust	KR:act:010513:20261209#193-5	투자신탁을 설정한 집합투자업자
+MergerReportFacts.mergedInvestmentTrustUnderParagraph1	KR:act:010513:20261209#193-5	제1항에 따라 투자신탁을 합병한 경우
+MergerReportFacts.reportedThatMergerToFscWithoutDelay	KR:act:010513:20261209#193-5	그 사실을 지체 없이 금융위원회에 보고
+MergerReportFacts.beneficiarySecuritiesOfMergingInvestmentTrustListedOnSecuritiesMarket	KR:act:010513:20261209#193-5	합병되는 투자신탁의 수익증권이 증권시장에 상장되어 있는 때
+MergerReportFacts.reportedThatMergerAlsoToExchange	KR:act:010513:20261209#193-5	거래소에도 보고
+MergerEffectFacts.managerOfSurvivingInvestmentTrustReportedToFscUnderParagraph5	KR:act:010513:20261209#193-6	존속하는 투자신탁의 집합투자업자가 제5항에 따라 금융위원회에 보고를 한 때
+MergerSuccessionFacts.investmentTrustSurvivesAfterMerger	KR:act:010513:20261209#193-7	합병 후 존속하는 투자신탁
+MergerSuccessionFacts.rightsAndDutiesBelongToInvestmentTrustExtinguishedDueToMerger	KR:act:010513:20261209#193-7	합병으로 인하여 소멸된 투자신탁의 권리ㆍ의무
+SpecialMergerNoticeFacts.managerMergesInvestmentTrustUnder193_2Proviso	KR:decree:010817:20261209#225_2-2	법 제193조제2항 각 호 외의 부분 단서에 따라 합병을 하는 경우 집합투자업자
+SpecialMergerNoticeFacts.gaveWrittenNoticeToBeneficiaryAtLeastTwentyDaysBeforeMerger	KR:decree:010817:20261209#225_2-2	합병하는 날의 20일 전까지 다음 각 호의 사항을 수익자에게 서면으로 통지
+SpecialMergerNoticeFacts.beneficiaryOwnsAtMostOneHundredthOfTotalIssuedBeneficiarySecurityUnits	KR:decree:010817:20261209#225_2-2	발행된 수익증권의 총좌수의 100분의 1 이하를 소유한 수익자
+SpecialMergerNoticeFacts.publishedRequiredMattersUnderAct89_2MethodsTwentyDaysBeforeMerger	KR:decree:010817:20261209#225_2-2	합병하는 날의 20일 전에 다음 각 호에서 정한 사항을 법 제89조제2항 각 호의 방법으로 공시한 경우
+SpecialMergerNoticeFacts.includesBeneficiarySecurityPurchaseClaimRightUnderAct191_1_2	KR:decree:010817:20261209#225_2-2-2	법 제191조제1항제2호에 따른 수익증권매수청구권에 관한 사항
+SpecialMergerNoticeFacts.managerNotifiesBeneficiaryUnderDecree225_2_2	KR:decree:010817:20261209#225_2-3	집합투자업자는 제2항에 따라 수익자에게 통지하는 경우
+SpecialMergerNoticeFacts.entrustedThatNotificationWorkToElectronicRegistrationInstitution	KR:decree:010817:20261209#225_2-3	그 통지업무를 전자등록기관에 위탁
+MergerValuationFacts.totalAssetsOnBalanceSheetOfDayBeforeInvestmentTrustMerger	KR:decree:010817:20261209#226-2	투자신탁을 합병하는 날의 전날의 재무상태표상에 계상된 자산총액
+MergerValuationFacts.totalLiabilitiesOnBalanceSheetOfDayBeforeInvestmentTrustMerger	KR:decree:010817:20261209#226-2	투자신탁을 합병하는 날의 전날의 재무상태표상에 계상된 자산총액에서 부채총액
+MergerValuationFacts.basisUsedToCalculateBeneficiarySecurityMergerPrice	KR:decree:010817:20261209#226-2	수익증권의 합병가액은 투자신탁을 합병하는 날의 전날의 재무상태표상에 계상된 자산총액에서 부채총액을 뺀 금액을 기준으로 계산
+MeetingSummonsFacts.beneficiaryMeetingSummonsStatesMainContentsOfMergerPlan	KR:decree:010817:20261209#226-3	수익자총회의 소집통지서에는 합병계획서의 주요내용이 기재
+MergerApprovalNoticeFacts.managerObtainedBeneficiaryMeetingApprovalOfAct193_2Items1Through6AndDecree226_1Items	KR:decree:010817:20261209#226-4	집합투자업자는 법 제193조제2항제1호부터 제6호까지의 사항 및 이 조 제1항 각 호의 사항에 관하여 수익자총회의 승인을 받은 경우
+MergerApprovalNoticeFacts.notifiedBeneficiariesOfApprovedContentsWithoutDelay	KR:decree:010817:20261209#226-4	그 내용을 수익자에게 지체 없이 통지
+MergerApprovalNoticeFacts.managerNotifiesBeneficiariesUnderDecree226_4	KR:decree:010817:20261209#226-5	집합투자업자는 제4항에 따라 수익자에게 통지하는 경우
+MergerApprovalNoticeFacts.entrustedThatNotificationWorkToElectronicRegistrationInstitution	KR:decree:010817:20261209#226-5	그 통지업무를 전자등록기관에 위탁

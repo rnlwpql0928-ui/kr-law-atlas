@@ -1,0 +1,10 @@
+CMP sharePeriod inputs=4 diff=0 exhaustive=true
+CMP sharePeriodByDays inputs=15625 diff=0 exhaustive=false
+CMP bondPeriod inputs=8 diff=0 exhaustive=true
+CMP bondPeriodByDays inputs=390625 diff=0 exhaustive=false
+CMP purchaseExceedsShortOrders inputs=25 diff=0 exhaustive=false
+CMP purchaseException inputs=64 diff=0 exhaustive=true
+CMP decreeException inputs=2048 diff=0 exhaustive=true
+CMP shareAcquisitionRestricted inputs=464 diff=0 exhaustive=false
+CMP bondAcquisitionRestricted inputs=554 diff=0 exhaustive=false
+CMP_TOTAL functions=9 compared=9 skipped=0 with_diff=0

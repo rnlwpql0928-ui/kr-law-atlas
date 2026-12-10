@@ -1,0 +1,5 @@
+CMP prescribedListedSecurity inputs=16 diff=0 exhaustive=true
+CMP prescribedDisclosureCriterion inputs=16 diff=0 exhaustive=true
+CMP disclosureRequired inputs=16 diff=0 exhaustive=true
+CMP disclosureContentComplete inputs=8 diff=0 exhaustive=true
+CMP_TOTAL functions=4 compared=4 skipped=0 with_diff=0

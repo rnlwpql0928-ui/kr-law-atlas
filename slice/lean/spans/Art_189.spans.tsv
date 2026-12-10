@@ -1,0 +1,26 @@
+field	node	span
+ElectronicIssuanceFacts.managerEstablishedInvestmentTrust	KR:act:010513:20261209#189-3	투자신탁을 설정한 집합투자업자
+ElectronicIssuanceFacts.fullTrustPrincipalSpecifiedInTrustContractPaid	KR:act:010513:20261209#189-3	신탁계약에서 정한 신탁원본 전액이 납입된 경우
+ElectronicIssuanceFacts.confirmationObtainedFromTrustee	KR:act:010513:20261209#189-3	신탁업자의 확인을 받아
+ElectronicIssuanceFacts.investmentTrustBeneficiaryRightsIssuedByElectronicRegistrationUnderElectronicRegistrationAct	KR:act:010513:20261209#189-3	「주식ㆍ사채 등의 전자등록에 관한 법률」에 따른 전자등록의 방법으로 투자신탁의 수익권을 발행하여야 한다
+ElectronicRegistrationOrRecordFactsUnderElectronicRegistrationAct.managerAndTrusteeTradeNamesRegisteredOrRecorded	KR:act:010513:20261209#189-5-1	집합투자업자 및 신탁업자의 상호
+ElectronicRegistrationOrRecordFactsUnderElectronicRegistrationAct.managerAndTrusteeTradeNamesRegisteredOrRecorded	KR:act:010513:20261209#189-5	「주식ㆍ사채 등의 전자등록에 관한 법률」에 따라 전자등록 또는 기록되도록 하여야 한다
+ElectronicRegistrationOrRecordFactsUnderElectronicRegistrationAct.beneficiaryNameOrDesignationRegisteredOrRecorded	KR:act:010513:20261209#189-5-2	수익자의 성명 또는 명칭
+ElectronicRegistrationOrRecordFactsUnderElectronicRegistrationAct.beneficiaryNameOrDesignationRegisteredOrRecorded	KR:act:010513:20261209#189-5	「주식ㆍ사채 등의 전자등록에 관한 법률」에 따라 전자등록 또는 기록되도록 하여야 한다
+ElectronicRegistrationOrRecordFactsUnderElectronicRegistrationAct.trustPrincipalValueAndTotalBeneficiaryCertificateUnitsAtTrustContractConclusionRegisteredOrRecorded	KR:act:010513:20261209#189-5-3	신탁계약을 체결할 당시의 신탁원본의 가액 및 수익증권의 총좌수
+ElectronicRegistrationOrRecordFactsUnderElectronicRegistrationAct.trustPrincipalValueAndTotalBeneficiaryCertificateUnitsAtTrustContractConclusionRegisteredOrRecorded	KR:act:010513:20261209#189-5	「주식ㆍ사채 등의 전자등록에 관한 법률」에 따라 전자등록 또는 기록되도록 하여야 한다
+ElectronicRegistrationOrRecordFactsUnderElectronicRegistrationAct.beneficiaryCertificateIssuanceDateRegisteredOrRecorded	KR:act:010513:20261209#189-5-4	수익증권의 발행일
+ElectronicRegistrationOrRecordFactsUnderElectronicRegistrationAct.beneficiaryCertificateIssuanceDateRegisteredOrRecorded	KR:act:010513:20261209#189-5	「주식ㆍ사채 등의 전자등록에 관한 법률」에 따라 전자등록 또는 기록되도록 하여야 한다
+Decree218RepresentativeConfirmationFacts.establishingManagerRepresentativeDirectorOrRepresentativeExecutiveOfficerIfExecutiveOfficerCompanyVerifiedWhetherRegisteredOrRecordedItemsMatchActualIssuanceDetails	KR:decree:010817:20261209#218-0	투자신탁을 설정한 집합투자업자 및 그 투자신탁재산을 보관ㆍ관리하는 신탁업자의 대표이사(집행임원 설치회사의 경우 대표집행임원을 말한다)는 전자등록기관에 전자등록 또는 기록된 같은 항 각 호의 사항이 실제 수익증권 발행 내역과 일치하는지 여부를 확인한 후
+Decree218RepresentativeConfirmationFacts.trusteeKeepingAndManagingThatInvestmentTrustPropertyRepresentativeDirectorOrRepresentativeExecutiveOfficerIfExecutiveOfficerCompanyVerifiedWhetherRegisteredOrRecordedItemsMatchActualIssuanceDetails	KR:decree:010817:20261209#218-0	투자신탁을 설정한 집합투자업자 및 그 투자신탁재산을 보관ㆍ관리하는 신탁업자의 대표이사(집행임원 설치회사의 경우 대표집행임원을 말한다)는 전자등록기관에 전자등록 또는 기록된 같은 항 각 호의 사항이 실제 수익증권 발행 내역과 일치하는지 여부를 확인한 후
+Decree218RepresentativeConfirmationFacts.bothRepresentativesNotifiedEstablishingManagerOfVerificationResultsThroughElectronicRegistrationInstitutionAfterVerification	KR:decree:010817:20261209#218-0	확인한 후 그 결과를 전자등록기관을 통해서 투자신탁을 설정한 집합투자업자에게 통보해야 한다
+BeneficiaryRegisterFacts.electronicRegistrationInstitutionReceivedEntrustmentUnderPara6	KR:act:010513:20261209#189-7	전자등록기관은 제6항에 따라 위탁을 받은 경우
+BeneficiaryRegisterFacts.beneficiaryAddressAndNameRecorded	KR:act:010513:20261209#189-7-1	수익자의 주소 및 성명
+BeneficiaryRegisterFacts.beneficiaryAddressAndNameRecorded	KR:act:010513:20261209#189-7	다음 각 호의 사항을 기재한 수익자명부를 작성ㆍ비치하여야 한다
+BeneficiaryRegisterFacts.beneficiaryCertificateUnitsOwnedByBeneficiaryRecorded	KR:act:010513:20261209#189-7-2	수익자가 소유하는 수익증권의 좌수
+BeneficiaryRegisterFacts.beneficiaryCertificateUnitsOwnedByBeneficiaryRecorded	KR:act:010513:20261209#189-7	다음 각 호의 사항을 기재한 수익자명부를 작성ㆍ비치하여야 한다
+BeneficiaryRegisterFacts.beneficiaryRegisterPreparedAndKept	KR:act:010513:20261209#189-7	다음 각 호의 사항을 기재한 수익자명부를 작성ㆍ비치하여야 한다
+BeneficiaryRegisterInformationProvisionFacts.electronicRegistrationInstitution	KR:act:010513:20261209#189-8	전자등록기관
+BeneficiaryRegisterInformationProvisionFacts.informationConcerningPara7ItemsProvidedToOtherPersons	KR:act:010513:20261209#189-8	제7항 각 호에 관한 정보를 타인에게 제공해서는 아니 된다
+BeneficiaryRegisterInformationProvisionFacts.providedToCollectiveInvestmentManagerForHoldingBeneficiaryMeeting	KR:act:010513:20261209#189-8	수익자총회 개최를 위하여 집합투자업자에게 제공하는 경우
+BeneficiaryRegisterInformationProvisionFacts.providedUnderFinancialRealNameTransactionAndConfidentialityActArt4Para1Proviso	KR:decree:010817:20261209#219-0	「금융실명거래 및 비밀보장에 관한 법률」 제4조제1항 단서에 따라 제공하는 경우

@@ -1,0 +1,3 @@
+    Finished `release` profile [optimized] target(s) in 0.04s
+     Running `target\release\lawgate.exe numbers --lean-root D:\law-atlas\slice\lean --sources D:\law-atlas\slice\lean\sources --graph D:\law-atlas\data\graph --report D:\law-atlas\data\logs_w1\numbers_report.txt`
+numbers defs=853 literals=84 in_text=73 exempt=11 not_in_text=0 uncontracted=0 warnings=0 test_inputs=2 test_literals=11

@@ -1,0 +1,1008 @@
+{
+  "schema": 2,
+  "lean_file": "LawSlice/KR/Act_010513/Art_178_2.lean",
+  "namespace": "KR.Act_010513.Art_178_2",
+  "sources": [
+    {
+      "law_id": "010513",
+      "mst": "289411",
+      "ef_yd": "20261209",
+      "article": "178_2",
+      "block_sha256": "d6425ee3ba03cdcc2bb5ca9735da07d62b327f0601e47d642e5f9c40df05e791"
+    },
+    {
+      "law_id": "010817",
+      "mst": "292487",
+      "ef_yd": "20261209",
+      "article": "207_2",
+      "block_sha256": "86589966d1a98fb83998f39d083a3032a211ababcbbc94cec5d767f45290620f"
+    }
+  ],
+  "slots": [
+    {
+      "node": "KR:act:010513:20261209#178_2-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_178_2.ProductFacts",
+        "KR.Act_010513.Art_178_2.designatedProduct",
+        "KR.Act_010513.Art_178_2.ParagraphOneFacts",
+        "KR.Act_010513.Art_178_2.paragraphOneExcluded",
+        "KR.Act_010513.Art_178_2.paragraphOneRequirements"
+      ],
+      "reason": "「투자자 보호 및 건전한 시장질서를 해할 우려가 없는」의 판단은 입력으로 받으며 시행령 예외 함수와 결합함. 제173조의2제2항ㆍ제174조ㆍ제178조 해당 여부는 외부 사실 입력."
+    },
+    {
+      "node": "KR:act:010513:20261209#178_2-1-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_178_2.ActorFacts",
+        "KR.Act_010513.Art_178_2.eligibleActor"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#178_2-1-1-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_178_2.actorItemA"
+      ],
+      "reason": "제174조 각 항 각 호에 해당하는 자 및 미공개정보의 종류는 사실 입력."
+    },
+    {
+      "node": "KR:act:010513:20261209#178_2-1-1-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_178_2.actorItemB"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#178_2-1-1-3",
+      "status": "open_predicate",
+      "lean": [
+        "KR.Act_010513.Art_178_2.actorItemC"
+      ],
+      "reason": "「그 밖의 부정한 방법」의 구체 범위가 원문에 정해져 있지 않아 해당 여부를 입력받음."
+    },
+    {
+      "node": "KR:act:010513:20261209#178_2-1-1-4",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_178_2.actorItemD"
+      ],
+      "reason": "출처가 나목 또는 다목의 자라는 사실 및 이를 알았다는 사실을 입력받음."
+    },
+    {
+      "node": "KR:act:010513:20261209#178_2-1-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_178_2.InformationFacts",
+        "KR.Act_010513.Art_178_2.eligibleInformation"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#178_2-1-2-1",
+      "status": "open_predicate",
+      "lean": [
+        "KR.Act_010513.Art_178_2.informationMateriality"
+      ],
+      "reason": "「중대한 영향을 줄 가능성」의 판단 기준이 원문에 정해져 있지 않아 매매 여부 및 조건 각각에 대한 해당 여부를 입력받음."
+    },
+    {
+      "node": "KR:act:010513:20261209#178_2-1-2-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_178_2.informationNonpublic"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#178_2-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_178_2.paragraphTwoProduct",
+        "KR.Act_010513.Art_178_2.ParagraphTwoFacts",
+        "KR.Act_010513.Art_178_2.paragraphTwoRequirements"
+      ],
+      "reason": "제176조ㆍ제178조 해당 여부는 외부 사실 입력."
+    },
+    {
+      "node": "KR:act:010513:20261209#178_2-2-1",
+      "status": "open_predicate",
+      "lean": [
+        "KR.Act_010513.Art_178_2.OrderConductFacts",
+        "KR.Act_010513.Art_178_2.paragraphTwoItemOne"
+      ],
+      "reason": "「거래 성립 가능성이 희박」「대량」「반복적으로」「부당한 영향」과 그 우려의 수치ㆍ판단 기준이 없어 입력받음."
+    },
+    {
+      "node": "KR:act:010513:20261209#178_2-2-2",
+      "status": "open_predicate",
+      "lean": [
+        "KR.Act_010513.Art_178_2.FictitiousTradeFacts",
+        "KR.Act_010513.Art_178_2.paragraphTwoItemTwo"
+      ],
+      "reason": "「시세에 부당한 영향을 주거나 줄 우려」의 판단 기준이 없어 입력받음."
+    },
+    {
+      "node": "KR:act:010513:20261209#178_2-2-3",
+      "status": "open_predicate",
+      "lean": [
+        "KR.Act_010513.Art_178_2.ConcertedTradeFacts",
+        "KR.Act_010513.Art_178_2.paragraphTwoItemThree"
+      ],
+      "reason": "「시세에 부당한 영향을 주거나 영향을 줄 우려」의 판단 기준이 없어 입력받음."
+    },
+    {
+      "node": "KR:act:010513:20261209#178_2-2-4",
+      "status": "open_predicate",
+      "lean": [
+        "KR.Act_010513.Art_178_2.RumorConductFacts",
+        "KR.Act_010513.Art_178_2.paragraphTwoItemFour"
+      ],
+      "reason": "「등」의 기타 행위 범위 및 「가격을 왜곡할 우려」의 판단 기준이 없어 입력받음."
+    },
+    {
+      "node": "KR:decree:010817:20261209#207_2-0",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_178_2.DecreeFacts",
+        "KR.Act_010513.Art_178_2.decreeException"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#207_2-0-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_178_2.PriorActFacts",
+        "KR.Act_010513.Art_178_2.qualifyingPriorAct",
+        "KR.Act_010513.Art_178_2.decreeCaseOne"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#207_2-0-1-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_178_2.priorActItemA"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#207_2-0-1-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_178_2.priorActItemB"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#207_2-0-1-3",
+      "status": "unlinked",
+      "lean": [],
+      "reason": "금융위원회가 정하여 고시하는 가목 또는 나목에 준하는 행위의 구체 목록이 범위 사본에 없음. 고시 해당 여부는 가목ㆍ나목 유사성까지 포함한 외부 입력으로만 남김."
+    },
+    {
+      "node": "KR:decree:010817:20261209#207_2-0-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_178_2.decreeCaseTwo"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#207_2-0-3",
+      "status": "open_predicate",
+      "lean": [
+        "KR.Act_010513.Art_178_2.decreeCaseThree"
+      ],
+      "reason": "「불가피하게」 및 「등」에 포함되는 정부 명령의 구체 판단 기준이 없어 해당 여부를 입력받음."
+    },
+    {
+      "node": "KR:decree:010817:20261209#207_2-0-4",
+      "status": "unlinked",
+      "lean": [],
+      "reason": "금융위원회가 정하여 고시하는 그 밖의 경우의 구체 내용이 범위 사본에 없음. 고시 해당 여부 및 투자자 보호ㆍ건전한 거래질서 저해 우려 없음은 별도 외부 입력으로 받음."
+    }
+  ],
+  "definitions": [
+    {
+      "lean_name": "KR.Act_010513.Art_178_2.ProductFacts",
+      "nodes": [
+        "KR:act:010513:20261209#178_2-1",
+        "KR:act:010513:20261209#178_2-2"
+      ],
+      "quote": "① 제1호에 해당하는 자는 제2호에 해당하는 정보를 증권시장에 상장된 증권(제174조제1항에 따른 상장예정법인등이 발행한 증권을 포함한다)이나 장내파생상품 또는 이를 기초자산으로 하는 파생상품(이를 모두 포괄하여 이하 이 항에서 \"지정 금융투자상품\"이라 한다)의 매매, 그 밖의 거래(이하 이 조에서 \"매매등\"이라 한다)에 이용하거나 타인에게 이용하게 하는 행위를 하여서는 아니 된다. 다만, 투자자 보호 및 건전한 시장질서를 해할 우려가 없는 행위로서 대통령령으로 정하는 경우 및 그 행위가 제173조의2제2항, 제174조 또는 제178조에 해당하는 경우는 제외한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178_2.designatedProduct",
+      "nodes": [
+        "KR:act:010513:20261209#178_2-1"
+      ],
+      "quote": "① 제1호에 해당하는 자는 제2호에 해당하는 정보를 증권시장에 상장된 증권(제174조제1항에 따른 상장예정법인등이 발행한 증권을 포함한다)이나 장내파생상품 또는 이를 기초자산으로 하는 파생상품(이를 모두 포괄하여 이하 이 항에서 \"지정 금융투자상품\"이라 한다)의 매매, 그 밖의 거래(이하 이 조에서 \"매매등\"이라 한다)에 이용하거나 타인에게 이용하게 하는 행위를 하여서는 아니 된다. 다만, 투자자 보호 및 건전한 시장질서를 해할 우려가 없는 행위로서 대통령령으로 정하는 경우 및 그 행위가 제173조의2제2항, 제174조 또는 제178조에 해당하는 경우는 제외한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178_2.paragraphTwoProduct",
+      "nodes": [
+        "KR:act:010513:20261209#178_2-2"
+      ],
+      "quote": "② 누구든지 상장증권 또는 장내파생상품에 관한 매매등과 관련하여 다음 각 호의 어느 하나에 해당하는 행위를 하여서는 아니 된다. 다만, 그 행위가 제176조 또는 제178조에 해당하는 경우는 제외한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178_2.InformationFacts",
+      "nodes": [
+        "KR:act:010513:20261209#178_2-1-2",
+        "KR:act:010513:20261209#178_2-1-2-1",
+        "KR:act:010513:20261209#178_2-1-2-2"
+      ],
+      "quote": "2. 다음 각 목의 모두에 해당하는 정보"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178_2.informationMateriality",
+      "nodes": [
+        "KR:act:010513:20261209#178_2-1-2-1"
+      ],
+      "quote": "가. 그 정보가 지정 금융투자상품의 매매등 여부 또는 매매등의 조건에 중대한 영향을 줄 가능성이 있을 것"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178_2.informationNonpublic",
+      "nodes": [
+        "KR:act:010513:20261209#178_2-1-2-2"
+      ],
+      "quote": "나. 그 정보가 투자자들이 알지 못하는 사실에 관한 정보로서 불특정 다수인이 알 수 있도록 공개되기 전일 것"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178_2.eligibleInformation",
+      "nodes": [
+        "KR:act:010513:20261209#178_2-1-2",
+        "KR:act:010513:20261209#178_2-1-2-1",
+        "KR:act:010513:20261209#178_2-1-2-2"
+      ],
+      "quote": "2. 다음 각 목의 모두에 해당하는 정보"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178_2.ActorFacts",
+      "nodes": [
+        "KR:act:010513:20261209#178_2-1-1",
+        "KR:act:010513:20261209#178_2-1-1-1",
+        "KR:act:010513:20261209#178_2-1-1-2",
+        "KR:act:010513:20261209#178_2-1-1-3",
+        "KR:act:010513:20261209#178_2-1-1-4"
+      ],
+      "quote": "1. 다음 각 목의 어느 하나에 해당하는 자"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178_2.actorItemA",
+      "nodes": [
+        "KR:act:010513:20261209#178_2-1-1-1"
+      ],
+      "quote": "가. 제174조 각 항 각 호의 어느 하나에 해당하는 자로부터 나온 미공개중요정보 또는 미공개정보인 정을 알면서 이를 받거나 전득(轉得)한 자"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178_2.actorItemB",
+      "nodes": [
+        "KR:act:010513:20261209#178_2-1-1-2",
+        "KR:act:010513:20261209#178_2-1-2"
+      ],
+      "quote": "나. 자신의 직무와 관련하여 제2호에 해당하는 정보(이하 이 호에서 \"정보\"라 한다)를 생산하거나 알게 된 자"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178_2.actorItemC",
+      "nodes": [
+        "KR:act:010513:20261209#178_2-1-1-3",
+        "KR:act:010513:20261209#178_2-1-2"
+      ],
+      "quote": "다. 해킹, 절취(竊取), 기망(欺罔), 협박, 그 밖의 부정한 방법으로 정보를 알게 된 자"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178_2.actorItemD",
+      "nodes": [
+        "KR:act:010513:20261209#178_2-1-1-4",
+        "KR:act:010513:20261209#178_2-1-2"
+      ],
+      "quote": "라. 나목 또는 다목의 어느 하나에 해당하는 자로부터 나온 정보인 정을 알면서 이를 받거나 전득한 자"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178_2.eligibleActor",
+      "nodes": [
+        "KR:act:010513:20261209#178_2-1-1",
+        "KR:act:010513:20261209#178_2-1-1-1",
+        "KR:act:010513:20261209#178_2-1-1-2",
+        "KR:act:010513:20261209#178_2-1-1-3",
+        "KR:act:010513:20261209#178_2-1-1-4"
+      ],
+      "quote": "1. 다음 각 목의 어느 하나에 해당하는 자"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178_2.PriorActFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#207_2-0-1",
+        "KR:decree:010817:20261209#207_2-0-1-1",
+        "KR:decree:010817:20261209#207_2-0-1-2",
+        "KR:decree:010817:20261209#207_2-0-1-3",
+        "KR:decree:010817:20261209#207_2-0-2"
+      ],
+      "quote": "1. 법 제178조의2제1항제1호가목에 해당하는 자가 미공개중요정보 또는 미공개정보(법 제174조제2항 각 호 외의 부분 본문 또는 같은 조 제3항 각 호 외의 부분 본문에 따른 각 미공개정보를 말한다. 이하 같다)를 알게 되기 전에 다음 각 목의 어느 하나에 해당하는 행위를 함으로써 그에 따른 권리를 행사하거나 의무를 이행하기 위하여 지정 금융투자상품(법 제178조의2제1항 각 호 외의 부분 본문에 따른 지정 금융투자상품을 말한다. 이하 이 조에서 같다)의 매매, 그 밖의 거래(이하 이 조에서 \"매매등\"이라 한다)를 하는 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178_2.priorActItemA",
+      "nodes": [
+        "KR:decree:010817:20261209#207_2-0-1-1"
+      ],
+      "quote": "가. 지정 금융투자상품에 관한 계약을 체결하는 행위"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178_2.priorActItemB",
+      "nodes": [
+        "KR:decree:010817:20261209#207_2-0-1-2"
+      ],
+      "quote": "나. 투자매매업자 또는 투자중개업자에게 지정 금융투자상품의 매매등에 관한 청약 또는 주문을 제출하는 행위"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178_2.qualifyingPriorAct",
+      "nodes": [
+        "KR:decree:010817:20261209#207_2-0-1",
+        "KR:decree:010817:20261209#207_2-0-1-1",
+        "KR:decree:010817:20261209#207_2-0-1-2",
+        "KR:decree:010817:20261209#207_2-0-1-3",
+        "KR:decree:010817:20261209#207_2-0-2"
+      ],
+      "quote": "1. 법 제178조의2제1항제1호가목에 해당하는 자가 미공개중요정보 또는 미공개정보(법 제174조제2항 각 호 외의 부분 본문 또는 같은 조 제3항 각 호 외의 부분 본문에 따른 각 미공개정보를 말한다. 이하 같다)를 알게 되기 전에 다음 각 목의 어느 하나에 해당하는 행위를 함으로써 그에 따른 권리를 행사하거나 의무를 이행하기 위하여 지정 금융투자상품(법 제178조의2제1항 각 호 외의 부분 본문에 따른 지정 금융투자상품을 말한다. 이하 이 조에서 같다)의 매매, 그 밖의 거래(이하 이 조에서 \"매매등\"이라 한다)를 하는 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178_2.DecreeFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#207_2-0",
+        "KR:decree:010817:20261209#207_2-0-1",
+        "KR:decree:010817:20261209#207_2-0-2",
+        "KR:decree:010817:20261209#207_2-0-3",
+        "KR:decree:010817:20261209#207_2-0-4"
+      ],
+      "quote": "법 제178조의2제1항 각 호 외의 부분 단서에서 \"대통령령으로 정하는 경우\"란 다음 각 호의 어느 하나에 해당하는 경우를 말한다. <개정 2024.1.9>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178_2.decreeCaseOne",
+      "nodes": [
+        "KR:decree:010817:20261209#207_2-0-1",
+        "KR:decree:010817:20261209#207_2-0-1-1",
+        "KR:decree:010817:20261209#207_2-0-1-2",
+        "KR:decree:010817:20261209#207_2-0-1-3"
+      ],
+      "quote": "1. 법 제178조의2제1항제1호가목에 해당하는 자가 미공개중요정보 또는 미공개정보(법 제174조제2항 각 호 외의 부분 본문 또는 같은 조 제3항 각 호 외의 부분 본문에 따른 각 미공개정보를 말한다. 이하 같다)를 알게 되기 전에 다음 각 목의 어느 하나에 해당하는 행위를 함으로써 그에 따른 권리를 행사하거나 의무를 이행하기 위하여 지정 금융투자상품(법 제178조의2제1항 각 호 외의 부분 본문에 따른 지정 금융투자상품을 말한다. 이하 이 조에서 같다)의 매매, 그 밖의 거래(이하 이 조에서 \"매매등\"이라 한다)를 하는 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178_2.decreeCaseTwo",
+      "nodes": [
+        "KR:decree:010817:20261209#207_2-0-2",
+        "KR:decree:010817:20261209#207_2-0-1-1",
+        "KR:decree:010817:20261209#207_2-0-1-2",
+        "KR:decree:010817:20261209#207_2-0-1-3",
+        "KR:act:010513:20261209#178_2-1-1-2",
+        "KR:act:010513:20261209#178_2-1-1-3",
+        "KR:act:010513:20261209#178_2-1-1-4"
+      ],
+      "quote": "2. 법 제178조의2제1항제1호나목부터 라목까지의 규정에 해당하는 자가 법 제178조의2제1항제2호에 해당하는 정보를 생산하거나 그러한 정보를 알게 되기 전에 제1호 각 목에 해당하는 행위를 함으로써 그에 따른 권리를 행사하거나 의무를 이행하기 위하여 지정 금융투자상품의 매매등을 하는 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178_2.decreeCaseThree",
+      "nodes": [
+        "KR:decree:010817:20261209#207_2-0-3"
+      ],
+      "quote": "3. 법령 또는 정부의 시정명령ㆍ중지명령 등에 따라 불가피하게 지정 금융투자상품의 매매등을 하는 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178_2.decreeException",
+      "nodes": [
+        "KR:decree:010817:20261209#207_2-0",
+        "KR:decree:010817:20261209#207_2-0-1",
+        "KR:decree:010817:20261209#207_2-0-2",
+        "KR:decree:010817:20261209#207_2-0-3",
+        "KR:decree:010817:20261209#207_2-0-4"
+      ],
+      "quote": "법 제178조의2제1항 각 호 외의 부분 단서에서 \"대통령령으로 정하는 경우\"란 다음 각 호의 어느 하나에 해당하는 경우를 말한다. <개정 2024.1.9>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178_2.ParagraphOneFacts",
+      "nodes": [
+        "KR:act:010513:20261209#178_2-1"
+      ],
+      "quote": "① 제1호에 해당하는 자는 제2호에 해당하는 정보를 증권시장에 상장된 증권(제174조제1항에 따른 상장예정법인등이 발행한 증권을 포함한다)이나 장내파생상품 또는 이를 기초자산으로 하는 파생상품(이를 모두 포괄하여 이하 이 항에서 \"지정 금융투자상품\"이라 한다)의 매매, 그 밖의 거래(이하 이 조에서 \"매매등\"이라 한다)에 이용하거나 타인에게 이용하게 하는 행위를 하여서는 아니 된다. 다만, 투자자 보호 및 건전한 시장질서를 해할 우려가 없는 행위로서 대통령령으로 정하는 경우 및 그 행위가 제173조의2제2항, 제174조 또는 제178조에 해당하는 경우는 제외한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178_2.paragraphOneExcluded",
+      "nodes": [
+        "KR:act:010513:20261209#178_2-1",
+        "KR:decree:010817:20261209#207_2-0"
+      ],
+      "quote": "① 제1호에 해당하는 자는 제2호에 해당하는 정보를 증권시장에 상장된 증권(제174조제1항에 따른 상장예정법인등이 발행한 증권을 포함한다)이나 장내파생상품 또는 이를 기초자산으로 하는 파생상품(이를 모두 포괄하여 이하 이 항에서 \"지정 금융투자상품\"이라 한다)의 매매, 그 밖의 거래(이하 이 조에서 \"매매등\"이라 한다)에 이용하거나 타인에게 이용하게 하는 행위를 하여서는 아니 된다. 다만, 투자자 보호 및 건전한 시장질서를 해할 우려가 없는 행위로서 대통령령으로 정하는 경우 및 그 행위가 제173조의2제2항, 제174조 또는 제178조에 해당하는 경우는 제외한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178_2.paragraphOneRequirements",
+      "nodes": [
+        "KR:act:010513:20261209#178_2-1",
+        "KR:act:010513:20261209#178_2-1-1",
+        "KR:act:010513:20261209#178_2-1-2",
+        "KR:decree:010817:20261209#207_2-0"
+      ],
+      "quote": "① 제1호에 해당하는 자는 제2호에 해당하는 정보를 증권시장에 상장된 증권(제174조제1항에 따른 상장예정법인등이 발행한 증권을 포함한다)이나 장내파생상품 또는 이를 기초자산으로 하는 파생상품(이를 모두 포괄하여 이하 이 항에서 \"지정 금융투자상품\"이라 한다)의 매매, 그 밖의 거래(이하 이 조에서 \"매매등\"이라 한다)에 이용하거나 타인에게 이용하게 하는 행위를 하여서는 아니 된다. 다만, 투자자 보호 및 건전한 시장질서를 해할 우려가 없는 행위로서 대통령령으로 정하는 경우 및 그 행위가 제173조의2제2항, 제174조 또는 제178조에 해당하는 경우는 제외한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178_2.OrderConductFacts",
+      "nodes": [
+        "KR:act:010513:20261209#178_2-2-1"
+      ],
+      "quote": "1. 거래 성립 가능성이 희박한 호가를 대량으로 제출하거나 호가를 제출한 후 해당 호가를 반복적으로 정정ㆍ취소하여 시세에 부당한 영향을 주거나 줄 우려가 있는 행위"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178_2.paragraphTwoItemOne",
+      "nodes": [
+        "KR:act:010513:20261209#178_2-2-1"
+      ],
+      "quote": "1. 거래 성립 가능성이 희박한 호가를 대량으로 제출하거나 호가를 제출한 후 해당 호가를 반복적으로 정정ㆍ취소하여 시세에 부당한 영향을 주거나 줄 우려가 있는 행위"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178_2.FictitiousTradeFacts",
+      "nodes": [
+        "KR:act:010513:20261209#178_2-2-2"
+      ],
+      "quote": "2. 권리의 이전을 목적으로 하지 아니함에도 불구하고 거짓으로 꾸민 매매를 하여 시세에 부당한 영향을 주거나 줄 우려가 있는 행위"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178_2.paragraphTwoItemTwo",
+      "nodes": [
+        "KR:act:010513:20261209#178_2-2-2"
+      ],
+      "quote": "2. 권리의 이전을 목적으로 하지 아니함에도 불구하고 거짓으로 꾸민 매매를 하여 시세에 부당한 영향을 주거나 줄 우려가 있는 행위"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178_2.ConcertedTradeFacts",
+      "nodes": [
+        "KR:act:010513:20261209#178_2-2-3"
+      ],
+      "quote": "3. 손익이전 또는 조세회피 목적으로 자기가 매매하는 것과 같은 시기에 그와 같은 가격 또는 약정수치로 타인이 그 상장증권 또는 장내파생상품을 매수할 것을 사전에 그 자와 서로 짠 후 매매를 하여 시세에 부당한 영향을 주거나 영향을 줄 우려가 있는 행위"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178_2.paragraphTwoItemThree",
+      "nodes": [
+        "KR:act:010513:20261209#178_2-2-3"
+      ],
+      "quote": "3. 손익이전 또는 조세회피 목적으로 자기가 매매하는 것과 같은 시기에 그와 같은 가격 또는 약정수치로 타인이 그 상장증권 또는 장내파생상품을 매수할 것을 사전에 그 자와 서로 짠 후 매매를 하여 시세에 부당한 영향을 주거나 영향을 줄 우려가 있는 행위"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178_2.RumorConductFacts",
+      "nodes": [
+        "KR:act:010513:20261209#178_2-2-4"
+      ],
+      "quote": "4. 풍문을 유포하거나 거짓으로 계책을 꾸미는 등으로 상장증권 또는 장내파생상품의 수요ㆍ공급 상황이나 그 가격에 대하여 타인에게 잘못된 판단이나 오해를 유발하거나 상장증권 또는 장내파생상품의 가격을 왜곡할 우려가 있는 행위"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178_2.paragraphTwoItemFour",
+      "nodes": [
+        "KR:act:010513:20261209#178_2-2-4"
+      ],
+      "quote": "4. 풍문을 유포하거나 거짓으로 계책을 꾸미는 등으로 상장증권 또는 장내파생상품의 수요ㆍ공급 상황이나 그 가격에 대하여 타인에게 잘못된 판단이나 오해를 유발하거나 상장증권 또는 장내파생상품의 가격을 왜곡할 우려가 있는 행위"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178_2.ParagraphTwoFacts",
+      "nodes": [
+        "KR:act:010513:20261209#178_2-2"
+      ],
+      "quote": "② 누구든지 상장증권 또는 장내파생상품에 관한 매매등과 관련하여 다음 각 호의 어느 하나에 해당하는 행위를 하여서는 아니 된다. 다만, 그 행위가 제176조 또는 제178조에 해당하는 경우는 제외한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178_2.paragraphTwoRequirements",
+      "nodes": [
+        "KR:act:010513:20261209#178_2-2",
+        "KR:act:010513:20261209#178_2-2-1",
+        "KR:act:010513:20261209#178_2-2-2",
+        "KR:act:010513:20261209#178_2-2-3",
+        "KR:act:010513:20261209#178_2-2-4"
+      ],
+      "quote": "② 누구든지 상장증권 또는 장내파생상품에 관한 매매등과 관련하여 다음 각 호의 어느 하나에 해당하는 행위를 하여서는 아니 된다. 다만, 그 행위가 제176조 또는 제178조에 해당하는 경우는 제외한다."
+    }
+  ],
+  "assumptions": [
+    {
+      "lean_name": "KR.Act_010513.Art_178_2.designatedProduct",
+      "node": "KR:act:010513:20261209#178_2-1",
+      "what": "「이를 기초자산으로 하는 파생상품」의 「이를」은 앞의 상장증권(상장예정법인등 발행 증권 포함) 및 장내파생상품을 받는 것으로 두었음. 제2항에는 제1항의 상장예정 증권ㆍ기초자산 파생상품 확장을 적용하지 않음."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178_2.paragraphOneExcluded",
+      "node": "KR:act:010513:20261209#178_2-1",
+      "what": "단서의 「및 … 경우는 제외한다」를 시행령상 예외와 타 조문 해당 예외를 병렬로 열거한 것으로 두고, 전자 내부의 투자자 보호 및 건전한 시장질서에 대한 무위험 요건과 시행령 해당 여부는 함께 요구함."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178_2.actorItemA",
+      "node": "KR:act:010513:20261209#178_2-1-1-1",
+      "what": "「인 정을 알면서」는 출처와 미공개정보 성격을 알고 수령 또는 전득한 것으로 입력받음."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178_2.actorItemD",
+      "node": "KR:act:010513:20261209#178_2-1-1-4",
+      "what": "「인 정을 알면서」는 나목 또는 다목에 해당하는 자가 정보의 출처임을 알고 수령 또는 전득한 것으로 입력받음. 정보ㆍ출처ㆍ거래는 같은 대상에 관한 사실을 받음."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178_2.decreeCaseOne",
+      "node": "KR:decree:010817:20261209#207_2-0-1",
+      "what": "선행 행위의 종류, 정보 인지 전 여부와 그 행위에서 비롯된 권리 또는 의무를 같은 선행 행위에 관한 사실로 받음."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178_2.decreeCaseTwo",
+      "node": "KR:decree:010817:20261209#207_2-0-2",
+      "what": "생산하거나 알게 되기 전이라는 시간관계는 해당 정보 취득 경로에 따라 같은 선행 행위에 대한 사실로 받음."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178_2.paragraphTwoItemOne",
+      "node": "KR:act:010513:20261209#178_2-2-1",
+      "what": "호가 대량 제출 또는 제출 후 해당 호가의 반복 정정ㆍ취소 양쪽에 시세 부당 영향 또는 그 우려 요건을 공통 적용함."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178_2.paragraphTwoItemThree",
+      "node": "KR:act:010513:20261209#178_2-2-3",
+      "what": "동일 시기 및 동일 가격 또는 약정수치는 사전 합의 내용에 관한 사실로 받고, 타인의 매수 합의와 자기의 합의 후 매매를 구별함."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178_2.RumorConductFacts",
+      "node": "KR:act:010513:20261209#178_2-2-4",
+      "what": "원문 「타인에게 잘못된 판단이나 오해를 유발」의 「타인에게」를 입력 칸 이름(therebyCausedWrongJudgmentOfOthers…, therebyCausedMisunderstandingOfOthers…)에 담았다. 잘못된 판단·오해를 하는 쪽이 타인이라는 사실은 그 칸의 입력 뜻에 든다(T3 표본 검수에서 칸 이름에 대상이 빠졌다는 지적을 받고 고침)."
+    }
+  ],
+  "numbers_not_from_text": [],
+  "review_queue": [],
+  "test_inputs": [],
+  "field_spans": [
+    {
+      "field": "ProductFacts.listedSecurity",
+      "node": "KR:act:010513:20261209#178_2-1",
+      "span": "증권시장에 상장된 증권(제174조제1항에 따른 상장예정법인등이 발행한 증권을 포함한다)"
+    },
+    {
+      "field": "ProductFacts.listedSecurity",
+      "node": "KR:act:010513:20261209#178_2-2",
+      "span": "상장증권"
+    },
+    {
+      "field": "ProductFacts.securityIssuedByPlannedListingEntityEtcUnderArticle174Para1",
+      "node": "KR:act:010513:20261209#178_2-1",
+      "span": "제174조제1항에 따른 상장예정법인등이 발행한 증권"
+    },
+    {
+      "field": "ProductFacts.exchangeTradedDerivative",
+      "node": "KR:act:010513:20261209#178_2-1",
+      "span": "장내파생상품"
+    },
+    {
+      "field": "ProductFacts.exchangeTradedDerivative",
+      "node": "KR:act:010513:20261209#178_2-2",
+      "span": "장내파생상품"
+    },
+    {
+      "field": "ProductFacts.derivativeUnderlyingListedSecurityOrSecurityIssuedByPlannedListingEntityEtc",
+      "node": "KR:act:010513:20261209#178_2-1",
+      "span": "증권시장에 상장된 증권(제174조제1항에 따른 상장예정법인등이 발행한 증권을 포함한다)이나 장내파생상품 또는 이를 기초자산으로 하는 파생상품"
+    },
+    {
+      "field": "ProductFacts.derivativeUnderlyingExchangeTradedDerivative",
+      "node": "KR:act:010513:20261209#178_2-1",
+      "span": "증권시장에 상장된 증권(제174조제1항에 따른 상장예정법인등이 발행한 증권을 포함한다)이나 장내파생상품 또는 이를 기초자산으로 하는 파생상품"
+    },
+    {
+      "field": "InformationFacts.possibleMaterialEffectOnDecisionWhetherToTradeDesignatedProduct",
+      "node": "KR:act:010513:20261209#178_2-1-2-1",
+      "span": "그 정보가 지정 금융투자상품의 매매등 여부 또는 매매등의 조건에 중대한 영향을 줄 가능성이 있을 것"
+    },
+    {
+      "field": "InformationFacts.possibleMaterialEffectOnTermsOfDesignatedProductTrade",
+      "node": "KR:act:010513:20261209#178_2-1-2-1",
+      "span": "그 정보가 지정 금융투자상품의 매매등 여부 또는 매매등의 조건에 중대한 영향을 줄 가능성이 있을 것"
+    },
+    {
+      "field": "InformationFacts.factUnknownToInvestors",
+      "node": "KR:act:010513:20261209#178_2-1-2-2",
+      "span": "투자자들이 알지 못하는 사실에 관한 정보"
+    },
+    {
+      "field": "InformationFacts.beforeDisclosureAccessibleToUnspecifiedMany",
+      "node": "KR:act:010513:20261209#178_2-1-2-2",
+      "span": "불특정 다수인이 알 수 있도록 공개되기 전일 것"
+    },
+    {
+      "field": "ActorFacts.fromPersonUnderAnyItemOfArticle174",
+      "node": "KR:act:010513:20261209#178_2-1-1-1",
+      "span": "제174조 각 항 각 호의 어느 하나에 해당하는 자로부터 나온 미공개중요정보 또는 미공개정보"
+    },
+    {
+      "field": "ActorFacts.isUndisclosedMaterialInformation",
+      "node": "KR:act:010513:20261209#178_2-1-1-1",
+      "span": "제174조 각 항 각 호의 어느 하나에 해당하는 자로부터 나온 미공개중요정보 또는 미공개정보"
+    },
+    {
+      "field": "ActorFacts.isUndisclosedInformation",
+      "node": "KR:act:010513:20261209#178_2-1-1-1",
+      "span": "제174조 각 항 각 호의 어느 하나에 해당하는 자로부터 나온 미공개중요정보 또는 미공개정보"
+    },
+    {
+      "field": "ActorFacts.knowsThatOriginAndNature",
+      "node": "KR:act:010513:20261209#178_2-1-1-1",
+      "span": "제174조 각 항 각 호의 어느 하나에 해당하는 자로부터 나온 미공개중요정보 또는 미공개정보인 정을 알면서"
+    },
+    {
+      "field": "ActorFacts.knowsThatOriginAndNature",
+      "node": "KR:act:010513:20261209#178_2-1-1-4",
+      "span": "나목 또는 다목의 어느 하나에 해당하는 자로부터 나온 정보인 정을 알면서"
+    },
+    {
+      "field": "ActorFacts.received",
+      "node": "KR:act:010513:20261209#178_2-1-1-1",
+      "span": "제174조 각 항 각 호의 어느 하나에 해당하는 자로부터 나온 미공개중요정보 또는 미공개정보인 정을 알면서 이를 받거나 전득(轉得)한 자"
+    },
+    {
+      "field": "ActorFacts.received",
+      "node": "KR:act:010513:20261209#178_2-1-1-4",
+      "span": "나목 또는 다목의 어느 하나에 해당하는 자로부터 나온 정보인 정을 알면서 이를 받거나 전득한 자"
+    },
+    {
+      "field": "ActorFacts.acquiredIndirectly",
+      "node": "KR:act:010513:20261209#178_2-1-1-1",
+      "span": "제174조 각 항 각 호의 어느 하나에 해당하는 자로부터 나온 미공개중요정보 또는 미공개정보인 정을 알면서 이를 받거나 전득(轉得)한 자"
+    },
+    {
+      "field": "ActorFacts.acquiredIndirectly",
+      "node": "KR:act:010513:20261209#178_2-1-1-4",
+      "span": "나목 또는 다목의 어느 하나에 해당하는 자로부터 나온 정보인 정을 알면서 이를 받거나 전득한 자"
+    },
+    {
+      "field": "ActorFacts.relatedToOwnDuties",
+      "node": "KR:act:010513:20261209#178_2-1-1-2",
+      "span": "자신의 직무와 관련하여"
+    },
+    {
+      "field": "ActorFacts.producedInformation",
+      "node": "KR:act:010513:20261209#178_2-1-1-2",
+      "span": "자신의 직무와 관련하여 제2호에 해당하는 정보(이하 이 호에서 \"정보\"라 한다)를 생산하거나 알게 된 자"
+    },
+    {
+      "field": "ActorFacts.learnedInformation",
+      "node": "KR:act:010513:20261209#178_2-1-1-2",
+      "span": "자신의 직무와 관련하여 제2호에 해당하는 정보(이하 이 호에서 \"정보\"라 한다)를 생산하거나 알게 된 자"
+    },
+    {
+      "field": "ActorFacts.learnedByHacking",
+      "node": "KR:act:010513:20261209#178_2-1-1-3",
+      "span": "해킹, 절취(竊取), 기망(欺罔), 협박, 그 밖의 부정한 방법으로 정보를 알게 된 자"
+    },
+    {
+      "field": "ActorFacts.learnedByTheft",
+      "node": "KR:act:010513:20261209#178_2-1-1-3",
+      "span": "해킹, 절취(竊取), 기망(欺罔), 협박, 그 밖의 부정한 방법으로 정보를 알게 된 자"
+    },
+    {
+      "field": "ActorFacts.learnedByDeception",
+      "node": "KR:act:010513:20261209#178_2-1-1-3",
+      "span": "해킹, 절취(竊取), 기망(欺罔), 협박, 그 밖의 부정한 방법으로 정보를 알게 된 자"
+    },
+    {
+      "field": "ActorFacts.learnedByThreat",
+      "node": "KR:act:010513:20261209#178_2-1-1-3",
+      "span": "해킹, 절취(竊取), 기망(欺罔), 협박, 그 밖의 부정한 방법으로 정보를 알게 된 자"
+    },
+    {
+      "field": "ActorFacts.learnedByOtherImproperMeans",
+      "node": "KR:act:010513:20261209#178_2-1-1-3",
+      "span": "해킹, 절취(竊取), 기망(欺罔), 협박, 그 밖의 부정한 방법으로 정보를 알게 된 자"
+    },
+    {
+      "field": "ActorFacts.fromPersonUnderItemB",
+      "node": "KR:act:010513:20261209#178_2-1-1-4",
+      "span": "나목 또는 다목의 어느 하나에 해당하는 자로부터 나온 정보"
+    },
+    {
+      "field": "ActorFacts.fromPersonUnderItemB",
+      "node": "KR:act:010513:20261209#178_2-1-1-2",
+      "span": "자신의 직무와 관련하여 제2호에 해당하는 정보(이하 이 호에서 \"정보\"라 한다)를 생산하거나 알게 된 자"
+    },
+    {
+      "field": "ActorFacts.fromPersonUnderItemC",
+      "node": "KR:act:010513:20261209#178_2-1-1-4",
+      "span": "나목 또는 다목의 어느 하나에 해당하는 자로부터 나온 정보"
+    },
+    {
+      "field": "ActorFacts.fromPersonUnderItemC",
+      "node": "KR:act:010513:20261209#178_2-1-1-3",
+      "span": "해킹, 절취(竊取), 기망(欺罔), 협박, 그 밖의 부정한 방법으로 정보를 알게 된 자"
+    },
+    {
+      "field": "PriorActFacts.concludedContractForDesignatedProduct",
+      "node": "KR:decree:010817:20261209#207_2-0-1-1",
+      "span": "지정 금융투자상품에 관한 계약을 체결하는 행위"
+    },
+    {
+      "field": "PriorActFacts.submittedApplicationForDesignatedProductTrade",
+      "node": "KR:decree:010817:20261209#207_2-0-1-2",
+      "span": "투자매매업자 또는 투자중개업자에게 지정 금융투자상품의 매매등에 관한 청약 또는 주문을 제출하는 행위"
+    },
+    {
+      "field": "PriorActFacts.submittedOrderForDesignatedProductTrade",
+      "node": "KR:decree:010817:20261209#207_2-0-1-2",
+      "span": "투자매매업자 또는 투자중개업자에게 지정 금융투자상품의 매매등에 관한 청약 또는 주문을 제출하는 행위"
+    },
+    {
+      "field": "PriorActFacts.submittedToInvestmentDealer",
+      "node": "KR:decree:010817:20261209#207_2-0-1-2",
+      "span": "투자매매업자 또는 투자중개업자에게 지정 금융투자상품의 매매등에 관한 청약 또는 주문을 제출하는 행위"
+    },
+    {
+      "field": "PriorActFacts.submittedToInvestmentBroker",
+      "node": "KR:decree:010817:20261209#207_2-0-1-2",
+      "span": "투자매매업자 또는 투자중개업자에게 지정 금융투자상품의 매매등에 관한 청약 또는 주문을 제출하는 행위"
+    },
+    {
+      "field": "PriorActFacts.actAnalogousToItemAOrBAndDesignatedByFscNotice",
+      "node": "KR:decree:010817:20261209#207_2-0-1-3",
+      "span": "가목 또는 나목에 준하는 행위로서 금융위원회가 정하여 고시하는 행위"
+    },
+    {
+      "field": "PriorActFacts.actBeforeLearningUndisclosedMaterialInformationOrArticle174Para2Or3UndisclosedInformation",
+      "node": "KR:decree:010817:20261209#207_2-0-1",
+      "span": "법 제178조의2제1항제1호가목에 해당하는 자가 미공개중요정보 또는 미공개정보(법 제174조제2항 각 호 외의 부분 본문 또는 같은 조 제3항 각 호 외의 부분 본문에 따른 각 미공개정보를 말한다. 이하 같다)를 알게 되기 전에 다음 각 목의 어느 하나에 해당하는 행위를 함으로써"
+    },
+    {
+      "field": "PriorActFacts.actBeforeProducingOrLearningItem2Information",
+      "node": "KR:decree:010817:20261209#207_2-0-2",
+      "span": "법 제178조의2제1항제1호나목부터 라목까지의 규정에 해당하는 자가 법 제178조의2제1항제2호에 해당하는 정보를 생산하거나 그러한 정보를 알게 되기 전에 제1호 각 목에 해당하는 행위를 함으로써"
+    },
+    {
+      "field": "PriorActFacts.tradeToExerciseRightsArisingFromPriorAct",
+      "node": "KR:decree:010817:20261209#207_2-0-1",
+      "span": "다음 각 목의 어느 하나에 해당하는 행위를 함으로써 그에 따른 권리를 행사하거나 의무를 이행하기 위하여 지정 금융투자상품(법 제178조의2제1항 각 호 외의 부분 본문에 따른 지정 금융투자상품을 말한다. 이하 이 조에서 같다)의 매매, 그 밖의 거래(이하 이 조에서 \"매매등\"이라 한다)를 하는 경우"
+    },
+    {
+      "field": "PriorActFacts.tradeToExerciseRightsArisingFromPriorAct",
+      "node": "KR:decree:010817:20261209#207_2-0-2",
+      "span": "제1호 각 목에 해당하는 행위를 함으로써 그에 따른 권리를 행사하거나 의무를 이행하기 위하여 지정 금융투자상품의 매매등을 하는 경우"
+    },
+    {
+      "field": "PriorActFacts.tradeToFulfillObligationsArisingFromPriorAct",
+      "node": "KR:decree:010817:20261209#207_2-0-1",
+      "span": "다음 각 목의 어느 하나에 해당하는 행위를 함으로써 그에 따른 권리를 행사하거나 의무를 이행하기 위하여 지정 금융투자상품(법 제178조의2제1항 각 호 외의 부분 본문에 따른 지정 금융투자상품을 말한다. 이하 이 조에서 같다)의 매매, 그 밖의 거래(이하 이 조에서 \"매매등\"이라 한다)를 하는 경우"
+    },
+    {
+      "field": "PriorActFacts.tradeToFulfillObligationsArisingFromPriorAct",
+      "node": "KR:decree:010817:20261209#207_2-0-2",
+      "span": "제1호 각 목에 해당하는 행위를 함으로써 그에 따른 권리를 행사하거나 의무를 이행하기 위하여 지정 금융투자상품의 매매등을 하는 경우"
+    },
+    {
+      "field": "DecreeFacts.madeTradeOfDesignatedProduct",
+      "node": "KR:decree:010817:20261209#207_2-0-1",
+      "span": "지정 금융투자상품(법 제178조의2제1항 각 호 외의 부분 본문에 따른 지정 금융투자상품을 말한다. 이하 이 조에서 같다)의 매매, 그 밖의 거래(이하 이 조에서 \"매매등\"이라 한다)를 하는 경우"
+    },
+    {
+      "field": "DecreeFacts.madeTradeOfDesignatedProduct",
+      "node": "KR:decree:010817:20261209#207_2-0-2",
+      "span": "지정 금융투자상품의 매매등을 하는 경우"
+    },
+    {
+      "field": "DecreeFacts.madeTradeOfDesignatedProduct",
+      "node": "KR:decree:010817:20261209#207_2-0-3",
+      "span": "지정 금융투자상품의 매매등을 하는 경우"
+    },
+    {
+      "field": "DecreeFacts.pursuantToLawOrRegulation",
+      "node": "KR:decree:010817:20261209#207_2-0-3",
+      "span": "법령 또는 정부의 시정명령ㆍ중지명령 등에 따라"
+    },
+    {
+      "field": "DecreeFacts.pursuantToGovernmentCorrectionOrder",
+      "node": "KR:decree:010817:20261209#207_2-0-3",
+      "span": "정부의 시정명령ㆍ중지명령 등에 따라"
+    },
+    {
+      "field": "DecreeFacts.pursuantToGovernmentStopOrder",
+      "node": "KR:decree:010817:20261209#207_2-0-3",
+      "span": "정부의 시정명령ㆍ중지명령 등에 따라"
+    },
+    {
+      "field": "DecreeFacts.pursuantToSimilarGovernmentOrder",
+      "node": "KR:decree:010817:20261209#207_2-0-3",
+      "span": "정부의 시정명령ㆍ중지명령 등에 따라"
+    },
+    {
+      "field": "DecreeFacts.unavoidableTrade",
+      "node": "KR:decree:010817:20261209#207_2-0-3",
+      "span": "불가피하게 지정 금융투자상품의 매매등을 하는 경우"
+    },
+    {
+      "field": "DecreeFacts.noRiskToInvestorProtection",
+      "node": "KR:act:010513:20261209#178_2-1",
+      "span": "투자자 보호 및 건전한 시장질서를 해할 우려가 없는 행위"
+    },
+    {
+      "field": "DecreeFacts.noRiskToInvestorProtection",
+      "node": "KR:decree:010817:20261209#207_2-0-4",
+      "span": "투자자 보호 및 건전한 거래질서를 저해할 우려가 없는 경우"
+    },
+    {
+      "field": "DecreeFacts.noRiskToSoundTradingOrder",
+      "node": "KR:decree:010817:20261209#207_2-0-4",
+      "span": "투자자 보호 및 건전한 거래질서를 저해할 우려가 없는 경우"
+    },
+    {
+      "field": "DecreeFacts.otherCaseDesignatedByFscNotice",
+      "node": "KR:decree:010817:20261209#207_2-0-4",
+      "span": "그 밖에 투자자 보호 및 건전한 거래질서를 저해할 우려가 없는 경우로서 금융위원회가 정하여 고시하는 경우"
+    },
+    {
+      "field": "ParagraphOneFacts.usesInformationInTradeOfDesignatedProduct",
+      "node": "KR:act:010513:20261209#178_2-1",
+      "span": "제2호에 해당하는 정보를 증권시장에 상장된 증권(제174조제1항에 따른 상장예정법인등이 발행한 증권을 포함한다)이나 장내파생상품 또는 이를 기초자산으로 하는 파생상품(이를 모두 포괄하여 이하 이 항에서 \"지정 금융투자상품\"이라 한다)의 매매, 그 밖의 거래(이하 이 조에서 \"매매등\"이라 한다)에 이용하거나 타인에게 이용하게 하는 행위"
+    },
+    {
+      "field": "ParagraphOneFacts.causesAnotherToUseInformationInTradeOfDesignatedProduct",
+      "node": "KR:act:010513:20261209#178_2-1",
+      "span": "제2호에 해당하는 정보를 증권시장에 상장된 증권(제174조제1항에 따른 상장예정법인등이 발행한 증권을 포함한다)이나 장내파생상품 또는 이를 기초자산으로 하는 파생상품(이를 모두 포괄하여 이하 이 항에서 \"지정 금융투자상품\"이라 한다)의 매매, 그 밖의 거래(이하 이 조에서 \"매매등\"이라 한다)에 이용하거나 타인에게 이용하게 하는 행위"
+    },
+    {
+      "field": "ParagraphOneFacts.noRiskToSoundMarketOrder",
+      "node": "KR:act:010513:20261209#178_2-1",
+      "span": "투자자 보호 및 건전한 시장질서를 해할 우려가 없는 행위"
+    },
+    {
+      "field": "ParagraphOneFacts.conductFallsUnderArticle173_2Para2",
+      "node": "KR:act:010513:20261209#178_2-1",
+      "span": "그 행위가 제173조의2제2항, 제174조 또는 제178조에 해당하는 경우"
+    },
+    {
+      "field": "ParagraphOneFacts.conductFallsUnderArticle174",
+      "node": "KR:act:010513:20261209#178_2-1",
+      "span": "그 행위가 제173조의2제2항, 제174조 또는 제178조에 해당하는 경우"
+    },
+    {
+      "field": "ParagraphOneFacts.conductFallsUnderArticle178",
+      "node": "KR:act:010513:20261209#178_2-1",
+      "span": "그 행위가 제173조의2제2항, 제174조 또는 제178조에 해당하는 경우"
+    },
+    {
+      "field": "OrderConductFacts.bulkSubmittedOrders",
+      "node": "KR:act:010513:20261209#178_2-2-1",
+      "span": "거래 성립 가능성이 희박한 호가를 대량으로 제출하거나"
+    },
+    {
+      "field": "OrderConductFacts.ordersHadLowExecutionLikelihood",
+      "node": "KR:act:010513:20261209#178_2-2-1",
+      "span": "거래 성립 가능성이 희박한 호가"
+    },
+    {
+      "field": "OrderConductFacts.submittedOrder",
+      "node": "KR:act:010513:20261209#178_2-2-1",
+      "span": "호가를 제출한 후"
+    },
+    {
+      "field": "OrderConductFacts.repeatedlyCorrectedOrCancelledThatOrder",
+      "node": "KR:act:010513:20261209#178_2-2-1",
+      "span": "호가를 제출한 후 해당 호가를 반복적으로 정정ㆍ취소하여"
+    },
+    {
+      "field": "OrderConductFacts.therebyUndulyAffectedMarketQuote",
+      "node": "KR:act:010513:20261209#178_2-2-1",
+      "span": "시세에 부당한 영향을 주거나 줄 우려가 있는 행위"
+    },
+    {
+      "field": "OrderConductFacts.therebyRiskOfUndulyAffectingMarketQuote",
+      "node": "KR:act:010513:20261209#178_2-2-1",
+      "span": "시세에 부당한 영향을 주거나 줄 우려가 있는 행위"
+    },
+    {
+      "field": "FictitiousTradeFacts.purposeToTransferRights",
+      "node": "KR:act:010513:20261209#178_2-2-2",
+      "span": "권리의 이전을 목적으로 하지 아니함에도 불구하고"
+    },
+    {
+      "field": "FictitiousTradeFacts.madeFictitiousTrade",
+      "node": "KR:act:010513:20261209#178_2-2-2",
+      "span": "거짓으로 꾸민 매매를 하여"
+    },
+    {
+      "field": "FictitiousTradeFacts.therebyUndulyAffectedMarketQuote",
+      "node": "KR:act:010513:20261209#178_2-2-2",
+      "span": "시세에 부당한 영향을 주거나 줄 우려가 있는 행위"
+    },
+    {
+      "field": "FictitiousTradeFacts.therebyRiskOfUndulyAffectingMarketQuote",
+      "node": "KR:act:010513:20261209#178_2-2-2",
+      "span": "시세에 부당한 영향을 주거나 줄 우려가 있는 행위"
+    },
+    {
+      "field": "ConcertedTradeFacts.purposeToTransferProfitOrLoss",
+      "node": "KR:act:010513:20261209#178_2-2-3",
+      "span": "손익이전 또는 조세회피 목적으로"
+    },
+    {
+      "field": "ConcertedTradeFacts.purposeToAvoidTax",
+      "node": "KR:act:010513:20261209#178_2-2-3",
+      "span": "손익이전 또는 조세회피 목적으로"
+    },
+    {
+      "field": "ConcertedTradeFacts.agreedInAdvanceWithOtherToBuySameListedSecurityOrExchangeTradedDerivative",
+      "node": "KR:act:010513:20261209#178_2-2-3",
+      "span": "자기가 매매하는 것과 같은 시기에 그와 같은 가격 또는 약정수치로 타인이 그 상장증권 또는 장내파생상품을 매수할 것을 사전에 그 자와 서로 짠 후"
+    },
+    {
+      "field": "ConcertedTradeFacts.agreedSameTimeAsOwnTrade",
+      "node": "KR:act:010513:20261209#178_2-2-3",
+      "span": "자기가 매매하는 것과 같은 시기에"
+    },
+    {
+      "field": "ConcertedTradeFacts.agreedSamePriceAsOwnTrade",
+      "node": "KR:act:010513:20261209#178_2-2-3",
+      "span": "자기가 매매하는 것과 같은 시기에 그와 같은 가격 또는 약정수치로"
+    },
+    {
+      "field": "ConcertedTradeFacts.agreedSameContractedFigureAsOwnTrade",
+      "node": "KR:act:010513:20261209#178_2-2-3",
+      "span": "자기가 매매하는 것과 같은 시기에 그와 같은 가격 또는 약정수치로"
+    },
+    {
+      "field": "ConcertedTradeFacts.madeOwnTradeAfterAgreement",
+      "node": "KR:act:010513:20261209#178_2-2-3",
+      "span": "자기가 매매하는 것과 같은 시기에 그와 같은 가격 또는 약정수치로 타인이 그 상장증권 또는 장내파생상품을 매수할 것을 사전에 그 자와 서로 짠 후 매매를 하여"
+    },
+    {
+      "field": "ConcertedTradeFacts.therebyUndulyAffectedMarketQuote",
+      "node": "KR:act:010513:20261209#178_2-2-3",
+      "span": "시세에 부당한 영향을 주거나 영향을 줄 우려가 있는 행위"
+    },
+    {
+      "field": "ConcertedTradeFacts.therebyRiskOfUndulyAffectingMarketQuote",
+      "node": "KR:act:010513:20261209#178_2-2-3",
+      "span": "시세에 부당한 영향을 주거나 영향을 줄 우려가 있는 행위"
+    },
+    {
+      "field": "RumorConductFacts.spreadRumor",
+      "node": "KR:act:010513:20261209#178_2-2-4",
+      "span": "풍문을 유포하거나"
+    },
+    {
+      "field": "RumorConductFacts.devisedFalseScheme",
+      "node": "KR:act:010513:20261209#178_2-2-4",
+      "span": "거짓으로 계책을 꾸미는"
+    },
+    {
+      "field": "RumorConductFacts.similarConduct",
+      "node": "KR:act:010513:20261209#178_2-2-4",
+      "span": "풍문을 유포하거나 거짓으로 계책을 꾸미는 등으로"
+    },
+    {
+      "field": "RumorConductFacts.therebyCausedWrongJudgmentOfOthersAboutSupplyDemandOrPrice",
+      "node": "KR:act:010513:20261209#178_2-2-4",
+      "span": "상장증권 또는 장내파생상품의 수요ㆍ공급 상황이나 그 가격에 대하여 타인에게 잘못된 판단이나 오해를 유발하거나"
+    },
+    {
+      "field": "RumorConductFacts.therebyCausedMisunderstandingOfOthersAboutSupplyDemandOrPrice",
+      "node": "KR:act:010513:20261209#178_2-2-4",
+      "span": "상장증권 또는 장내파생상품의 수요ㆍ공급 상황이나 그 가격에 대하여 타인에게 잘못된 판단이나 오해를 유발하거나"
+    },
+    {
+      "field": "RumorConductFacts.therebyRiskOfDistortingPrice",
+      "node": "KR:act:010513:20261209#178_2-2-4",
+      "span": "상장증권 또는 장내파생상품의 가격을 왜곡할 우려가 있는 행위"
+    },
+    {
+      "field": "ParagraphTwoFacts.relatedToTradeOfListedSecurityOrExchangeTradedDerivative",
+      "node": "KR:act:010513:20261209#178_2-2",
+      "span": "상장증권 또는 장내파생상품에 관한 매매등과 관련하여"
+    },
+    {
+      "field": "ParagraphTwoFacts.conductFallsUnderArticle176",
+      "node": "KR:act:010513:20261209#178_2-2",
+      "span": "그 행위가 제176조 또는 제178조에 해당하는 경우"
+    },
+    {
+      "field": "ParagraphTwoFacts.conductFallsUnderArticle178",
+      "node": "KR:act:010513:20261209#178_2-2",
+      "span": "그 행위가 제176조 또는 제178조에 해당하는 경우"
+    }
+  ]
+}

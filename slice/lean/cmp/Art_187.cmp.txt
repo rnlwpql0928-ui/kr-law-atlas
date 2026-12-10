@@ -1,0 +1,7 @@
+CMP tenYearTermSatisfied inputs=9 diff=0 exhaustive=false
+CMP tenYearRecordKind inputs=7 diff=0 exhaustive=true
+CMP otherRecordPeriodSatisfied inputs=896 diff=0 exhaustive=true
+CMP decreeRecordRetentionSatisfied inputs=896 diff=0 exhaustive=true
+CMP recordRetentionDutySatisfied inputs=3584 diff=0 exhaustive=true
+CMP preservationDutySatisfied inputs=32 diff=0 exhaustive=true
+CMP_TOTAL functions=6 compared=6 skipped=0 with_diff=0

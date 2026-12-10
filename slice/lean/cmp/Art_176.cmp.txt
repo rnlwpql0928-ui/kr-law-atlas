@@ -1,0 +1,81 @@
+CMP concertedSale inputs=128 diff=0 exhaustive=true
+CMP concertedPurchase inputs=128 diff=0 exhaustive=true
+CMP washTrade inputs=8 diff=0 exhaustive=true
+CMP entrustedManipulativeTrade inputs=8192 diff=0 exhaustive=true
+CMP paragraphOneRequirements inputs=308 diff=0 exhaustive=false
+CMP decree202Price inputs=64 diff=0 exhaustive=true
+CMP article176MarketPrice inputs=64 diff=0 exhaustive=true
+CMP inducementTrade inputs=2048 diff=0 exhaustive=true
+CMP manipulationRumor inputs=8 diff=0 exhaustive=true
+CMP materialMisrepresentation inputs=16 diff=0 exhaustive=true
+CMP paragraphTwoRequirements inputs=422 diff=0 exhaustive=false
+CMP decree203FilingDealer inputs=128 diff=0 exhaustive=true
+CMP decree203ContractDealer inputs=128 diff=0 exhaustive=true
+CMP decree203Dealer inputs=128 diff=0 exhaustive=true
+CMP article176Dealer inputs=128 diff=0 exhaustive=true
+CMP operationDisclosure inputs=8192 diff=0 exhaustive=true
+CMP operationVenue inputs=8192 diff=0 exhaustive=true
+CMP stabilizationNoticeContents inputs=4096 diff=0 exhaustive=true
+CMP stabilizationNoticeRequired inputs=382 diff=0 exhaustive=false
+CMP stabilizationNoticeCompliance inputs=382 diff=0 exhaustive=false
+CMP firstStabilizationPriceAllowed inputs=64 diff=0 exhaustive=false
+CMP sameOpeningDayLaterPriceAllowed inputs=1 diff=0 exhaustive=false
+CMP laterDayStabilizationPriceAllowed inputs=64 diff=0 exhaustive=false
+CMP openingDayPriceAllowed inputs=64 diff=0 exhaustive=true
+CMP stabilizationPurchaseAllowed inputs=8192 diff=5120 exhaustive=true
+DIFF stabilizationPurchaseAllowed A=true B=false input=dealer.investmentDealer=true, dealer.underwritingContractWithIssuerOrOwnerOfOfferedOrSoldSecurity=true, dealer.filedUnderArticle119ParagraphOne=true, dealer.filingStatesStabilization=false, dealer.filingStatesMarketMaking=false, dealer.underwritingContractStatesStabilization=true, dealer.underwritingContractStatesMarketMaking=true, f.purchaseOfStabilizationSecurity=true, f.onOpeningDay=true, f.firstStabilization=true, f.withinFirstPriceCap=true, f.withinOwnOpeningPriceCap=true, f.withinLaterDayPriceCap=true
+DIFF stabilizationPurchaseAllowed A=true B=false input=dealer.investmentDealer=true, dealer.underwritingContractWithIssuerOrOwnerOfOfferedOrSoldSecurity=true, dealer.filedUnderArticle119ParagraphOne=true, dealer.filingStatesStabilization=false, dealer.filingStatesMarketMaking=false, dealer.underwritingContractStatesStabilization=true, dealer.underwritingContractStatesMarketMaking=true, f.purchaseOfStabilizationSecurity=true, f.onOpeningDay=true, f.firstStabilization=true, f.withinFirstPriceCap=true, f.withinOwnOpeningPriceCap=true, f.withinLaterDayPriceCap=false
+DIFF stabilizationPurchaseAllowed A=true B=false input=dealer.investmentDealer=true, dealer.underwritingContractWithIssuerOrOwnerOfOfferedOrSoldSecurity=true, dealer.filedUnderArticle119ParagraphOne=true, dealer.filingStatesStabilization=false, dealer.filingStatesMarketMaking=false, dealer.underwritingContractStatesStabilization=true, dealer.underwritingContractStatesMarketMaking=true, f.purchaseOfStabilizationSecurity=true, f.onOpeningDay=true, f.firstStabilization=true, f.withinFirstPriceCap=true, f.withinOwnOpeningPriceCap=false, f.withinLaterDayPriceCap=true
+DIFF stabilizationPurchaseAllowed A=true B=false input=dealer.investmentDealer=true, dealer.underwritingContractWithIssuerOrOwnerOfOfferedOrSoldSecurity=true, dealer.filedUnderArticle119ParagraphOne=true, dealer.filingStatesStabilization=false, dealer.filingStatesMarketMaking=false, dealer.underwritingContractStatesStabilization=true, dealer.underwritingContractStatesMarketMaking=true, f.purchaseOfStabilizationSecurity=true, f.onOpeningDay=true, f.firstStabilization=true, f.withinFirstPriceCap=true, f.withinOwnOpeningPriceCap=false, f.withinLaterDayPriceCap=false
+DIFF stabilizationPurchaseAllowed A=true B=false input=dealer.investmentDealer=true, dealer.underwritingContractWithIssuerOrOwnerOfOfferedOrSoldSecurity=true, dealer.filedUnderArticle119ParagraphOne=true, dealer.filingStatesStabilization=false, dealer.filingStatesMarketMaking=false, dealer.underwritingContractStatesStabilization=true, dealer.underwritingContractStatesMarketMaking=true, f.purchaseOfStabilizationSecurity=true, f.onOpeningDay=true, f.firstStabilization=true, f.withinFirstPriceCap=false, f.withinOwnOpeningPriceCap=true, f.withinLaterDayPriceCap=true
+CMP reportByNextDay inputs=144 diff=0 exhaustive=false
+CMP operationReportContents inputs=256 diff=0 exhaustive=true
+CMP operationReportRequired inputs=32768 diff=0 exhaustive=true
+CMP operationReportCompliance inputs=32768 diff=0 exhaustive=true
+CMP publicRecordCompliance inputs=16 diff=0 exhaustive=true
+CMP decree204Period inputs=5488 diff=0 exhaustive=false
+CMP actStabilizationStartWithinThirtyDays inputs=36 diff=0 exhaustive=false
+CMP stabilizationTiming inputs=9826 diff=0 exhaustive=false
+CMP marketMakingNoticeContents inputs=512 diff=0 exhaustive=true
+CMP marketMakingAdvanceNotice inputs=65536 diff=0 exhaustive=true
+CMP marketMakingPriceAllowed inputs=10976 diff=0 exhaustive=false
+CMP decree205Period inputs=322102 diff=0 exhaustive=false
+CMP marketMakingTiming inputs=322102 diff=0 exhaustive=false
+CMP holdsOverThirtyPercent inputs=49 diff=0 exhaustive=false
+CMP holdsOverTenPercent inputs=169 diff=0 exhaustive=false
+CMP decree206OwnershipRelation inputs=8 diff=0 exhaustive=true
+CMP decree206SellingOwner inputs=65536 diff=0 exhaustive=true
+CMP decree206RelatedCompany inputs=65536 diff=0 exhaustive=true
+CMP decree206DesignatedCommissioner inputs=65536 diff=0 exhaustive=true
+CMP decree206Commissioner inputs=65536 diff=0 exhaustive=true
+CMP stabilizationTradeMethod inputs=508 diff=0 exhaustive=false
+CMP stabilizationException inputs=508 diff=0 exhaustive=false
+CMP marketMakingTradeMethod inputs=652 diff=0 exhaustive=false
+CMP marketMakingException inputs=652 diff=0 exhaustive=false
+CMP stabilizationCommissionException inputs=814 diff=0 exhaustive=false
+CMP stabilizationAcceptanceException inputs=814 diff=25 exhaustive=false
+DIFF stabilizationAcceptanceException A=true B=false input=allBool=true, f.commissionStabilizationToDealer=false
+DIFF stabilizationAcceptanceException A=true B=false input=allBool=true, f.dealer.filedUnderArticle119ParagraphOne=false, f.commissionStabilizationToDealer=false
+DIFF stabilizationAcceptanceException A=true B=false input=allBool=true, f.dealer.filingStatesStabilization=false, f.commissionStabilizationToDealer=false
+DIFF stabilizationAcceptanceException A=true B=false input=allBool=true, f.dealer.filingStatesMarketMaking=false, f.commissionStabilizationToDealer=false
+DIFF stabilizationAcceptanceException A=true B=false input=allBool=true, f.dealer.underwritingContractStatesStabilization=false, f.commissionStabilizationToDealer=false
+CMP marketMakingCommissionException inputs=814 diff=0 exhaustive=false
+CMP marketMakingAcceptanceException inputs=814 diff=0 exhaustive=false
+CMP paragraphThreeException inputs=6644 diff=0 exhaustive=false
+CMP paragraphThreeRequirements inputs=6644 diff=0 exhaustive=false
+CMP decree206TwoComparableCase inputs=32 diff=0 exhaustive=true
+CMP paragraphFourScope inputs=32 diff=0 exhaustive=true
+CMP linkedFromConvertibleOrWarrantBond inputs=704 diff=0 exhaustive=false
+CMP linkedFromExchangeableBond inputs=704 diff=0 exhaustive=false
+CMP linkedFromEquity inputs=704 diff=0 exhaustive=false
+CMP linkedFromDerivativeLinkedSecurity inputs=704 diff=0 exhaustive=false
+CMP linkedFromDepositaryReceipt inputs=704 diff=0 exhaustive=false
+CMP decree207LinkedSecurity inputs=704 diff=0 exhaustive=false
+CMP derivativeToUnderlyingAct inputs=1642 diff=0 exhaustive=false
+CMP underlyingToDerivativeAct inputs=1642 diff=0 exhaustive=false
+CMP linkedSecurityAct inputs=1642 diff=1 exhaustive=false
+DIFF linkedSecurityAct A=true B=false input=allBool=true, f.linked.purposeUnjustBenefitForSelf=false, f.linked.purposeUnjustBenefitForThirdParty=false
+CMP underlyingToSecurityAct inputs=1642 diff=0 exhaustive=false
+CMP relatedDerivativeAct inputs=1642 diff=0 exhaustive=false
+CMP paragraphFourRequirements inputs=2164 diff=0 exhaustive=false
+CMP_TOTAL functions=69 compared=69 skipped=0 with_diff=3

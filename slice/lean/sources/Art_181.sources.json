@@ -1,0 +1,44 @@
+{
+  "schema": 2,
+  "lean_file": "LawSlice/KR/Act_010513/Art_181.lean",
+  "namespace": "KR.Act_010513.Art_181",
+  "sources": [
+    {
+      "law_id": "010513",
+      "mst": "289411",
+      "ef_yd": "20261209",
+      "article": "181",
+      "block_sha256": "3a9beec516bf5571fce389ad051cc222a83246b76ab2bd79a7aed04ad74062d6"
+    }
+  ],
+  "slots": [
+    {
+      "node": "KR:act:010513:20261209#181-0",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_181.commercialAndCivilActsApply"
+      ],
+      "reason": ""
+    }
+  ],
+  "definitions": [
+    {
+      "lean_name": "KR.Act_010513.Art_181.commercialAndCivilActsApply",
+      "nodes": [
+        "KR:act:010513:20261209#181-0"
+      ],
+      "quote": "집합투자기구는 이 법에서 특별히 정한 경우를 제외하고는 「상법」 및 「민법」의 적용을 받는다."
+    }
+  ],
+  "assumptions": [
+    {
+      "lean_name": "KR.Act_010513.Art_181.commercialAndCivilActsApply",
+      "node": "KR:act:010513:20261209#181-0",
+      "what": "이 법에서 특별히 정한 경우인지는 사실 입력으로 받으며, 상법 및 민법의 개별 적용 조항은 이 조에서 판정하지 않는다."
+    }
+  ],
+  "numbers_not_from_text": [],
+  "test_inputs": [],
+  "review_queue": [],
+  "field_spans": []
+}

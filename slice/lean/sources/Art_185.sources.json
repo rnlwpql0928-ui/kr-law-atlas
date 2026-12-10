@@ -1,0 +1,84 @@
+{
+  "schema": 2,
+  "lean_file": "LawSlice/KR/Act_010513/Art_185.lean",
+  "namespace": "KR.Act_010513.Art_185",
+  "sources": [
+    {
+      "law_id": "010513",
+      "mst": "289411",
+      "ef_yd": "20261209",
+      "article": "185",
+      "block_sha256": "60082e1887945432fccba2fb902c8a7362b5a663e6cad80cded090366c9aa8ed"
+    }
+  ],
+  "slots": [
+    {
+      "node": "KR:act:010513:20261209#185-0",
+      "status": "open_predicate",
+      "lean": [
+        "KR.Act_010513.Art_185.Subject",
+        "KR.Act_010513.Art_185.jointLiabilitySubject",
+        "KR.Act_010513.Art_185.LiabilityFacts",
+        "KR.Act_010513.Art_185.jointLiabilityRequired"
+      ],
+      "reason": "귀책사유 판단 기준이 조문에 정해져 있지 않아 attributableFault 입력으로 둠."
+    }
+  ],
+  "definitions": [
+    {
+      "lean_name": "KR.Act_010513.Art_185.Subject",
+      "nodes": [
+        "KR:act:010513:20261209#185-0"
+      ],
+      "quote": "집합투자업자ㆍ신탁업자ㆍ투자매매업자ㆍ투자중개업자ㆍ일반사무관리회사ㆍ집합투자기구평가회사(제258조에 따른 집합투자기구평가회사를 말한다) 및 채권평가회사(제263조에 따른 채권평가회사를 말한다)는 이 법에 따라 투자자에 대한 손해배상책임을 부담하는 경우 귀책사유가 있는 경우에는 연대하여 손해배상책임을 진다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_185.jointLiabilitySubject",
+      "nodes": [
+        "KR:act:010513:20261209#185-0"
+      ],
+      "quote": "집합투자업자ㆍ신탁업자ㆍ투자매매업자ㆍ투자중개업자ㆍ일반사무관리회사ㆍ집합투자기구평가회사(제258조에 따른 집합투자기구평가회사를 말한다) 및 채권평가회사(제263조에 따른 채권평가회사를 말한다)는 이 법에 따라 투자자에 대한 손해배상책임을 부담하는 경우 귀책사유가 있는 경우에는 연대하여 손해배상책임을 진다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_185.LiabilityFacts",
+      "nodes": [
+        "KR:act:010513:20261209#185-0"
+      ],
+      "quote": "집합투자업자ㆍ신탁업자ㆍ투자매매업자ㆍ투자중개업자ㆍ일반사무관리회사ㆍ집합투자기구평가회사(제258조에 따른 집합투자기구평가회사를 말한다) 및 채권평가회사(제263조에 따른 채권평가회사를 말한다)는 이 법에 따라 투자자에 대한 손해배상책임을 부담하는 경우 귀책사유가 있는 경우에는 연대하여 손해배상책임을 진다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_185.jointLiabilityRequired",
+      "nodes": [
+        "KR:act:010513:20261209#185-0"
+      ],
+      "quote": "집합투자업자ㆍ신탁업자ㆍ투자매매업자ㆍ투자중개업자ㆍ일반사무관리회사ㆍ집합투자기구평가회사(제258조에 따른 집합투자기구평가회사를 말한다) 및 채권평가회사(제263조에 따른 채권평가회사를 말한다)는 이 법에 따라 투자자에 대한 손해배상책임을 부담하는 경우 귀책사유가 있는 경우에는 연대하여 손해배상책임을 진다."
+    }
+  ],
+  "assumptions": [
+    {
+      "lean_name": "KR.Act_010513.Art_185.jointLiabilityRequired",
+      "node": "KR:act:010513:20261209#185-0",
+      "what": "이 법에 따른 투자자 손해배상책임 및 귀책사유, 평가회사 해당 여부를 입력받으며 손해배상액·귀책 판단 기준을 정하지 않음."
+    }
+  ],
+  "numbers_not_from_text": [],
+  "review_queue": [],
+  "test_inputs": [],
+  "field_spans": [
+    {
+      "field": "LiabilityFacts.subject",
+      "node": "KR:act:010513:20261209#185-0",
+      "span": "집합투자업자ㆍ신탁업자ㆍ투자매매업자ㆍ투자중개업자ㆍ일반사무관리회사ㆍ집합투자기구평가회사(제258조에 따른 집합투자기구평가회사를 말한다) 및 채권평가회사(제263조에 따른 채권평가회사를 말한다)"
+    },
+    {
+      "field": "LiabilityFacts.liableUnderThisActForDamagesToInvestor",
+      "node": "KR:act:010513:20261209#185-0",
+      "span": "이 법에 따라 투자자에 대한 손해배상책임을 부담하는 경우"
+    },
+    {
+      "field": "LiabilityFacts.attributableFault",
+      "node": "KR:act:010513:20261209#185-0",
+      "span": "귀책사유가 있는 경우"
+    }
+  ]
+}

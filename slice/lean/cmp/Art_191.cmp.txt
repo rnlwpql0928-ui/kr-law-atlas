@@ -1,0 +1,13 @@
+CMP resolutionClaimWithinTwentyDays inputs=13 diff=0 exhaustive=false
+CMP specialMergerOppositionWithinTwentyDays inputs=13 diff=0 exhaustive=false
+CMP resolutionOppositionGround inputs=8 diff=0 exhaustive=true
+CMP decreeOppositionMethod inputs=8 diff=0 exhaustive=true
+CMP specialMergerOppositionGround inputs=8 diff=0 exhaustive=true
+CMP purchaseClaimRequirements inputs=512 diff=0 exhaustive=true
+CMP purchaseFeeDutySatisfied inputs=8 diff=0 exhaustive=true
+CMP purchaseWithinFifteenDays inputs=13 diff=0 exhaustive=false
+CMP decreePurchaseMethod inputs=4 diff=0 exhaustive=true
+CMP purchasePostponementPermitted inputs=64 diff=0 exhaustive=true
+CMP purchaseDutySatisfied inputs=256 diff=0 exhaustive=true
+CMP cancellationDutySatisfied inputs=8 diff=0 exhaustive=true
+CMP_TOTAL functions=12 compared=12 skipped=0 with_diff=0

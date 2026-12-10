@@ -1,0 +1,6160 @@
+{
+  "schema": "law-atlas.slice.v0",
+  "generated_by": "lawslice 0.1.0",
+  "focus": "KR:act:010513:20261209#172",
+  "laws": [
+    {
+      "id": "KR:act:010513:20261209",
+      "tier": "act",
+      "name": "자본시장과 금융투자업에 관한 법률",
+      "law_id": "010513",
+      "mst": "289411",
+      "kind_name": "법률",
+      "promulgated": "20260908",
+      "promulgation_no": "21908",
+      "effective": "20261209",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoP.do?lsId=010513",
+      "input_file": "law_info.json",
+      "input_sha256": "6f8fd61819195e14c413c994dd762658aadb06890974504464e45151e8b2183d"
+    },
+    {
+      "id": "KR:decree:010817:20261209",
+      "tier": "decree",
+      "name": "자본시장과 금융투자업에 관한 법률 시행령",
+      "law_id": "010817",
+      "mst": "292487",
+      "kind_name": "대통령령",
+      "promulgated": "20261208",
+      "promulgation_no": "36924",
+      "effective": "20261209",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoP.do?lsId=010817",
+      "input_file": "law_info.json",
+      "input_sha256": "2af087e6bac4c598d5249eae5c18eccc29b74817812fac4e3b7cb510e8d93089"
+    },
+    {
+      "id": "KR:rule:010820:20261020",
+      "tier": "rule",
+      "name": "자본시장과 금융투자업에 관한 법률 시행규칙",
+      "law_id": "010820",
+      "mst": "291415",
+      "kind_name": "총리령",
+      "promulgated": "20261020",
+      "promulgation_no": "02165",
+      "effective": "20261020",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoP.do?lsId=010820",
+      "input_file": "law_info.json",
+      "input_sha256": "f0d1099748aeca6da29e559b669fc9a211e0d9d8e1451a3890a94b3851f53108"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "KR:act:010513:20261209",
+      "kind": "law",
+      "parent": null,
+      "label": "자본시장과 금융투자업에 관한 법률",
+      "text": "",
+      "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "chars": 0,
+      "deleted": false,
+      "source": {
+        "file": "law_info.json",
+        "pointer": ""
+      }
+    },
+    {
+      "id": "KR:act:010513:20261209#172",
+      "kind": "article",
+      "parent": "KR:act:010513:20261209",
+      "label": "제172조",
+      "title": "내부자의 단기매매차익 반환",
+      "text": "",
+      "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "chars": 0,
+      "deleted": false,
+      "source": {
+        "file": "articles/172.json",
+        "pointer": ""
+      },
+      "block_sha256": "dff5a37dbef248b3d8d238eb25b93a982debe9dbeabc31930d006c3fbeab080c"
+    },
+    {
+      "id": "KR:act:010513:20261209#172-1",
+      "kind": "paragraph",
+      "parent": "KR:act:010513:20261209#172",
+      "label": "①",
+      "text": "① 주권상장법인의 임원(「상법」 제401조의2제1항 각 호의 자를 포함한다. 이하 이 장에서 같다), 직원(직무상 제174조제1항의 미공개중요정보를 알 수 있는 자로서 대통령령으로 정하는 자에 한한다. 이하 이 조에서 같다) 또는 주요주주가 다음 각 호의 어느 하나에 해당하는 금융투자상품(이하 \"특정증권등\"이라 한다)을 매수(권리 행사의 상대방이 되는 경우로서 매수자의 지위를 가지게 되는 특정증권등의 매도를 포함한다. 이하 이 조에서 같다)한 후 6개월 이내에 매도(권리를 행사할 수 있는 경우로서 매도자의 지위를 가지게 되는 특정증권등의 매수를 포함한다. 이하 이 조에서 같다)하거나 특정증권등을 매도한 후 6개월 이내에 매수하여 이익을 얻은 경우에는 그 법인은 그 임직원 또는 주요주주에게 그 이익(이하 \"단기매매차익\"이라 한다)을 그 법인에게 반환할 것을 청구할 수 있다. 이 경우 이익의 산정기준ㆍ반환절차 등에 관하여 필요한 사항은 대통령령으로 정한다.",
+      "text_sha256": "afeb6a11ccd8e94a4cd5842e74700ffe8a3b009d06dc4f1a6c3c396658efc43e",
+      "chars": 483,
+      "deleted": false,
+      "source": {
+        "file": "articles/172.json",
+        "pointer": "/항/0"
+      }
+    },
+    {
+      "id": "KR:act:010513:20261209#172-1-1",
+      "kind": "item",
+      "parent": "KR:act:010513:20261209#172-1",
+      "label": "1.",
+      "text": "1. 그 법인이 발행한 증권(대통령령으로 정하는 증권을 제외한다)",
+      "text_sha256": "569506531666b6bcce4164b363c0249b9895892f8f81625feb2b744d618c39ca",
+      "chars": 36,
+      "deleted": false,
+      "source": {
+        "file": "articles/172.json",
+        "pointer": "/항/0/호/0"
+      }
+    },
+    {
+      "id": "KR:act:010513:20261209#172-1-2",
+      "kind": "item",
+      "parent": "KR:act:010513:20261209#172-1",
+      "label": "2.",
+      "text": "2. 제1호의 증권과 관련된 증권예탁증권",
+      "text_sha256": "d27a93e2db471d0cda4f6636628fbcc372f835aafefee734d42b5bd8eb0c0b0e",
+      "chars": 22,
+      "deleted": false,
+      "source": {
+        "file": "articles/172.json",
+        "pointer": "/항/0/호/1"
+      }
+    },
+    {
+      "id": "KR:act:010513:20261209#172-1-3",
+      "kind": "item",
+      "parent": "KR:act:010513:20261209#172-1",
+      "label": "3.",
+      "text": "3. 그 법인 외의 자가 발행한 것으로서 제1호 또는 제2호의 증권과 교환을 청구할 수 있는 교환사채권",
+      "text_sha256": "e173fc6515ea1d3c312d5f2e166cae187c27def6dc7bc6e09d40c74772726d9a",
+      "chars": 57,
+      "deleted": false,
+      "source": {
+        "file": "articles/172.json",
+        "pointer": "/항/0/호/2"
+      }
+    },
+    {
+      "id": "KR:act:010513:20261209#172-1-4",
+      "kind": "item",
+      "parent": "KR:act:010513:20261209#172-1",
+      "label": "4.",
+      "text": "4. 제1호부터 제3호까지의 증권만을 기초자산으로 하는 금융투자상품",
+      "text_sha256": "b6fa5a505105fce4db1eb627f48b896e0ff0c894520e0593cf3a56d67ea9a163",
+      "chars": 37,
+      "deleted": false,
+      "source": {
+        "file": "articles/172.json",
+        "pointer": "/항/0/호/3"
+      }
+    },
+    {
+      "id": "KR:act:010513:20261209#172-2",
+      "kind": "paragraph",
+      "parent": "KR:act:010513:20261209#172",
+      "label": "②",
+      "text": "② 해당 법인의 주주(주권 외의 지분증권 또는 증권예탁증권을 소유한 자를 포함한다. 이하 이 조에서 같다)는 그 법인으로 하여금 제1항에 따른 단기매매차익을 얻은 자에게 단기매매차익의 반환청구를 하도록 요구할 수 있으며, 그 법인이 그 요구를 받은 날부터 2개월 이내에 그 청구를 하지 아니하는 경우에는 그 주주는 그 법인을 대위(代位)하여 그 청구를 할 수 있다.",
+      "text_sha256": "befefa691296f6ad18fcaf9d5cffae6ee35f5120cc900709f6bc4b358529a8f1",
+      "chars": 204,
+      "deleted": false,
+      "source": {
+        "file": "articles/172.json",
+        "pointer": "/항/1"
+      }
+    },
+    {
+      "id": "KR:act:010513:20261209#172-3",
+      "kind": "paragraph",
+      "parent": "KR:act:010513:20261209#172",
+      "label": "③",
+      "text": "③ 증권선물위원회는 제1항에 따른 단기매매차익의 발생사실을 알게 된 경우에는 해당 법인에 이를 통보하여야 한다. 이 경우 그 법인은 통보받은 내용을 대통령령으로 정하는 방법에 따라 인터넷 홈페이지 등을 이용하여 공시하여야 한다.",
+      "text_sha256": "3c81b68f6183764f5025bf856c7b2fc6ae00f89064f1230cbcf79b8f3de8d23b",
+      "chars": 127,
+      "deleted": false,
+      "source": {
+        "file": "articles/172.json",
+        "pointer": "/항/2"
+      }
+    },
+    {
+      "id": "KR:act:010513:20261209#172-4",
+      "kind": "paragraph",
+      "parent": "KR:act:010513:20261209#172",
+      "label": "④",
+      "text": "④ 제2항의 청구에 관한 소를 제기한 주주가 승소한 경우에는 그 주주는 회사에 대하여 소송비용, 그 밖에 소송으로 인한 모든 비용의 지급을 청구할 수 있다.",
+      "text_sha256": "00ec238aa345af3010473a340a56ddffc7f33d167e00bc53d7218980a888d785",
+      "chars": 87,
+      "deleted": false,
+      "source": {
+        "file": "articles/172.json",
+        "pointer": "/항/3"
+      }
+    },
+    {
+      "id": "KR:act:010513:20261209#172-5",
+      "kind": "paragraph",
+      "parent": "KR:act:010513:20261209#172",
+      "label": "⑤",
+      "text": "⑤ 제1항 및 제2항에 따른 권리는 이익을 취득한 날부터 2년 이내에 행사하지 아니한 경우에는 소멸한다.",
+      "text_sha256": "996e83b9f4a39b041f7c4d239cad69f8db12d504eed0bdbbb22f772f1c10cd25",
+      "chars": 58,
+      "deleted": false,
+      "source": {
+        "file": "articles/172.json",
+        "pointer": "/항/4"
+      }
+    },
+    {
+      "id": "KR:act:010513:20261209#172-6",
+      "kind": "paragraph",
+      "parent": "KR:act:010513:20261209#172",
+      "label": "⑥",
+      "text": "⑥ 제1항은 임직원 또는 주요주주로서 행한 매도 또는 매수의 성격, 그 밖의 사정 등을 고려하여 대통령령으로 정하는 경우 및 주요주주가 매도ㆍ매수한 시기 중 어느 한 시기에 있어서 주요주주가 아닌 경우에는 적용하지 아니한다.",
+      "text_sha256": "a8bdf0d1090edd7904f74781afe0c03385e626f9c1e32e7e722025686aeb732f",
+      "chars": 125,
+      "deleted": false,
+      "source": {
+        "file": "articles/172.json",
+        "pointer": "/항/5"
+      }
+    },
+    {
+      "id": "KR:act:010513:20261209#172-7",
+      "kind": "paragraph",
+      "parent": "KR:act:010513:20261209#172",
+      "label": "⑦",
+      "text": "⑦ 제1항 및 제2항은 주권상장법인이 모집ㆍ사모ㆍ매출하는 특정증권등을 인수한 투자매매업자에게 대통령령으로 정하는 기간 동안 준용한다.",
+      "text_sha256": "292a1fa8d37dfbb31ab771272004835064a8841a53d0aa51dd85c65a38b17594",
+      "chars": 74,
+      "deleted": false,
+      "source": {
+        "file": "articles/172.json",
+        "pointer": "/항/6"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209",
+      "kind": "law",
+      "parent": null,
+      "label": "자본시장과 금융투자업에 관한 법률 시행령",
+      "text": "",
+      "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "chars": 0,
+      "deleted": false,
+      "source": {
+        "file": "law_info.json",
+        "pointer": ""
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#194",
+      "kind": "article",
+      "parent": "KR:decree:010817:20261209",
+      "label": "제194조",
+      "title": "단기매매차익 반환대상 직원의 범위",
+      "text": "",
+      "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "chars": 0,
+      "deleted": false,
+      "source": {
+        "file": "articles/194.json",
+        "pointer": ""
+      },
+      "block_sha256": "9a08dd88d160e93c7fc0a819989979e716322973d1ea0b1e8c5d86c6425a5538"
+    },
+    {
+      "id": "KR:decree:010817:20261209#194-0",
+      "kind": "paragraph",
+      "parent": "KR:decree:010817:20261209#194",
+      "label": "본문",
+      "text": "법 제172조제1항 각 호 외의 부분 전단에서 \"대통령령으로 정하는 자\"란 다음 각 호의 어느 하나에 해당하는 자로서 증권선물위원회가 미공개중요정보를 알 수 있는 자로 인정하는 자를 말한다. <개정 2024.1.9>",
+      "text_sha256": "52a49b89497a3d5588466bbdfa5a815c91c844b58934f708c411be5add62890a",
+      "chars": 120,
+      "deleted": false,
+      "source": {
+        "file": "articles/194.json",
+        "pointer": "/본문"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#194-0-1",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#194-0",
+      "label": "1.",
+      "text": "1. 그 법인에서 법 제161조제1항 각 호의 어느 하나에 해당하는 사항의 수립ㆍ변경ㆍ추진ㆍ공시, 그 밖에 이에 관련된 업무에 종사하고 있는 직원",
+      "text_sha256": "176545171243ce34a7f9a8ce81440068a6ad54ddbdb59f083a53c55ab6d64e06",
+      "chars": 81,
+      "deleted": false,
+      "source": {
+        "file": "articles/194.json",
+        "pointer": "/항/0/호/0"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#194-0-2",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#194-0",
+      "label": "2.",
+      "text": "2. 그 법인의 재무ㆍ회계ㆍ기획ㆍ연구개발에 관련된 업무에 종사하고 있는 직원",
+      "text_sha256": "e731ed7b26a591c20b8ac38e4e4eaf9eafdbc899c995e6ffa796354bc9157c66",
+      "chars": 42,
+      "deleted": false,
+      "source": {
+        "file": "articles/194.json",
+        "pointer": "/항/0/호/1"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#195",
+      "kind": "article",
+      "parent": "KR:decree:010817:20261209",
+      "label": "제195조",
+      "title": "단기매매차익의 산정방법 등",
+      "text": "",
+      "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "chars": 0,
+      "deleted": false,
+      "source": {
+        "file": "articles/195.json",
+        "pointer": ""
+      },
+      "block_sha256": "540fe76ebb558b02feb90a677f974f3f2e2de72e24862e7629fd3ecb1cc3ef3e"
+    },
+    {
+      "id": "KR:decree:010817:20261209#195-1",
+      "kind": "paragraph",
+      "parent": "KR:decree:010817:20261209#195",
+      "label": "①",
+      "text": "① 법 제172조제1항에 따른 이익은 다음 각 호의 방법으로 계산한다.",
+      "text_sha256": "f32cc2e11a7e3a1a1760169b73c225f93a35e2a24aa61d08104002b8dab997b2",
+      "chars": 39,
+      "deleted": false,
+      "source": {
+        "file": "articles/195.json",
+        "pointer": "/항/0"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#195-1-1",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#195-1",
+      "label": "1.",
+      "text": "1. 해당 매수[권리 행사의 상대방이 되는 경우로서 매수자의 지위를 가지게 되는 특정증권등(법 제172조제1항 전단에 따른 특정증권등을 말한다. 이하 같다)의 매도를 포함한다. 이하 이 조부터 제199조까지의 규정에서 같다] 또는 매도(권리를 행사할 수 있는 경우로서 매도자의 지위를 가지게 되는 특정증권등의 매수를 포함한다. 이하 이 조부터 제199조까지의 규정에서 같다) 후 6개월(초일을 산입한다. 이하 이 조에서 같다) 이내에 매도 또는 매수한 경우에는 매도단가에서 매수단가를 뺀 금액에 매수수량과 매도수량 중 적은 수량(이하 이 조에서 \"매매일치수량\"이라 한다)을 곱하여 계산한 금액에서 해당 매매일치수량분에 관한 매매거래수수료와 증권거래세액 및 농어촌특별세액을 공제한 금액을 이익으로 계산하는 방법. 이 경우 그 금액이 0원 이하인 경우에는 이익이 없는 것으로 본다.",
+      "text_sha256": "696801afe254207225f89be1f8bda54a0060607228bb7d95efd114f058d685d5",
+      "chars": 435,
+      "deleted": false,
+      "source": {
+        "file": "articles/195.json",
+        "pointer": "/항/0/호/0"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#195-1-2",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#195-1",
+      "label": "2.",
+      "text": "2. 해당 매수 또는 매도 후 6개월 이내에 2회 이상 매도 또는 매수한 경우에는 가장 시기가 빠른 매수분과 가장 시기가 빠른 매도분을 대응하여 제1호에 따른 방법으로 계산한 금액을 이익으로 산정하고, 그 다음의 매수분과 매도분에 대하여는 대응할 매도분이나 매수분이 없어질 때까지 같은 방법으로 대응하여 제1호에 따른 방법으로 계산한 금액을 이익으로 산정하는 방법. 이 경우 대응된 매수분이나 매도분 중 매매일치수량을 초과하는 수량은 해당 매수 또는 매도와 별개의 매수 또는 매도로 보아 대응의 대상으로 한다.",
+      "text_sha256": "07b4fc9d5d05bbb5c8822fccd4d5ec0fd3f114bbdf1380fbae4086a4d66103db",
+      "chars": 285,
+      "deleted": false,
+      "source": {
+        "file": "articles/195.json",
+        "pointer": "/항/0/호/1"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#195-2",
+      "kind": "paragraph",
+      "parent": "KR:decree:010817:20261209#195",
+      "label": "②",
+      "text": "② 제1항제1호 및 제2호에 따라 이익을 계산하는 경우 매수가격ㆍ매도가격은 특정증권등의 종류 및 종목에 따라 다음 각 호에서 정하는 가격으로 한다. <개정 2009.2.3>",
+      "text_sha256": "a748d79eb2d5a8bd8b8277cf6f7ca4a3560c33da7d2593478043da8eff25eebe",
+      "chars": 96,
+      "deleted": false,
+      "source": {
+        "file": "articles/195.json",
+        "pointer": "/항/1"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#195-2-1",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#195-2",
+      "label": "1.",
+      "text": "1. 매수 특정증권등과 매도 특정증권등이 종류는 같으나 종목이 다른 경우: 매수 후 매도하여 이익을 얻은 경우에는 매도한 날의 매수 특정증권등의 최종가격을 매도 특정증권등의 매도가격으로 하고, 매도 후 매수하여 이익을 얻은 경우에는 매수한 날의 매도 특정증권등의 최종가격을 매수 특정증권등의 매수가격으로 한다.",
+      "text_sha256": "287c20b54a5abba4759475d00d71c303b816d17efefbb67ed9a50b180eff931f",
+      "chars": 173,
+      "deleted": false,
+      "source": {
+        "file": "articles/195.json",
+        "pointer": "/항/1/호/0"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#195-2-2",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#195-2",
+      "label": "2.",
+      "text": "2. 매수 특정증권등과 매도 특정증권등이 종류가 다른 경우: 지분증권 외의 특정증권등의 가격은 증권선물위원회가 정하여 고시하는 방법에 따라 지분증권으로 환산하여 계산한 가격으로 한다.",
+      "text_sha256": "715001fca465050134bde92b23957e9851e67d18b38b31fba68da4ab11d543a2",
+      "chars": 102,
+      "deleted": false,
+      "source": {
+        "file": "articles/195.json",
+        "pointer": "/항/1/호/1"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#195-3",
+      "kind": "paragraph",
+      "parent": "KR:decree:010817:20261209#195",
+      "label": "③",
+      "text": "③ 매수 특정증권등과 매도 특정증권등이 종류가 다른 경우 그 수량의 계산은 증권선물위원회가 정하여 고시하는 방법에 따라 계산된 수량으로 한다. <개정 2009.2.3>",
+      "text_sha256": "ad9acbc9d9b17536c921efd6f6c08c9ae080a903644eff44449e1ba875a621c4",
+      "chars": 93,
+      "deleted": false,
+      "source": {
+        "file": "articles/195.json",
+        "pointer": "/항/2"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#195-4",
+      "kind": "paragraph",
+      "parent": "KR:decree:010817:20261209#195",
+      "label": "④",
+      "text": "④ 제1항부터 제3항까지의 규정에 따라 이익을 계산하는 경우에 매수 또는 매도 후 특정증권등의 권리락ㆍ배당락 또는 이자락, 그 밖에 이에 준하는 경우로서 증권선물위원회가 정하여 고시하는 사유가 있는 경우에는 이를 고려하여 환산한 가격 및 수량을 기준으로 이익을 계산한다. <개정 2009.2.3>",
+      "text_sha256": "857bf3d4493e29e4bdc8dd5bf365c0d83ea1b58e5f356c28e24ca3b7f7b3f2e0",
+      "chars": 165,
+      "deleted": false,
+      "source": {
+        "file": "articles/195.json",
+        "pointer": "/항/3"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#195-5",
+      "kind": "paragraph",
+      "parent": "KR:decree:010817:20261209#195",
+      "label": "⑤",
+      "text": "⑤ 삭제 <2009.2.3>",
+      "text_sha256": "8bd4fb5b662fda30dc8e106f3b22a8bf3322eb0a8d61f4010c6d317d0a81c950",
+      "chars": 15,
+      "deleted": true,
+      "source": {
+        "file": "articles/195.json",
+        "pointer": "/항/4"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#195-6",
+      "kind": "paragraph",
+      "parent": "KR:decree:010817:20261209#195",
+      "label": "⑥",
+      "text": "⑥ 제1항부터 제4항까지에서 규정한 사항 외에 법 제172조제1항 전단에 따른 단기매매차익(이하 \"단기매매차익\"이라 한다) 계산의 구체적인 기준과 방법 등 필요한 세부사항은 증권선물위원회가 정하여 고시한다. <개정 2009.2.3>",
+      "text_sha256": "ce80941f3a4e2edb84b78c4b70c736d6ba79f34b6bd7f7efe45b5cab4872d61c",
+      "chars": 129,
+      "deleted": false,
+      "source": {
+        "file": "articles/195.json",
+        "pointer": "/항/5"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#196",
+      "kind": "article",
+      "parent": "KR:decree:010817:20261209",
+      "label": "제196조",
+      "title": "단기매매차익 반환면제 증권",
+      "text": "",
+      "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "chars": 0,
+      "deleted": false,
+      "source": {
+        "file": "articles/196.json",
+        "pointer": ""
+      },
+      "block_sha256": "3e5e1451ff0cf665039a9929245b4ae5c84c8771c520070d0acc81fdd1ca53df"
+    },
+    {
+      "id": "KR:decree:010817:20261209#196-0",
+      "kind": "paragraph",
+      "parent": "KR:decree:010817:20261209#196",
+      "label": "본문",
+      "text": "법 제172조제1항제1호에서 \"대통령령으로 정하는 증권\"이란 다음 각 호의 증권을 말한다.",
+      "text_sha256": "6809b772a74950ead88344e1f538d6db87c6579cd2340b2557c3a47b60675d72",
+      "chars": 50,
+      "deleted": false,
+      "source": {
+        "file": "articles/196.json",
+        "pointer": "/본문"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#196-0-1",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#196-0",
+      "label": "1.",
+      "text": "1. 채무증권. 다만, 다음 각 목의 어느 하나에 해당하는 증권은 제외한다.",
+      "text_sha256": "bc99a82adec8685ec3882d65a11d8359705455fbbd40000b5c9efbe1d02a1abd",
+      "chars": 42,
+      "deleted": false,
+      "source": {
+        "file": "articles/196.json",
+        "pointer": "/항/0/호/0"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#196-0-1-1",
+      "kind": "subitem",
+      "parent": "KR:decree:010817:20261209#196-0-1",
+      "label": "가.",
+      "text": "가. 전환사채권",
+      "text_sha256": "3b36c3770c454c99663c43c8caafec985ddec30e6d5258f9aa238d1374d658fe",
+      "chars": 8,
+      "deleted": false,
+      "source": {
+        "file": "articles/196.json",
+        "pointer": "/항/0/호/0/목/0"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#196-0-1-2",
+      "kind": "subitem",
+      "parent": "KR:decree:010817:20261209#196-0-1",
+      "label": "나.",
+      "text": "나. 신주인수권부사채권",
+      "text_sha256": "ee0207390555ebd743443e1c60cefc16a994341e02b062b00818f335d251f398",
+      "chars": 12,
+      "deleted": false,
+      "source": {
+        "file": "articles/196.json",
+        "pointer": "/항/0/호/0/목/1"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#196-0-1-3",
+      "kind": "subitem",
+      "parent": "KR:decree:010817:20261209#196-0-1",
+      "label": "다.",
+      "text": "다. 이익참가부사채권",
+      "text_sha256": "bd5b14f976d161ebd9e70068c4dba3eccc03a58b235647601cb9058c08068a32",
+      "chars": 11,
+      "deleted": false,
+      "source": {
+        "file": "articles/196.json",
+        "pointer": "/항/0/호/0/목/2"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#196-0-1-4",
+      "kind": "subitem",
+      "parent": "KR:decree:010817:20261209#196-0-1",
+      "label": "라.",
+      "text": "라. 그 법인이 발행한 지분증권(이와 관련된 증권예탁증권을 포함한다) 또는 가목부터 다목까지의 증권(이와 관련된 증권예탁증권을 포함한다)과 교환을 청구할 수 있는 교환사채권",
+      "text_sha256": "558b7b6c348480532f34814a4c2af413c493fd85008cf461f411c40430779825",
+      "chars": 96,
+      "deleted": false,
+      "source": {
+        "file": "articles/196.json",
+        "pointer": "/항/0/호/0/목/3"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#196-0-2",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#196-0",
+      "label": "2.",
+      "text": "2. 수익증권",
+      "text_sha256": "2b00191dcbd118fe55aec80695fc06d069f300b237135af9b113027037dc51d7",
+      "chars": 7,
+      "deleted": false,
+      "source": {
+        "file": "articles/196.json",
+        "pointer": "/항/0/호/1"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#196-0-3",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#196-0",
+      "label": "3.",
+      "text": "3. 파생결합증권(법 제172조제1항제4호에 해당하는 파생결합증권은 제외한다)",
+      "text_sha256": "d1b1e32660840dc0522af1fca74e773bce4fb595e46c3a8bc1cd268bffec3151",
+      "chars": 43,
+      "deleted": false,
+      "source": {
+        "file": "articles/196.json",
+        "pointer": "/항/0/호/2"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#197",
+      "kind": "article",
+      "parent": "KR:decree:010817:20261209",
+      "label": "제197조",
+      "title": "단기매매차익의 공시",
+      "text": "",
+      "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "chars": 0,
+      "deleted": false,
+      "source": {
+        "file": "articles/197.json",
+        "pointer": ""
+      },
+      "block_sha256": "4e67a8f550497bc56d68b842d369893312e0d0ed701b88abd8a5c20d1b78dc7c"
+    },
+    {
+      "id": "KR:decree:010817:20261209#197-0",
+      "kind": "paragraph",
+      "parent": "KR:decree:010817:20261209#197",
+      "label": "본문",
+      "text": "법 제172조제3항 후단에서 \"대통령령으로 정하는 방법\"이란 다음 각 호의 사항이 지체 없이 공시되도록 하는 것을 말한다.",
+      "text_sha256": "4ea71b7136640a341809af1bd9b9f522ebb0f04c3147fa32845e62f756e59138",
+      "chars": 68,
+      "deleted": false,
+      "source": {
+        "file": "articles/197.json",
+        "pointer": "/본문"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#197-0-1",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#197-0",
+      "label": "1.",
+      "text": "1. 단기매매차익을 반환해야 할 자의 지위[임원(「상법」 제401조의2제1항 각 호의 자를 포함한다. 이하 이 조에서 같다), 직원 또는 주요주주를 말한다]",
+      "text_sha256": "44587ea63d03fe204c753c4baacf3c820d66516f678f1c8c5e5d97022da67d2d",
+      "chars": 87,
+      "deleted": false,
+      "source": {
+        "file": "articles/197.json",
+        "pointer": "/항/0/호/0"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#197-0-2",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#197-0",
+      "label": "2.",
+      "text": "2. 단기매매차익 금액(임원별ㆍ직원별 또는 주요주주별로 합산한 금액을 말한다)",
+      "text_sha256": "e7d9ee3e223ad4a05e89b2368431b79527198da088ef220753d7150117cc5b85",
+      "chars": 43,
+      "deleted": false,
+      "source": {
+        "file": "articles/197.json",
+        "pointer": "/항/0/호/1"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#197-0-3",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#197-0",
+      "label": "3.",
+      "text": "3. 증권선물위원회로부터 단기매매차익 발생사실을 통보받은 날",
+      "text_sha256": "7e460a78b5a2adcc729076ec89455bacc7fbde6536c7540dfc4063f3eef26d73",
+      "chars": 33,
+      "deleted": false,
+      "source": {
+        "file": "articles/197.json",
+        "pointer": "/항/0/호/2"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#197-0-4",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#197-0",
+      "label": "4.",
+      "text": "4. 해당 법인의 단기매매차익 반환 청구 계획",
+      "text_sha256": "34fe0d80b25160e20f56a6d13334179b71b628850488dddf1ad249e242104cae",
+      "chars": 25,
+      "deleted": false,
+      "source": {
+        "file": "articles/197.json",
+        "pointer": "/항/0/호/3"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#197-0-5",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#197-0",
+      "label": "5.",
+      "text": "5. 해당 법인의 주주(주권 외의 지분증권이나 증권예탁증권을 소유한 자를 포함한다. 이하 이 호에서 같다)는 그 법인으로 하여금 단기매매차익을 얻은 자에게 단기매매차익의 반환청구를 하도록 요구할 수 있으며, 그 법인이 요구를 받은 날부터 2개월 이내에 그 청구를 하지 아니하는 경우에는 그 주주는 그 법인을 대위(代位)하여 청구를 할 수 있다는 뜻",
+      "text_sha256": "1f133d3f9b82cbf1040573fa7fa604fa2098247debfdfe29ff30c2cacdc82631",
+      "chars": 194,
+      "deleted": false,
+      "source": {
+        "file": "articles/197.json",
+        "pointer": "/항/0/호/4"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#198",
+      "kind": "article",
+      "parent": "KR:decree:010817:20261209",
+      "label": "제198조",
+      "title": "단기매매차익 반환의 예외",
+      "text": "",
+      "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "chars": 0,
+      "deleted": false,
+      "source": {
+        "file": "articles/198.json",
+        "pointer": ""
+      },
+      "block_sha256": "72770fd63535fec27fcf5894fb3d7f41a31840e04c0be32ad59fcdb5e55f8694"
+    },
+    {
+      "id": "KR:decree:010817:20261209#198-0",
+      "kind": "paragraph",
+      "parent": "KR:decree:010817:20261209#198",
+      "label": "본문",
+      "text": "법 제172조제6항에서 \"대통령령으로 정하는 경우\"란 다음 각 호의 어느 하나에 해당하는 경우를 말한다. <개정 2010.12.7, 2013.8.27, 2019.6.25>",
+      "text_sha256": "c444bba264dd2fb60b5929af79c9882e70a7eebb2f0d8e83653dc058d4f39cef",
+      "chars": 95,
+      "deleted": false,
+      "source": {
+        "file": "articles/198.json",
+        "pointer": "/본문"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#198-0-1",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#198-0",
+      "label": "1.",
+      "text": "1. 법령에 따라 불가피하게 매수하거나 매도하는 경우",
+      "text_sha256": "218108772a859d78d838c028c653709e0ca9e34d301e7df8a9a2591dcb4a91c2",
+      "chars": 29,
+      "deleted": false,
+      "source": {
+        "file": "articles/198.json",
+        "pointer": "/항/0/호/0"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#198-0-2",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#198-0",
+      "label": "2.",
+      "text": "2. 정부의 허가ㆍ인가ㆍ승인 등이나 문서에 의한 지도ㆍ권고에 따라 매수하거나 매도하는 경우",
+      "text_sha256": "92f8a7cfb977f394c9b6ab38767e1901d69a96d0664de368ca774ec6733e9769",
+      "chars": 50,
+      "deleted": false,
+      "source": {
+        "file": "articles/198.json",
+        "pointer": "/항/0/호/1"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#198-0-3",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#198-0",
+      "label": "3.",
+      "text": "3. 안정조작이나 시장조성을 위하여 매수ㆍ매도 또는 매도ㆍ매수하는 경우",
+      "text_sha256": "c55211cdc6459032c4648c464060dd65408213766c70c4598b1666881dc8a1e6",
+      "chars": 39,
+      "deleted": false,
+      "source": {
+        "file": "articles/198.json",
+        "pointer": "/항/0/호/2"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#198-0-4",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#198-0",
+      "label": "4.",
+      "text": "4. 모집ㆍ사모ㆍ매출하는 특정증권등의 인수에 따라 취득하거나 인수한 특정증권등을 처분하는 경우",
+      "text_sha256": "234e9f4a243d50a743891316f3efa08b59f06f3d4712ae39e4d1ca1fad1f582a",
+      "chars": 52,
+      "deleted": false,
+      "source": {
+        "file": "articles/198.json",
+        "pointer": "/항/0/호/3"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#198-0-5",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#198-0",
+      "label": "5.",
+      "text": "5. 주식매수선택권의 행사에 따라 주식을 취득하는 경우",
+      "text_sha256": "edef21f9d384b44ede85ed51fdaa8d57fd3ab1e4d692029e575fa8176a7bdc14",
+      "chars": 30,
+      "deleted": false,
+      "source": {
+        "file": "articles/198.json",
+        "pointer": "/항/0/호/4"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#198-0-6",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#198-0",
+      "label": "6.",
+      "text": "6. 이미 소유하고 있는 지분증권, 신주인수권이 표시된 것, 전환사채권 또는 신주인수권부사채권의 권리행사에 따라 주식을 취득하는 경우",
+      "text_sha256": "f18cc21e90551e8d41801fdb4e384bc681ad434ef59fbbff05c3c6cc153b2896",
+      "chars": 74,
+      "deleted": false,
+      "source": {
+        "file": "articles/198.json",
+        "pointer": "/항/0/호/5"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#198-0-7",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#198-0",
+      "label": "7.",
+      "text": "7. 법 제172조제1항제2호에 따른 증권예탁증권의 예탁계약 해지에 따라 법 제172조제1항제1호에 따른 증권을 취득하는 경우",
+      "text_sha256": "96cd2c0e620a54448052dc9258b2d639c3d91b760f23d1b74fba41a6aca13304",
+      "chars": 70,
+      "deleted": false,
+      "source": {
+        "file": "articles/198.json",
+        "pointer": "/항/0/호/6"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#198-0-8",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#198-0",
+      "label": "8.",
+      "text": "8. 법 제172조제1항제1호에 따른 증권 중 제196조제1호라목에 따른 교환사채권 또는 법 제172조제1항제3호에 따른 교환사채권의 권리행사에 따라 증권을 취득하는 경우",
+      "text_sha256": "93b953ee3628802a5058855ba074d18d9a17f4dce10b208ab338d66ac99eaa6e",
+      "chars": 95,
+      "deleted": false,
+      "source": {
+        "file": "articles/198.json",
+        "pointer": "/항/0/호/7"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#198-0-9",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#198-0",
+      "label": "9.",
+      "text": "9. 모집ㆍ매출하는 특정증권등의 청약에 따라 취득하는 경우",
+      "text_sha256": "5bfb38e8d204b3208f7beabccf699c9796cde17802d87d556c8130ea184589a1",
+      "chars": 32,
+      "deleted": false,
+      "source": {
+        "file": "articles/198.json",
+        "pointer": "/항/0/호/8"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#198-0-10",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#198-0",
+      "label": "10.",
+      "text": "10. 「근로복지기본법」 제36조부터 제39조까지 또는 제44조에 따라 우리사주조합원이 우리사주조합을 통하여 회사의 주식을 취득하는 경우(그 취득한 주식을 같은 법 제43조에 따라 수탁기관을 통해서 보유하는 경우만 해당한다)",
+      "text_sha256": "0cd82efbe4aa0ab16191a0b2270edab8d4871f88551334db21cbf0204ffafdf3",
+      "chars": 125,
+      "deleted": false,
+      "source": {
+        "file": "articles/198.json",
+        "pointer": "/항/0/호/9"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#198-0-11",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#198-0",
+      "label": "11.",
+      "text": "11. 주식매수청구권의 행사에 따라 주식을 처분하는 경우",
+      "text_sha256": "95bda75312cab6573a2f2ab3c61feff57e0e5866bb21fab280a408b4d7feff90",
+      "chars": 31,
+      "deleted": false,
+      "source": {
+        "file": "articles/198.json",
+        "pointer": "/항/0/호/10"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#198-0-12",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#198-0",
+      "label": "12.",
+      "text": "12. 공개매수에 응모함에 따라 주식등을 처분하는 경우",
+      "text_sha256": "e9ae7860ed1f01a75ece047831c0c7109d275cec4e93fdef94751872bd4e241a",
+      "chars": 30,
+      "deleted": false,
+      "source": {
+        "file": "articles/198.json",
+        "pointer": "/항/0/호/11"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#198-0-13",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#198-0",
+      "label": "13.",
+      "text": "13. 그 밖에 미공개중요정보를 이용할 염려가 없는 경우로서 증권선물위원회가 인정하는 경우",
+      "text_sha256": "9c40dcd9b5704008e925e8b0e309d96cc9ecbfd6993a7c361ba5846deb352e26",
+      "chars": 50,
+      "deleted": false,
+      "source": {
+        "file": "articles/198.json",
+        "pointer": "/항/0/호/12"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#199",
+      "kind": "article",
+      "parent": "KR:decree:010817:20261209",
+      "label": "제199조",
+      "title": "투자매매업자에 대한 준용기간",
+      "text": "",
+      "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "chars": 0,
+      "deleted": false,
+      "source": {
+        "file": "articles/199.json",
+        "pointer": ""
+      },
+      "block_sha256": "4f34ef8a3889e8f40ab2887f92ef3a280f36986eb27f672960d919b25b3bcca0"
+    },
+    {
+      "id": "KR:decree:010817:20261209#199-0",
+      "kind": "paragraph",
+      "parent": "KR:decree:010817:20261209#199",
+      "label": "본문",
+      "text": "법 제172조제7항에 규정된 내부자의 단기매매차익반환의 투자매매업자에 대한 준용규정은 투자매매업자가 인수계약을 체결한 날부터 3개월 이내에 매수 또는 매도하여 그 날부터 6개월 이내에 매도 또는 매수하는 경우(제198조제4호의 경우는 제외한다)에 준용한다. 다만, 투자매매업자가 안정조작이나 시장조성을 위하여 매매하는 경우에는 해당 안정조작이나 시장조성기간 내에 매수 또는 매도하여 그 날부터 6개월 이내에 매도 또는 매수하는 경우(제198조제3호의 경우는 제외한다)에 준용한다.",
+      "text_sha256": "b9cc0c71aa9e30613dd17ea000941ad4f62d721eb4af1739181ba11457a608d2",
+      "chars": 268,
+      "deleted": false,
+      "source": {
+        "file": "articles/199.json",
+        "pointer": "/본문"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#355",
+      "kind": "article",
+      "parent": "KR:decree:010817:20261209",
+      "label": "제355조",
+      "title": "이상거래",
+      "text": "",
+      "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "chars": 0,
+      "deleted": false,
+      "source": {
+        "file": "articles/355.json",
+        "pointer": ""
+      },
+      "block_sha256": "924339e51977f4dc0ca7562c6ee0875892b5a716258cd96bbb2b4075c8ea1302"
+    },
+    {
+      "id": "KR:decree:010817:20261209#355-0",
+      "kind": "paragraph",
+      "parent": "KR:decree:010817:20261209#355",
+      "label": "본문",
+      "text": "법 제377조제1항제8호에서 \"대통령령으로 정하는 이상거래\"란 증권시장(다자간매매체결회사에서의 증권의 매매거래를 포함한다. 이하 이 조에서 같다)이나 파생상품시장에서 법 제174조ㆍ제176조ㆍ제178조ㆍ제178조의2 또는 제180조를 위반할 염려가 있는 거래 또는 행위로서 다음 각 호의 어느 하나에 해당하는 경우를 말한다. 이 경우 법 제404조에 따른 이상거래의 심리 또는 감리 중 발견된 법 제147조ㆍ제172조ㆍ제173조 또는 제173조의2제2항을 위반할 염려가 있는 거래 또는 행위는 이상거래로 본다. <개정 2009.2.3, 2013.8.27, 2015.6.30>",
+      "text_sha256": "4594a2c9c3ed71bda0a7121168d87d5eb1cb463c37a8d5800d5f88629b00133f",
+      "chars": 321,
+      "deleted": false,
+      "source": {
+        "file": "articles/355.json",
+        "pointer": "/본문"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#355-0-1",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#355-0",
+      "label": "1.",
+      "text": "1. 증권 또는 장내파생상품 매매품목의 가격이나 거래량에 뚜렷한 변동이 있는 경우",
+      "text_sha256": "c61a3b6bd8607d90c32ac270fe9c525253d37b8b561862957aca82463700f034",
+      "chars": 45,
+      "deleted": false,
+      "source": {
+        "file": "articles/355.json",
+        "pointer": "/항/0/호/0"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#355-0-2",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#355-0",
+      "label": "2.",
+      "text": "2. 증권 또는 장내파생상품 매매품목의 가격 등에 영향을 미칠 수 있는 공시ㆍ풍문 또는 보도 등이 있는 경우",
+      "text_sha256": "e2c21fc56047fa78f7a1034c1f4fd24a57810945509119d3da9f47eeb58bc6ae",
+      "chars": 60,
+      "deleted": false,
+      "source": {
+        "file": "articles/355.json",
+        "pointer": "/항/0/호/1"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#355-0-3",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#355-0",
+      "label": "3.",
+      "text": "3. 그 밖에 증권시장 또는 파생상품시장에서의 공정한 거래질서를 해칠 염려가 있는 경우",
+      "text_sha256": "af00bee749facdd3987f818a097886f9b7ed384355db0c4b186c5c96af22c105",
+      "chars": 48,
+      "deleted": false,
+      "source": {
+        "file": "articles/355.json",
+        "pointer": "/항/0/호/2"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#375",
+      "kind": "article",
+      "parent": "KR:decree:010817:20261209",
+      "label": "제375조",
+      "title": "금융투자업자 등에 대한 자료제출 요구",
+      "text": "",
+      "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "chars": 0,
+      "deleted": false,
+      "source": {
+        "file": "articles/375.json",
+        "pointer": ""
+      },
+      "block_sha256": "5b038ca05df584a6f37bfff3c4941f9df117d807b3fb4807089b82879f2a3817"
+    },
+    {
+      "id": "KR:decree:010817:20261209#375-0",
+      "kind": "paragraph",
+      "parent": "KR:decree:010817:20261209#375",
+      "label": "본문",
+      "text": "금융위원회(법 제172조부터 제174조까지, 제176조, 제178조, 제178조의2, 제180조 및 제180조의2부터 제180조의6까지의 규정을 위반한 사항인 경우에는 증권선물위원회를 말한다. 이하 제376조 및 제377조에서 같다)가 금융투자업자, 금융투자업관계기관 또는 거래소에 대하여 자료의 제출을 요구하는 경우에는 법 제426조제4항에 따라 그 사용목적과 조사대상 금융투자상품의 종류, 종목ㆍ품목, 거래유형 및 거래기간 등을 기재한 서면으로 하여야 한다. <개정 2015.6.30, 2021.4.6, 2025.4.22>",
+      "text_sha256": "59bad631b7b4f3a30fbe0a1c64d8d5ebde1f9c76405df14a49404c56f5fcc1fd",
+      "chars": 294,
+      "deleted": false,
+      "source": {
+        "file": "articles/375.json",
+        "pointer": "/본문"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#384",
+      "kind": "article",
+      "parent": "KR:decree:010817:20261209",
+      "label": "제384조",
+      "title": "위법행위의 신고 등",
+      "text": "",
+      "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "chars": 0,
+      "deleted": false,
+      "source": {
+        "file": "articles/384.json",
+        "pointer": ""
+      },
+      "block_sha256": "d3a215f4d6460aadbc1b66739b0287fdefe625500c08cca0dde72c9ff98dbd22"
+    },
+    {
+      "id": "KR:decree:010817:20261209#384-1",
+      "kind": "paragraph",
+      "parent": "KR:decree:010817:20261209#384",
+      "label": "①",
+      "text": "① 법 제435조제1항에 따라 불공정거래행위 등 법의 위반행위 또는 위반행위의 강요나 제의를 받은 사실(이하 이 조에서 \"불공정거래행위등\"이라 한다)을 금융위원회(법 제172조부터 제174조까지, 제176조, 제178조, 제178조의2, 제180조 및 제180조의2부터 제180조의6까지의 규정을 위반한 사항인 경우에는 증권선물위원회를 말한다. 이하 이 조에서 같다)에 신고하거나 제보하려는 경우에는 다음 각 호의 기준에 따라야 한다. <개정 2009.2.3, 2015.6.30, 2021.4.6, 2025.4.22>",
+      "text_sha256": "c1f5b0e3ca3ff5cb7ef4fc4fbb8e62bc29f335ec184d84163190e8c1ba3d4ba3",
+      "chars": 289,
+      "deleted": false,
+      "source": {
+        "file": "articles/384.json",
+        "pointer": "/항/0"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#384-1-1",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#384-1",
+      "label": "1.",
+      "text": "1. 신고 또는 제보하는 내용이 특정인의 불공정거래행위등과 관련이 있을 것",
+      "text_sha256": "f71945d4cba9b1712d42331b2d467175c0872596dccd14d5a15d13fe18400d96",
+      "chars": 41,
+      "deleted": false,
+      "source": {
+        "file": "articles/384.json",
+        "pointer": "/항/0/호/0"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#384-1-2",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#384-1",
+      "label": "2.",
+      "text": "2. 위반행위자, 일시, 장소 등 불공정거래행위등의 구체적인 위반사실을 적시하고 그 증거 등을 함께 제시할 것",
+      "text_sha256": "e74a7445af0010ab61a2599d3dbc6a623d456fe9ac196670aa0eb17135388d5e",
+      "chars": 61,
+      "deleted": false,
+      "source": {
+        "file": "articles/384.json",
+        "pointer": "/항/0/호/1"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#384-1-3",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#384-1",
+      "label": "3.",
+      "text": "3. 삭제<2024.2.6>",
+      "text_sha256": "a505a85fa5759dbcc6752017e4fc5ee6920d0e67277daebcd0eac21a2be50c26",
+      "chars": 15,
+      "deleted": true,
+      "source": {
+        "file": "articles/384.json",
+        "pointer": "/항/0/호/2"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#384-2",
+      "kind": "paragraph",
+      "parent": "KR:decree:010817:20261209#384",
+      "label": "②",
+      "text": "② 금융위원회는 접수된 신고 또는 제보 사항에 대하여 신고자 또는 제보자(이하 이 조에서 \"신고자등\"이라 한다)를 상대로 인적 사항, 신고 또는 제보의 경위 및 취지, 그 밖에 신고 또는 제보한 내용을 특정하는 데에 필요한 사항 등을 확인할 수 있다. <개정 2024.2.6>",
+      "text_sha256": "533692eb37d3e68828183a32035b0a5243c7f358997a9cb7fa52bfc0479d80dd",
+      "chars": 154,
+      "deleted": false,
+      "source": {
+        "file": "articles/384.json",
+        "pointer": "/항/1"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#384-3",
+      "kind": "paragraph",
+      "parent": "KR:decree:010817:20261209#384",
+      "label": "③",
+      "text": "③ 금융위원회는 접수된 신고 또는 제보 사항에 대한 진위 여부를 확인하는 데 필요한 범위에서 신고자등에게 필요한 자료의 제출을 요구할 수 있다.",
+      "text_sha256": "51dcf4a8f9b1af879617d25f0010d58a3368dd12c81840c1de17dffd6e122e1e",
+      "chars": 80,
+      "deleted": false,
+      "source": {
+        "file": "articles/384.json",
+        "pointer": "/항/2"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#384-4",
+      "kind": "paragraph",
+      "parent": "KR:decree:010817:20261209#384",
+      "label": "④",
+      "text": "④ 금융위원회는 접수된 신고 또는 제보를 그 접수일부터 60일 이내에 처리하여야 한다. 이 경우 자료의 제출, 의견의 청취 등을 위하여 필요하다고 인정되는 경우 그 기간을 30일 이내에서 연장할 수 있다.",
+      "text_sha256": "1297311dec637e58ed51df98380568450a0abd89e13ec7618f1925aca54d3f41",
+      "chars": 114,
+      "deleted": false,
+      "source": {
+        "file": "articles/384.json",
+        "pointer": "/항/3"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#384-5",
+      "kind": "paragraph",
+      "parent": "KR:decree:010817:20261209#384",
+      "label": "⑤",
+      "text": "⑤ 금융위원회는 신고 또는 제보에 대한 처리결과를 신고자등에게 문서로 통지하여야 한다. 다만, 금융위원회가 정하여 고시하는 경우에는 구술 또는 정보통신망 등으로 통지할 수 있으며, 이 경우에도 신고자등의 요청이 있으면 지체 없이 처리결과에 관한 문서를 교부하여야 한다. <신설 2009.2.3>",
+      "text_sha256": "72938c9bf5d272f1b51eb77a3d5c8a608cca9c89430becf950af03eb8ff62ae9",
+      "chars": 164,
+      "deleted": false,
+      "source": {
+        "file": "articles/384.json",
+        "pointer": "/항/4"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#384-6",
+      "kind": "paragraph",
+      "parent": "KR:decree:010817:20261209#384",
+      "label": "⑥",
+      "text": "⑥ 신고자등은 신고 또는 제보와 관련하여 그 소속기관으로부터 불리한 대우를 받은 경우에는 원상회복 등 필요한 조치를 금융위원회에 요구할 수 있다. <개정 2009.2.3>",
+      "text_sha256": "d8243f4f3f8289acacc7e259999094e8c14647c7d67a1f4b58a7b73ccc4f9577",
+      "chars": 95,
+      "deleted": false,
+      "source": {
+        "file": "articles/384.json",
+        "pointer": "/항/5"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#384-7",
+      "kind": "paragraph",
+      "parent": "KR:decree:010817:20261209#384",
+      "label": "⑦",
+      "text": "⑦ 금융위원회는 제6항에 따른 신고자등의 요구가 타당하다고 인정되는 경우에는 신고자등의 소속기관의 장에게 원상회복 등 적절한 조치를 취할 것을 요구할 수 있다. 다만, 신고자등의 소속기관이 「금융위원회의 설치 등에 관한 법률」 제38조에 따른 검사대상기관이 아닌 경우에는 소속기관의 장 또는 관계기관의 장에게 적절한 조치를 취할 것을 권고할 수 있다. <개정 2009.2.3>",
+      "text_sha256": "8ee70d8108a63e0237311640f8b04c0b12559478ac9d528e6a46a6afc915cc22",
+      "chars": 210,
+      "deleted": false,
+      "source": {
+        "file": "articles/384.json",
+        "pointer": "/항/6"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#384-8",
+      "kind": "paragraph",
+      "parent": "KR:decree:010817:20261209#384",
+      "label": "⑧",
+      "text": "⑧ 금융위원회는 접수된 신고 또는 제보가 불공정거래행위등의 적발이나 그에 따른 조치에 도움이 되었다고 인정하는 경우에는 해당 신고 또는 제보의 내용, 해당 신고 또는 제보를 통해 징수된 과징금 금액 및 불공정거래행위등의 적발ㆍ조사ㆍ조치에의 기여도 등을 고려하여 금융위원회가 정하여 고시하는 기준에 따라 신고자등에게 포상금을 지급할 수 있다. <개정 2009.2.3, 2013.8.27, 2024.2.6, 2026.5.26>",
+      "text_sha256": "f2ec7e229d73f5dd40d589f15b643837c72737980d20e6da36f9cfcae7d91d34",
+      "chars": 236,
+      "deleted": false,
+      "source": {
+        "file": "articles/384.json",
+        "pointer": "/항/7"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#384-9",
+      "kind": "paragraph",
+      "parent": "KR:decree:010817:20261209#384",
+      "label": "⑨",
+      "text": "⑨ 제1항부터 제8항까지에서 규정한 사항 외에 불공정거래행위등의 신고 또는 제보의 접수방법 및 처리절차, 포상금 지급 등에 관하여 필요한 사항은 금융위원회가 정하여 고시한다. <개정 2009.2.3>",
+      "text_sha256": "87720cfaad804fc4ada05c429b44e7a58170404849fc0e1169c25ad359295b66",
+      "chars": 111,
+      "deleted": false,
+      "source": {
+        "file": "articles/384.json",
+        "pointer": "/항/8"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2",
+      "kind": "article",
+      "parent": "KR:decree:010817:20261209",
+      "label": "제387조의2",
+      "title": "민감정보 및 개인식별번호의 처리",
+      "text": "",
+      "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "chars": 0,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": ""
+      },
+      "block_sha256": "48d40cef0a044c41601fea9f7ceb12990d6cd2c49ef16f76e7162ea40f2081df"
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1",
+      "kind": "paragraph",
+      "parent": "KR:decree:010817:20261209#387_2",
+      "label": "①",
+      "text": "① 금융위원회(제57조, 제387조제1항부터 제3항까지 및 별표 20에 따라 금융위원회의 사무를 위탁받은 자를 포함한다) 또는 증권선물위원회(제387조제3항 및 별표 20에 따라 증권선물위원회의 사무를 위탁받은 자를 포함한다)는 다음 각 호의 사무를 수행하기 위하여 불가피한 경우 「개인정보 보호법 시행령」 제18조제2호에 따른 범죄경력자료에 해당하는 정보, 「신용정보의 이용 및 보호에 관한 법률」 제2조제1호의2가목2)의 정보(이하 \"개인식별번호\"라 한다)가 포함된 자료를 처리할 수 있다. 다만, 제21호의2 및 제40호의5의 사무의 경우에는 「개인정보 보호법 시행령」 제18조제2호에 따른 범죄경력자료에 해당하는 정보는 제외한다. <개정 2013.1.16, 2013.7.5, 2013.8.27, 2014.8.6, 2015.6.30, 2015.10.23, 2016.1.12, 2016.6.28, 2019.8.20, 2020.8.4, 2021.10.21, 2022.12.20, 2023.6.13, 2025.4.22>",
+      "text_sha256": "8ee983f736e8ae3ce4bdb8e056adf8aafb3c1bd6d461e7b71a177b21aee3d6d9",
+      "chars": 514,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-1",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "1.",
+      "text": "1. 법 제13조, 제14조, 제19조, 제117조의4 및 제249조의3에 따른 금융투자업의 인가, 예비인가 및 등록에 관한 사무",
+      "text_sha256": "dda8be5f6f9790e402feca4421f1cadd3c3aad97e34b77b251f4a5d0c1321a4f",
+      "chars": 72,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/0"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-2",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "2.",
+      "text": "2. 삭제<2016.7.28>",
+      "text_sha256": "09375c0199bb1ea6317b4cff96d7701bd772b5bff4ca702ce6c091991273fc21",
+      "chars": 16,
+      "deleted": true,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/1"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-3",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "3.",
+      "text": "3. 삭제<2016.7.28>",
+      "text_sha256": "4b2c46160f17eae52ed100019e588b778aa5f4343e3a8b6d45966cabaaf1d0a0",
+      "chars": 16,
+      "deleted": true,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/2"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-4",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "4.",
+      "text": "4. 법 제28조의2에 따른 파생상품업무책임자의 지정 및 변경 통보에 관한 사무",
+      "text_sha256": "f1d835a445798d3e519e6ddf272268c4030f38a918e649a355c1ce6b5e575741",
+      "chars": 44,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/3"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-5",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "5.",
+      "text": "5. 법 제33조에 따른 업무보고서 및 공시서류 등의 제출에 관한 사무",
+      "text_sha256": "de76c0dbfe02ff06e07cac4926af3a5c34bb7ab572dfe83177899968ff6898b8",
+      "chars": 39,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/4"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-6",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "6.",
+      "text": "6. 법 제34조 및 제36조에 따른 자료제출 명령에 관한 사무",
+      "text_sha256": "df6a3f394c10bd1b01582a7f397c705394fbc6c154729f98da1ba2bdbbe1db68",
+      "chars": 35,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/5"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-7",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "7.",
+      "text": "7. 법 제43조, 제53조, 제253조, 제257조, 제262조, 제267조, 제282조, 제293조, 제307조, 제323조의20, 제335조, 제354조, 제359조, 제364조, 제369조 및 제372조에 따른 조치 및 처분에 관한 사무",
+      "text_sha256": "d83579fca97aa2fe04a1acee4d11709231cb672335407d870da8b88934e6ce52",
+      "chars": 136,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/6"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-8",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "8.",
+      "text": "8. 법 제51조에 따른 투자권유대행인의 등록에 관한 사무",
+      "text_sha256": "0b6a7d641b95e3844e19d5cb24254ff6b251a97ef71357ad74c451f930f6cea8",
+      "chars": 32,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/7"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-8_2",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "8의2.",
+      "text": "8의2. 법 제77조의2에 따른 종합금융투자사업자의 지정에 관한 사무",
+      "text_sha256": "448da8aaea31e1947ee13c97451066e99b9df1fe6b0cc764950ff4e9f4c58d1c",
+      "chars": 38,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/8"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-9",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "9.",
+      "text": "9. 법 제90조에 따른 집합투자재산에 관한 보고에 관한 사무",
+      "text_sha256": "628321c8158f0367f408b4fb572dbefec631e610245375ab830b1ccafe0dc62a",
+      "chars": 34,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/9"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-10",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "10.",
+      "text": "10. 법 제101조에 따른 유사투자자문업의 신고 등에 관한 사무",
+      "text_sha256": "ea2328c74a3c6fcb542ed0120e9a1efaaa2001ee019107143f78554b5505e571",
+      "chars": 36,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/10"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-11",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "11.",
+      "text": "11. 법 제119조 및 제122조에 따른 증권신고서 및 정정신고서의 제출에 관한 사무",
+      "text_sha256": "46d8afc39c8f4f4be4f2c72a9ee820d37fabf00e827179891f605e6ed2c9cf74",
+      "chars": 48,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/11"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-12",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "12.",
+      "text": "12. 법 제131조 및 제132조에 따른 자료제출 요구, 조사 및 조치에 관한 사무",
+      "text_sha256": "2ab2b5716690a6a69a2e76e7a1ecc099252e3c5e6d9290cfeabc6e0c61972852",
+      "chars": 47,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/12"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-13",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "13.",
+      "text": "13. 법 제134조, 제136조부터 제139조까지 및 제143조에 따른 공개매수신고서, 정정신고서, 공개매수설명서, 공개매수에 관한 의견표명 문서, 철회신고서 및 공개매수결과보고서의 제출에 관한 사무",
+      "text_sha256": "c040847d2bb9129c69370a0a437dd72a9fc27e4804253965ff31e27ab8f856ed",
+      "chars": 112,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/13"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-13_2",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "13의2.",
+      "text": "13의2. 법 제145조에 따른 주식등 처분명령에 관한 사무",
+      "text_sha256": "5935ff7a75b38ff794768f8de485402d0c0ea2a0b10ac8dcd6436fdc1218850e",
+      "chars": 33,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/14"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-14",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "14.",
+      "text": "14. 법 제146조에 따른 자료제출 및 조사 등에 관한 사무",
+      "text_sha256": "7253c420b16230de1ac546bc52cad39b56b2091cf1c6274c087fd49294655f9e",
+      "chars": 34,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/15"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-15",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "15.",
+      "text": "15. 법 제147조, 제150조 및 제151조에 따른 주식등의 대량보유 등의 보고, 위반 주식등의 처분명령, 조사 및 정정 보고에 관한 사무",
+      "text_sha256": "7a4d4ac5df3f59aa11afebcca972591611884c2e19e362915bd376e54f1229db",
+      "chars": 79,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/16"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-16",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "16.",
+      "text": "16. 법 제153조 및 제155조에 따른 위임장 용지, 참고서류 및 의견표명 서면의 제출에 관한 사무",
+      "text_sha256": "4f4b98f79714f5e0559be0ff3862efba4390e9025f90993d73f505b6a0a5217f",
+      "chars": 57,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/17"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-17",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "17.",
+      "text": "17. 법 제156조, 제158조 및 제164조에 따른 정정요구, 자료제출 요구, 조사 및 조치에 관한 사무",
+      "text_sha256": "bd7b3514860fd661996067ad8121e2c921d8499273a66007a837f226f6ff724a",
+      "chars": 60,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/18"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-18",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "18.",
+      "text": "18. 법 제159조, 제160조 및 제161조에 따른 사업보고서, 반기보고서, 분기보고서 및 주요사항보고서의 제출에 관한 사무",
+      "text_sha256": "3cde2bebb5e266c63bde1fca9ab6967c3f9192934c6fc85fa12d1b20caaaee70",
+      "chars": 71,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/19"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-19",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "19.",
+      "text": "19. 법 제165조의17에 따른 주식매수선택권 부여 등의 신고에 관한 사무",
+      "text_sha256": "597a2e791eb8276df9c6e1d1fa0b91883bd1023c724db1fc4d725b32f4ba00b2",
+      "chars": 42,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/20"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-20",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "20.",
+      "text": "20. 법 제167조에 따른 공공적 법인이 발행한 주식의 소유한도 초과 승인 및 시정에 관한 사무",
+      "text_sha256": "df67040156b50c40f545cccf38fa98075407012b612798c75920ffae6840a4d3",
+      "chars": 54,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/21"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-21",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "21.",
+      "text": "21. 법 제169조에 따른 자료제출, 보고 및 조치에 관한 사무",
+      "text_sha256": "5caacb7065e7172e4cdcfec0af609498d2eec0c6072324f882d57ffa9ed6c7da",
+      "chars": 36,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/22"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-21_2",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "21의2.",
+      "text": "21의2. 법 제172조제3항에 따른 단기매매차익 발생사실의 통보에 관한 사무",
+      "text_sha256": "57cf14bad28e6df7e34fbe60030a6b3a5f1fd2649573405b167aa1dcec488f9e",
+      "chars": 43,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/23"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-22",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "22.",
+      "text": "22. 법 제173조에 따른 임원 등의 특정증권등 소유상황 보고에 관한 사무",
+      "text_sha256": "c70d49feedbe9ae1e1e8f8357f104d2d064f1a577ee3b62244612a95a5101012",
+      "chars": 42,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/24"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-23",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "23.",
+      "text": "23. 법 제173조의2에 따른 장내파생상품의 대량보유 보고 등에 관한 사무",
+      "text_sha256": "bff64e44574522da76cb8bd8e773e288b3f63a6683dbffea6eee5e96853f2c80",
+      "chars": 42,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/25"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-23_2",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "23의2.",
+      "text": "23의2. 법 제180조의2 또는 제180조의3에 따른 공매도 순보유잔고에 관한 사무",
+      "text_sha256": "022c6ba3e9457c2e6a2d6eef89588a0fb5f6bfe15b368fee26d9513f612ca262",
+      "chars": 47,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/26"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-23_3",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "23의3.",
+      "text": "23의3. 법 제182조에 따른 투자회사의 등록에 관한 사무",
+      "text_sha256": "74f8c5dda1474e167de7ed24f37b940624bbcef09c46b36ff7290894b1694b99",
+      "chars": 33,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/27"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-24",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "24.",
+      "text": "24. 법 제202조에 따른 투자회사의 해산 보고에 관한 사무",
+      "text_sha256": "209477988166646adb181118e23e2a74fce163fb8ec1db09b25faae7a011851f",
+      "chars": 34,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/28"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-25",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "25.",
+      "text": "25. 법 제221조에 따른 투자합자조합의 해산 보고에 관한 사무",
+      "text_sha256": "9e42056f788c811a97aa43c40c9d718f446f7a4fe6a007b2b575208669061be9",
+      "chars": 36,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/29"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-25_2",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "25의2.",
+      "text": "25의2. 법 제249조의10에 따른 기관전용사모집합투자기구의 보고에 관한 사무",
+      "text_sha256": "d42c43ae96142f2f47ce31061e47d0d475485b81b859ff05abd29abfa6f05149",
+      "chars": 44,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/30"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-25_3",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "25의3.",
+      "text": "25의3. 법 제249조의15에 따른 기관전용사모집합투자기구의 업무집행사원의 등록에 관한 사무",
+      "text_sha256": "ce18f5f973613b99a78a9c0246308da7ac69245420cbba8b53696558a5733b16",
+      "chars": 52,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/31"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-26",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "26.",
+      "text": "26. 법 제254조에 따른 일반사무관리회사의 등록에 관한 사무",
+      "text_sha256": "167147c69a46263def9013f34f41e3a1845c04c9842c2a51d68309d04bc5e2c0",
+      "chars": 35,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/32"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-27",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "27.",
+      "text": "27. 법 제258조에 따른 집합투자기구평가회사의 등록에 관한 사무",
+      "text_sha256": "28a0b59c8e77a7668f4124c5546b36c5fa068bdea91b2433029b6ae274c32441",
+      "chars": 37,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/33"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-28",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "28.",
+      "text": "28. 법 제263조에 따른 채권평가회사의 등록에 관한 사무",
+      "text_sha256": "b5693130a75a078a471cb67f719ae98c19fb03e3a5824f6bc8dfc4f409875139",
+      "chars": 33,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/34"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-29",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "29.",
+      "text": "29. 삭제<2015.10.23>",
+      "text_sha256": "1069a4371c1ea08c0ecd7c4e4059ea2bc0c9495d0e1ea9b7a5d445a21ebcc174",
+      "chars": 18,
+      "deleted": true,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/35"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-29_2",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "29의2.",
+      "text": "29의2. 삭제<2015.10.23>",
+      "text_sha256": "666cf9edb31f1bd29c55ac6ed89dd8ecf468c3043877645f99971a6b3fbbd4fc",
+      "chars": 20,
+      "deleted": true,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/36"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-29_3",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "29의3.",
+      "text": "29의3. 법 제323조의4 및 제323조의5에 따른 금융투자상품거래청산업의 인가 및 예비인가에 관한 사무",
+      "text_sha256": "900c755afac700439163908b94d0f8b330ab575f459cc16af2d158863ee98fb5",
+      "chars": 59,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/37"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-29_4",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "29의4.",
+      "text": "29의4. 법 제323조의16에 따른 거래정보의 보고에 관한 사무",
+      "text_sha256": "e54427733792300f316808fbc6c20be353f1308a91dd70a5e7352362d86ec5b9",
+      "chars": 36,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/38"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-30",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "30.",
+      "text": "30. 법 제324조에 따른 증권금융업무의 인가에 관한 사무",
+      "text_sha256": "138305cc47710a991b439c143df8cefd57e3266831a1c77ecea7f5a426f9f001",
+      "chars": 33,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/39"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-30_2",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "30의2.",
+      "text": "30의2. 법 제335조의4 및 제335조의5에 따른 신용평가회사의 인가 및 예비인가에 관한 사무",
+      "text_sha256": "2153feabf1e36deebfde0d2f1d7fb3dc3198c0b5a9dda31968714d45c48b96cc",
+      "chars": 54,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/40"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-31",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "31.",
+      "text": "31. 법 제343조에 따른 보고, 자료제출 명령 등에 관한 사무",
+      "text_sha256": "75b02defae525c6a3ee7ec84b9370f3094862cc20996cb0649a16f6305381693",
+      "chars": 36,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/41"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-32",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "32.",
+      "text": "32. 법 제349조, 제428조, 제429조 및 제429조의2에 따른 과징금 부과에 관한 사무",
+      "text_sha256": "234e1860a595314ff32ff4b29d968ff96c34282bd8367a06530ebf1567c8a422",
+      "chars": 53,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/42"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-33",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "33.",
+      "text": "33. 법 제355조에 따른 자금중개회사의 인가에 관한 사무",
+      "text_sha256": "e233d473299406304cec2b428fc7171830b750c651512c86e0e8cac59cd511b5",
+      "chars": 33,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/43"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-34",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "34.",
+      "text": "34. 법 제360조에 따른 단기금융업무의 인가에 관한 사무",
+      "text_sha256": "d6993eaf40f79d4f9056d3f3c362ebb5f53ed7c0257b08d4397a79baf1287764",
+      "chars": 33,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/44"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-35",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "35.",
+      "text": "35. 법 제365조에 따른 명의개서대행회사의 등록에 관한 사무",
+      "text_sha256": "ed22e68f00614fd1489bf65e2651a74e0028b615a377f40abd22b7ce1a2e8e19",
+      "chars": 35,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/45"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-35_2",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "35의2.",
+      "text": "35의2. 법 제373조의3 및 제373조의4에 따른 거래소의 허가 및 예비허가에 관한 사무",
+      "text_sha256": "8850d3a3834e474c89d0d877ccc5003ad17da65457b6e296560a48843cc9004a",
+      "chars": 51,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/46"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-36",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "36.",
+      "text": "36. 법 제410조 및 제411조에 따른 거래소에 대한 보고, 검사 및 조치에 관한 사무",
+      "text_sha256": "55b3867328efdc648bf52c67faa612d6576ea904fb6fab613b281452d8f56414",
+      "chars": 50,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/47"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-37",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "37.",
+      "text": "37. 법 제417조에 따른 금융투자업자에 대한 승인에 관한 사무",
+      "text_sha256": "e256942e19f6864ac9f51124683916ca244ee607ac9ac3cbe6d4e25179ed785e",
+      "chars": 36,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/48"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-38",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "38.",
+      "text": "38. 법 제418조에 따른 금융투자업자의 보고에 관한 사무",
+      "text_sha256": "e945019bc77bafe531db198e6515f9dbdfb2428183a1dd4762a378e458d31ecc",
+      "chars": 33,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/49"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-39",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "39.",
+      "text": "39. 법 제420조 및 제422조에 따른 조치에 관한 사무",
+      "text_sha256": "b48228cf2c92ad363b0b022e392cd0a0a74b5fb9f9819f3c9ee4a2deaf851794",
+      "chars": 33,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/50"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-40",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "40.",
+      "text": "40. 법 제426조에 따른 자료제출 요구, 조사, 조치 및 공표에 관한 사무",
+      "text_sha256": "0bb7492cc84de2b674540f446a80a2210f58ff65aca0884266edb4d49c43e049",
+      "chars": 43,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/51"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-40_2",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "40의2.",
+      "text": "40의2. 법 제426조의2에 따른 지급정지에 관한 사무",
+      "text_sha256": "65bf9b6b4b2de9fee762bbf8a06dc34f01e25d045adb7becefc5f5bfb7c89cb0",
+      "chars": 31,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/52"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-40_3",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "40의3.",
+      "text": "40의3. 법 제426조의3에 따른 제한명령에 관한 사무",
+      "text_sha256": "d7aefd8bc88196230b34ef6b027f461c1566ed8f77c557a659ad31f49caf4379",
+      "chars": 31,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/53"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-40_4",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "40의4.",
+      "text": "40의4. 법 제435조에 따른 위법행위 신고ㆍ제보의 접수ㆍ처리ㆍ통지 등에 관한 사무",
+      "text_sha256": "865e7a74deecac83de18524a5d3edc3d5b9b5b133199d9e8339af1bb82f0689d",
+      "chars": 47,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/54"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-40_5",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "40의5.",
+      "text": "40의5. 법 제441조제1호 및 제2호에 따른 위원 및 소속 공무원의 금융투자상품의 매매명세 확인에 관한 사무",
+      "text_sha256": "a4eb21eec9dabc7ffc5dab2c0504baaa5c670496091070f6d28d4b0be1d5e5dc",
+      "chars": 62,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/55"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-40_6",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "40의6.",
+      "text": "40의6. 제10조제3항제16호(같은 호에 준하는 외국인을 포함한다)에 따라 제출되는 관련 자료의 접수에 관한 사무",
+      "text_sha256": "998d9fb456c8a9c699fbc8bbf74963ede6131bda5504f7695ec9786f394448b2",
+      "chars": 64,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/56"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-1-41",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-1",
+      "label": "41.",
+      "text": "41. 제188조에 따른 외국인의 매매거래 계좌의 개설, 매매내역의 보고 등 업무에 관한 사무",
+      "text_sha256": "0386a51dd4b64fb3f2cbfa6f5601d7dc601011abd0598c62da5fec1c54ba0c50",
+      "chars": 52,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/0/호/57"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-2",
+      "kind": "paragraph",
+      "parent": "KR:decree:010817:20261209#387_2",
+      "label": "②",
+      "text": "② 금융감독원장(제372조에 따라 금융감독원장의 사무를 위탁받은 자를 포함한다)은 다음 각 호의 사무를 수행하기 위하여 불가피한 경우 제1항 각 호 외의 부분에 따른 개인정보가 포함된 자료를 처리할 수 있다. <개정 2014.8.6>",
+      "text_sha256": "95723bafe577444e965b1e2c5e3416309ac70f945036298c79abf5e065d442a0",
+      "chars": 130,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/1"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-2-1",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-2",
+      "label": "1.",
+      "text": "1. 법 제131조에 따른 자료제출 요구 및 조사에 관한 사무",
+      "text_sha256": "f05f66094edf578dc7a7738b8844ca073c0fe62559fade08361f1dd90c7897eb",
+      "chars": 34,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/1/호/0"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-2-2",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-2",
+      "label": "2.",
+      "text": "2. 법 제146조에 따른 자료제출 및 조사 등에 관한 사무",
+      "text_sha256": "d75549a83222ae87058226be854cf6f38fc82ffe9af9021a669b556571384089",
+      "chars": 33,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/1/호/1"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-2-3",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-2",
+      "label": "3.",
+      "text": "3. 법 제158조 및 제164조에 따른 자료제출 요구, 조사 및 조치에 관한 사무",
+      "text_sha256": "d3ad36c9d3596bb6a8028fa0989c5b708aa570833fdd2fa1dfce3400c87849cb",
+      "chars": 46,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/1/호/2"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-2-4",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-2",
+      "label": "4.",
+      "text": "4. 법 제410조에 따른 거래소에 대한 보고 및 검사 등에 관한 사무",
+      "text_sha256": "f8fe81dda15d477878baa4dda1757f9de0b9034e1cdcbe5bc9febc016c9d0a2f",
+      "chars": 39,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/1/호/3"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-2-5",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-2",
+      "label": "5.",
+      "text": "5. 법 제419조(법 제43조, 제53조, 제252조, 제256조, 제261조, 제266조, 제281조, 제292조, 제306조, 제334조, 제353조, 제358조, 제363조, 제368조 및 제371조에서 준용하는 경우를 포함한다)에 따른 검사에 관한 사무",
+      "text_sha256": "53d81102a23a9b716d4bdd39f533c3160625b2594cae6b867cdd864b04378dd8",
+      "chars": 146,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/1/호/4"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-2-6",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-2",
+      "label": "6.",
+      "text": "6. 법 제426조에 따른 조사 등에 관한 사무",
+      "text_sha256": "45f8d409c0506db86aac44397eed9174fd0e10833efe05533daf41833dbe9988",
+      "chars": 26,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/1/호/5"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-2-7",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-2",
+      "label": "7.",
+      "text": "7. 법 제441조제3호에 따른 원장ㆍ부원장ㆍ부원장보ㆍ감사 및 소속 직원의 금융투자상품의 매매명세 확인에 관한 사무",
+      "text_sha256": "0994ca7491a66d569ec252194af02cbba931b7f366e3684401a5202e50e59a2c",
+      "chars": 64,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/1/호/6"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-3",
+      "kind": "paragraph",
+      "parent": "KR:decree:010817:20261209#387_2",
+      "label": "③",
+      "text": "③ 협회는 다음 각 호의 사무를 수행하기 위하여 불가피한 경우 제1항 각 호 외의 부분에 따른 개인정보가 포함된 자료를 처리할 수 있다. <개정 2014.8.6, 2016.1.12>",
+      "text_sha256": "1027043177ead693b316946fb37523720af8a13b3452e9c7b22ea37ce41e8990",
+      "chars": 101,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/2"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-3-1",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-3",
+      "label": "1.",
+      "text": "1. 법 제51조에 따른 투자권유대행인의 등록에 관한 사무",
+      "text_sha256": "5c7607b47f42d575b1cfd7587dee57dbbb981785b3082b3c53402afb31444a8a",
+      "chars": 32,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/2/호/0"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-3-2",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-3",
+      "label": "2.",
+      "text": "2. 법 제90조에 따른 집합투자재산에 관한 보고에 관한 사무",
+      "text_sha256": "3718960b64fbb6f099d9069be70551fbc8082a0976df31a04acbc5dc03daabc0",
+      "chars": 34,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/2/호/1"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-3-3",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-3",
+      "label": "3.",
+      "text": "3. 법 제286조제1항제3호, 제7호, 제8호 및 제10호에 따른 업무",
+      "text_sha256": "a03d000d6de76a1ab2dae952f4fece3b65062a4f7c11b2cbff7add78f6ad87dc",
+      "chars": 40,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/2/호/2"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-3-4",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-3",
+      "label": "4.",
+      "text": "4. 법 제286조제1항제4호 및 제288조의2에 따른 사전심의업무 등에 관한 사무",
+      "text_sha256": "d86524ea7e595b60136975efa08b73db37aaa893fc186d86f48417c64f978b92",
+      "chars": 46,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/2/호/3"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-3-5",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-3",
+      "label": "5.",
+      "text": "5. 법 제288조에 따른 분쟁의 자율조정에 관한 사무",
+      "text_sha256": "7423ca8f95510bd1ac445fb7525032fe94fccc9e38fbb126648ca7cdf1f7e124",
+      "chars": 30,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/2/호/4"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-3-6",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-3",
+      "label": "6.",
+      "text": "6. 법 제289조에 따른 임직원의 금융투자상품의 매매명세 확인에 관한 사무",
+      "text_sha256": "005e73082c21b5f6208d74c3b2863fe3713d56999d2c7f67adb5dd2785f71cee",
+      "chars": 42,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/2/호/5"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-3-7",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-3",
+      "label": "7.",
+      "text": "7. 제118조의21제1항 각 호 외의 부분 후단에 따른 중앙기록관리기관에 대한 자료제공에 필요한 사무",
+      "text_sha256": "82a773d347efe1123ecb02322f59a04cbcc67f321ff760a982067004a3f63064",
+      "chars": 57,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/2/호/6"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-4",
+      "kind": "paragraph",
+      "parent": "KR:decree:010817:20261209#387_2",
+      "label": "④",
+      "text": "④ 거래소 또는 법 제402조에 따른 시장감시위원회(제7호의2, 제7호의4 및 제8호부터 제10호까지의 사무만 해당한다)는 다음 각 호의 사무를 수행하기 위하여 불가피한 경우 제1항 각 호 외의 부분에 따른 개인정보(제7호의4에 따른 사무의 경우에는 「개인정보 보호법」 제2조제1호의2에 따른 가명처리가 된 개인정보로 한정한다)가 포함된 자료를 처리할 수 있다. <개정 2014.8.6, 2025.4.22, 2025.10.28>",
+      "text_sha256": "d475bfe028803c723cb835f33807aaac32a5324bee80f2774c0b08aa121d3390",
+      "chars": 239,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/3"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-4-1",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-4",
+      "label": "1.",
+      "text": "1. 법 제134조에 따른 공개매수신고서 제출에 관한 사무",
+      "text_sha256": "b648314669cd3ecdbf70b4337bf7483200dfa71ff9372142328e6fd3322b056a",
+      "chars": 32,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/3/호/0"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-4-2",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-4",
+      "label": "2.",
+      "text": "2. 법 제147조에 따른 주식등의 대량보유 등의 보고 등에 관한 사무",
+      "text_sha256": "d63725c07a8371f59342a8de438f77072a1bbc72d79e71f46524437a49b827cc",
+      "chars": 39,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/3/호/1"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-4-3",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-4",
+      "label": "3.",
+      "text": "3. 법 제153조에 따른 위임장 용지 및 참고서류 제출에 관한 사무",
+      "text_sha256": "73fa191b55eeb2463273214d2ea81abb84f3e38ecce6cf6c011bacd4b6e356f5",
+      "chars": 38,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/3/호/2"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-4-4",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-4",
+      "label": "4.",
+      "text": "4. 법 제159조, 제160조 및 제161조에 따른 사업보고서, 반기보고서, 분기보고서 및 주요사항보고서의 제출에 관한 사무",
+      "text_sha256": "73ec00fc0ed56dc1c8ee2a3ca3bed29a0839eaf81f6a1b8f438f65721b9d6df6",
+      "chars": 70,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/3/호/3"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-4-5",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-4",
+      "label": "5.",
+      "text": "5. 법 제165조의17에 따른 주식매수선택권 부여 등의 신고에 관한 사무",
+      "text_sha256": "74a7839c159dd79d56a6c16c9640fe95826c80e6205b78c462f90c588fb7406b",
+      "chars": 41,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/3/호/4"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-4-6",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-4",
+      "label": "6.",
+      "text": "6. 법 제173조에 따른 임원 등의 특정증권등 소유상황 보고에 관한 사무",
+      "text_sha256": "f4d5308e445717268d71a240e6595d287e4ec6b281881f06ae9eab8c187fc4c6",
+      "chars": 41,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/3/호/5"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-4-7",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-4",
+      "label": "7.",
+      "text": "7. 법 제173조의2에 따른 장내파생상품의 대량보유 보고 등에 관한 사무",
+      "text_sha256": "2611fcacffbcf2a89af67ce28d15bd650ce81b60c59f9923afb4ea92f3b896e1",
+      "chars": 41,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/3/호/6"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-4-7_2",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-4",
+      "label": "7의2.",
+      "text": "7의2. 법 제377조제1항제13호에 따른 업무 중 이상거래의 심리 및 회원의 조사ㆍ감리에 관한 사무",
+      "text_sha256": "3a0494e5738e6eac74975018804b1cbad7a6683ec6f5389e0408a3e2a7015cfb",
+      "chars": 56,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/3/호/7"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-4-7_3",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-4",
+      "label": "7의3.",
+      "text": "7의3. 법 제383조제3항에 따른 임직원의 금융투자상품의 매매명세 확인에 관한 사무",
+      "text_sha256": "4531972bb41eba841752bc1dfd35ed0ce467e3e402f4e73274195fdc84021884",
+      "chars": 47,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/3/호/8"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-4-7_4",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-4",
+      "label": "7의4.",
+      "text": "7의4. 법 제402조제1항제1호에 따른 시장감시에 관한 사무",
+      "text_sha256": "80b2c23966b1cba42f1f8f95bbd913ede4a4a2a966f87c5f121eeb6d9fe054e9",
+      "chars": 34,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/3/호/9"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-4-8",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-4",
+      "label": "8.",
+      "text": "8. 법 제404조에 따른 이상거래의 심리 또는 회원의 감리에 관한 사무",
+      "text_sha256": "57f7e8d91d69db4d399035b161294398594102349f2daf1a0b75c012df929ff0",
+      "chars": 40,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/3/호/10"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-4-9",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-4",
+      "label": "9.",
+      "text": "9. 법 제405조에 따른 분쟁의 자율조정에 관한 사무",
+      "text_sha256": "26f80eb640272fe50f946084379405a8fb0928e357a1962bfbd5f464f75ffb97",
+      "chars": 30,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/3/호/11"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-4-10",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-4",
+      "label": "10.",
+      "text": "10. 법 제426조의3제3항부터 제5항까지에 따른 거래제한 조치 관련 통보에 관한 사무",
+      "text_sha256": "07decfde7bd71a3b409dd1d9e967e6b6f367d45470c0f93dfc11c6b6e1747516",
+      "chars": 49,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/3/호/12"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-5",
+      "kind": "paragraph",
+      "parent": "KR:decree:010817:20261209#387_2",
+      "label": "⑤",
+      "text": "⑤ 예탁결제원은 다음 각 호의 사무를 수행하기 위하여 불가피한 경우 개인식별번호가 포함된 자료를 처리할 수 있다. <신설 2013.1.16, 2014.8.6, 2016.1.12, 2020.8.4>",
+      "text_sha256": "d9a61ec2d5ce3a425ff7db655e36711f635bf772cafd582d791d4b532c83e284",
+      "chars": 109,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/4"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-5-1",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-5",
+      "label": "1.",
+      "text": "1. 삭제<2019.6.25>",
+      "text_sha256": "05c1410e939742a954937c0e24ba19f302a976d9500748f1ed3edfe81d48835d",
+      "chars": 16,
+      "deleted": true,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/4/호/0"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-5-1_2",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-5",
+      "label": "1의2.",
+      "text": "1의2. 삭제<2019.6.25>",
+      "text_sha256": "1ef632553a6bf88f75820ba412c2d318e81136f755eab409044791325581b11e",
+      "chars": 18,
+      "deleted": true,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/4/호/1"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-5-1_3",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-5",
+      "label": "1의3.",
+      "text": "1의3. 법 제296조제1항제2호에 따른 계좌 간 대체에 관한 사무",
+      "text_sha256": "da3a7c5653f2dcefe5a24d33f7f061b6f0b20292963a13eb65a6a23bf6fffc2d",
+      "chars": 37,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/4/호/2"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-5-2",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-5",
+      "label": "2.",
+      "text": "2. 삭제<2019.6.25>",
+      "text_sha256": "7588b6bc15d63f545d66539a4ea5a35a423b61c40bf4eb8c9661e1696a67af32",
+      "chars": 16,
+      "deleted": true,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/4/호/3"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-5-2_2",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-5",
+      "label": "2의2.",
+      "text": "2의2. 법 제304조에 따른 임직원의 금융투자상품의 매매명세 확인에 관한 사무",
+      "text_sha256": "710be1745e1f5eb8f7e352a32542296d3c64b5a8911be794926531d2fa40c1f5",
+      "chars": 44,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/4/호/4"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-5-2_3",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-5",
+      "label": "2의3.",
+      "text": "2의3. 법 제309조에 따른 예탁결제원에의 예탁 등에 관한 사무",
+      "text_sha256": "5d6fd1ed6c0dadff04f664ff25c8de406bc1e606a942db7bf870ba218fc905a1",
+      "chars": 36,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/4/호/5"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-5-3",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-5",
+      "label": "3.",
+      "text": "3. 법 제314조에 따른 예탁증권등의 권리 행사에 관한 사무",
+      "text_sha256": "a63660da5f7d70fb812867e16c85f7e250bdd66b3c3fb56fdb154cc0aa2f1cff",
+      "chars": 34,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/4/호/6"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-5-4",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-5",
+      "label": "4.",
+      "text": "4. 법 제315조에 따른 실질주주의 권리 행사에 관한 사무",
+      "text_sha256": "d2fafb8a5a505fd674507338645ef56781c436299d7e4704c8e75f3419ef5146",
+      "chars": 33,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/4/호/7"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-5-5",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-5",
+      "label": "5.",
+      "text": "5. 법 제316조에 따른 실질주주명부의 작성 등에 관한 사무",
+      "text_sha256": "5b039dd9bf0ca051cbd9d01a26c2173f426ee39303b9c5799ecd9ebf58106cf6",
+      "chars": 34,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/4/호/8"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-5-6",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-5",
+      "label": "6.",
+      "text": "6. 법 제318조에 따른 실질주주증명서 발행에 관한 사무",
+      "text_sha256": "4e7ebc7c8bef2c1b91c0ad12f4ac4cc67edea86b03da23b07ce4b627fd5026bb",
+      "chars": 32,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/4/호/9"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-5-7",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-5",
+      "label": "7.",
+      "text": "7. 삭제<2019.6.25>",
+      "text_sha256": "0012c12e51e0b74845aa0224ecac328433b2d2ccd0465407f598c294f9237bc8",
+      "chars": 16,
+      "deleted": true,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/4/호/10"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-6",
+      "kind": "paragraph",
+      "parent": "KR:decree:010817:20261209#387_2",
+      "label": "⑥",
+      "text": "⑥ 금융투자상품거래청산회사는 다음 각 호의 사무를 수행하기 위하여 불가피한 경우 개인식별번호가 포함된 자료를 처리할 수 있다. <신설 2013.7.5, 2014.8.6, 2016.1.12, 2020.8.4>",
+      "text_sha256": "8b1cd4672edc03015cca4dde2454ef7c074cd6ebcc10a8411e442b320e354a02",
+      "chars": 115,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/5"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-6-1",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-6",
+      "label": "1.",
+      "text": "1. 법 제323조의16에 따른 거래정보의 보관ㆍ관리ㆍ보고에 관한 사무",
+      "text_sha256": "d48e5d3a6fc5ad9be3cf3657168fe312c6214a26f9e8affaaa29236be0d059b5",
+      "chars": 39,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/5/호/0"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-6-2",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-6",
+      "label": "2.",
+      "text": "2. 법 제323조의17에 따른 임직원의 금융투자상품의 매매명세 확인에 관한 사무",
+      "text_sha256": "6921b72d155a490c778da4f191ab8830b076fdcd016a17f5455a30c34f8dc672",
+      "chars": 45,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/5/호/1"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-7",
+      "kind": "paragraph",
+      "parent": "KR:decree:010817:20261209#387_2",
+      "label": "⑦",
+      "text": "⑦ 증권금융회사는 다음 각 호의 사무를 수행하기 위하여 불가피한 경우 개인식별번호가 포함된 자료를 처리할 수 있다. <신설 2014.8.6, 2016.1.12, 2020.8.4, 2021.6.18, 2021.12.9>",
+      "text_sha256": "687ef6e4328d5a0f1957fd157abf0afdf931c6d56cff636df60da7d76fedaa60",
+      "chars": 121,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/6"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-7-1",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-7",
+      "label": "1.",
+      "text": "1. 법 제328조에 따른 임직원의 금융투자상품의 매매명세 확인에 관한 사무",
+      "text_sha256": "2144862806d977542b1a460d0b46d863ff83809dd06499d2eaec4dfd9246436d",
+      "chars": 42,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/6/호/0"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-7-2",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-7",
+      "label": "2.",
+      "text": "2. 제68조제5항제4호의2가목에 따른 중복청약 여부의 확인에 관한 사무",
+      "text_sha256": "051fa6c29ff36382256a1c2510e6c418a240275b50bfea04a5119d7bd10da6ca",
+      "chars": 40,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/6/호/1"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-7-3",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-7",
+      "label": "3.",
+      "text": "3. 법 제74조제5항에 따른 투자자예탁금 지급에 관한 사무",
+      "text_sha256": "689126707b27a153df42b4680dd3b547fedbc0601ef927d8fca665dc8bf89cd3",
+      "chars": 33,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/6/호/2"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-8",
+      "kind": "paragraph",
+      "parent": "KR:decree:010817:20261209#387_2",
+      "label": "⑧",
+      "text": "⑧ 신용평가회사는 다음 각 호의 사무를 수행하기 위하여 불가피한 경우 개인식별번호가 포함된 자료를 처리할 수 있다. <신설 2014.8.6, 2016.1.12, 2020.8.4>",
+      "text_sha256": "2446cfaa4505209425bfd2093b48a81bee2a50e4f63625ae5ba3939a1ed3df83",
+      "chars": 99,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/7"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-8-1",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-8",
+      "label": "1.",
+      "text": "1. 법 제335조의14제1항에 따른 임직원의 금융투자상품의 매매명세 확인에 관한 사무",
+      "text_sha256": "d710948c5ec597afd95d896f1606a098b8830c2fe7d0ddedb37e338c02d315f2",
+      "chars": 48,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/7/호/0"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-8-2",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-8",
+      "label": "2.",
+      "text": "2. 제324조의8제4항제2호에 따른 재산상의 이익 제공ㆍ수령 행위의 확인에 관한 사무",
+      "text_sha256": "5e7187cfca26b4ce4ea939e24cc36a4c6bfcb5169a60a5a056eac0406826b6e1",
+      "chars": 48,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/7/호/1"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-9",
+      "kind": "paragraph",
+      "parent": "KR:decree:010817:20261209#387_2",
+      "label": "⑨",
+      "text": "⑨ 명의개서대행회사는 법 제367조에 따른 임직원의 금융투자상품의 매매명세 확인에 관한 사무를 수행하기 위하여 불가피한 경우 개인식별번호가 포함된 자료를 처리할 수 있다. <신설 2014.8.6, 2016.1.12, 2020.8.4>",
+      "text_sha256": "b0e384ea05124f50dfa2b0b711bc99e7ccc5c60c794663bf469598dcc2b43d91",
+      "chars": 130,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/8"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-10",
+      "kind": "paragraph",
+      "parent": "KR:decree:010817:20261209#387_2",
+      "label": "⑩",
+      "text": "⑩ 금융투자업자는 다음 각 호의 사무를 수행하기 위하여 불가피한 경우 개인식별번호가 포함된 자료를 처리할 수 있다. <개정 2025.4.22>",
+      "text_sha256": "e6e52229b1f41c75e263623a1a9690115a2cb3718ca62433db7f2da0762e2f76",
+      "chars": 79,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/9"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-10-1",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-10",
+      "label": "1.",
+      "text": "1. 법 제63조제3항에 따른 임직원의 금융투자상품의 매매명세 확인에 관한 사무",
+      "text_sha256": "21921024d6304db0ce1c0dde86cfd1d18290b2dc78489b45fa514c6840f65f3a",
+      "chars": 44,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/9/호/0"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-10-2",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-10",
+      "label": "2.",
+      "text": "2. 법 제74조제5항에 따른 투자자예탁금 지급에 관한 사무",
+      "text_sha256": "cec86933f50ba7b4808ef3b53aba5b028e1498472f8e317a58c9c42f0208bab7",
+      "chars": 33,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/9/호/1"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-10-3",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-10",
+      "label": "3.",
+      "text": "3. 법 제426조의3제3항 및 제4항에 따른 거래제한 조치 관련 통보에 관한 사무",
+      "text_sha256": "5c04ad59e4b3e9430d64c437a952aa794419540f945fbc675c37408a16240d93",
+      "chars": 46,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/9/호/2"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-10-4",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-10",
+      "label": "4.",
+      "text": "4. 제68조제5항제3호, 제87조제4항제3호, 제99조제4항제4호 또는 제109조제3항제4호에 따른 재산상의 이익 제공ㆍ수령 행위의 확인에 관한 사무",
+      "text_sha256": "c7c9bb7e92fd91aa7e6046b5f6e5c0e8f3f7d9d2d2456a5f04c568486bb20b68",
+      "chars": 84,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/9/호/3"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-10-5",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-10",
+      "label": "5.",
+      "text": "5. 제68조제5항제4호의2가목에 따른 중복청약 여부의 확인에 관한 사무",
+      "text_sha256": "82132e4b71e880b2dfb3272ecd5b83857ee0cc68d585ad3ee640a2027b0af79d",
+      "chars": 40,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/9/호/4"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-10-6",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-10",
+      "label": "6.",
+      "text": "6. 제307조제2항제1호에 따른 임직원의 징계기록 유지와 관리에 필요한 사무",
+      "text_sha256": "327e8e70f545a13a9257f09297d248e11d728b7aeab9c4356c1f405841b6da06",
+      "chars": 43,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/9/호/5"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-10-7",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-10",
+      "label": "7.",
+      "text": "7. 제377조의3제1항에 따른 거래제한의 예외 사유에 관한 자료의 접수 및 확인에 관한 사무",
+      "text_sha256": "f46458d722c482153089d7d80e3324ac49fb3ddca47a67b6cd0567a1bf91c350",
+      "chars": 52,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/9/호/6"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-11",
+      "kind": "paragraph",
+      "parent": "KR:decree:010817:20261209#387_2",
+      "label": "⑪",
+      "text": "⑪ 신탁업자는 법 제103조제1항 각 호의 재산에 대한 「신탁법」 제2조에 따른 관리ㆍ처분ㆍ운용ㆍ개발, 그 밖의 신탁 목적의 달성을 위한 사무를 수행하기 위하여 불가피한 경우 개인식별번호가 포함된 자료를 처리할 수 있다. <신설 2014.8.6, 2016.1.12, 2020.8.4>",
+      "text_sha256": "51dce67370b178ce61ca1b0c5f9a31058b71efb3d9cd2db1b5220b31012b4b1c",
+      "chars": 158,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/10"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-12",
+      "kind": "paragraph",
+      "parent": "KR:decree:010817:20261209#387_2",
+      "label": "⑫",
+      "text": "⑫ 법 제286조제1항제3호에 따른 주요직무 종사자가 소속된 자는 다음 각 호의 사무를 수행하기 위하여 불가피한 경우 개인식별번호가 포함된 자료를 처리할 수 있다. <신설 2014.8.6, 2016.1.12, 2020.8.4>",
+      "text_sha256": "b927cbed76c0f835d96e862bdd064131087c6d0233fb481dce0d0e523dcbbaaa",
+      "chars": 126,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/11"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-12-1",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-12",
+      "label": "1.",
+      "text": "1. 법 제286조제1항제3호에 따른 주요직무 종사자의 등록에 필요한 사무",
+      "text_sha256": "fc7b6f19cc398f906cc925b81a747019e8df0d0f69040b8f779a03a142992e52",
+      "chars": 41,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/11/호/0"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-12-2",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-12",
+      "label": "2.",
+      "text": "2. 제307조제2항제1호에 따른 주요직무 종사자의 징계기록 유지와 관리에 필요한 사무",
+      "text_sha256": "401e67626d9f432bbd4b57fe2f838dd4307f9eb60c6d59155e7b3b086e397c2e",
+      "chars": 48,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/11/호/1"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-13",
+      "kind": "paragraph",
+      "parent": "KR:decree:010817:20261209#387_2",
+      "label": "⑬",
+      "text": "⑬ 법 제387조제2항에 따른 회원은 법 제403조에 따른 시장감시규정의 준수에 관한 사무로서 이 영 제355조에 따른 이상거래를 방지ㆍ관리하기 위한 사무를 수행하기 위하여 불가피한 경우 개인식별번호가 포함된 자료를 처리할 수 있다. <신설 2014.8.6, 2016.1.12, 2020.8.4>",
+      "text_sha256": "1bb4028daec4c835bd9c4f7fbeeaa79b5099a40fa76f9f7f25a9feb2d4a430ef",
+      "chars": 165,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/12"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-14",
+      "kind": "paragraph",
+      "parent": "KR:decree:010817:20261209#387_2",
+      "label": "⑭",
+      "text": "⑭ 온라인소액투자중개업자는 다음 각 호의 사무를 수행하기 위하여 불가피한 경우 개인식별번호가 포함된 자료를 처리할 수 있다. <신설 2016.1.12, 2020.8.4>",
+      "text_sha256": "6ad0ddf20379d4edbc06384f4538c38d6ef84c69ec46ffb59af66e2a71bb48f8",
+      "chars": 94,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/13"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-14-1",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-14",
+      "label": "1.",
+      "text": "1. 법 제117조의7제9항에 따라 증권의 발행한도와 투자자의 투자한도가 준수될 수 있도록 하는 조치에 관한 사무",
+      "text_sha256": "e36c7054957dfb7c6f9af3d25a170bc0b3f0d6aca7bc55c99219e2606b3cb5cc",
+      "chars": 63,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/13/호/0"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-14-2",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-14",
+      "label": "2.",
+      "text": "2. 법 제117조의13제1항에 따른 중앙기록관리기관에 대한 자료제공에 관한 사무",
+      "text_sha256": "965fba21f22e1f2127215b15c47cb8512622db59d6a11404b72dffb77f091826",
+      "chars": 45,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/13/호/1"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-15",
+      "kind": "paragraph",
+      "parent": "KR:decree:010817:20261209#387_2",
+      "label": "⑮",
+      "text": "⑮ 중앙기록관리기관은 다음 각 호의 사무를 수행하기 위하여 불가피한 경우 개인식별번호가 포함된 자료를 처리할 수 있다. <신설 2016.1.12, 2020.8.4>",
+      "text_sha256": "fe6956cb8a90c1ae268c90a4e12ace4e9d80687f0f3878e75079b7f0579e9a8e",
+      "chars": 91,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/14"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-15-1",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-15",
+      "label": "1.",
+      "text": "1. 법 제117조의13제1항에 따른 온라인소액증권발행인과 투자자에 관한 자료의 취득 사무",
+      "text_sha256": "16a8bc5a80be5fe7dd15e0892d883744743a01046f2410309cf302c65cefeca4",
+      "chars": 50,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/14/호/0"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-15-2",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-15",
+      "label": "2.",
+      "text": "2. 법 제117조의13제2항에 따른 증권의 발행한도와 투자자의 투자한도의 관리에 관한 사무",
+      "text_sha256": "c43da56fec5f09a444ab5db752560cd4178d2c17b0cdbce5a3dd57bd7b86f748",
+      "chars": 51,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/14/호/1"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-15-3",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-15",
+      "label": "3.",
+      "text": "3. 법 제117조의13제3항에 따른 온라인소액증권발행인과 투자자에 관한 자료의 보관ㆍ관리에 관한 사무",
+      "text_sha256": "63973de5ac9065e0b35112277d1fc59b3692fef240836ef283b861a4fb8c92cd",
+      "chars": 57,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/14/호/2"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-15-4",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-15",
+      "label": "4.",
+      "text": "4. 법 제117조의13제4항에 따른 자료제공에 관한 사무",
+      "text_sha256": "89d18201a53b699b92d002f79384d19c7c5b319147bdcfd6cdd44e4f4238d522",
+      "chars": 32,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/14/호/3"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-16",
+      "kind": "paragraph",
+      "parent": "KR:decree:010817:20261209#387_2",
+      "label": "<16>",
+      "text": "<16> 청약증거금 관리기관은 다음 각 호의 사무를 수행하기 위하여 불가피한 경우 개인식별번호가 포함된 자료를 처리할 수 있다. <신설 2016.1.12, 2020.8.4>",
+      "text_sha256": "ebcb304d5a392f350d2db43fe3991aff634c3ea407a984c460f1ea7e345c8305",
+      "chars": 96,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/15"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-16-1",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-16",
+      "label": "1.",
+      "text": "1. 제118조의13제2항에 따른 청약증거금의 우선 지급에 관한 사무",
+      "text_sha256": "5a8054ed192f50d07e9049374f556fd670f4877208fd50143d857bc0cc47eb93",
+      "chars": 38,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/15/호/0"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-16-2",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-16",
+      "label": "2.",
+      "text": "2. 제118조의14제3항에 따른 청약증거금의 반환에 관한 사무",
+      "text_sha256": "67feff6cc85198e58abb34f0adf977174722c0b01664ff173ade9dac7182a968",
+      "chars": 35,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/15/호/1"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-17",
+      "kind": "paragraph",
+      "parent": "KR:decree:010817:20261209#387_2",
+      "label": "<17>",
+      "text": "<17> 전자등록기관은 다음 각 호의 사무를 수행하기 위해 불가피한 경우 개인식별번호가 포함된 자료를 처리할 수 있다. <신설 2019.6.25, 2020.8.4>",
+      "text_sha256": "d9c68bbed74fd1d6963c5c313d7f15abcd73b60c5f140e54a754ba185a4c38d4",
+      "chars": 91,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/16"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-17-1",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-17",
+      "label": "1.",
+      "text": "1. 법 제189조제7항에 따른 수익자명부의 작성에 관한 사무",
+      "text_sha256": "b15f0822458b2f6da11fe9f43716158a9b2ea68265ee857fde841308c5ee4fac",
+      "chars": 34,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/16/호/0"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-17-2",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-17",
+      "label": "2.",
+      "text": "2. 법 제298조제2항에 따른 증권예탁증권의 발행 및 관리에 관한 사무",
+      "text_sha256": "36cc33f9247dad07a57debc4d2102f0f11b4f8ee12bfa8acedf77bad701d4107",
+      "chars": 40,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/16/호/1"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-18",
+      "kind": "paragraph",
+      "parent": "KR:decree:010817:20261209#387_2",
+      "label": "<18>",
+      "text": "<18> 「전기통신금융사기 피해 방지 및 피해자산 환급에 관한 특별법」 제2조제1호에 따른 금융회사등은 다음 각 호의 사무를 수행하기 위하여 불가피한 경우 개인식별번호가 포함된 자료를 처리할 수 있다. <신설 2025.4.22, 2026.9.29>",
+      "text_sha256": "a5d4b46f4b49b284a66cfccce5a83c8ab2c8cf36140886adc71aaeaf3add44ec",
+      "chars": 138,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/17"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-18-1",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-18",
+      "label": "1.",
+      "text": "1. 법 제426조의2제4항 및 제5항에 따른 지급정지 조치 및 통지ㆍ공개에 관한 사무",
+      "text_sha256": "06b58e68cf0949afd87138f4156c6b69eab5bdfc06c3a199dc6f662a65dd5774",
+      "chars": 48,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/17/호/0"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-18-2",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-18",
+      "label": "2.",
+      "text": "2. 제377조의2제2항에 따른 계좌의 전산 원장에의 지급정지 조치 사실의 기재에 관한 사무",
+      "text_sha256": "c02d3d81b396d75e3c22c629950be711f3f9167fdbeb2a70ac0d31938f650a95",
+      "chars": 51,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/17/호/1"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-18-3",
+      "kind": "item",
+      "parent": "KR:decree:010817:20261209#387_2-18",
+      "label": "3.",
+      "text": "3. 제377조의2제5항에 따른 지급정지 조치의 해제에 관한 사무",
+      "text_sha256": "851c9ac507904dfc8206705609964aef642dcfabe5159acd0c7ac604f1a9f9fe",
+      "chars": 36,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/17/호/2"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-19",
+      "kind": "paragraph",
+      "parent": "KR:decree:010817:20261209#387_2",
+      "label": "<19>",
+      "text": "<19> 금융투자업관계기관은 법 제426조의3제3항 및 이 영 제377조의3제6항에 따른 거래제한 조치 관련 통보에 관한 사무를 수행하기 위하여 불가피한 경우 개인식별번호가 포함된 자료를 처리할 수 있다. <신설 2025.4.22>",
+      "text_sha256": "d54bb747a1f522c44c6ad10e6a0cfd849bc99eaa10eb57d2f9e0da234925fa0e",
+      "chars": 129,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/18"
+      }
+    },
+    {
+      "id": "KR:decree:010817:20261209#387_2-20",
+      "kind": "paragraph",
+      "parent": "KR:decree:010817:20261209#387_2",
+      "label": "<20>",
+      "text": "<20> 주권상장법인등은 법 제426조의3제6항 및 같은 조 제7항제2호에 따른 임원선임ㆍ재임제한대상자의 선임 제한 또는 해임에 관한 사무를 수행하기 위하여 불가피한 경우 개인식별번호가 포함된 자료를 처리할 수 있다. <신설 2025.4.22>",
+      "text_sha256": "fbef248698f297abe6e969e0bc7127abc0e5d938e338654cccbf8f34b1714588",
+      "chars": 136,
+      "deleted": false,
+      "source": {
+        "file": "articles/387_2.json",
+        "pointer": "/항/19"
+      }
+    },
+    {
+      "id": "KR:rule:010820:20261020",
+      "kind": "law",
+      "parent": null,
+      "label": "자본시장과 금융투자업에 관한 법률 시행규칙",
+      "text": "",
+      "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "chars": 0,
+      "deleted": false,
+      "source": {
+        "file": "law_info.json",
+        "pointer": ""
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "KR:act:010513:20261209#172-1",
+      "to": "KR:?:상법#401_2-1",
+      "kind": "external_reference",
+      "evidence": "「상법」 제401조의2제1항",
+      "resolved": false,
+      "target_label": "「상법」 제401조의2제1항"
+    },
+    {
+      "from": "KR:act:010513:20261209#172-1",
+      "to": "KR:act:010513:20261209#174-1",
+      "kind": "reference",
+      "evidence": "제174조제1항",
+      "resolved": false,
+      "target_label": "제174조제1항"
+    },
+    {
+      "from": "KR:act:010513:20261209#172-1",
+      "to": "KR:act:010513:20261209#172",
+      "kind": "reference",
+      "evidence": "이 조",
+      "resolved": true,
+      "target_label": "이 조"
+    },
+    {
+      "from": "KR:act:010513:20261209#172-1",
+      "to": "KR:act:010513:20261209#172",
+      "kind": "reference",
+      "evidence": "이 조",
+      "resolved": true,
+      "target_label": "이 조"
+    },
+    {
+      "from": "KR:act:010513:20261209#172-1",
+      "to": "KR:act:010513:20261209#172",
+      "kind": "reference",
+      "evidence": "이 조",
+      "resolved": true,
+      "target_label": "이 조"
+    },
+    {
+      "from": "KR:act:010513:20261209#172-1-2",
+      "to": "KR:act:010513:20261209#172-1-1",
+      "kind": "reference",
+      "evidence": "제1호",
+      "resolved": true,
+      "target_label": "제1호"
+    },
+    {
+      "from": "KR:act:010513:20261209#172-1-3",
+      "to": "KR:act:010513:20261209#172-1-1",
+      "kind": "reference",
+      "evidence": "제1호",
+      "resolved": true,
+      "target_label": "제1호"
+    },
+    {
+      "from": "KR:act:010513:20261209#172-1-3",
+      "to": "KR:act:010513:20261209#172-1-2",
+      "kind": "reference",
+      "evidence": "제2호",
+      "resolved": true,
+      "target_label": "제2호"
+    },
+    {
+      "from": "KR:act:010513:20261209#172-1-4",
+      "to": "KR:act:010513:20261209#172-1-1",
+      "kind": "reference",
+      "evidence": "제1호부터 제3호까지",
+      "resolved": true,
+      "target_label": "제172조제1항제1호"
+    },
+    {
+      "from": "KR:act:010513:20261209#172-1-4",
+      "to": "KR:act:010513:20261209#172-1-2",
+      "kind": "reference",
+      "evidence": "제1호부터 제3호까지",
+      "resolved": true,
+      "target_label": "제172조제1항제2호"
+    },
+    {
+      "from": "KR:act:010513:20261209#172-1-4",
+      "to": "KR:act:010513:20261209#172-1-3",
+      "kind": "reference",
+      "evidence": "제1호부터 제3호까지",
+      "resolved": true,
+      "target_label": "제172조제1항제3호"
+    },
+    {
+      "from": "KR:act:010513:20261209#172-2",
+      "to": "KR:act:010513:20261209#172",
+      "kind": "reference",
+      "evidence": "이 조",
+      "resolved": true,
+      "target_label": "이 조"
+    },
+    {
+      "from": "KR:act:010513:20261209#172-2",
+      "to": "KR:act:010513:20261209#172-1",
+      "kind": "reference",
+      "evidence": "제1항",
+      "resolved": true,
+      "target_label": "제1항"
+    },
+    {
+      "from": "KR:act:010513:20261209#172-3",
+      "to": "KR:act:010513:20261209#172-1",
+      "kind": "reference",
+      "evidence": "제1항",
+      "resolved": true,
+      "target_label": "제1항"
+    },
+    {
+      "from": "KR:act:010513:20261209#172-4",
+      "to": "KR:act:010513:20261209#172-2",
+      "kind": "reference",
+      "evidence": "제2항",
+      "resolved": true,
+      "target_label": "제2항"
+    },
+    {
+      "from": "KR:act:010513:20261209#172-5",
+      "to": "KR:act:010513:20261209#172-1",
+      "kind": "reference",
+      "evidence": "제1항",
+      "resolved": true,
+      "target_label": "제1항"
+    },
+    {
+      "from": "KR:act:010513:20261209#172-5",
+      "to": "KR:act:010513:20261209#172-2",
+      "kind": "reference",
+      "evidence": "제2항",
+      "resolved": true,
+      "target_label": "제2항"
+    },
+    {
+      "from": "KR:act:010513:20261209#172-6",
+      "to": "KR:act:010513:20261209#172-1",
+      "kind": "reference",
+      "evidence": "제1항",
+      "resolved": true,
+      "target_label": "제1항"
+    },
+    {
+      "from": "KR:act:010513:20261209#172-7",
+      "to": "KR:act:010513:20261209#172-1",
+      "kind": "reference",
+      "evidence": "제1항",
+      "resolved": true,
+      "target_label": "제1항"
+    },
+    {
+      "from": "KR:act:010513:20261209#172-7",
+      "to": "KR:act:010513:20261209#172-2",
+      "kind": "reference",
+      "evidence": "제2항",
+      "resolved": true,
+      "target_label": "제2항"
+    },
+    {
+      "from": "KR:act:010513:20261209#172-1",
+      "to": "KR:decree:010817:20261209#194",
+      "kind": "delegation",
+      "evidence": "법 제172조제1항 각 호 외의 부분 전단에서 \"대통령령으로 정하는 자\"란",
+      "resolved": true,
+      "target_label": "법 제172조제1항 각 호 외의 부분 전단"
+    },
+    {
+      "from": "KR:decree:010817:20261209#194-0-1",
+      "to": "KR:act:010513:20261209#161-1",
+      "kind": "reference",
+      "evidence": "법 제161조제1항",
+      "resolved": false,
+      "target_label": "법 제161조제1항"
+    },
+    {
+      "from": "KR:act:010513:20261209#172-1",
+      "to": "KR:decree:010817:20261209#195",
+      "kind": "delegation",
+      "evidence": "법 제172조제1항에 따른 이익은 다음 각 호의 방법으로 계산한다",
+      "resolved": true,
+      "target_label": "법 제172조제1항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#195-1-1",
+      "to": "KR:act:010513:20261209#172-1",
+      "kind": "reference",
+      "evidence": "법 제172조제1항 전단",
+      "resolved": true,
+      "target_label": "법 제172조제1항 전단"
+    },
+    {
+      "from": "KR:decree:010817:20261209#195-1-1",
+      "to": "KR:decree:010817:20261209#195",
+      "kind": "reference",
+      "evidence": "이 조부터 제199조까지",
+      "resolved": true,
+      "target_label": "제195조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#195-1-1",
+      "to": "KR:decree:010817:20261209#196",
+      "kind": "reference",
+      "evidence": "이 조부터 제199조까지",
+      "resolved": true,
+      "target_label": "제196조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#195-1-1",
+      "to": "KR:decree:010817:20261209#197",
+      "kind": "reference",
+      "evidence": "이 조부터 제199조까지",
+      "resolved": true,
+      "target_label": "제197조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#195-1-1",
+      "to": "KR:decree:010817:20261209#198",
+      "kind": "reference",
+      "evidence": "이 조부터 제199조까지",
+      "resolved": true,
+      "target_label": "제198조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#195-1-1",
+      "to": "KR:decree:010817:20261209#199",
+      "kind": "reference",
+      "evidence": "이 조부터 제199조까지",
+      "resolved": true,
+      "target_label": "제199조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#195-1-1",
+      "to": "KR:decree:010817:20261209#195",
+      "kind": "reference",
+      "evidence": "이 조부터 제199조까지",
+      "resolved": true,
+      "target_label": "제195조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#195-1-1",
+      "to": "KR:decree:010817:20261209#196",
+      "kind": "reference",
+      "evidence": "이 조부터 제199조까지",
+      "resolved": true,
+      "target_label": "제196조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#195-1-1",
+      "to": "KR:decree:010817:20261209#197",
+      "kind": "reference",
+      "evidence": "이 조부터 제199조까지",
+      "resolved": true,
+      "target_label": "제197조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#195-1-1",
+      "to": "KR:decree:010817:20261209#198",
+      "kind": "reference",
+      "evidence": "이 조부터 제199조까지",
+      "resolved": true,
+      "target_label": "제198조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#195-1-1",
+      "to": "KR:decree:010817:20261209#199",
+      "kind": "reference",
+      "evidence": "이 조부터 제199조까지",
+      "resolved": true,
+      "target_label": "제199조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#195-1-1",
+      "to": "KR:decree:010817:20261209#195",
+      "kind": "reference",
+      "evidence": "이 조",
+      "resolved": true,
+      "target_label": "이 조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#195-1-1",
+      "to": "KR:decree:010817:20261209#195",
+      "kind": "reference",
+      "evidence": "이 조",
+      "resolved": true,
+      "target_label": "이 조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#195-1-2",
+      "to": "KR:decree:010817:20261209#195-1-1",
+      "kind": "reference",
+      "evidence": "제1호",
+      "resolved": true,
+      "target_label": "제1호"
+    },
+    {
+      "from": "KR:decree:010817:20261209#195-1-2",
+      "to": "KR:decree:010817:20261209#195-1-1",
+      "kind": "reference",
+      "evidence": "제1호",
+      "resolved": true,
+      "target_label": "제1호"
+    },
+    {
+      "from": "KR:decree:010817:20261209#195-2",
+      "to": "KR:decree:010817:20261209#195-1-1",
+      "kind": "reference",
+      "evidence": "제1항제1호",
+      "resolved": true,
+      "target_label": "제1항제1호"
+    },
+    {
+      "from": "KR:decree:010817:20261209#195-2",
+      "to": "KR:decree:010817:20261209#195-1-2",
+      "kind": "reference",
+      "evidence": "제2호",
+      "resolved": true,
+      "target_label": "제2호"
+    },
+    {
+      "from": "KR:decree:010817:20261209#195-2-2",
+      "to": null,
+      "kind": "notice_delegation",
+      "evidence": "증권선물위원회가 정하여 고시",
+      "resolved": false,
+      "target_label": "증권선물위원회"
+    },
+    {
+      "from": "KR:decree:010817:20261209#195-3",
+      "to": null,
+      "kind": "notice_delegation",
+      "evidence": "증권선물위원회가 정하여 고시",
+      "resolved": false,
+      "target_label": "증권선물위원회"
+    },
+    {
+      "from": "KR:decree:010817:20261209#195-4",
+      "to": "KR:decree:010817:20261209#195-1",
+      "kind": "reference",
+      "evidence": "제1항부터 제3항까지",
+      "resolved": true,
+      "target_label": "제195조제1항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#195-4",
+      "to": "KR:decree:010817:20261209#195-2",
+      "kind": "reference",
+      "evidence": "제1항부터 제3항까지",
+      "resolved": true,
+      "target_label": "제195조제2항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#195-4",
+      "to": "KR:decree:010817:20261209#195-3",
+      "kind": "reference",
+      "evidence": "제1항부터 제3항까지",
+      "resolved": true,
+      "target_label": "제195조제3항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#195-4",
+      "to": null,
+      "kind": "notice_delegation",
+      "evidence": "증권선물위원회가 정하여 고시",
+      "resolved": false,
+      "target_label": "증권선물위원회"
+    },
+    {
+      "from": "KR:decree:010817:20261209#195-6",
+      "to": "KR:decree:010817:20261209#195-1",
+      "kind": "reference",
+      "evidence": "제1항부터 제4항까지",
+      "resolved": true,
+      "target_label": "제195조제1항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#195-6",
+      "to": "KR:decree:010817:20261209#195-2",
+      "kind": "reference",
+      "evidence": "제1항부터 제4항까지",
+      "resolved": true,
+      "target_label": "제195조제2항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#195-6",
+      "to": "KR:decree:010817:20261209#195-3",
+      "kind": "reference",
+      "evidence": "제1항부터 제4항까지",
+      "resolved": true,
+      "target_label": "제195조제3항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#195-6",
+      "to": "KR:decree:010817:20261209#195-4",
+      "kind": "reference",
+      "evidence": "제1항부터 제4항까지",
+      "resolved": true,
+      "target_label": "제195조제4항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#195-6",
+      "to": "KR:act:010513:20261209#172-1",
+      "kind": "reference",
+      "evidence": "법 제172조제1항 전단",
+      "resolved": true,
+      "target_label": "법 제172조제1항 전단"
+    },
+    {
+      "from": "KR:decree:010817:20261209#195-6",
+      "to": null,
+      "kind": "notice_delegation",
+      "evidence": "증권선물위원회가 정하여 고시",
+      "resolved": false,
+      "target_label": "증권선물위원회"
+    },
+    {
+      "from": "KR:act:010513:20261209#172-1-1",
+      "to": "KR:decree:010817:20261209#196",
+      "kind": "delegation",
+      "evidence": "법 제172조제1항제1호에서 \"대통령령으로 정하는 증권\"이란",
+      "resolved": true,
+      "target_label": "법 제172조제1항제1호"
+    },
+    {
+      "from": "KR:decree:010817:20261209#196-0-1-4",
+      "to": "KR:decree:010817:20261209#196-0-1-1",
+      "kind": "reference",
+      "evidence": "가목부터 다목까지",
+      "resolved": true,
+      "target_label": "제196조제1호가목"
+    },
+    {
+      "from": "KR:decree:010817:20261209#196-0-1-4",
+      "to": "KR:decree:010817:20261209#196-0-1-2",
+      "kind": "reference",
+      "evidence": "가목부터 다목까지",
+      "resolved": true,
+      "target_label": "제196조제1호나목"
+    },
+    {
+      "from": "KR:decree:010817:20261209#196-0-1-4",
+      "to": "KR:decree:010817:20261209#196-0-1-3",
+      "kind": "reference",
+      "evidence": "가목부터 다목까지",
+      "resolved": true,
+      "target_label": "제196조제1호다목"
+    },
+    {
+      "from": "KR:decree:010817:20261209#196-0-3",
+      "to": "KR:act:010513:20261209#172-1-4",
+      "kind": "reference",
+      "evidence": "법 제172조제1항제4호",
+      "resolved": true,
+      "target_label": "법 제172조제1항제4호"
+    },
+    {
+      "from": "KR:act:010513:20261209#172-3",
+      "to": "KR:decree:010817:20261209#197",
+      "kind": "delegation",
+      "evidence": "법 제172조제3항 후단에서 \"대통령령으로 정하는 방법\"이란",
+      "resolved": true,
+      "target_label": "법 제172조제3항 후단"
+    },
+    {
+      "from": "KR:decree:010817:20261209#197-0-1",
+      "to": "KR:?:상법#401_2-1",
+      "kind": "external_reference",
+      "evidence": "「상법」 제401조의2제1항",
+      "resolved": false,
+      "target_label": "「상법」 제401조의2제1항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#197-0-1",
+      "to": "KR:decree:010817:20261209#197",
+      "kind": "reference",
+      "evidence": "이 조",
+      "resolved": true,
+      "target_label": "이 조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#197-0-5",
+      "to": "KR:decree:010817:20261209#197-0-5",
+      "kind": "reference",
+      "evidence": "이 호",
+      "resolved": true,
+      "target_label": "이 호"
+    },
+    {
+      "from": "KR:act:010513:20261209#172-6",
+      "to": "KR:decree:010817:20261209#198",
+      "kind": "delegation",
+      "evidence": "법 제172조제6항에서 \"대통령령으로 정하는 경우\"란",
+      "resolved": true,
+      "target_label": "법 제172조제6항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#198-0-7",
+      "to": "KR:act:010513:20261209#172-1-2",
+      "kind": "reference",
+      "evidence": "법 제172조제1항제2호",
+      "resolved": true,
+      "target_label": "법 제172조제1항제2호"
+    },
+    {
+      "from": "KR:decree:010817:20261209#198-0-7",
+      "to": "KR:act:010513:20261209#172-1-1",
+      "kind": "reference",
+      "evidence": "법 제172조제1항제1호",
+      "resolved": true,
+      "target_label": "법 제172조제1항제1호"
+    },
+    {
+      "from": "KR:decree:010817:20261209#198-0-8",
+      "to": "KR:act:010513:20261209#172-1-1",
+      "kind": "reference",
+      "evidence": "법 제172조제1항제1호",
+      "resolved": true,
+      "target_label": "법 제172조제1항제1호"
+    },
+    {
+      "from": "KR:decree:010817:20261209#198-0-8",
+      "to": "KR:decree:010817:20261209#196-0-1-4",
+      "kind": "reference",
+      "evidence": "제196조제1호라목",
+      "resolved": true,
+      "target_label": "제196조제1호라목"
+    },
+    {
+      "from": "KR:decree:010817:20261209#198-0-8",
+      "to": "KR:act:010513:20261209#172-1-3",
+      "kind": "reference",
+      "evidence": "법 제172조제1항제3호",
+      "resolved": true,
+      "target_label": "법 제172조제1항제3호"
+    },
+    {
+      "from": "KR:decree:010817:20261209#198-0-10",
+      "to": "KR:?:근로복지기본법#36",
+      "kind": "external_reference",
+      "evidence": "「근로복지기본법」 제36조부터 제39조까지",
+      "resolved": false,
+      "target_label": "「근로복지기본법」 제36조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#198-0-10",
+      "to": "KR:?:근로복지기본법#39",
+      "kind": "external_reference",
+      "evidence": "「근로복지기본법」 제36조부터 제39조까지",
+      "resolved": false,
+      "target_label": "「근로복지기본법」 제39조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#198-0-10",
+      "to": "KR:?:근로복지기본법#44",
+      "kind": "external_reference",
+      "evidence": "제44조",
+      "resolved": false,
+      "target_label": "제44조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#198-0-10",
+      "to": "KR:?:근로복지기본법#43",
+      "kind": "external_reference",
+      "evidence": "같은 법 제43조",
+      "resolved": false,
+      "target_label": "같은 법 제43조"
+    },
+    {
+      "from": "KR:act:010513:20261209#172-7",
+      "to": "KR:decree:010817:20261209#199",
+      "kind": "delegation",
+      "evidence": "법 제172조제7항에 규정된 내부자의 단기매매차익반환의 투자매매업자에 대한 준용규정은 투자매매업자가 인수계약을 체결한 날부터 3개월 이내에 매수 또는 매도하여 그 날부터 6개월 이내에 매도 또는 매수하는 경우(제198조제4호의 경우는 제외한다)에 준용한다",
+      "resolved": true,
+      "target_label": "법 제172조제7항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#199-0",
+      "to": "KR:decree:010817:20261209#198-0-4",
+      "kind": "reference",
+      "evidence": "제198조제4호",
+      "resolved": true,
+      "target_label": "제198조제4호"
+    },
+    {
+      "from": "KR:decree:010817:20261209#199-0",
+      "to": "KR:decree:010817:20261209#198-0-3",
+      "kind": "reference",
+      "evidence": "제198조제3호",
+      "resolved": true,
+      "target_label": "제198조제3호"
+    },
+    {
+      "from": "KR:decree:010817:20261209#355-0",
+      "to": "KR:act:010513:20261209#377-1-8",
+      "kind": "reference",
+      "evidence": "법 제377조제1항제8호",
+      "resolved": false,
+      "target_label": "법 제377조제1항제8호"
+    },
+    {
+      "from": "KR:decree:010817:20261209#355-0",
+      "to": "KR:decree:010817:20261209#355",
+      "kind": "reference",
+      "evidence": "이 조",
+      "resolved": true,
+      "target_label": "이 조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#355-0",
+      "to": "KR:act:010513:20261209#174",
+      "kind": "reference",
+      "evidence": "법 제174조",
+      "resolved": false,
+      "target_label": "법 제174조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#355-0",
+      "to": "KR:act:010513:20261209#176",
+      "kind": "reference",
+      "evidence": "제176조",
+      "resolved": false,
+      "target_label": "제176조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#355-0",
+      "to": "KR:act:010513:20261209#178",
+      "kind": "reference",
+      "evidence": "제178조",
+      "resolved": false,
+      "target_label": "제178조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#355-0",
+      "to": "KR:act:010513:20261209#178_2",
+      "kind": "reference",
+      "evidence": "제178조의2",
+      "resolved": false,
+      "target_label": "제178조의2"
+    },
+    {
+      "from": "KR:decree:010817:20261209#355-0",
+      "to": "KR:act:010513:20261209#180",
+      "kind": "reference",
+      "evidence": "제180조",
+      "resolved": false,
+      "target_label": "제180조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#355-0",
+      "to": "KR:act:010513:20261209#404",
+      "kind": "reference",
+      "evidence": "법 제404조",
+      "resolved": false,
+      "target_label": "법 제404조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#355-0",
+      "to": "KR:act:010513:20261209#147",
+      "kind": "reference",
+      "evidence": "법 제147조",
+      "resolved": false,
+      "target_label": "법 제147조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#355-0",
+      "to": "KR:act:010513:20261209#172",
+      "kind": "reference",
+      "evidence": "제172조",
+      "resolved": true,
+      "target_label": "제172조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#355-0",
+      "to": "KR:act:010513:20261209#173",
+      "kind": "reference",
+      "evidence": "제173조",
+      "resolved": false,
+      "target_label": "제173조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#355-0",
+      "to": "KR:act:010513:20261209#173_2-2",
+      "kind": "reference",
+      "evidence": "제173조의2제2항",
+      "resolved": false,
+      "target_label": "제173조의2제2항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#375-0",
+      "to": "KR:act:010513:20261209#172",
+      "kind": "reference",
+      "evidence": "법 제172조부터 제174조까지",
+      "resolved": true,
+      "target_label": "법 제172조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#375-0",
+      "to": "KR:act:010513:20261209#173",
+      "kind": "reference",
+      "evidence": "법 제172조부터 제174조까지",
+      "resolved": false,
+      "target_label": "법 제173조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#375-0",
+      "to": "KR:act:010513:20261209#173_2",
+      "kind": "reference",
+      "evidence": "법 제172조부터 제174조까지",
+      "resolved": false,
+      "target_label": "법 제173조의2"
+    },
+    {
+      "from": "KR:decree:010817:20261209#375-0",
+      "to": "KR:act:010513:20261209#173_3",
+      "kind": "reference",
+      "evidence": "법 제172조부터 제174조까지",
+      "resolved": false,
+      "target_label": "법 제173조의3"
+    },
+    {
+      "from": "KR:decree:010817:20261209#375-0",
+      "to": "KR:act:010513:20261209#174",
+      "kind": "reference",
+      "evidence": "법 제172조부터 제174조까지",
+      "resolved": false,
+      "target_label": "법 제174조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#375-0",
+      "to": "KR:act:010513:20261209#176",
+      "kind": "reference",
+      "evidence": "제176조",
+      "resolved": false,
+      "target_label": "제176조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#375-0",
+      "to": "KR:act:010513:20261209#178",
+      "kind": "reference",
+      "evidence": "제178조",
+      "resolved": false,
+      "target_label": "제178조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#375-0",
+      "to": "KR:act:010513:20261209#178_2",
+      "kind": "reference",
+      "evidence": "제178조의2",
+      "resolved": false,
+      "target_label": "제178조의2"
+    },
+    {
+      "from": "KR:decree:010817:20261209#375-0",
+      "to": "KR:act:010513:20261209#180",
+      "kind": "reference",
+      "evidence": "제180조",
+      "resolved": false,
+      "target_label": "제180조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#375-0",
+      "to": "KR:act:010513:20261209#180_2",
+      "kind": "reference",
+      "evidence": "제180조의2부터 제180조의6까지",
+      "resolved": false,
+      "target_label": "법 제180조의2"
+    },
+    {
+      "from": "KR:decree:010817:20261209#375-0",
+      "to": "KR:act:010513:20261209#180_3",
+      "kind": "reference",
+      "evidence": "제180조의2부터 제180조의6까지",
+      "resolved": false,
+      "target_label": "법 제180조의3"
+    },
+    {
+      "from": "KR:decree:010817:20261209#375-0",
+      "to": "KR:act:010513:20261209#180_4",
+      "kind": "reference",
+      "evidence": "제180조의2부터 제180조의6까지",
+      "resolved": false,
+      "target_label": "법 제180조의4"
+    },
+    {
+      "from": "KR:decree:010817:20261209#375-0",
+      "to": "KR:act:010513:20261209#180_5",
+      "kind": "reference",
+      "evidence": "제180조의2부터 제180조의6까지",
+      "resolved": false,
+      "target_label": "법 제180조의5"
+    },
+    {
+      "from": "KR:decree:010817:20261209#375-0",
+      "to": "KR:act:010513:20261209#180_6",
+      "kind": "reference",
+      "evidence": "제180조의2부터 제180조의6까지",
+      "resolved": false,
+      "target_label": "법 제180조의6"
+    },
+    {
+      "from": "KR:decree:010817:20261209#375-0",
+      "to": "KR:decree:010817:20261209#376",
+      "kind": "reference",
+      "evidence": "제376조",
+      "resolved": false,
+      "target_label": "제376조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#375-0",
+      "to": "KR:decree:010817:20261209#377",
+      "kind": "reference",
+      "evidence": "제377조",
+      "resolved": false,
+      "target_label": "제377조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#375-0",
+      "to": "KR:act:010513:20261209#426-4",
+      "kind": "reference",
+      "evidence": "법 제426조제4항",
+      "resolved": false,
+      "target_label": "법 제426조제4항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#384-1",
+      "to": "KR:act:010513:20261209#435-1",
+      "kind": "reference",
+      "evidence": "법 제435조제1항",
+      "resolved": false,
+      "target_label": "법 제435조제1항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#384-1",
+      "to": "KR:decree:010817:20261209#384",
+      "kind": "reference",
+      "evidence": "이 조",
+      "resolved": true,
+      "target_label": "이 조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#384-1",
+      "to": "KR:act:010513:20261209#172",
+      "kind": "reference",
+      "evidence": "법 제172조부터 제174조까지",
+      "resolved": true,
+      "target_label": "법 제172조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#384-1",
+      "to": "KR:act:010513:20261209#173",
+      "kind": "reference",
+      "evidence": "법 제172조부터 제174조까지",
+      "resolved": false,
+      "target_label": "법 제173조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#384-1",
+      "to": "KR:act:010513:20261209#173_2",
+      "kind": "reference",
+      "evidence": "법 제172조부터 제174조까지",
+      "resolved": false,
+      "target_label": "법 제173조의2"
+    },
+    {
+      "from": "KR:decree:010817:20261209#384-1",
+      "to": "KR:act:010513:20261209#173_3",
+      "kind": "reference",
+      "evidence": "법 제172조부터 제174조까지",
+      "resolved": false,
+      "target_label": "법 제173조의3"
+    },
+    {
+      "from": "KR:decree:010817:20261209#384-1",
+      "to": "KR:act:010513:20261209#174",
+      "kind": "reference",
+      "evidence": "법 제172조부터 제174조까지",
+      "resolved": false,
+      "target_label": "법 제174조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#384-1",
+      "to": "KR:act:010513:20261209#176",
+      "kind": "reference",
+      "evidence": "제176조",
+      "resolved": false,
+      "target_label": "제176조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#384-1",
+      "to": "KR:act:010513:20261209#178",
+      "kind": "reference",
+      "evidence": "제178조",
+      "resolved": false,
+      "target_label": "제178조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#384-1",
+      "to": "KR:act:010513:20261209#178_2",
+      "kind": "reference",
+      "evidence": "제178조의2",
+      "resolved": false,
+      "target_label": "제178조의2"
+    },
+    {
+      "from": "KR:decree:010817:20261209#384-1",
+      "to": "KR:act:010513:20261209#180",
+      "kind": "reference",
+      "evidence": "제180조",
+      "resolved": false,
+      "target_label": "제180조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#384-1",
+      "to": "KR:act:010513:20261209#180_2",
+      "kind": "reference",
+      "evidence": "제180조의2부터 제180조의6까지",
+      "resolved": false,
+      "target_label": "법 제180조의2"
+    },
+    {
+      "from": "KR:decree:010817:20261209#384-1",
+      "to": "KR:act:010513:20261209#180_3",
+      "kind": "reference",
+      "evidence": "제180조의2부터 제180조의6까지",
+      "resolved": false,
+      "target_label": "법 제180조의3"
+    },
+    {
+      "from": "KR:decree:010817:20261209#384-1",
+      "to": "KR:act:010513:20261209#180_4",
+      "kind": "reference",
+      "evidence": "제180조의2부터 제180조의6까지",
+      "resolved": false,
+      "target_label": "법 제180조의4"
+    },
+    {
+      "from": "KR:decree:010817:20261209#384-1",
+      "to": "KR:act:010513:20261209#180_5",
+      "kind": "reference",
+      "evidence": "제180조의2부터 제180조의6까지",
+      "resolved": false,
+      "target_label": "법 제180조의5"
+    },
+    {
+      "from": "KR:decree:010817:20261209#384-1",
+      "to": "KR:act:010513:20261209#180_6",
+      "kind": "reference",
+      "evidence": "제180조의2부터 제180조의6까지",
+      "resolved": false,
+      "target_label": "법 제180조의6"
+    },
+    {
+      "from": "KR:decree:010817:20261209#384-1",
+      "to": "KR:decree:010817:20261209#384",
+      "kind": "reference",
+      "evidence": "이 조",
+      "resolved": true,
+      "target_label": "이 조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#384-2",
+      "to": "KR:decree:010817:20261209#384",
+      "kind": "reference",
+      "evidence": "이 조",
+      "resolved": true,
+      "target_label": "이 조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#384-5",
+      "to": null,
+      "kind": "notice_delegation",
+      "evidence": "금융위원회가 정하여 고시",
+      "resolved": false,
+      "target_label": "금융위원회"
+    },
+    {
+      "from": "KR:decree:010817:20261209#384-7",
+      "to": "KR:decree:010817:20261209#384-6",
+      "kind": "reference",
+      "evidence": "제6항",
+      "resolved": true,
+      "target_label": "제6항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#384-7",
+      "to": "KR:?:금융위원회의 설치 등에 관한 법률#38",
+      "kind": "external_reference",
+      "evidence": "「금융위원회의 설치 등에 관한 법률」 제38조",
+      "resolved": false,
+      "target_label": "「금융위원회의 설치 등에 관한 법률」 제38조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#384-8",
+      "to": null,
+      "kind": "notice_delegation",
+      "evidence": "금융위원회가 정하여 고시",
+      "resolved": false,
+      "target_label": "금융위원회"
+    },
+    {
+      "from": "KR:decree:010817:20261209#384-9",
+      "to": "KR:decree:010817:20261209#384-1",
+      "kind": "reference",
+      "evidence": "제1항부터 제8항까지",
+      "resolved": true,
+      "target_label": "제384조제1항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#384-9",
+      "to": "KR:decree:010817:20261209#384-2",
+      "kind": "reference",
+      "evidence": "제1항부터 제8항까지",
+      "resolved": true,
+      "target_label": "제384조제2항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#384-9",
+      "to": "KR:decree:010817:20261209#384-3",
+      "kind": "reference",
+      "evidence": "제1항부터 제8항까지",
+      "resolved": true,
+      "target_label": "제384조제3항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#384-9",
+      "to": "KR:decree:010817:20261209#384-4",
+      "kind": "reference",
+      "evidence": "제1항부터 제8항까지",
+      "resolved": true,
+      "target_label": "제384조제4항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#384-9",
+      "to": "KR:decree:010817:20261209#384-5",
+      "kind": "reference",
+      "evidence": "제1항부터 제8항까지",
+      "resolved": true,
+      "target_label": "제384조제5항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#384-9",
+      "to": "KR:decree:010817:20261209#384-6",
+      "kind": "reference",
+      "evidence": "제1항부터 제8항까지",
+      "resolved": true,
+      "target_label": "제384조제6항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#384-9",
+      "to": "KR:decree:010817:20261209#384-7",
+      "kind": "reference",
+      "evidence": "제1항부터 제8항까지",
+      "resolved": true,
+      "target_label": "제384조제7항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#384-9",
+      "to": "KR:decree:010817:20261209#384-8",
+      "kind": "reference",
+      "evidence": "제1항부터 제8항까지",
+      "resolved": true,
+      "target_label": "제384조제8항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#384-9",
+      "to": null,
+      "kind": "notice_delegation",
+      "evidence": "금융위원회가 정하여 고시",
+      "resolved": false,
+      "target_label": "금융위원회"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1",
+      "to": "KR:decree:010817:20261209#57",
+      "kind": "reference",
+      "evidence": "제57조",
+      "resolved": false,
+      "target_label": "제57조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1",
+      "to": "KR:decree:010817:20261209#387-1",
+      "kind": "reference",
+      "evidence": "제387조제1항부터 제3항까지",
+      "resolved": false,
+      "target_label": "제387조제1항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1",
+      "to": "KR:decree:010817:20261209#387-3",
+      "kind": "reference",
+      "evidence": "제387조제1항부터 제3항까지",
+      "resolved": false,
+      "target_label": "제387조제3항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1",
+      "to": "KR:decree:010817:20261209#387-3",
+      "kind": "reference",
+      "evidence": "제387조제3항",
+      "resolved": false,
+      "target_label": "제387조제3항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1",
+      "to": "KR:?:개인정보 보호법 시행령#18-0-2",
+      "kind": "external_reference",
+      "evidence": "「개인정보 보호법 시행령」 제18조제2호",
+      "resolved": false,
+      "target_label": "「개인정보 보호법 시행령」 제18조제2호"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1",
+      "to": "KR:?:신용정보의 이용 및 보호에 관한 법률#2-0-1_2-1",
+      "kind": "external_reference",
+      "evidence": "「신용정보의 이용 및 보호에 관한 법률」 제2조제1호의2가목",
+      "resolved": false,
+      "target_label": "「신용정보의 이용 및 보호에 관한 법률」 제2조제1호의2가목"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1",
+      "to": "KR:decree:010817:20261209#387_2-1-21_2",
+      "kind": "reference",
+      "evidence": "제21호의2",
+      "resolved": true,
+      "target_label": "제21호의2"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1",
+      "to": "KR:decree:010817:20261209#387_2-1-40_5",
+      "kind": "reference",
+      "evidence": "제40호의5",
+      "resolved": true,
+      "target_label": "제40호의5"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1",
+      "to": "KR:?:개인정보 보호법 시행령#18-0-2",
+      "kind": "external_reference",
+      "evidence": "「개인정보 보호법 시행령」 제18조제2호",
+      "resolved": false,
+      "target_label": "「개인정보 보호법 시행령」 제18조제2호"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-1",
+      "to": "KR:act:010513:20261209#13",
+      "kind": "reference",
+      "evidence": "법 제13조",
+      "resolved": false,
+      "target_label": "법 제13조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-1",
+      "to": "KR:act:010513:20261209#14",
+      "kind": "reference",
+      "evidence": "제14조",
+      "resolved": false,
+      "target_label": "제14조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-1",
+      "to": "KR:act:010513:20261209#19",
+      "kind": "reference",
+      "evidence": "제19조",
+      "resolved": false,
+      "target_label": "제19조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-1",
+      "to": "KR:act:010513:20261209#117_4",
+      "kind": "reference",
+      "evidence": "제117조의4",
+      "resolved": false,
+      "target_label": "제117조의4"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-1",
+      "to": "KR:act:010513:20261209#249_3",
+      "kind": "reference",
+      "evidence": "제249조의3",
+      "resolved": false,
+      "target_label": "제249조의3"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-4",
+      "to": "KR:act:010513:20261209#28_2",
+      "kind": "reference",
+      "evidence": "법 제28조의2",
+      "resolved": false,
+      "target_label": "법 제28조의2"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-5",
+      "to": "KR:act:010513:20261209#33",
+      "kind": "reference",
+      "evidence": "법 제33조",
+      "resolved": false,
+      "target_label": "법 제33조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-6",
+      "to": "KR:act:010513:20261209#34",
+      "kind": "reference",
+      "evidence": "법 제34조",
+      "resolved": false,
+      "target_label": "법 제34조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-6",
+      "to": "KR:act:010513:20261209#36",
+      "kind": "reference",
+      "evidence": "제36조",
+      "resolved": false,
+      "target_label": "제36조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-7",
+      "to": "KR:act:010513:20261209#43",
+      "kind": "reference",
+      "evidence": "법 제43조",
+      "resolved": false,
+      "target_label": "법 제43조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-7",
+      "to": "KR:act:010513:20261209#53",
+      "kind": "reference",
+      "evidence": "제53조",
+      "resolved": false,
+      "target_label": "제53조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-7",
+      "to": "KR:act:010513:20261209#253",
+      "kind": "reference",
+      "evidence": "제253조",
+      "resolved": false,
+      "target_label": "제253조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-7",
+      "to": "KR:act:010513:20261209#257",
+      "kind": "reference",
+      "evidence": "제257조",
+      "resolved": false,
+      "target_label": "제257조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-7",
+      "to": "KR:act:010513:20261209#262",
+      "kind": "reference",
+      "evidence": "제262조",
+      "resolved": false,
+      "target_label": "제262조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-7",
+      "to": "KR:act:010513:20261209#267",
+      "kind": "reference",
+      "evidence": "제267조",
+      "resolved": false,
+      "target_label": "제267조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-7",
+      "to": "KR:act:010513:20261209#282",
+      "kind": "reference",
+      "evidence": "제282조",
+      "resolved": false,
+      "target_label": "제282조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-7",
+      "to": "KR:act:010513:20261209#293",
+      "kind": "reference",
+      "evidence": "제293조",
+      "resolved": false,
+      "target_label": "제293조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-7",
+      "to": "KR:act:010513:20261209#307",
+      "kind": "reference",
+      "evidence": "제307조",
+      "resolved": false,
+      "target_label": "제307조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-7",
+      "to": "KR:act:010513:20261209#323_20",
+      "kind": "reference",
+      "evidence": "제323조의20",
+      "resolved": false,
+      "target_label": "제323조의20"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-7",
+      "to": "KR:act:010513:20261209#335",
+      "kind": "reference",
+      "evidence": "제335조",
+      "resolved": false,
+      "target_label": "제335조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-7",
+      "to": "KR:act:010513:20261209#354",
+      "kind": "reference",
+      "evidence": "제354조",
+      "resolved": false,
+      "target_label": "제354조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-7",
+      "to": "KR:act:010513:20261209#359",
+      "kind": "reference",
+      "evidence": "제359조",
+      "resolved": false,
+      "target_label": "제359조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-7",
+      "to": "KR:act:010513:20261209#364",
+      "kind": "reference",
+      "evidence": "제364조",
+      "resolved": false,
+      "target_label": "제364조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-7",
+      "to": "KR:act:010513:20261209#369",
+      "kind": "reference",
+      "evidence": "제369조",
+      "resolved": false,
+      "target_label": "제369조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-7",
+      "to": "KR:act:010513:20261209#372",
+      "kind": "reference",
+      "evidence": "제372조",
+      "resolved": false,
+      "target_label": "제372조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-8",
+      "to": "KR:act:010513:20261209#51",
+      "kind": "reference",
+      "evidence": "법 제51조",
+      "resolved": false,
+      "target_label": "법 제51조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-8_2",
+      "to": "KR:act:010513:20261209#77_2",
+      "kind": "reference",
+      "evidence": "법 제77조의2",
+      "resolved": false,
+      "target_label": "법 제77조의2"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-9",
+      "to": "KR:act:010513:20261209#90",
+      "kind": "reference",
+      "evidence": "법 제90조",
+      "resolved": false,
+      "target_label": "법 제90조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-10",
+      "to": "KR:act:010513:20261209#101",
+      "kind": "reference",
+      "evidence": "법 제101조",
+      "resolved": false,
+      "target_label": "법 제101조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-11",
+      "to": "KR:act:010513:20261209#119",
+      "kind": "reference",
+      "evidence": "법 제119조",
+      "resolved": false,
+      "target_label": "법 제119조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-11",
+      "to": "KR:act:010513:20261209#122",
+      "kind": "reference",
+      "evidence": "제122조",
+      "resolved": false,
+      "target_label": "제122조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-12",
+      "to": "KR:act:010513:20261209#131",
+      "kind": "reference",
+      "evidence": "법 제131조",
+      "resolved": false,
+      "target_label": "법 제131조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-12",
+      "to": "KR:act:010513:20261209#132",
+      "kind": "reference",
+      "evidence": "제132조",
+      "resolved": false,
+      "target_label": "제132조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-13",
+      "to": "KR:act:010513:20261209#134",
+      "kind": "reference",
+      "evidence": "법 제134조",
+      "resolved": false,
+      "target_label": "법 제134조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-13",
+      "to": "KR:act:010513:20261209#136",
+      "kind": "reference",
+      "evidence": "제136조부터 제139조까지",
+      "resolved": false,
+      "target_label": "법 제136조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-13",
+      "to": "KR:act:010513:20261209#137",
+      "kind": "reference",
+      "evidence": "제136조부터 제139조까지",
+      "resolved": false,
+      "target_label": "법 제137조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-13",
+      "to": "KR:act:010513:20261209#138",
+      "kind": "reference",
+      "evidence": "제136조부터 제139조까지",
+      "resolved": false,
+      "target_label": "법 제138조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-13",
+      "to": "KR:act:010513:20261209#139",
+      "kind": "reference",
+      "evidence": "제136조부터 제139조까지",
+      "resolved": false,
+      "target_label": "법 제139조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-13",
+      "to": "KR:act:010513:20261209#143",
+      "kind": "reference",
+      "evidence": "제143조",
+      "resolved": false,
+      "target_label": "제143조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-13_2",
+      "to": "KR:act:010513:20261209#145",
+      "kind": "reference",
+      "evidence": "법 제145조",
+      "resolved": false,
+      "target_label": "법 제145조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-14",
+      "to": "KR:act:010513:20261209#146",
+      "kind": "reference",
+      "evidence": "법 제146조",
+      "resolved": false,
+      "target_label": "법 제146조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-15",
+      "to": "KR:act:010513:20261209#147",
+      "kind": "reference",
+      "evidence": "법 제147조",
+      "resolved": false,
+      "target_label": "법 제147조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-15",
+      "to": "KR:act:010513:20261209#150",
+      "kind": "reference",
+      "evidence": "제150조",
+      "resolved": false,
+      "target_label": "제150조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-15",
+      "to": "KR:act:010513:20261209#151",
+      "kind": "reference",
+      "evidence": "제151조",
+      "resolved": false,
+      "target_label": "제151조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-16",
+      "to": "KR:act:010513:20261209#153",
+      "kind": "reference",
+      "evidence": "법 제153조",
+      "resolved": false,
+      "target_label": "법 제153조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-16",
+      "to": "KR:act:010513:20261209#155",
+      "kind": "reference",
+      "evidence": "제155조",
+      "resolved": false,
+      "target_label": "제155조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-17",
+      "to": "KR:act:010513:20261209#156",
+      "kind": "reference",
+      "evidence": "법 제156조",
+      "resolved": false,
+      "target_label": "법 제156조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-17",
+      "to": "KR:act:010513:20261209#158",
+      "kind": "reference",
+      "evidence": "제158조",
+      "resolved": false,
+      "target_label": "제158조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-17",
+      "to": "KR:act:010513:20261209#164",
+      "kind": "reference",
+      "evidence": "제164조",
+      "resolved": false,
+      "target_label": "제164조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-18",
+      "to": "KR:act:010513:20261209#159",
+      "kind": "reference",
+      "evidence": "법 제159조",
+      "resolved": false,
+      "target_label": "법 제159조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-18",
+      "to": "KR:act:010513:20261209#160",
+      "kind": "reference",
+      "evidence": "제160조",
+      "resolved": false,
+      "target_label": "제160조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-18",
+      "to": "KR:act:010513:20261209#161",
+      "kind": "reference",
+      "evidence": "제161조",
+      "resolved": false,
+      "target_label": "제161조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-19",
+      "to": "KR:act:010513:20261209#165_17",
+      "kind": "reference",
+      "evidence": "법 제165조의17",
+      "resolved": false,
+      "target_label": "법 제165조의17"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-20",
+      "to": "KR:act:010513:20261209#167",
+      "kind": "reference",
+      "evidence": "법 제167조",
+      "resolved": false,
+      "target_label": "법 제167조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-21",
+      "to": "KR:act:010513:20261209#169",
+      "kind": "reference",
+      "evidence": "법 제169조",
+      "resolved": false,
+      "target_label": "법 제169조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-21_2",
+      "to": "KR:act:010513:20261209#172-3",
+      "kind": "reference",
+      "evidence": "법 제172조제3항",
+      "resolved": true,
+      "target_label": "법 제172조제3항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-22",
+      "to": "KR:act:010513:20261209#173",
+      "kind": "reference",
+      "evidence": "법 제173조",
+      "resolved": false,
+      "target_label": "법 제173조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-23",
+      "to": "KR:act:010513:20261209#173_2",
+      "kind": "reference",
+      "evidence": "법 제173조의2",
+      "resolved": false,
+      "target_label": "법 제173조의2"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-23_2",
+      "to": "KR:act:010513:20261209#180_2",
+      "kind": "reference",
+      "evidence": "법 제180조의2",
+      "resolved": false,
+      "target_label": "법 제180조의2"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-23_2",
+      "to": "KR:act:010513:20261209#180_3",
+      "kind": "reference",
+      "evidence": "제180조의3",
+      "resolved": false,
+      "target_label": "제180조의3"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-23_3",
+      "to": "KR:act:010513:20261209#182",
+      "kind": "reference",
+      "evidence": "법 제182조",
+      "resolved": false,
+      "target_label": "법 제182조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-24",
+      "to": "KR:act:010513:20261209#202",
+      "kind": "reference",
+      "evidence": "법 제202조",
+      "resolved": false,
+      "target_label": "법 제202조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-25",
+      "to": "KR:act:010513:20261209#221",
+      "kind": "reference",
+      "evidence": "법 제221조",
+      "resolved": false,
+      "target_label": "법 제221조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-25_2",
+      "to": "KR:act:010513:20261209#249_10",
+      "kind": "reference",
+      "evidence": "법 제249조의10",
+      "resolved": false,
+      "target_label": "법 제249조의10"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-25_3",
+      "to": "KR:act:010513:20261209#249_15",
+      "kind": "reference",
+      "evidence": "법 제249조의15",
+      "resolved": false,
+      "target_label": "법 제249조의15"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-26",
+      "to": "KR:act:010513:20261209#254",
+      "kind": "reference",
+      "evidence": "법 제254조",
+      "resolved": false,
+      "target_label": "법 제254조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-27",
+      "to": "KR:act:010513:20261209#258",
+      "kind": "reference",
+      "evidence": "법 제258조",
+      "resolved": false,
+      "target_label": "법 제258조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-28",
+      "to": "KR:act:010513:20261209#263",
+      "kind": "reference",
+      "evidence": "법 제263조",
+      "resolved": false,
+      "target_label": "법 제263조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-29_3",
+      "to": "KR:act:010513:20261209#323_4",
+      "kind": "reference",
+      "evidence": "법 제323조의4",
+      "resolved": false,
+      "target_label": "법 제323조의4"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-29_3",
+      "to": "KR:act:010513:20261209#323_5",
+      "kind": "reference",
+      "evidence": "제323조의5",
+      "resolved": false,
+      "target_label": "제323조의5"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-29_4",
+      "to": "KR:act:010513:20261209#323_16",
+      "kind": "reference",
+      "evidence": "법 제323조의16",
+      "resolved": false,
+      "target_label": "법 제323조의16"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-30",
+      "to": "KR:act:010513:20261209#324",
+      "kind": "reference",
+      "evidence": "법 제324조",
+      "resolved": false,
+      "target_label": "법 제324조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-30_2",
+      "to": "KR:act:010513:20261209#335_4",
+      "kind": "reference",
+      "evidence": "법 제335조의4",
+      "resolved": false,
+      "target_label": "법 제335조의4"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-30_2",
+      "to": "KR:act:010513:20261209#335_5",
+      "kind": "reference",
+      "evidence": "제335조의5",
+      "resolved": false,
+      "target_label": "제335조의5"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-31",
+      "to": "KR:act:010513:20261209#343",
+      "kind": "reference",
+      "evidence": "법 제343조",
+      "resolved": false,
+      "target_label": "법 제343조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-32",
+      "to": "KR:act:010513:20261209#349",
+      "kind": "reference",
+      "evidence": "법 제349조",
+      "resolved": false,
+      "target_label": "법 제349조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-32",
+      "to": "KR:act:010513:20261209#428",
+      "kind": "reference",
+      "evidence": "제428조",
+      "resolved": false,
+      "target_label": "제428조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-32",
+      "to": "KR:act:010513:20261209#429",
+      "kind": "reference",
+      "evidence": "제429조",
+      "resolved": false,
+      "target_label": "제429조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-32",
+      "to": "KR:act:010513:20261209#429_2",
+      "kind": "reference",
+      "evidence": "제429조의2",
+      "resolved": false,
+      "target_label": "제429조의2"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-33",
+      "to": "KR:act:010513:20261209#355",
+      "kind": "reference",
+      "evidence": "법 제355조",
+      "resolved": false,
+      "target_label": "법 제355조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-34",
+      "to": "KR:act:010513:20261209#360",
+      "kind": "reference",
+      "evidence": "법 제360조",
+      "resolved": false,
+      "target_label": "법 제360조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-35",
+      "to": "KR:act:010513:20261209#365",
+      "kind": "reference",
+      "evidence": "법 제365조",
+      "resolved": false,
+      "target_label": "법 제365조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-35_2",
+      "to": "KR:act:010513:20261209#373_3",
+      "kind": "reference",
+      "evidence": "법 제373조의3",
+      "resolved": false,
+      "target_label": "법 제373조의3"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-35_2",
+      "to": "KR:act:010513:20261209#373_4",
+      "kind": "reference",
+      "evidence": "제373조의4",
+      "resolved": false,
+      "target_label": "제373조의4"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-36",
+      "to": "KR:act:010513:20261209#410",
+      "kind": "reference",
+      "evidence": "법 제410조",
+      "resolved": false,
+      "target_label": "법 제410조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-36",
+      "to": "KR:act:010513:20261209#411",
+      "kind": "reference",
+      "evidence": "제411조",
+      "resolved": false,
+      "target_label": "제411조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-37",
+      "to": "KR:act:010513:20261209#417",
+      "kind": "reference",
+      "evidence": "법 제417조",
+      "resolved": false,
+      "target_label": "법 제417조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-38",
+      "to": "KR:act:010513:20261209#418",
+      "kind": "reference",
+      "evidence": "법 제418조",
+      "resolved": false,
+      "target_label": "법 제418조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-39",
+      "to": "KR:act:010513:20261209#420",
+      "kind": "reference",
+      "evidence": "법 제420조",
+      "resolved": false,
+      "target_label": "법 제420조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-39",
+      "to": "KR:act:010513:20261209#422",
+      "kind": "reference",
+      "evidence": "제422조",
+      "resolved": false,
+      "target_label": "제422조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-40",
+      "to": "KR:act:010513:20261209#426",
+      "kind": "reference",
+      "evidence": "법 제426조",
+      "resolved": false,
+      "target_label": "법 제426조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-40_2",
+      "to": "KR:act:010513:20261209#426_2",
+      "kind": "reference",
+      "evidence": "법 제426조의2",
+      "resolved": false,
+      "target_label": "법 제426조의2"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-40_3",
+      "to": "KR:act:010513:20261209#426_3",
+      "kind": "reference",
+      "evidence": "법 제426조의3",
+      "resolved": false,
+      "target_label": "법 제426조의3"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-40_4",
+      "to": "KR:act:010513:20261209#435",
+      "kind": "reference",
+      "evidence": "법 제435조",
+      "resolved": false,
+      "target_label": "법 제435조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-40_5",
+      "to": "KR:act:010513:20261209#441-0-1",
+      "kind": "reference",
+      "evidence": "법 제441조제1호",
+      "resolved": false,
+      "target_label": "법 제441조제1호"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-40_5",
+      "to": "KR:act:010513:20261209#441-0-2",
+      "kind": "reference",
+      "evidence": "제2호",
+      "resolved": false,
+      "target_label": "제2호"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-40_6",
+      "to": "KR:decree:010817:20261209#10-3-16",
+      "kind": "reference",
+      "evidence": "제10조제3항제16호",
+      "resolved": false,
+      "target_label": "제10조제3항제16호"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-40_6",
+      "to": "KR:decree:010817:20261209#10-3-16",
+      "kind": "reference",
+      "evidence": "같은 호",
+      "resolved": false,
+      "target_label": "같은 호"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-1-41",
+      "to": "KR:decree:010817:20261209#188",
+      "kind": "reference",
+      "evidence": "제188조",
+      "resolved": false,
+      "target_label": "제188조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-2",
+      "to": "KR:decree:010817:20261209#372",
+      "kind": "reference",
+      "evidence": "제372조",
+      "resolved": false,
+      "target_label": "제372조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-2",
+      "to": "KR:decree:010817:20261209#387_2-1",
+      "kind": "reference",
+      "evidence": "제1항 각 호 외의 부분",
+      "resolved": true,
+      "target_label": "제1항 각 호 외의 부분"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-2-1",
+      "to": "KR:act:010513:20261209#131",
+      "kind": "reference",
+      "evidence": "법 제131조",
+      "resolved": false,
+      "target_label": "법 제131조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-2-2",
+      "to": "KR:act:010513:20261209#146",
+      "kind": "reference",
+      "evidence": "법 제146조",
+      "resolved": false,
+      "target_label": "법 제146조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-2-3",
+      "to": "KR:act:010513:20261209#158",
+      "kind": "reference",
+      "evidence": "법 제158조",
+      "resolved": false,
+      "target_label": "법 제158조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-2-3",
+      "to": "KR:act:010513:20261209#164",
+      "kind": "reference",
+      "evidence": "제164조",
+      "resolved": false,
+      "target_label": "제164조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-2-4",
+      "to": "KR:act:010513:20261209#410",
+      "kind": "reference",
+      "evidence": "법 제410조",
+      "resolved": false,
+      "target_label": "법 제410조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-2-5",
+      "to": "KR:act:010513:20261209#419",
+      "kind": "reference",
+      "evidence": "법 제419조",
+      "resolved": false,
+      "target_label": "법 제419조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-2-5",
+      "to": "KR:act:010513:20261209#43",
+      "kind": "reference",
+      "evidence": "법 제43조",
+      "resolved": false,
+      "target_label": "법 제43조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-2-5",
+      "to": "KR:act:010513:20261209#53",
+      "kind": "reference",
+      "evidence": "제53조",
+      "resolved": false,
+      "target_label": "제53조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-2-5",
+      "to": "KR:act:010513:20261209#252",
+      "kind": "reference",
+      "evidence": "제252조",
+      "resolved": false,
+      "target_label": "제252조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-2-5",
+      "to": "KR:act:010513:20261209#256",
+      "kind": "reference",
+      "evidence": "제256조",
+      "resolved": false,
+      "target_label": "제256조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-2-5",
+      "to": "KR:act:010513:20261209#261",
+      "kind": "reference",
+      "evidence": "제261조",
+      "resolved": false,
+      "target_label": "제261조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-2-5",
+      "to": "KR:act:010513:20261209#266",
+      "kind": "reference",
+      "evidence": "제266조",
+      "resolved": false,
+      "target_label": "제266조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-2-5",
+      "to": "KR:act:010513:20261209#281",
+      "kind": "reference",
+      "evidence": "제281조",
+      "resolved": false,
+      "target_label": "제281조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-2-5",
+      "to": "KR:act:010513:20261209#292",
+      "kind": "reference",
+      "evidence": "제292조",
+      "resolved": false,
+      "target_label": "제292조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-2-5",
+      "to": "KR:act:010513:20261209#306",
+      "kind": "reference",
+      "evidence": "제306조",
+      "resolved": false,
+      "target_label": "제306조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-2-5",
+      "to": "KR:act:010513:20261209#334",
+      "kind": "reference",
+      "evidence": "제334조",
+      "resolved": false,
+      "target_label": "제334조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-2-5",
+      "to": "KR:act:010513:20261209#353",
+      "kind": "reference",
+      "evidence": "제353조",
+      "resolved": false,
+      "target_label": "제353조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-2-5",
+      "to": "KR:act:010513:20261209#358",
+      "kind": "reference",
+      "evidence": "제358조",
+      "resolved": false,
+      "target_label": "제358조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-2-5",
+      "to": "KR:act:010513:20261209#363",
+      "kind": "reference",
+      "evidence": "제363조",
+      "resolved": false,
+      "target_label": "제363조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-2-5",
+      "to": "KR:act:010513:20261209#368",
+      "kind": "reference",
+      "evidence": "제368조",
+      "resolved": false,
+      "target_label": "제368조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-2-5",
+      "to": "KR:act:010513:20261209#371",
+      "kind": "reference",
+      "evidence": "제371조",
+      "resolved": false,
+      "target_label": "제371조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-2-6",
+      "to": "KR:act:010513:20261209#426",
+      "kind": "reference",
+      "evidence": "법 제426조",
+      "resolved": false,
+      "target_label": "법 제426조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-2-7",
+      "to": "KR:act:010513:20261209#441-0-3",
+      "kind": "reference",
+      "evidence": "법 제441조제3호",
+      "resolved": false,
+      "target_label": "법 제441조제3호"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-3",
+      "to": "KR:decree:010817:20261209#387_2-1",
+      "kind": "reference",
+      "evidence": "제1항 각 호 외의 부분",
+      "resolved": true,
+      "target_label": "제1항 각 호 외의 부분"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-3-1",
+      "to": "KR:act:010513:20261209#51",
+      "kind": "reference",
+      "evidence": "법 제51조",
+      "resolved": false,
+      "target_label": "법 제51조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-3-2",
+      "to": "KR:act:010513:20261209#90",
+      "kind": "reference",
+      "evidence": "법 제90조",
+      "resolved": false,
+      "target_label": "법 제90조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-3-3",
+      "to": "KR:act:010513:20261209#286-1-3",
+      "kind": "reference",
+      "evidence": "법 제286조제1항제3호",
+      "resolved": false,
+      "target_label": "법 제286조제1항제3호"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-3-3",
+      "to": "KR:act:010513:20261209#286-1-7",
+      "kind": "reference",
+      "evidence": "제7호",
+      "resolved": false,
+      "target_label": "제7호"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-3-3",
+      "to": "KR:act:010513:20261209#286-1-8",
+      "kind": "reference",
+      "evidence": "제8호",
+      "resolved": false,
+      "target_label": "제8호"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-3-3",
+      "to": "KR:act:010513:20261209#286-1-10",
+      "kind": "reference",
+      "evidence": "제10호",
+      "resolved": false,
+      "target_label": "제10호"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-3-4",
+      "to": "KR:act:010513:20261209#286-1-4",
+      "kind": "reference",
+      "evidence": "법 제286조제1항제4호",
+      "resolved": false,
+      "target_label": "법 제286조제1항제4호"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-3-4",
+      "to": "KR:act:010513:20261209#288_2",
+      "kind": "reference",
+      "evidence": "제288조의2",
+      "resolved": false,
+      "target_label": "제288조의2"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-3-5",
+      "to": "KR:act:010513:20261209#288",
+      "kind": "reference",
+      "evidence": "법 제288조",
+      "resolved": false,
+      "target_label": "법 제288조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-3-6",
+      "to": "KR:act:010513:20261209#289",
+      "kind": "reference",
+      "evidence": "법 제289조",
+      "resolved": false,
+      "target_label": "법 제289조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-3-7",
+      "to": "KR:decree:010817:20261209#118_21-1",
+      "kind": "reference",
+      "evidence": "제118조의21제1항 각 호 외의 부분 후단",
+      "resolved": false,
+      "target_label": "제118조의21제1항 각 호 외의 부분 후단"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-4",
+      "to": "KR:act:010513:20261209#402",
+      "kind": "reference",
+      "evidence": "법 제402조",
+      "resolved": false,
+      "target_label": "법 제402조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-4",
+      "to": "KR:decree:010817:20261209#387_2-4-7_2",
+      "kind": "reference",
+      "evidence": "제7호의2",
+      "resolved": true,
+      "target_label": "제7호의2"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-4",
+      "to": "KR:decree:010817:20261209#387_2-4-7_4",
+      "kind": "reference",
+      "evidence": "제7호의4",
+      "resolved": true,
+      "target_label": "제7호의4"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-4",
+      "to": "KR:decree:010817:20261209#387_2-4-8",
+      "kind": "reference",
+      "evidence": "제8호부터 제10호까지",
+      "resolved": true,
+      "target_label": "제387조의2제4항제8호"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-4",
+      "to": "KR:decree:010817:20261209#387_2-4-9",
+      "kind": "reference",
+      "evidence": "제8호부터 제10호까지",
+      "resolved": true,
+      "target_label": "제387조의2제4항제9호"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-4",
+      "to": "KR:decree:010817:20261209#387_2-4-10",
+      "kind": "reference",
+      "evidence": "제8호부터 제10호까지",
+      "resolved": true,
+      "target_label": "제387조의2제4항제10호"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-4",
+      "to": "KR:decree:010817:20261209#387_2-1",
+      "kind": "reference",
+      "evidence": "제1항 각 호 외의 부분",
+      "resolved": true,
+      "target_label": "제1항 각 호 외의 부분"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-4",
+      "to": "KR:decree:010817:20261209#387_2-4-7_4",
+      "kind": "reference",
+      "evidence": "제7호의4",
+      "resolved": true,
+      "target_label": "제7호의4"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-4",
+      "to": "KR:?:개인정보 보호법#2-0-1_2",
+      "kind": "external_reference",
+      "evidence": "「개인정보 보호법」 제2조제1호의2",
+      "resolved": false,
+      "target_label": "「개인정보 보호법」 제2조제1호의2"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-4-1",
+      "to": "KR:act:010513:20261209#134",
+      "kind": "reference",
+      "evidence": "법 제134조",
+      "resolved": false,
+      "target_label": "법 제134조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-4-2",
+      "to": "KR:act:010513:20261209#147",
+      "kind": "reference",
+      "evidence": "법 제147조",
+      "resolved": false,
+      "target_label": "법 제147조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-4-3",
+      "to": "KR:act:010513:20261209#153",
+      "kind": "reference",
+      "evidence": "법 제153조",
+      "resolved": false,
+      "target_label": "법 제153조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-4-4",
+      "to": "KR:act:010513:20261209#159",
+      "kind": "reference",
+      "evidence": "법 제159조",
+      "resolved": false,
+      "target_label": "법 제159조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-4-4",
+      "to": "KR:act:010513:20261209#160",
+      "kind": "reference",
+      "evidence": "제160조",
+      "resolved": false,
+      "target_label": "제160조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-4-4",
+      "to": "KR:act:010513:20261209#161",
+      "kind": "reference",
+      "evidence": "제161조",
+      "resolved": false,
+      "target_label": "제161조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-4-5",
+      "to": "KR:act:010513:20261209#165_17",
+      "kind": "reference",
+      "evidence": "법 제165조의17",
+      "resolved": false,
+      "target_label": "법 제165조의17"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-4-6",
+      "to": "KR:act:010513:20261209#173",
+      "kind": "reference",
+      "evidence": "법 제173조",
+      "resolved": false,
+      "target_label": "법 제173조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-4-7",
+      "to": "KR:act:010513:20261209#173_2",
+      "kind": "reference",
+      "evidence": "법 제173조의2",
+      "resolved": false,
+      "target_label": "법 제173조의2"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-4-7_2",
+      "to": "KR:act:010513:20261209#377-1-13",
+      "kind": "reference",
+      "evidence": "법 제377조제1항제13호",
+      "resolved": false,
+      "target_label": "법 제377조제1항제13호"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-4-7_3",
+      "to": "KR:act:010513:20261209#383-3",
+      "kind": "reference",
+      "evidence": "법 제383조제3항",
+      "resolved": false,
+      "target_label": "법 제383조제3항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-4-7_4",
+      "to": "KR:act:010513:20261209#402-1-1",
+      "kind": "reference",
+      "evidence": "법 제402조제1항제1호",
+      "resolved": false,
+      "target_label": "법 제402조제1항제1호"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-4-8",
+      "to": "KR:act:010513:20261209#404",
+      "kind": "reference",
+      "evidence": "법 제404조",
+      "resolved": false,
+      "target_label": "법 제404조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-4-9",
+      "to": "KR:act:010513:20261209#405",
+      "kind": "reference",
+      "evidence": "법 제405조",
+      "resolved": false,
+      "target_label": "법 제405조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-4-10",
+      "to": "KR:act:010513:20261209#426_3-3",
+      "kind": "reference",
+      "evidence": "법 제426조의3제3항부터 제5항까지",
+      "resolved": false,
+      "target_label": "법 제426조의3제3항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-4-10",
+      "to": "KR:act:010513:20261209#426_3-5",
+      "kind": "reference",
+      "evidence": "법 제426조의3제3항부터 제5항까지",
+      "resolved": false,
+      "target_label": "법 제426조의3제5항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-5-1_3",
+      "to": "KR:act:010513:20261209#296-1-2",
+      "kind": "reference",
+      "evidence": "법 제296조제1항제2호",
+      "resolved": false,
+      "target_label": "법 제296조제1항제2호"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-5-2_2",
+      "to": "KR:act:010513:20261209#304",
+      "kind": "reference",
+      "evidence": "법 제304조",
+      "resolved": false,
+      "target_label": "법 제304조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-5-2_3",
+      "to": "KR:act:010513:20261209#309",
+      "kind": "reference",
+      "evidence": "법 제309조",
+      "resolved": false,
+      "target_label": "법 제309조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-5-3",
+      "to": "KR:act:010513:20261209#314",
+      "kind": "reference",
+      "evidence": "법 제314조",
+      "resolved": false,
+      "target_label": "법 제314조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-5-4",
+      "to": "KR:act:010513:20261209#315",
+      "kind": "reference",
+      "evidence": "법 제315조",
+      "resolved": false,
+      "target_label": "법 제315조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-5-5",
+      "to": "KR:act:010513:20261209#316",
+      "kind": "reference",
+      "evidence": "법 제316조",
+      "resolved": false,
+      "target_label": "법 제316조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-5-6",
+      "to": "KR:act:010513:20261209#318",
+      "kind": "reference",
+      "evidence": "법 제318조",
+      "resolved": false,
+      "target_label": "법 제318조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-6-1",
+      "to": "KR:act:010513:20261209#323_16",
+      "kind": "reference",
+      "evidence": "법 제323조의16",
+      "resolved": false,
+      "target_label": "법 제323조의16"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-6-2",
+      "to": "KR:act:010513:20261209#323_17",
+      "kind": "reference",
+      "evidence": "법 제323조의17",
+      "resolved": false,
+      "target_label": "법 제323조의17"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-7-1",
+      "to": "KR:act:010513:20261209#328",
+      "kind": "reference",
+      "evidence": "법 제328조",
+      "resolved": false,
+      "target_label": "법 제328조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-7-2",
+      "to": "KR:decree:010817:20261209#68-5-4_2-1",
+      "kind": "reference",
+      "evidence": "제68조제5항제4호의2가목",
+      "resolved": false,
+      "target_label": "제68조제5항제4호의2가목"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-7-3",
+      "to": "KR:act:010513:20261209#74-5",
+      "kind": "reference",
+      "evidence": "법 제74조제5항",
+      "resolved": false,
+      "target_label": "법 제74조제5항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-8-1",
+      "to": "KR:act:010513:20261209#335_14-1",
+      "kind": "reference",
+      "evidence": "법 제335조의14제1항",
+      "resolved": false,
+      "target_label": "법 제335조의14제1항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-8-2",
+      "to": "KR:decree:010817:20261209#324_8-4-2",
+      "kind": "reference",
+      "evidence": "제324조의8제4항제2호",
+      "resolved": false,
+      "target_label": "제324조의8제4항제2호"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-9",
+      "to": "KR:act:010513:20261209#367",
+      "kind": "reference",
+      "evidence": "법 제367조",
+      "resolved": false,
+      "target_label": "법 제367조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-10-1",
+      "to": "KR:act:010513:20261209#63-3",
+      "kind": "reference",
+      "evidence": "법 제63조제3항",
+      "resolved": false,
+      "target_label": "법 제63조제3항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-10-2",
+      "to": "KR:act:010513:20261209#74-5",
+      "kind": "reference",
+      "evidence": "법 제74조제5항",
+      "resolved": false,
+      "target_label": "법 제74조제5항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-10-3",
+      "to": "KR:act:010513:20261209#426_3-3",
+      "kind": "reference",
+      "evidence": "법 제426조의3제3항",
+      "resolved": false,
+      "target_label": "법 제426조의3제3항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-10-3",
+      "to": "KR:act:010513:20261209#426_3-4",
+      "kind": "reference",
+      "evidence": "제4항",
+      "resolved": false,
+      "target_label": "제4항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-10-4",
+      "to": "KR:decree:010817:20261209#68-5-3",
+      "kind": "reference",
+      "evidence": "제68조제5항제3호",
+      "resolved": false,
+      "target_label": "제68조제5항제3호"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-10-4",
+      "to": "KR:decree:010817:20261209#87-4-3",
+      "kind": "reference",
+      "evidence": "제87조제4항제3호",
+      "resolved": false,
+      "target_label": "제87조제4항제3호"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-10-4",
+      "to": "KR:decree:010817:20261209#99-4-4",
+      "kind": "reference",
+      "evidence": "제99조제4항제4호",
+      "resolved": false,
+      "target_label": "제99조제4항제4호"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-10-4",
+      "to": "KR:decree:010817:20261209#109-3-4",
+      "kind": "reference",
+      "evidence": "제109조제3항제4호",
+      "resolved": false,
+      "target_label": "제109조제3항제4호"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-10-5",
+      "to": "KR:decree:010817:20261209#68-5-4_2-1",
+      "kind": "reference",
+      "evidence": "제68조제5항제4호의2가목",
+      "resolved": false,
+      "target_label": "제68조제5항제4호의2가목"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-10-6",
+      "to": "KR:decree:010817:20261209#307-2-1",
+      "kind": "reference",
+      "evidence": "제307조제2항제1호",
+      "resolved": false,
+      "target_label": "제307조제2항제1호"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-10-7",
+      "to": "KR:decree:010817:20261209#377_3-1",
+      "kind": "reference",
+      "evidence": "제377조의3제1항",
+      "resolved": false,
+      "target_label": "제377조의3제1항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-11",
+      "to": "KR:act:010513:20261209#103-1",
+      "kind": "reference",
+      "evidence": "법 제103조제1항",
+      "resolved": false,
+      "target_label": "법 제103조제1항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-11",
+      "to": "KR:?:신탁법#2",
+      "kind": "external_reference",
+      "evidence": "「신탁법」 제2조",
+      "resolved": false,
+      "target_label": "「신탁법」 제2조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-12",
+      "to": "KR:act:010513:20261209#286-1-3",
+      "kind": "reference",
+      "evidence": "법 제286조제1항제3호",
+      "resolved": false,
+      "target_label": "법 제286조제1항제3호"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-12-1",
+      "to": "KR:act:010513:20261209#286-1-3",
+      "kind": "reference",
+      "evidence": "법 제286조제1항제3호",
+      "resolved": false,
+      "target_label": "법 제286조제1항제3호"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-12-2",
+      "to": "KR:decree:010817:20261209#307-2-1",
+      "kind": "reference",
+      "evidence": "제307조제2항제1호",
+      "resolved": false,
+      "target_label": "제307조제2항제1호"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-13",
+      "to": "KR:act:010513:20261209#387-2",
+      "kind": "reference",
+      "evidence": "법 제387조제2항",
+      "resolved": false,
+      "target_label": "법 제387조제2항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-13",
+      "to": "KR:act:010513:20261209#403",
+      "kind": "reference",
+      "evidence": "법 제403조",
+      "resolved": false,
+      "target_label": "법 제403조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-13",
+      "to": "KR:decree:010817:20261209#355",
+      "kind": "reference",
+      "evidence": "이 영 제355조",
+      "resolved": true,
+      "target_label": "이 영 제355조"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-14-1",
+      "to": "KR:act:010513:20261209#117_7-9",
+      "kind": "reference",
+      "evidence": "법 제117조의7제9항",
+      "resolved": false,
+      "target_label": "법 제117조의7제9항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-14-2",
+      "to": "KR:act:010513:20261209#117_13-1",
+      "kind": "reference",
+      "evidence": "법 제117조의13제1항",
+      "resolved": false,
+      "target_label": "법 제117조의13제1항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-15-1",
+      "to": "KR:act:010513:20261209#117_13-1",
+      "kind": "reference",
+      "evidence": "법 제117조의13제1항",
+      "resolved": false,
+      "target_label": "법 제117조의13제1항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-15-2",
+      "to": "KR:act:010513:20261209#117_13-2",
+      "kind": "reference",
+      "evidence": "법 제117조의13제2항",
+      "resolved": false,
+      "target_label": "법 제117조의13제2항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-15-3",
+      "to": "KR:act:010513:20261209#117_13-3",
+      "kind": "reference",
+      "evidence": "법 제117조의13제3항",
+      "resolved": false,
+      "target_label": "법 제117조의13제3항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-15-4",
+      "to": "KR:act:010513:20261209#117_13-4",
+      "kind": "reference",
+      "evidence": "법 제117조의13제4항",
+      "resolved": false,
+      "target_label": "법 제117조의13제4항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-16-1",
+      "to": "KR:decree:010817:20261209#118_13-2",
+      "kind": "reference",
+      "evidence": "제118조의13제2항",
+      "resolved": false,
+      "target_label": "제118조의13제2항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-16-2",
+      "to": "KR:decree:010817:20261209#118_14-3",
+      "kind": "reference",
+      "evidence": "제118조의14제3항",
+      "resolved": false,
+      "target_label": "제118조의14제3항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-17-1",
+      "to": "KR:act:010513:20261209#189-7",
+      "kind": "reference",
+      "evidence": "법 제189조제7항",
+      "resolved": false,
+      "target_label": "법 제189조제7항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-17-2",
+      "to": "KR:act:010513:20261209#298-2",
+      "kind": "reference",
+      "evidence": "법 제298조제2항",
+      "resolved": false,
+      "target_label": "법 제298조제2항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-18",
+      "to": "KR:?:전기통신금융사기 피해 방지 및 피해자산 환급에 관한 특별법#2-0-1",
+      "kind": "external_reference",
+      "evidence": "「전기통신금융사기 피해 방지 및 피해자산 환급에 관한 특별법」 제2조제1호",
+      "resolved": false,
+      "target_label": "「전기통신금융사기 피해 방지 및 피해자산 환급에 관한 특별법」 제2조제1호"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-18-1",
+      "to": "KR:act:010513:20261209#426_2-4",
+      "kind": "reference",
+      "evidence": "법 제426조의2제4항",
+      "resolved": false,
+      "target_label": "법 제426조의2제4항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-18-1",
+      "to": "KR:act:010513:20261209#426_2-5",
+      "kind": "reference",
+      "evidence": "제5항",
+      "resolved": false,
+      "target_label": "제5항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-18-2",
+      "to": "KR:decree:010817:20261209#377_2-2",
+      "kind": "reference",
+      "evidence": "제377조의2제2항",
+      "resolved": false,
+      "target_label": "제377조의2제2항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-18-3",
+      "to": "KR:decree:010817:20261209#377_2-5",
+      "kind": "reference",
+      "evidence": "제377조의2제5항",
+      "resolved": false,
+      "target_label": "제377조의2제5항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-19",
+      "to": "KR:act:010513:20261209#426_3-3",
+      "kind": "reference",
+      "evidence": "법 제426조의3제3항",
+      "resolved": false,
+      "target_label": "법 제426조의3제3항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-19",
+      "to": "KR:decree:010817:20261209#377_3-6",
+      "kind": "reference",
+      "evidence": "이 영 제377조의3제6항",
+      "resolved": false,
+      "target_label": "이 영 제377조의3제6항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-20",
+      "to": "KR:act:010513:20261209#426_3-6",
+      "kind": "reference",
+      "evidence": "법 제426조의3제6항",
+      "resolved": false,
+      "target_label": "법 제426조의3제6항"
+    },
+    {
+      "from": "KR:decree:010817:20261209#387_2-20",
+      "to": "KR:act:010513:20261209#426_3-7-2",
+      "kind": "reference",
+      "evidence": "같은 조 제7항제2호",
+      "resolved": false,
+      "target_label": "같은 조 제7항제2호"
+    }
+  ],
+  "unresolved_mentions": [
+    {
+      "node": "KR:act:010513:20261209#172-1",
+      "text": "이 장",
+      "pointer": "/항/0"
+    }
+  ],
+  "delegation_phrase_not_found": [],
+  "unparsed": [],
+  "stats": {
+    "nodes": 229,
+    "edges_by_kind": {
+      "delegation": 6,
+      "external_reference": 13,
+      "notice_delegation": 7,
+      "reference": 331
+    },
+    "articles_by_law": {
+      "KR:act:010513:20261209": 1,
+      "KR:decree:010817:20261209": 10,
+      "KR:rule:010820:20261020": 0
+    }
+  }
+}

@@ -1,0 +1,11 @@
+field	node	span
+DisclosureFacts.sellerUnderArticle180_2	KR:act:010513:20261209#180_3-1	매도자
+DisclosureFacts.listedShare	KR:act:010513:20261209#180_3-1	대통령령으로 정하는 상장증권
+DisclosureFacts.listedShare	KR:decree:010817:20261209#208_3-1	상장주권
+DisclosureFacts.meets208_2Paragraph4Item1	KR:act:010513:20261209#180_3-1	대통령령으로 정하는 상장증권의 종목별 발행총수 대비 매도자의 해당 증권에 대한 종목별 순보유잔고의 비율이 대통령령으로 정하는 기준에 해당하는 경우
+DisclosureFacts.meets208_2Paragraph4Item1	KR:decree:010817:20261209#208_3-2	제208조의2제4항 각 호의 어느 하나에 해당하는 경우
+DisclosureFacts.meets208_2Paragraph4Item2	KR:act:010513:20261209#180_3-1	대통령령으로 정하는 상장증권의 종목별 발행총수 대비 매도자의 해당 증권에 대한 종목별 순보유잔고의 비율이 대통령령으로 정하는 기준에 해당하는 경우
+DisclosureFacts.meets208_2Paragraph4Item2	KR:decree:010817:20261209#208_3-2	제208조의2제4항 각 호의 어느 하나에 해당하는 경우
+DisclosureContentFacts.sellerMattersDisclosed	KR:act:010513:20261209#180_3-1	매도자에 관한 사항
+DisclosureContentFacts.netBalanceMattersDisclosed	KR:act:010513:20261209#180_3-1	순보유잔고에 관한 사항
+DisclosureContentFacts.otherPrescribedMattersIfAnyDisclosed	KR:act:010513:20261209#180_3-1	그 밖에 대통령령으로 정하는 사항

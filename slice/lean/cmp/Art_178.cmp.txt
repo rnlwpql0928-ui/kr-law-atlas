@@ -1,0 +1,7 @@
+CMP coveredTrade inputs=32 diff=0 exhaustive=true
+CMP item1Conduct inputs=8 diff=0 exhaustive=true
+CMP item2Conduct inputs=32 diff=0 exhaustive=true
+CMP item3Conduct inputs=4 diff=0 exhaustive=true
+CMP paragraphOneRequirements inputs=65536 diff=0 exhaustive=true
+CMP paragraphTwoRequirements inputs=64 diff=0 exhaustive=true
+CMP_TOTAL functions=6 compared=6 skipped=0 with_diff=0

@@ -1,0 +1,3 @@
+part=progress host=DESKTOP-SJI17VN snap=C:\_compute\workspaces\lawatlas_lawgokr
+progress exit=0 ms=243
+progress_rule exit=101 ms=164

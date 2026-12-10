@@ -1,0 +1,2602 @@
+{
+  "schema": 2,
+  "lean_file": "LawSlice/KR/Act_010513/Art_182.lean",
+  "namespace": "KR.Act_010513.Art_182",
+  "sources": [
+    {
+      "law_id": "010513",
+      "mst": "289411",
+      "ef_yd": "20261209",
+      "article": "182",
+      "block_sha256": "05c96c524eb13911aa13455bd3f10090e47ac73506d760c5c3053bbbf6e3fa2e"
+    },
+    {
+      "law_id": "010817",
+      "mst": "292487",
+      "ef_yd": "20261209",
+      "article": "209",
+      "block_sha256": "841615d4772f8894626543f0eb898d14805651a81ff745f6dbbcff9a0b823c7f"
+    },
+    {
+      "law_id": "010817",
+      "mst": "292487",
+      "ef_yd": "20261209",
+      "article": "210",
+      "block_sha256": "590ded4c1d2c16a554d177d2e39682fc8453da8bc3cef3495a218e9ba267537a"
+    },
+    {
+      "law_id": "010817",
+      "mst": "292487",
+      "ef_yd": "20261209",
+      "article": "211",
+      "block_sha256": "bac9dcb3b56974911754a9298fedbedaa6fe67b4e0cc4e1cd65344d9c1ba50b6"
+    },
+    {
+      "law_id": "010820",
+      "mst": "291415",
+      "ef_yd": "20261020",
+      "article": "19",
+      "block_sha256": "2160f58e24765f977bed101294c49bd5d93d35f8c4a9428b4bec72802fda9941"
+    }
+  ],
+  "slots": [
+    {
+      "node": "KR:act:010513:20261209#182-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_182.Registrant",
+        "KR.Act_010513.Art_182.registrationActor",
+        "KR.Act_010513.Art_182.registrationRequired",
+        "KR.Act_010513.Art_182.registrationDutyMet"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#182-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_182.registrationRequirements",
+        "KR.Act_010513.Art_182.RegistrationRequirementsFacts"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#182-2-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_182.noRelevantBusinessSuspension"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#182-2-1-1",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_182.SuspensionFacts.fundAssetManagingCollectiveInvestmentManagerSuspended",
+        "KR.Act_010513.Art_182.noRelevantBusinessSuspension"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#182-2-1-2",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_182.SuspensionFacts.fundAssetHoldingAndManagingTrusteeSuspended",
+        "KR.Act_010513.Art_182.noRelevantBusinessSuspension"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#182-2-1-3",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_182.SuspensionFacts.fundSecuritiesSellingDealerOrBrokerSuspended",
+        "KR.Act_010513.Art_182.noRelevantBusinessSuspension"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#182-2-1-4",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_182.SuspensionFacts.generalAdministratorDelegatedArticle184Paragraph6WorkByThatInvestmentCompanySuspended",
+        "KR.Act_010513.Art_182.noRelevantBusinessSuspension"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#182-2-2",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_182.RegistrationRequirementsFacts.fundLawfullySetUpOrEstablishedUnderAct"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#182-2-3",
+      "status": "open_predicate",
+      "lean": [
+        "KR.Act_010513.Art_182.fundRulesRequirementMet",
+        "KR.Act_010513.Art_182.RegistrationRequirementsFacts.fundRulesClearlyHarmInvestorInterests"
+      ],
+      "reason": "「투자자의 이익을 명백히 침해」하는지는 열린 입력."
+    },
+    {
+      "node": "KR:act:010513:20261209#182-2-4",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_182.decree209Requirements"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#182-3",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_182.registrationApplicationRequired",
+        "KR.Act_010513.Art_182.registrationApplicationSubmissionMet"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#182-4",
+      "status": "open_predicate",
+      "lean": [
+        "KR.Act_010513.Art_182.reviewPeriodWithinTwentyDays",
+        "KR.Act_010513.Art_182.DecisionNoticeFacts",
+        "KR.Act_010513.Art_182.reviewDecisionNoticeDutyMet",
+        "KR.Act_010513.Art_182.correctionMayBeRequested"
+      ],
+      "reason": "「지체 없이」는 열린 입력. 20일 산정은 제5항 및 시행규칙 제19조 제외기간을 반영한 결과를 입력."
+    },
+    {
+      "node": "KR:act:010513:20261209#182-5",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_182.excludedFromReviewPeriod"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#182-6",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_182.registrationRefusalGroundExists",
+        "KR.Act_010513.Art_182.registrationRefusalProhibited",
+        "KR.Act_010513.Art_182.refusalConstraintMet"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#182-6-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_182.registrationRefusalGroundExists",
+        "KR.Act_010513.Art_182.registrationRequirements"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#182-6-2",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_182.RefusalFacts.registrationApplicationFalselyPrepared"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#182-6-3",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_182.RefusalFacts.correctionRequestedUnderParagraph4",
+        "KR.Act_010513.Art_182.RefusalFacts.correctionRequestPerformed",
+        "KR.Act_010513.Art_182.registrationRefusalGroundExists"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#182-7",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_182.PublicityFacts",
+        "KR.Act_010513.Art_182.registrationPublicityDutyMet"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#182-8",
+      "status": "open_predicate",
+      "lean": [
+        "KR.Act_010513.Art_182.ChangeRegistrationFacts",
+        "KR.Act_010513.Art_182.changeRegistrationRequired",
+        "KR.Act_010513.Art_182.changeWithinTwoWeeks",
+        "KR.Act_010513.Art_182.changeRegistrationDutyMet",
+        "KR.Act_010513.Art_182.changeRegistrationRequirements",
+        "KR.Act_010513.Art_182.changeRegistrationSubmissionDutyMet",
+        "KR.Act_010513.Art_182.changeRegistrationReviewDecisionNoticeDutyMet",
+        "KR.Act_010513.Art_182.changeRegistrationCorrectionMayBeRequested",
+        "KR.Act_010513.Art_182.changeRegistrationReviewPeriodExcluded",
+        "KR.Act_010513.Art_182.changeRegistrationRefusalProhibited",
+        "KR.Act_010513.Art_182.changeRegistrationRefusalConstraintMet",
+        "KR.Act_010513.Art_182.changeRegistrationPublicityDutyMet"
+      ],
+      "reason": "「투자자 보호를 해할 우려가 없는 경우」는 열린 입력이며 시행령 제210조의 해당 여부와 함께 적용. 준용 제2항~제7항의 함수는 변경등록에 다시 사용."
+    },
+    {
+      "node": "KR:act:010513:20261209#182-9",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_182.registrationApplicationFormComplete",
+        "KR.Act_010513.Art_182.changeRegistrationApplicationFormComplete",
+        "KR.Act_010513.Art_182.registrationReviewProcedureMet",
+        "KR.Act_010513.Art_182.registryCertificateCheckDutyMet",
+        "KR.Act_010513.Art_182.deemedRegistration",
+        "KR.Act_010513.Art_182.deemedChangeApplicationSubmitted",
+        "KR.Act_010513.Art_182.deemedChangeRegistered"
+      ],
+      "reason": "시행령 제211조제8항의 고시 사항은 별도 unlinked."
+    },
+    {
+      "node": "KR:decree:010817:20261209#209-0",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_182.decree209Requirements",
+        "KR.Act_010513.Art_182.Decree209Facts"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#209-0-1",
+      "status": "open_predicate",
+      "lean": [
+        "KR.Act_010513.Art_182.RatioExceptionFacts",
+        "KR.Act_010513.Art_182.ratioRequirementOrException",
+        "KR.Act_010513.Art_182.trustRequirements209"
+      ],
+      "reason": "「건전한 거래질서 및 투자자 보호를 저해할 우려가 크지 않은 경우」는 열린 입력. 고시 해당 여부 및 계산된 비율 충족 여부는 별도 입력."
+    },
+    {
+      "node": "KR:decree:010817:20261209#209-0-1-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_182.PurchasePlanFacts",
+        "KR.Act_010513.Art_182.purchasePlanRequirementMet"
+      ],
+      "reason": "매수 규모ㆍ기간 등에 관한 금융위원회 고시 기준 원문은 범위 사본에 없어 충족 여부를 외부 입력으로 받음."
+    },
+    {
+      "node": "KR:decree:010817:20261209#209-0-1-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_182.OtherFundRatioFacts",
+        "KR.Act_010513.Art_182.oneYearHasPassed",
+        "KR.Act_010513.Art_182.principalBelowFiftyEok",
+        "KR.Act_010513.Art_182.ratioDenominatorMember",
+        "KR.Act_010513.Art_182.ratioNumeratorMember",
+        "KR.Act_010513.Art_182.fscDesignatedPrincipalBelowFiftyEokFundRatioAmongSameManagerOtherNonPrivateFundsOpenToAdditionalInvestmentDuringExistenceAfterOneYearSinceSetupOrEstablishmentAtMostFivePerHundred"
+      ],
+      "reason": "금융위원회 고시의 지정 대상과 비율 계산 결과는 입력으로 둠."
+    },
+    {
+      "node": "KR:decree:010817:20261209#209-0-1_2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_182.companyRequirements209"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#209-0-1_2-1",
+      "status": "unlinked",
+      "lean": [],
+      "reason": "금융회사의 지배구조에 관한 법률 제5조제1항 각 호의 구체적 결격요건은 범위 사본에 없음; Decree209Facts의 결격 해당 여부로 입력."
+    },
+    {
+      "node": "KR:decree:010817:20261209#209-0-1_2-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_182.companyCapitalRequirement"
+      ],
+      "reason": "금융위원회 고시 금액과 등록 신청 당시의 자본금을 원 단위 입력으로 받음."
+    },
+    {
+      "node": "KR:decree:010817:20261209#209-0-1_2-3",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_182.ContributionPlanFacts",
+        "KR.Act_010513.Art_182.contributionPlanRequirementMet",
+        "KR.Act_010513.Art_182.contributionAndRatioRequirements"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#209-0-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_182.otherFormRequirements209"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#209-0-2-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_182.otherCapitalOrContributionRequirement"
+      ],
+      "reason": "금융위원회 고시 금액과 등록 신청 당시의 자본금 또는 출자금을 원 단위 입력으로 받음."
+    },
+    {
+      "node": "KR:decree:010817:20261209#209-0-2-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_182.ContributionPlanFacts",
+        "KR.Act_010513.Art_182.contributionPlanRequirementMet",
+        "KR.Act_010513.Art_182.contributionAndRatioRequirements"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#210-0",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_182.decree210Exception"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#210-0-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_182.ChangeExceptionFacts.changedRegisteredMattersPursuantToActAndDecreeAmendments",
+        "KR.Act_010513.Art_182.ChangeExceptionFacts.changedRegisteredMattersPursuantToFscOrder",
+        "KR.Act_010513.Art_182.decree210Exception"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#210-0-2",
+      "status": "unlinked",
+      "lean": [],
+      "reason": "금융위원회 고시에서 정하는 경미한 사항의 범위가 사본에 없음; ChangeExceptionFacts의 해당 여부 입력. 단순 자구수정을 별도 독립 예외로 두지 않음."
+    },
+    {
+      "node": "KR:decree:010817:20261209#211-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_182.ApplicationEntries",
+        "KR.Act_010513.Art_182.applicationEntriesComplete"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#211-1-1",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_182.ApplicationEntries.fundNameEnteredInRegistrationApplication"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#211-1-10",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_182.ApplicationEntries.fundSecuritiesSaleAndRedemptionDetailsEnteredInRegistrationApplication"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#211-1-11",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_182.ApplicationEntries.fundAssetValuationAndDisclosureEtcEnteredInRegistrationApplication"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#211-1-12",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_182.ApplicationEntries.profitLossDistributionAndTaxationEnteredInRegistrationApplication"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#211-1-13",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_182.trusteeAndAdministratorEntryMet"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#211-1-14",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_182.delegationEntryMet"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#211-1-15",
+      "status": "unlinked",
+      "lean": [],
+      "reason": "금융위원회 고시의 추가 기재사항이 범위 사본에 없음; 해당 사항 기재 여부를 ApplicationEntries에 입력."
+    },
+    {
+      "node": "KR:decree:010817:20261209#211-1-2",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_182.ApplicationEntries.investmentPurposeAndPolicyAndStrategyEnteredInRegistrationApplication"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#211-1-3",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_182.ApplicationEntries.rightsAndInvestmentRiskFactorsEnteredInRegistrationApplication"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#211-1-4",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_182.ApplicationEntries.managementCompensationAndSalesFeesAndSalesCompensationAndOtherCostsEnteredInRegistrationApplication"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#211-1-5",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_182.contributionEntryMet"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#211-1-6",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_182.ApplicationEntries.financialDetailsEnteredInRegistrationApplication"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#211-1-7",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_182.managerEntryMet"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#211-1-8",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_182.ApplicationEntries.investmentManagementPersonnelDetailsEnteredInRegistrationApplication"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#211-1-9",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_182.ApplicationEntries.fundAssetManagementDetailsEnteredInRegistrationApplication"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#211-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_182.AttachmentFacts",
+        "KR.Act_010513.Art_182.applicationAttachmentsComplete",
+        "KR.Act_010513.Art_182.registryCertificateCheckDutyMet"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#211-2-1",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_182.AttachmentFacts.fundRulesIncludingAnnexesAttachedToRegistrationApplication"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#211-2-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_182.formationProofAttachmentMet"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#211-2-3",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_182.contributionPaymentProofMet"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#211-2-4",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_182.delegationContractAttachmentsMet",
+        "KR.Act_010513.Art_182.trusteeContractAttachmentMet",
+        "KR.Act_010513.Art_182.administratorContractAttachmentMet"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#211-2-4-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_182.managerContractAttachmentMet"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#211-2-4-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_182.trusteeContractAttachmentMet"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#211-2-4-3",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_182.administratorContractAttachmentMet"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#211-2-4-4",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_182.delegateContractAttachmentMet"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#211-2-5",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_182.planRequiredUnder209",
+        "KR.Act_010513.Art_182.planAttachmentRequirementMet"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#211-2-6",
+      "status": "unlinked",
+      "lean": [],
+      "reason": "금융위원회 고시의 추가 첨부서류가 범위 사본에 없음; 해당 서류 첨부 여부를 AttachmentFacts에 입력."
+    },
+    {
+      "node": "KR:decree:010817:20261209#211-3",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_182.ChangeApplicationDocuments",
+        "KR.Act_010513.Art_182.changeApplicationDocumentsComplete"
+      ],
+      "reason": "금융위원회 고시 방법의 충족 여부는 입력. 열거된 서류는 변경내용 증명서류의 예시로 두고 모든 서류의 개별 첨부를 요구하지 않음."
+    },
+    {
+      "node": "KR:decree:010817:20261209#211-4",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_182.ReviewProcedureFacts",
+        "KR.Act_010513.Art_182.decree211ReviewDutyMet",
+        "KR.Act_010513.Art_182.reviewedRequirementsResult"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#211-5",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_182.deemedRegistration"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#211-6",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_182.deemedChangeApplicationSubmitted",
+        "KR.Act_010513.Art_182.deemedChangeRegistered"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#211-7",
+      "status": "deleted",
+      "lean": [],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#211-8",
+      "status": "unlinked",
+      "lean": [],
+      "reason": "등록 신청ㆍ검토와 신청서 서식ㆍ작성방법 등 추가 사항은 금융위원회 고시 원문이 범위 사본에 없음."
+    },
+    {
+      "node": "KR:rule:010820:20261020#19-0",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_182.rule19ExcludedPeriod"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:rule:010820:20261020#19-0-1",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_182.ReviewPeriodFacts.waitingForNecessaryDataFromOtherInstitutionsEtcToCheckRegistrationRequirements"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:rule:010820:20261020#19-0-2",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_182.ReviewPeriodFacts.periodForCorrectionOfApplicationDefectsRequestedUnder182Paragraph4"
+      ],
+      "reason": ""
+    }
+  ],
+  "definitions": [
+    {
+      "lean_name": "KR.Act_010513.Art_182.FundForm",
+      "nodes": [
+        "KR:act:010513:20261209#182-1",
+        "KR:decree:010817:20261209#209-0"
+      ],
+      "quote": "① 투자신탁이나 투자익명조합의 집합투자업자 또는 투자회사ㆍ투자유한회사ㆍ투자합자회사ㆍ투자유한책임회사 및 투자합자조합(이하 이 편에서 \"투자회사등\"이라 한다)은 집합투자기구가 설정ㆍ설립된 경우 그 집합투자기구를 금융위원회에 등록하여야 한다. <개정 2008.2.29, 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.FundForm.trust",
+      "nodes": [
+        "KR:act:010513:20261209#182-1",
+        "KR:decree:010817:20261209#209-0"
+      ],
+      "quote": "① 투자신탁이나 투자익명조합의 집합투자업자 또는 투자회사ㆍ투자유한회사ㆍ투자합자회사ㆍ투자유한책임회사 및 투자합자조합(이하 이 편에서 \"투자회사등\"이라 한다)은 집합투자기구가 설정ㆍ설립된 경우 그 집합투자기구를 금융위원회에 등록하여야 한다. <개정 2008.2.29, 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.FundForm.company",
+      "nodes": [
+        "KR:act:010513:20261209#182-1",
+        "KR:decree:010817:20261209#209-0"
+      ],
+      "quote": "① 투자신탁이나 투자익명조합의 집합투자업자 또는 투자회사ㆍ투자유한회사ㆍ투자합자회사ㆍ투자유한책임회사 및 투자합자조합(이하 이 편에서 \"투자회사등\"이라 한다)은 집합투자기구가 설정ㆍ설립된 경우 그 집합투자기구를 금융위원회에 등록하여야 한다. <개정 2008.2.29, 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.FundForm.limitedCompany",
+      "nodes": [
+        "KR:act:010513:20261209#182-1",
+        "KR:decree:010817:20261209#209-0"
+      ],
+      "quote": "① 투자신탁이나 투자익명조합의 집합투자업자 또는 투자회사ㆍ투자유한회사ㆍ투자합자회사ㆍ투자유한책임회사 및 투자합자조합(이하 이 편에서 \"투자회사등\"이라 한다)은 집합투자기구가 설정ㆍ설립된 경우 그 집합투자기구를 금융위원회에 등록하여야 한다. <개정 2008.2.29, 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.FundForm.limitedPartnershipCompany",
+      "nodes": [
+        "KR:act:010513:20261209#182-1",
+        "KR:decree:010817:20261209#209-0"
+      ],
+      "quote": "① 투자신탁이나 투자익명조합의 집합투자업자 또는 투자회사ㆍ투자유한회사ㆍ투자합자회사ㆍ투자유한책임회사 및 투자합자조합(이하 이 편에서 \"투자회사등\"이라 한다)은 집합투자기구가 설정ㆍ설립된 경우 그 집합투자기구를 금융위원회에 등록하여야 한다. <개정 2008.2.29, 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.FundForm.limitedLiabilityCompany",
+      "nodes": [
+        "KR:act:010513:20261209#182-1",
+        "KR:decree:010817:20261209#209-0"
+      ],
+      "quote": "① 투자신탁이나 투자익명조합의 집합투자업자 또는 투자회사ㆍ투자유한회사ㆍ투자합자회사ㆍ투자유한책임회사 및 투자합자조합(이하 이 편에서 \"투자회사등\"이라 한다)은 집합투자기구가 설정ㆍ설립된 경우 그 집합투자기구를 금융위원회에 등록하여야 한다. <개정 2008.2.29, 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.FundForm.limitedPartnership",
+      "nodes": [
+        "KR:act:010513:20261209#182-1",
+        "KR:decree:010817:20261209#209-0"
+      ],
+      "quote": "① 투자신탁이나 투자익명조합의 집합투자업자 또는 투자회사ㆍ투자유한회사ㆍ투자합자회사ㆍ투자유한책임회사 및 투자합자조합(이하 이 편에서 \"투자회사등\"이라 한다)은 집합투자기구가 설정ㆍ설립된 경우 그 집합투자기구를 금융위원회에 등록하여야 한다. <개정 2008.2.29, 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.FundForm.anonymousPartnership",
+      "nodes": [
+        "KR:act:010513:20261209#182-1",
+        "KR:decree:010817:20261209#209-0"
+      ],
+      "quote": "① 투자신탁이나 투자익명조합의 집합투자업자 또는 투자회사ㆍ투자유한회사ㆍ투자합자회사ㆍ투자유한책임회사 및 투자합자조합(이하 이 편에서 \"투자회사등\"이라 한다)은 집합투자기구가 설정ㆍ설립된 경우 그 집합투자기구를 금융위원회에 등록하여야 한다. <개정 2008.2.29, 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.Registrant",
+      "nodes": [
+        "KR:act:010513:20261209#182-1",
+        "KR:act:010513:20261209#182-3",
+        "KR:act:010513:20261209#182-8"
+      ],
+      "quote": "① 투자신탁이나 투자익명조합의 집합투자업자 또는 투자회사ㆍ투자유한회사ㆍ투자합자회사ㆍ투자유한책임회사 및 투자합자조합(이하 이 편에서 \"투자회사등\"이라 한다)은 집합투자기구가 설정ㆍ설립된 경우 그 집합투자기구를 금융위원회에 등록하여야 한다. <개정 2008.2.29, 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.registrationActor",
+      "nodes": [
+        "KR:act:010513:20261209#182-1",
+        "KR:act:010513:20261209#182-3",
+        "KR:act:010513:20261209#182-8"
+      ],
+      "quote": "① 투자신탁이나 투자익명조합의 집합투자업자 또는 투자회사ㆍ투자유한회사ㆍ투자합자회사ㆍ투자유한책임회사 및 투자합자조합(이하 이 편에서 \"투자회사등\"이라 한다)은 집합투자기구가 설정ㆍ설립된 경우 그 집합투자기구를 금융위원회에 등록하여야 한다. <개정 2008.2.29, 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.registrationRequired",
+      "nodes": [
+        "KR:act:010513:20261209#182-1"
+      ],
+      "quote": "① 투자신탁이나 투자익명조합의 집합투자업자 또는 투자회사ㆍ투자유한회사ㆍ투자합자회사ㆍ투자유한책임회사 및 투자합자조합(이하 이 편에서 \"투자회사등\"이라 한다)은 집합투자기구가 설정ㆍ설립된 경우 그 집합투자기구를 금융위원회에 등록하여야 한다. <개정 2008.2.29, 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.registrationApplicationRequired",
+      "nodes": [
+        "KR:act:010513:20261209#182-3"
+      ],
+      "quote": "③ 투자신탁이나 투자익명조합의 집합투자업자 또는 투자회사등은 집합투자기구를 등록하려는 경우에는 금융위원회에 등록신청서를 제출하여야 한다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.registrationApplicationSubmissionMet",
+      "nodes": [
+        "KR:act:010513:20261209#182-3"
+      ],
+      "quote": "③ 투자신탁이나 투자익명조합의 집합투자업자 또는 투자회사등은 집합투자기구를 등록하려는 경우에는 금융위원회에 등록신청서를 제출하여야 한다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.deemedRegistration",
+      "nodes": [
+        "KR:decree:010817:20261209#211-5",
+        "KR:act:010513:20261209#182-1",
+        "KR:act:010513:20261209#182-3"
+      ],
+      "quote": "⑤ 투자신탁이나 투자익명조합의 집합투자업자 또는 투자회사등이 법 제182조제3항에 따른 등록신청서를 증권신고서와 함께 제출하는 경우에는 그 증권신고의 효력이 발생하는 때에 해당 집합투자기구가 등록된 것으로 본다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.registrationDutyMet",
+      "nodes": [
+        "KR:act:010513:20261209#182-1",
+        "KR:decree:010817:20261209#211-5"
+      ],
+      "quote": "① 투자신탁이나 투자익명조합의 집합투자업자 또는 투자회사ㆍ투자유한회사ㆍ투자합자회사ㆍ투자유한책임회사 및 투자합자조합(이하 이 편에서 \"투자회사등\"이라 한다)은 집합투자기구가 설정ㆍ설립된 경우 그 집합투자기구를 금융위원회에 등록하여야 한다. <개정 2008.2.29, 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.SuspensionFacts",
+      "nodes": [
+        "KR:act:010513:20261209#182-2-1"
+      ],
+      "quote": "1. 다음 각 목의 자가 업무정지기간 중에 있지 아니할 것"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.SuspensionFacts.fundAssetManagingCollectiveInvestmentManagerSuspended",
+      "nodes": [
+        "KR:act:010513:20261209#182-2-1-1"
+      ],
+      "quote": "가. 그 집합투자재산을 운용하는 집합투자업자"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.SuspensionFacts.fundAssetHoldingAndManagingTrusteeSuspended",
+      "nodes": [
+        "KR:act:010513:20261209#182-2-1-2"
+      ],
+      "quote": "나. 그 집합투자재산을 보관ㆍ관리하는 신탁업자"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.SuspensionFacts.fundSecuritiesSellingDealerOrBrokerSuspended",
+      "nodes": [
+        "KR:act:010513:20261209#182-2-1-3"
+      ],
+      "quote": "다. 그 집합투자증권을 판매하는 투자매매업자ㆍ투자중개업자"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.SuspensionFacts.generalAdministratorDelegatedArticle184Paragraph6WorkByThatInvestmentCompanySuspended",
+      "nodes": [
+        "KR:act:010513:20261209#182-2-1-4"
+      ],
+      "quote": "라. 투자회사인 경우 그 투자회사로부터 제184조제6항의 업무를 위탁받은 일반사무관리회사(제254조에 따른 일반사무관리회사를 말한다. 이하 같다)"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.noRelevantBusinessSuspension",
+      "nodes": [
+        "KR:act:010513:20261209#182-2-1",
+        "KR:act:010513:20261209#182-2-1-1",
+        "KR:act:010513:20261209#182-2-1-2",
+        "KR:act:010513:20261209#182-2-1-3",
+        "KR:act:010513:20261209#182-2-1-4"
+      ],
+      "quote": "1. 다음 각 목의 자가 업무정지기간 중에 있지 아니할 것"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.OtherFundRatioFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#209-0-1-2"
+      ],
+      "quote": "나. 해당 집합투자업자가 운용하는 다른 집합투자기구[존속하는 동안 투자금을 추가로 모집할 수 있는 집합투자기구(사모집합투자기구는 제외한다)로서 설정ㆍ설립 이후 1년이 지난 집합투자기구로 한정한다] 중 원본액이 50억원 미만인 집합투자기구로서 금융위원회가 정하여 고시하는 집합투자기구가 차지하는 비율이 100분의 5 이하일 것"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.oneYearHasPassed",
+      "nodes": [
+        "KR:decree:010817:20261209#209-0-1-2"
+      ],
+      "quote": "나. 해당 집합투자업자가 운용하는 다른 집합투자기구[존속하는 동안 투자금을 추가로 모집할 수 있는 집합투자기구(사모집합투자기구는 제외한다)로서 설정ㆍ설립 이후 1년이 지난 집합투자기구로 한정한다] 중 원본액이 50억원 미만인 집합투자기구로서 금융위원회가 정하여 고시하는 집합투자기구가 차지하는 비율이 100분의 5 이하일 것"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.principalBelowFiftyEok",
+      "nodes": [
+        "KR:decree:010817:20261209#209-0-1-2"
+      ],
+      "quote": "나. 해당 집합투자업자가 운용하는 다른 집합투자기구[존속하는 동안 투자금을 추가로 모집할 수 있는 집합투자기구(사모집합투자기구는 제외한다)로서 설정ㆍ설립 이후 1년이 지난 집합투자기구로 한정한다] 중 원본액이 50억원 미만인 집합투자기구로서 금융위원회가 정하여 고시하는 집합투자기구가 차지하는 비율이 100분의 5 이하일 것"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.ratioDenominatorMember",
+      "nodes": [
+        "KR:decree:010817:20261209#209-0-1-2"
+      ],
+      "quote": "나. 해당 집합투자업자가 운용하는 다른 집합투자기구[존속하는 동안 투자금을 추가로 모집할 수 있는 집합투자기구(사모집합투자기구는 제외한다)로서 설정ㆍ설립 이후 1년이 지난 집합투자기구로 한정한다] 중 원본액이 50억원 미만인 집합투자기구로서 금융위원회가 정하여 고시하는 집합투자기구가 차지하는 비율이 100분의 5 이하일 것"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.ratioNumeratorMember",
+      "nodes": [
+        "KR:decree:010817:20261209#209-0-1-2"
+      ],
+      "quote": "나. 해당 집합투자업자가 운용하는 다른 집합투자기구[존속하는 동안 투자금을 추가로 모집할 수 있는 집합투자기구(사모집합투자기구는 제외한다)로서 설정ㆍ설립 이후 1년이 지난 집합투자기구로 한정한다] 중 원본액이 50억원 미만인 집합투자기구로서 금융위원회가 정하여 고시하는 집합투자기구가 차지하는 비율이 100분의 5 이하일 것"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.fscDesignatedPrincipalBelowFiftyEokFundRatioAmongSameManagerOtherNonPrivateFundsOpenToAdditionalInvestmentDuringExistenceAfterOneYearSinceSetupOrEstablishmentAtMostFivePerHundred",
+      "nodes": [
+        "KR:decree:010817:20261209#209-0-1-2"
+      ],
+      "quote": "나. 해당 집합투자업자가 운용하는 다른 집합투자기구[존속하는 동안 투자금을 추가로 모집할 수 있는 집합투자기구(사모집합투자기구는 제외한다)로서 설정ㆍ설립 이후 1년이 지난 집합투자기구로 한정한다] 중 원본액이 50억원 미만인 집합투자기구로서 금융위원회가 정하여 고시하는 집합투자기구가 차지하는 비율이 100분의 5 이하일 것"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.PurchasePlanFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#209-0-1-1"
+      ],
+      "quote": "가. 등록하려는 집합투자기구의 집합투자증권에 대한 해당 집합투자업자(집합투자업자의 대주주와 계열회사, 투자설명서상 집합투자재산의 운용업무를 담당하는 자를 포함한다)의 매수 계획으로서 매수 규모ㆍ기간 등에 관하여 금융위원회가 정하여 고시하는 기준을 충족하는 계획을 수립할 것"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.ContributionPlanFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#209-0-1_2-3",
+        "KR:decree:010817:20261209#209-0-2-2"
+      ],
+      "quote": "다. 제1호의 요건. 이 경우 같은 호 가목 중 \"집합투자기구의 집합투자증권\"은 \"집합투자기구\"로, \"매수\"는 \"출자\"로 본다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.purchasePlanRequirementMet",
+      "nodes": [
+        "KR:decree:010817:20261209#209-0-1-1"
+      ],
+      "quote": "가. 등록하려는 집합투자기구의 집합투자증권에 대한 해당 집합투자업자(집합투자업자의 대주주와 계열회사, 투자설명서상 집합투자재산의 운용업무를 담당하는 자를 포함한다)의 매수 계획으로서 매수 규모ㆍ기간 등에 관하여 금융위원회가 정하여 고시하는 기준을 충족하는 계획을 수립할 것"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.contributionPlanRequirementMet",
+      "nodes": [
+        "KR:decree:010817:20261209#209-0-1_2-3",
+        "KR:decree:010817:20261209#209-0-2-2",
+        "KR:decree:010817:20261209#209-0-1-1"
+      ],
+      "quote": "다. 제1호의 요건. 이 경우 같은 호 가목 중 \"집합투자기구의 집합투자증권\"은 \"집합투자기구\"로, \"매수\"는 \"출자\"로 본다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.RatioExceptionFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#209-0-1"
+      ],
+      "quote": "1. 투자신탁의 경우: 다음 각 목의 요건. 다만, 건전한 거래질서 및 투자자 보호를 저해할 우려가 크지 않은 경우로서 금융위원회가 정하여 고시하는 경우에는 가목의 요건으로 한정한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.ratioRequirementOrException",
+      "nodes": [
+        "KR:decree:010817:20261209#209-0-1",
+        "KR:decree:010817:20261209#209-0-1-2"
+      ],
+      "quote": "1. 투자신탁의 경우: 다음 각 목의 요건. 다만, 건전한 거래질서 및 투자자 보호를 저해할 우려가 크지 않은 경우로서 금융위원회가 정하여 고시하는 경우에는 가목의 요건으로 한정한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.trustRequirements209",
+      "nodes": [
+        "KR:decree:010817:20261209#209-0-1"
+      ],
+      "quote": "1. 투자신탁의 경우: 다음 각 목의 요건. 다만, 건전한 거래질서 및 투자자 보호를 저해할 우려가 크지 않은 경우로서 금융위원회가 정하여 고시하는 경우에는 가목의 요건으로 한정한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.companyCapitalRequirement",
+      "nodes": [
+        "KR:decree:010817:20261209#209-0-1_2-2"
+      ],
+      "quote": "나. 등록 신청 당시의 자본금이 1억원 이상으로서 금융위원회가 정하여 고시하는 금액 이상일 것"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.otherCapitalOrContributionRequirement",
+      "nodes": [
+        "KR:decree:010817:20261209#209-0-2-1"
+      ],
+      "quote": "가. 등록 신청 당시의 자본금 또는 출자금이 1억원 이상의 범위에서 금융위원회가 정하여 고시하는 금액 이상일 것"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.Decree209Facts",
+      "nodes": [
+        "KR:decree:010817:20261209#209-0"
+      ],
+      "quote": "법 제182조제2항제4호에서 \"대통령령으로 정하는 요건\"이란 다음 각 호의 요건을 말한다. <개정 2009.12.21, 2013.8.27, 2016.7.28, 2020.5.26, 2022.8.30>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.contributionAndRatioRequirements",
+      "nodes": [
+        "KR:decree:010817:20261209#209-0-1_2-3",
+        "KR:decree:010817:20261209#209-0-2-2"
+      ],
+      "quote": "다. 제1호의 요건. 이 경우 같은 호 가목 중 \"집합투자기구의 집합투자증권\"은 \"집합투자기구\"로, \"매수\"는 \"출자\"로 본다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.companyRequirements209",
+      "nodes": [
+        "KR:decree:010817:20261209#209-0-1_2"
+      ],
+      "quote": "1의2. 투자회사의 경우: 다음 각 목의 요건. 다만, 법 제279조에 따라 등록하는 외국 집합투자기구 중 같은 조 제2항제1호에 따라 등록하는 외국 집합투자기구의 경우에는 가목의 요건으로 한정한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.otherFormRequirements209",
+      "nodes": [
+        "KR:decree:010817:20261209#209-0-2"
+      ],
+      "quote": "2. 투자유한회사, 투자합자회사, 투자유한책임회사, 투자합자조합 및 투자익명조합의 경우: 다음 각 목의 요건. 다만, 법 제279조에 따라 등록하는 외국 집합투자기구 중 같은 조 제2항제1호에 따라 등록하는 외국 집합투자기구는 그렇지 않다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.decree209Requirements",
+      "nodes": [
+        "KR:decree:010817:20261209#209-0",
+        "KR:act:010513:20261209#182-2-4"
+      ],
+      "quote": "법 제182조제2항제4호에서 \"대통령령으로 정하는 요건\"이란 다음 각 호의 요건을 말한다. <개정 2009.12.21, 2013.8.27, 2016.7.28, 2020.5.26, 2022.8.30>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.RegistrationRequirementsFacts",
+      "nodes": [
+        "KR:act:010513:20261209#182-2"
+      ],
+      "quote": "② 제1항에 따른 집합투자기구의 등록요건은 다음 각 호와 같다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.RegistrationRequirementsFacts.fundLawfullySetUpOrEstablishedUnderAct",
+      "nodes": [
+        "KR:act:010513:20261209#182-2-2"
+      ],
+      "quote": "2. 집합투자기구가 이 법에 따라 적법하게 설정ㆍ설립되었을 것"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.RegistrationRequirementsFacts.fundRulesViolateLawOrRegulations",
+      "nodes": [
+        "KR:act:010513:20261209#182-2-3"
+      ],
+      "quote": "3. 집합투자규약이 법령을 위반하거나 투자자의 이익을 명백히 침해하지 아니할 것"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.RegistrationRequirementsFacts.fundRulesClearlyHarmInvestorInterests",
+      "nodes": [
+        "KR:act:010513:20261209#182-2-3"
+      ],
+      "quote": "3. 집합투자규약이 법령을 위반하거나 투자자의 이익을 명백히 침해하지 아니할 것"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.fundRulesRequirementMet",
+      "nodes": [
+        "KR:act:010513:20261209#182-2-3"
+      ],
+      "quote": "3. 집합투자규약이 법령을 위반하거나 투자자의 이익을 명백히 침해하지 아니할 것"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.registrationRequirements",
+      "nodes": [
+        "KR:act:010513:20261209#182-2",
+        "KR:act:010513:20261209#182-2-4"
+      ],
+      "quote": "② 제1항에 따른 집합투자기구의 등록요건은 다음 각 호와 같다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.ReviewPeriodFacts",
+      "nodes": [
+        "KR:rule:010820:20261020#19-0"
+      ],
+      "quote": "법 제182조제5항에서 \"총리령으로 정하는 기간\"이란 다음 각 호의 기간을 말한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.ReviewPeriodFacts.waitingForNecessaryDataFromOtherInstitutionsEtcToCheckRegistrationRequirements",
+      "nodes": [
+        "KR:rule:010820:20261020#19-0-1"
+      ],
+      "quote": "1. 법 제182조제2항 각 호의 요건을 충족하는지를 확인하기 위하여 다른 기관 등으로부터 필요한 자료를 제공받는 데에 걸리는 기간"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.ReviewPeriodFacts.periodForCorrectionOfApplicationDefectsRequestedUnder182Paragraph4",
+      "nodes": [
+        "KR:rule:010820:20261020#19-0-2"
+      ],
+      "quote": "2. 법 제182조제4항 후단에 따른 등록신청서 흠결의 보완을 요구한 경우에는 그 보완기간"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.rule19ExcludedPeriod",
+      "nodes": [
+        "KR:rule:010820:20261020#19-0",
+        "KR:rule:010820:20261020#19-0-1",
+        "KR:rule:010820:20261020#19-0-2"
+      ],
+      "quote": "법 제182조제5항에서 \"총리령으로 정하는 기간\"이란 다음 각 호의 기간을 말한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.excludedFromReviewPeriod",
+      "nodes": [
+        "KR:act:010513:20261209#182-5"
+      ],
+      "quote": "⑤ 제4항의 검토기간을 산정함에 있어서 등록신청서 흠결의 보완기간 등 총리령으로 정하는 기간은 검토기간에 산입하지 아니한다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.reviewPeriodWithinTwentyDays",
+      "nodes": [
+        "KR:act:010513:20261209#182-4"
+      ],
+      "quote": "④ 금융위원회는 제3항의 등록신청서를 접수한 경우에는 그 내용을 검토하여 20일 이내에 등록 여부를 결정하고, 그 결과와 이유를 지체 없이 신청인에게 문서로 통지하여야 한다. 이 경우 등록신청서에 흠결이 있는 때에는 보완을 요구할 수 있다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.DecisionNoticeFacts",
+      "nodes": [
+        "KR:act:010513:20261209#182-4"
+      ],
+      "quote": "④ 금융위원회는 제3항의 등록신청서를 접수한 경우에는 그 내용을 검토하여 20일 이내에 등록 여부를 결정하고, 그 결과와 이유를 지체 없이 신청인에게 문서로 통지하여야 한다. 이 경우 등록신청서에 흠결이 있는 때에는 보완을 요구할 수 있다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.reviewDecisionNoticeDutyMet",
+      "nodes": [
+        "KR:act:010513:20261209#182-4"
+      ],
+      "quote": "④ 금융위원회는 제3항의 등록신청서를 접수한 경우에는 그 내용을 검토하여 20일 이내에 등록 여부를 결정하고, 그 결과와 이유를 지체 없이 신청인에게 문서로 통지하여야 한다. 이 경우 등록신청서에 흠결이 있는 때에는 보완을 요구할 수 있다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.correctionMayBeRequested",
+      "nodes": [
+        "KR:act:010513:20261209#182-4"
+      ],
+      "quote": "④ 금융위원회는 제3항의 등록신청서를 접수한 경우에는 그 내용을 검토하여 20일 이내에 등록 여부를 결정하고, 그 결과와 이유를 지체 없이 신청인에게 문서로 통지하여야 한다. 이 경우 등록신청서에 흠결이 있는 때에는 보완을 요구할 수 있다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.RefusalFacts",
+      "nodes": [
+        "KR:act:010513:20261209#182-6"
+      ],
+      "quote": "⑥ 금융위원회는 제4항의 등록 여부를 결정함에 있어서 다음 각 호의 어느 하나에 해당하는 사유가 없는 한 그 등록을 거부하여서는 아니 된다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.RefusalFacts.registrationApplicationFalselyPrepared",
+      "nodes": [
+        "KR:act:010513:20261209#182-6-2"
+      ],
+      "quote": "2. 제3항의 등록신청서를 거짓으로 작성한 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.RefusalFacts.correctionRequestedUnderParagraph4",
+      "nodes": [
+        "KR:act:010513:20261209#182-6-3"
+      ],
+      "quote": "3. 제4항 후단의 보완요구를 이행하지 아니한 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.RefusalFacts.correctionRequestPerformed",
+      "nodes": [
+        "KR:act:010513:20261209#182-6-3"
+      ],
+      "quote": "3. 제4항 후단의 보완요구를 이행하지 아니한 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.registrationRefusalGroundExists",
+      "nodes": [
+        "KR:act:010513:20261209#182-6",
+        "KR:act:010513:20261209#182-6-1",
+        "KR:act:010513:20261209#182-6-2",
+        "KR:act:010513:20261209#182-6-3"
+      ],
+      "quote": "⑥ 금융위원회는 제4항의 등록 여부를 결정함에 있어서 다음 각 호의 어느 하나에 해당하는 사유가 없는 한 그 등록을 거부하여서는 아니 된다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.registrationRefusalProhibited",
+      "nodes": [
+        "KR:act:010513:20261209#182-6"
+      ],
+      "quote": "⑥ 금융위원회는 제4항의 등록 여부를 결정함에 있어서 다음 각 호의 어느 하나에 해당하는 사유가 없는 한 그 등록을 거부하여서는 아니 된다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.refusalConstraintMet",
+      "nodes": [
+        "KR:act:010513:20261209#182-6"
+      ],
+      "quote": "⑥ 금융위원회는 제4항의 등록 여부를 결정함에 있어서 다음 각 호의 어느 하나에 해당하는 사유가 없는 한 그 등록을 거부하여서는 아니 된다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.PublicityFacts",
+      "nodes": [
+        "KR:act:010513:20261209#182-7"
+      ],
+      "quote": "⑦ 금융위원회는 제4항에 따라 등록을 결정한 경우 집합투자기구등록부에 필요한 사항을 기재하여야 하며, 등록내용을 인터넷 홈페이지 등에 공고하여야 한다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.registrationPublicityDutyMet",
+      "nodes": [
+        "KR:act:010513:20261209#182-7"
+      ],
+      "quote": "⑦ 금융위원회는 제4항에 따라 등록을 결정한 경우 집합투자기구등록부에 필요한 사항을 기재하여야 하며, 등록내용을 인터넷 홈페이지 등에 공고하여야 한다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.ChangeExceptionFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#210-0"
+      ],
+      "quote": "법 제182조제8항 전단에서 \"대통령령으로 정하는 경우\"란 다음 각 호의 어느 하나에 해당하는 경우를 말한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.ChangeExceptionFacts.changedRegisteredMattersPursuantToActAndDecreeAmendments",
+      "nodes": [
+        "KR:decree:010817:20261209#210-0-1"
+      ],
+      "quote": "1. 법 및 이 영의 개정이나 금융위원회의 명령에 따라 등록한 사항을 변경하는 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.ChangeExceptionFacts.changedRegisteredMattersPursuantToFscOrder",
+      "nodes": [
+        "KR:decree:010817:20261209#210-0-1"
+      ],
+      "quote": "1. 법 및 이 영의 개정이나 금융위원회의 명령에 따라 등록한 사항을 변경하는 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.decree210Exception",
+      "nodes": [
+        "KR:decree:010817:20261209#210-0",
+        "KR:decree:010817:20261209#210-0-1"
+      ],
+      "quote": "법 제182조제8항 전단에서 \"대통령령으로 정하는 경우\"란 다음 각 호의 어느 하나에 해당하는 경우를 말한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.ChangeRegistrationFacts",
+      "nodes": [
+        "KR:act:010513:20261209#182-8"
+      ],
+      "quote": "⑧ 투자신탁이나 투자익명조합의 집합투자업자 또는 투자회사등은 제1항에 따라 등록된 사항이 변경된 경우에는 투자자 보호를 해할 우려가 없는 경우로서 대통령령으로 정하는 경우를 제외하고는 2주 이내에 그 내용을 금융위원회에 변경등록하여야 한다. 이 경우 제2항부터 제7항까지의 규정을 준용한다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.changeRegistrationRequired",
+      "nodes": [
+        "KR:act:010513:20261209#182-8"
+      ],
+      "quote": "⑧ 투자신탁이나 투자익명조합의 집합투자업자 또는 투자회사등은 제1항에 따라 등록된 사항이 변경된 경우에는 투자자 보호를 해할 우려가 없는 경우로서 대통령령으로 정하는 경우를 제외하고는 2주 이내에 그 내용을 금융위원회에 변경등록하여야 한다. 이 경우 제2항부터 제7항까지의 규정을 준용한다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.changeWithinTwoWeeks",
+      "nodes": [
+        "KR:act:010513:20261209#182-8"
+      ],
+      "quote": "⑧ 투자신탁이나 투자익명조합의 집합투자업자 또는 투자회사등은 제1항에 따라 등록된 사항이 변경된 경우에는 투자자 보호를 해할 우려가 없는 경우로서 대통령령으로 정하는 경우를 제외하고는 2주 이내에 그 내용을 금융위원회에 변경등록하여야 한다. 이 경우 제2항부터 제7항까지의 규정을 준용한다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.deemedChangeApplicationSubmitted",
+      "nodes": [
+        "KR:decree:010817:20261209#211-6",
+        "KR:act:010513:20261209#182-8"
+      ],
+      "quote": "⑥ 투자신탁이나 투자익명조합의 집합투자업자 또는 투자회사등이 법 제122조제1항에 따른 정정신고서를 제출한 경우에는 법 제182조제8항에 따른 변경등록의 신청서를 제출한 것으로 본다. 이 경우 그 정정신고의 효력이 발생하는 때에 해당 집합투자기구가 변경등록된 것으로 본다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.deemedChangeRegistered",
+      "nodes": [
+        "KR:decree:010817:20261209#211-6",
+        "KR:act:010513:20261209#182-8"
+      ],
+      "quote": "⑥ 투자신탁이나 투자익명조합의 집합투자업자 또는 투자회사등이 법 제122조제1항에 따른 정정신고서를 제출한 경우에는 법 제182조제8항에 따른 변경등록의 신청서를 제출한 것으로 본다. 이 경우 그 정정신고의 효력이 발생하는 때에 해당 집합투자기구가 변경등록된 것으로 본다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.changeRegistrationDutyMet",
+      "nodes": [
+        "KR:act:010513:20261209#182-8",
+        "KR:decree:010817:20261209#211-6"
+      ],
+      "quote": "⑧ 투자신탁이나 투자익명조합의 집합투자업자 또는 투자회사등은 제1항에 따라 등록된 사항이 변경된 경우에는 투자자 보호를 해할 우려가 없는 경우로서 대통령령으로 정하는 경우를 제외하고는 2주 이내에 그 내용을 금융위원회에 변경등록하여야 한다. 이 경우 제2항부터 제7항까지의 규정을 준용한다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.ApplicationEntries",
+      "nodes": [
+        "KR:decree:010817:20261209#211-1"
+      ],
+      "quote": "① 법 제182조제3항에 따른 등록신청서에는 다음 각 호의 사항을 기재하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.ApplicationEntries.fundNameEnteredInRegistrationApplication",
+      "nodes": [
+        "KR:decree:010817:20261209#211-1-1"
+      ],
+      "quote": "1. 집합투자기구의 명칭"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.ApplicationEntries.investmentPurposeAndPolicyAndStrategyEnteredInRegistrationApplication",
+      "nodes": [
+        "KR:decree:010817:20261209#211-1-2"
+      ],
+      "quote": "2. 투자목적ㆍ투자방침 및 투자전략에 관한 사항"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.ApplicationEntries.rightsAndInvestmentRiskFactorsEnteredInRegistrationApplication",
+      "nodes": [
+        "KR:decree:010817:20261209#211-1-3"
+      ],
+      "quote": "3. 권리의 내용 및 투자위험요소에 관한 사항"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.ApplicationEntries.managementCompensationAndSalesFeesAndSalesCompensationAndOtherCostsEnteredInRegistrationApplication",
+      "nodes": [
+        "KR:decree:010817:20261209#211-1-4"
+      ],
+      "quote": "4. 운용보수, 판매수수료ㆍ판매보수, 그 밖의 비용에 관한 사항"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.ApplicationEntries.contributionDetailsEnteredInRegistrationApplication",
+      "nodes": [
+        "KR:decree:010817:20261209#211-1-5"
+      ],
+      "quote": "5. 출자금에 관한 사항(투자신탁인 경우는 제외한다)"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.ApplicationEntries.financialDetailsEnteredInRegistrationApplication",
+      "nodes": [
+        "KR:decree:010817:20261209#211-1-6"
+      ],
+      "quote": "6. 재무에 관한 사항"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.ApplicationEntries.collectiveInvestmentManagerDetailsEnteredInRegistrationApplication",
+      "nodes": [
+        "KR:decree:010817:20261209#211-1-7"
+      ],
+      "quote": "7. 집합투자업자(투자회사인 경우에는 발기인과 감독이사를 포함한다)에 관한 사항"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.ApplicationEntries.promotersAndSupervisoryDirectorsDetailsEnteredInRegistrationApplication",
+      "nodes": [
+        "KR:decree:010817:20261209#211-1-7"
+      ],
+      "quote": "7. 집합투자업자(투자회사인 경우에는 발기인과 감독이사를 포함한다)에 관한 사항"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.ApplicationEntries.investmentManagementPersonnelDetailsEnteredInRegistrationApplication",
+      "nodes": [
+        "KR:decree:010817:20261209#211-1-8"
+      ],
+      "quote": "8. 투자운용인력에 관한 사항"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.ApplicationEntries.fundAssetManagementDetailsEnteredInRegistrationApplication",
+      "nodes": [
+        "KR:decree:010817:20261209#211-1-9"
+      ],
+      "quote": "9. 집합투자재산의 운용에 관한 사항"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.ApplicationEntries.fundSecuritiesSaleAndRedemptionDetailsEnteredInRegistrationApplication",
+      "nodes": [
+        "KR:decree:010817:20261209#211-1-10"
+      ],
+      "quote": "10. 집합투자증권의 판매 및 환매에 관한 사항"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.ApplicationEntries.fundAssetValuationAndDisclosureEtcEnteredInRegistrationApplication",
+      "nodes": [
+        "KR:decree:010817:20261209#211-1-11"
+      ],
+      "quote": "11. 집합투자재산의 평가 및 공시 등에 관한 사항"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.ApplicationEntries.profitLossDistributionAndTaxationEnteredInRegistrationApplication",
+      "nodes": [
+        "KR:decree:010817:20261209#211-1-12"
+      ],
+      "quote": "12. 손익분배 및 과세에 관한 사항"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.ApplicationEntries.trusteeDetailsEnteredInRegistrationApplication",
+      "nodes": [
+        "KR:decree:010817:20261209#211-1-13"
+      ],
+      "quote": "13. 신탁업자 및 일반사무관리회사(일반사무관리회사가 있는 경우만 해당한다)에 관한 사항"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.ApplicationEntries.hasGeneralAdministrator",
+      "nodes": [
+        "KR:decree:010817:20261209#211-1-13"
+      ],
+      "quote": "13. 신탁업자 및 일반사무관리회사(일반사무관리회사가 있는 경우만 해당한다)에 관한 사항"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.ApplicationEntries.generalAdministratorDetailsEnteredInRegistrationApplication",
+      "nodes": [
+        "KR:decree:010817:20261209#211-1-13"
+      ],
+      "quote": "13. 신탁업자 및 일반사무관리회사(일반사무관리회사가 있는 경우만 해당한다)에 관한 사항"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.ApplicationEntries.hasArticle42Delegation",
+      "nodes": [
+        "KR:decree:010817:20261209#211-1-14"
+      ],
+      "quote": "14. 법 제42조에 따른 업무위탁에 관한 사항(그 업무위탁이 있는 경우만 해당한다)"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.ApplicationEntries.article42DelegationDetailsEnteredInRegistrationApplication",
+      "nodes": [
+        "KR:decree:010817:20261209#211-1-14"
+      ],
+      "quote": "14. 법 제42조에 따른 업무위탁에 관한 사항(그 업무위탁이 있는 경우만 해당한다)"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.contributionEntryMet",
+      "nodes": [
+        "KR:decree:010817:20261209#211-1-5"
+      ],
+      "quote": "5. 출자금에 관한 사항(투자신탁인 경우는 제외한다)"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.managerEntryMet",
+      "nodes": [
+        "KR:decree:010817:20261209#211-1-7"
+      ],
+      "quote": "7. 집합투자업자(투자회사인 경우에는 발기인과 감독이사를 포함한다)에 관한 사항"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.trusteeAndAdministratorEntryMet",
+      "nodes": [
+        "KR:decree:010817:20261209#211-1-13"
+      ],
+      "quote": "13. 신탁업자 및 일반사무관리회사(일반사무관리회사가 있는 경우만 해당한다)에 관한 사항"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.delegationEntryMet",
+      "nodes": [
+        "KR:decree:010817:20261209#211-1-14"
+      ],
+      "quote": "14. 법 제42조에 따른 업무위탁에 관한 사항(그 업무위탁이 있는 경우만 해당한다)"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.applicationEntriesComplete",
+      "nodes": [
+        "KR:decree:010817:20261209#211-1"
+      ],
+      "quote": "① 법 제182조제3항에 따른 등록신청서에는 다음 각 호의 사항을 기재하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.AttachmentFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#211-2"
+      ],
+      "quote": "② 제1항에 따른 등록신청서에는 다음 각 호의 서류를 첨부해야 한다. 이 경우 금융위원회는 「전자정부법」 제36조제1항에 따른 행정정보의 공동이용을 통하여 법인 등기사항증명서를 확인해야 한다. <개정 2010.5.4, 2010.6.11, 2010.11.2, 2013.8.27, 2015.10.23, 2022.8.30>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.AttachmentFacts.fundRulesIncludingAnnexesAttachedToRegistrationApplication",
+      "nodes": [
+        "KR:decree:010817:20261209#211-2-1"
+      ],
+      "quote": "1. 집합투자규약(부속서류를 포함한다)"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.AttachmentFacts.formationCanBeVerifiedByCorporateRegistryCertificate",
+      "nodes": [
+        "KR:decree:010817:20261209#211-2-2"
+      ],
+      "quote": "2. 법인 등기사항증명서에 준하는 것으로서 법인 설립을 증명할 수 있는 서류(법인 등기사항증명서로 확인할 수 없는 경우로 한정하며, 투자신탁, 투자합자조합 및 투자익명조합의 경우는 제외한다)"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.AttachmentFacts.documentEquivalentToCorporateRegistryCertificateProvingCorporateFormationAttachedToRegistrationApplication",
+      "nodes": [
+        "KR:decree:010817:20261209#211-2-2"
+      ],
+      "quote": "2. 법인 등기사항증명서에 준하는 것으로서 법인 설립을 증명할 수 있는 서류(법인 등기사항증명서로 확인할 수 없는 경우로 한정하며, 투자신탁, 투자합자조합 및 투자익명조합의 경우는 제외한다)"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.AttachmentFacts.proofOfContributionPaymentAttachedToRegistrationApplication",
+      "nodes": [
+        "KR:decree:010817:20261209#211-2-3"
+      ],
+      "quote": "3. 출자금의 납입을 증명할 수 있는 서류(투자신탁인 경우는 제외한다)"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.AttachmentFacts.managerDelegationContractCopyIncludingAnnexesAttachedToRegistrationApplication",
+      "nodes": [
+        "KR:decree:010817:20261209#211-2-4-1"
+      ],
+      "quote": "가. 집합투자업자(투자신탁 및 투자익명조합인 경우는 제외한다)"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.AttachmentFacts.trusteeDelegationContractCopyIncludingAnnexesAttachedToRegistrationApplication",
+      "nodes": [
+        "KR:decree:010817:20261209#211-2-4-2"
+      ],
+      "quote": "나. 신탁업자"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.AttachmentFacts.sameTrusteeContractCopyIncludingAnnexesAlreadyAttachedAndSubmittedInFiscalYear",
+      "nodes": [
+        "KR:decree:010817:20261209#211-2-4-2"
+      ],
+      "quote": "나. 신탁업자"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.AttachmentFacts.hasGeneralAdministratorDelegationContract",
+      "nodes": [
+        "KR:decree:010817:20261209#211-2-4-3"
+      ],
+      "quote": "다. 일반사무관리회사(그 일반사무관리회사와 업무위탁계약을 체결한 경우만 해당한다)"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.AttachmentFacts.generalAdministratorDelegationContractCopyIncludingAnnexesAttachedToRegistrationApplication",
+      "nodes": [
+        "KR:decree:010817:20261209#211-2-4-3"
+      ],
+      "quote": "다. 일반사무관리회사(그 일반사무관리회사와 업무위탁계약을 체결한 경우만 해당한다)"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.AttachmentFacts.sameAdministratorContractCopyIncludingAnnexesAlreadyAttachedAndSubmittedInFiscalYear",
+      "nodes": [
+        "KR:decree:010817:20261209#211-2-4-3"
+      ],
+      "quote": "다. 일반사무관리회사(그 일반사무관리회사와 업무위탁계약을 체결한 경우만 해당한다)"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.AttachmentFacts.hasArticle42DelegateContract",
+      "nodes": [
+        "KR:decree:010817:20261209#211-2-4-4"
+      ],
+      "quote": "라. 법 제42조에 따른 업무수탁자(그 업무수탁자와 업무위탁계약을 체결한 경우만 해당한다)"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.AttachmentFacts.article42DelegateContractCopyIncludingAnnexesAttached",
+      "nodes": [
+        "KR:decree:010817:20261209#211-2-4-4"
+      ],
+      "quote": "라. 법 제42조에 따른 업무수탁자(그 업무수탁자와 업무위탁계약을 체결한 경우만 해당한다)"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.AttachmentFacts.applicablePlanDocumentUnder209AttachedToRegistrationApplication",
+      "nodes": [
+        "KR:decree:010817:20261209#211-2-5"
+      ],
+      "quote": "5. 제209조제1호가목, 같은 조 제1호의2다목 또는 같은 조 제2호나목에 따른 계획서"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.formationProofAttachmentMet",
+      "nodes": [
+        "KR:decree:010817:20261209#211-2-2"
+      ],
+      "quote": "2. 법인 등기사항증명서에 준하는 것으로서 법인 설립을 증명할 수 있는 서류(법인 등기사항증명서로 확인할 수 없는 경우로 한정하며, 투자신탁, 투자합자조합 및 투자익명조합의 경우는 제외한다)"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.contributionPaymentProofMet",
+      "nodes": [
+        "KR:decree:010817:20261209#211-2-3"
+      ],
+      "quote": "3. 출자금의 납입을 증명할 수 있는 서류(투자신탁인 경우는 제외한다)"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.managerContractAttachmentMet",
+      "nodes": [
+        "KR:decree:010817:20261209#211-2-4-1"
+      ],
+      "quote": "가. 집합투자업자(투자신탁 및 투자익명조합인 경우는 제외한다)"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.trusteeContractAttachmentMet",
+      "nodes": [
+        "KR:decree:010817:20261209#211-2-4-2",
+        "KR:decree:010817:20261209#211-2-4"
+      ],
+      "quote": "나. 신탁업자"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.administratorContractAttachmentMet",
+      "nodes": [
+        "KR:decree:010817:20261209#211-2-4-3",
+        "KR:decree:010817:20261209#211-2-4"
+      ],
+      "quote": "다. 일반사무관리회사(그 일반사무관리회사와 업무위탁계약을 체결한 경우만 해당한다)"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.delegateContractAttachmentMet",
+      "nodes": [
+        "KR:decree:010817:20261209#211-2-4-4"
+      ],
+      "quote": "라. 법 제42조에 따른 업무수탁자(그 업무수탁자와 업무위탁계약을 체결한 경우만 해당한다)"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.delegationContractAttachmentsMet",
+      "nodes": [
+        "KR:decree:010817:20261209#211-2-4"
+      ],
+      "quote": "4. 다음 각 목의 자와 체결한 업무위탁계약서(부속서류를 포함한다. 이하 이 호에서 같다)의 사본. 다만, 나목 또는 다목의 자와 체결한 업무위탁계약서 사본의 경우에는 해당 사업연도에 같은 내용의 업무위탁계약서 사본을 이미 첨부하여 제출하였으면 그 업무위탁계약서 사본으로 갈음할 수 있다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.planRequiredUnder209",
+      "nodes": [
+        "KR:decree:010817:20261209#209-0-1",
+        "KR:decree:010817:20261209#209-0-1_2",
+        "KR:decree:010817:20261209#209-0-2",
+        "KR:decree:010817:20261209#211-2-5"
+      ],
+      "quote": "1. 투자신탁의 경우: 다음 각 목의 요건. 다만, 건전한 거래질서 및 투자자 보호를 저해할 우려가 크지 않은 경우로서 금융위원회가 정하여 고시하는 경우에는 가목의 요건으로 한정한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.planAttachmentRequirementMet",
+      "nodes": [
+        "KR:decree:010817:20261209#211-2-5"
+      ],
+      "quote": "5. 제209조제1호가목, 같은 조 제1호의2다목 또는 같은 조 제2호나목에 따른 계획서"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.applicationAttachmentsComplete",
+      "nodes": [
+        "KR:decree:010817:20261209#211-2"
+      ],
+      "quote": "② 제1항에 따른 등록신청서에는 다음 각 호의 서류를 첨부해야 한다. 이 경우 금융위원회는 「전자정부법」 제36조제1항에 따른 행정정보의 공동이용을 통하여 법인 등기사항증명서를 확인해야 한다. <개정 2010.5.4, 2010.6.11, 2010.11.2, 2013.8.27, 2015.10.23, 2022.8.30>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.registryCertificateCheckDutyMet",
+      "nodes": [
+        "KR:decree:010817:20261209#211-2"
+      ],
+      "quote": "② 제1항에 따른 등록신청서에는 다음 각 호의 서류를 첨부해야 한다. 이 경우 금융위원회는 「전자정부법」 제36조제1항에 따른 행정정보의 공동이용을 통하여 법인 등기사항증명서를 확인해야 한다. <개정 2010.5.4, 2010.6.11, 2010.11.2, 2013.8.27, 2015.10.23, 2022.8.30>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.ChangeApplicationDocuments",
+      "nodes": [
+        "KR:decree:010817:20261209#211-3"
+      ],
+      "quote": "③ 법 제182조제8항에 따른 변경등록의 신청서에는 금융위원회가 정하여 고시하는 방법에 따라 변경사유 및 변경내용을 기재하여야 하며, 변경결의를 한 집합투자자총회나 이사회의사록 사본, 집합투자규약, 등기부 등본, 주요계약서 사본 등 변경내용을 증명할 수 있는 서류를 첨부하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.changeApplicationDocumentsComplete",
+      "nodes": [
+        "KR:decree:010817:20261209#211-3"
+      ],
+      "quote": "③ 법 제182조제8항에 따른 변경등록의 신청서에는 금융위원회가 정하여 고시하는 방법에 따라 변경사유 및 변경내용을 기재하여야 하며, 변경결의를 한 집합투자자총회나 이사회의사록 사본, 집합투자규약, 등기부 등본, 주요계약서 사본 등 변경내용을 증명할 수 있는 서류를 첨부하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.ReviewProcedureFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#211-4"
+      ],
+      "quote": "④ 금융위원회는 법 제182조제1항에 따른 등록 및 같은 조 제8항에 따른 변경등록의 신청내용에 관한 사실 여부를 확인하고, 그 신청내용이 같은 조 제2항(같은 조 제8항에서 준용하는 경우를 포함한다)의 등록요건 및 변경등록요건을 충족하는지를 검토하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.decree211ReviewDutyMet",
+      "nodes": [
+        "KR:decree:010817:20261209#211-4"
+      ],
+      "quote": "④ 금융위원회는 법 제182조제1항에 따른 등록 및 같은 조 제8항에 따른 변경등록의 신청내용에 관한 사실 여부를 확인하고, 그 신청내용이 같은 조 제2항(같은 조 제8항에서 준용하는 경우를 포함한다)의 등록요건 및 변경등록요건을 충족하는지를 검토하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.reviewedRequirementsResult",
+      "nodes": [
+        "KR:decree:010817:20261209#211-4",
+        "KR:act:010513:20261209#182-2",
+        "KR:act:010513:20261209#182-8"
+      ],
+      "quote": "④ 금융위원회는 법 제182조제1항에 따른 등록 및 같은 조 제8항에 따른 변경등록의 신청내용에 관한 사실 여부를 확인하고, 그 신청내용이 같은 조 제2항(같은 조 제8항에서 준용하는 경우를 포함한다)의 등록요건 및 변경등록요건을 충족하는지를 검토하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.registrationApplicationFormComplete",
+      "nodes": [
+        "KR:act:010513:20261209#182-9",
+        "KR:decree:010817:20261209#211-1",
+        "KR:decree:010817:20261209#211-2"
+      ],
+      "quote": "⑨ 제1항부터 제8항까지의 규정에 따른 등록신청서의 기재사항 및 첨부서류 등 등록 및 변경등록의 신청에 관한 사항과 등록검토의 방법ㆍ절차, 그 밖에 필요한 사항은 대통령령으로 정한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.changeRegistrationApplicationFormComplete",
+      "nodes": [
+        "KR:act:010513:20261209#182-9",
+        "KR:decree:010817:20261209#211-3"
+      ],
+      "quote": "⑨ 제1항부터 제8항까지의 규정에 따른 등록신청서의 기재사항 및 첨부서류 등 등록 및 변경등록의 신청에 관한 사항과 등록검토의 방법ㆍ절차, 그 밖에 필요한 사항은 대통령령으로 정한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.registrationReviewProcedureMet",
+      "nodes": [
+        "KR:act:010513:20261209#182-9",
+        "KR:decree:010817:20261209#211-4"
+      ],
+      "quote": "⑨ 제1항부터 제8항까지의 규정에 따른 등록신청서의 기재사항 및 첨부서류 등 등록 및 변경등록의 신청에 관한 사항과 등록검토의 방법ㆍ절차, 그 밖에 필요한 사항은 대통령령으로 정한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.changeRegistrationRequirements",
+      "nodes": [
+        "KR:act:010513:20261209#182-8",
+        "KR:act:010513:20261209#182-2"
+      ],
+      "quote": "⑧ 투자신탁이나 투자익명조합의 집합투자업자 또는 투자회사등은 제1항에 따라 등록된 사항이 변경된 경우에는 투자자 보호를 해할 우려가 없는 경우로서 대통령령으로 정하는 경우를 제외하고는 2주 이내에 그 내용을 금융위원회에 변경등록하여야 한다. 이 경우 제2항부터 제7항까지의 규정을 준용한다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.changeRegistrationSubmissionDutyMet",
+      "nodes": [
+        "KR:act:010513:20261209#182-8",
+        "KR:act:010513:20261209#182-3",
+        "KR:decree:010817:20261209#211-6"
+      ],
+      "quote": "⑧ 투자신탁이나 투자익명조합의 집합투자업자 또는 투자회사등은 제1항에 따라 등록된 사항이 변경된 경우에는 투자자 보호를 해할 우려가 없는 경우로서 대통령령으로 정하는 경우를 제외하고는 2주 이내에 그 내용을 금융위원회에 변경등록하여야 한다. 이 경우 제2항부터 제7항까지의 규정을 준용한다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.changeRegistrationReviewDecisionNoticeDutyMet",
+      "nodes": [
+        "KR:act:010513:20261209#182-8",
+        "KR:act:010513:20261209#182-4"
+      ],
+      "quote": "⑧ 투자신탁이나 투자익명조합의 집합투자업자 또는 투자회사등은 제1항에 따라 등록된 사항이 변경된 경우에는 투자자 보호를 해할 우려가 없는 경우로서 대통령령으로 정하는 경우를 제외하고는 2주 이내에 그 내용을 금융위원회에 변경등록하여야 한다. 이 경우 제2항부터 제7항까지의 규정을 준용한다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.changeRegistrationCorrectionMayBeRequested",
+      "nodes": [
+        "KR:act:010513:20261209#182-8",
+        "KR:act:010513:20261209#182-4"
+      ],
+      "quote": "⑧ 투자신탁이나 투자익명조합의 집합투자업자 또는 투자회사등은 제1항에 따라 등록된 사항이 변경된 경우에는 투자자 보호를 해할 우려가 없는 경우로서 대통령령으로 정하는 경우를 제외하고는 2주 이내에 그 내용을 금융위원회에 변경등록하여야 한다. 이 경우 제2항부터 제7항까지의 규정을 준용한다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.changeRegistrationReviewPeriodExcluded",
+      "nodes": [
+        "KR:act:010513:20261209#182-8",
+        "KR:act:010513:20261209#182-5"
+      ],
+      "quote": "⑧ 투자신탁이나 투자익명조합의 집합투자업자 또는 투자회사등은 제1항에 따라 등록된 사항이 변경된 경우에는 투자자 보호를 해할 우려가 없는 경우로서 대통령령으로 정하는 경우를 제외하고는 2주 이내에 그 내용을 금융위원회에 변경등록하여야 한다. 이 경우 제2항부터 제7항까지의 규정을 준용한다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.changeRegistrationRefusalProhibited",
+      "nodes": [
+        "KR:act:010513:20261209#182-8",
+        "KR:act:010513:20261209#182-6"
+      ],
+      "quote": "⑧ 투자신탁이나 투자익명조합의 집합투자업자 또는 투자회사등은 제1항에 따라 등록된 사항이 변경된 경우에는 투자자 보호를 해할 우려가 없는 경우로서 대통령령으로 정하는 경우를 제외하고는 2주 이내에 그 내용을 금융위원회에 변경등록하여야 한다. 이 경우 제2항부터 제7항까지의 규정을 준용한다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.changeRegistrationRefusalConstraintMet",
+      "nodes": [
+        "KR:act:010513:20261209#182-8",
+        "KR:act:010513:20261209#182-6"
+      ],
+      "quote": "⑧ 투자신탁이나 투자익명조합의 집합투자업자 또는 투자회사등은 제1항에 따라 등록된 사항이 변경된 경우에는 투자자 보호를 해할 우려가 없는 경우로서 대통령령으로 정하는 경우를 제외하고는 2주 이내에 그 내용을 금융위원회에 변경등록하여야 한다. 이 경우 제2항부터 제7항까지의 규정을 준용한다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.changeRegistrationPublicityDutyMet",
+      "nodes": [
+        "KR:act:010513:20261209#182-8",
+        "KR:act:010513:20261209#182-7"
+      ],
+      "quote": "⑧ 투자신탁이나 투자익명조합의 집합투자업자 또는 투자회사등은 제1항에 따라 등록된 사항이 변경된 경우에는 투자자 보호를 해할 우려가 없는 경우로서 대통령령으로 정하는 경우를 제외하고는 2주 이내에 그 내용을 금융위원회에 변경등록하여야 한다. 이 경우 제2항부터 제7항까지의 규정을 준용한다. <개정 2008.2.29>"
+    }
+  ],
+  "assumptions": [
+    {
+      "lean_name": "KR.Act_010513.Art_182.SuspensionFacts",
+      "node": "KR:act:010513:20261209#182-2-1",
+      "what": "각 업무를 수행하는 해당 자 중 업무정지기간에 있는 자가 있는지를 입력한다. 라목은 투자회사에만 적용한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.OtherFundRatioFacts",
+      "node": "KR:decree:010817:20261209#209-0-1-2",
+      "what": "사모집합투자기구 제외 및 설정ㆍ설립 이후 1년 경과는 비율의 분모에 적용한다. 해당 집합투자업자가 운용하는 다른 집합투자기구만 대상으로 한다. 1년 경과는 법정 방식에 따른 기간 계산 결과이며, 원본액은 원 단위이다. 고시 지정 여부는 외부 입력이다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.fscDesignatedPrincipalBelowFiftyEokFundRatioAmongSameManagerOtherNonPrivateFundsOpenToAdditionalInvestmentDuringExistenceAfterOneYearSinceSetupOrEstablishmentAtMostFivePerHundred",
+      "node": "KR:decree:010817:20261209#209-0-1-2",
+      "what": "분자ㆍ분모는 각 회원 판정에 따라 합산한 수를 입력한다. 분모가 0인 경우의 비율 충족 여부는 이 함수로 법적으로 확정하지 않고 상위 함수의 계산 결과 입력으로 둔다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.PurchasePlanFacts",
+      "node": "KR:decree:010817:20261209#209-0-1-1",
+      "what": "포함되는 자는 해당 집합투자업자의 대주주와 계열회사, 투자설명서상 집합투자재산 운용업무 담당자를 말한다. 매수 규모ㆍ기간 등에 관한 고시 기준의 충족 여부는 외부 입력으로 둔다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.ContributionPlanFacts",
+      "node": "KR:decree:010817:20261209#209-0-1_2-3",
+      "what": "제1호 가목을 준용할 때 대상은 집합투자증권에서 집합투자기구로, 행위는 매수에서 출자로 바꾼다. 포함 주체는 가목과 같다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.Decree209Facts",
+      "node": "KR:decree:010817:20261209#209-0",
+      "what": "법 제279조제2항제1호에 따른 외국 집합투자기구 해당 여부 및 감독이사 결격 해당 여부는 외부 사실 입력이다. 두 자본금 요건은 각 수치 판정 함수의 결과를 입력한다. 비율 요건은 계산 결과 입력이다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.DecisionNoticeFacts",
+      "node": "KR:act:010513:20261209#182-4",
+      "what": "withinTwentyCountedReviewDaysExcludingRule19Periods는 제5항·시행규칙 제19조에 따라 산입하지 않는 기간을 뺀 법정 검토기간 계산 결과를 reviewPeriodWithinTwentyDays로 비교한 값이다. 중복 제외기간의 합산ㆍ기산은 입력 단계에서 처리한다. 문서 통지의 상대방은 신청인이다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.ChangeExceptionFacts",
+      "node": "KR:decree:010817:20261209#210-0-1",
+      "what": "「법 및 이 영의 개정」에 따른 변경인지는 원문 표현을 유지한 사실 입력으로 둔다. 두 법령의 동시 개정 여부를 별도 요건으로 만들지 않는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.changeWithinTwoWeeks",
+      "node": "KR:act:010513:20261209#182-8",
+      "what": "등록사항 변경 이후 법정 방식으로 산정한 경과일을 입력한다. 신청 또는 정정신고서 제출만으로 변경등록이 완료된 것으로 두지 않고 시행령 제211조제6항의 효력 발생을 별도 입력한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.planAttachmentRequirementMet",
+      "node": "KR:decree:010817:20261209#211-2-5",
+      "what": "「제209조 ...에 따른 계획서」는 해당 집합투자기구에 제209조가 실제로 요구하는 계획서로 연결하였다. 제209조 외국 집합투자기구 예외의 첨부서류 적용 범위는 별도 검토 대기."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.registryCertificateCheckDutyMet",
+      "node": "KR:decree:010817:20261209#211-2",
+      "what": "후단은 금융위원회의 행정정보 공동이용에 따른 법인 등기사항증명서 확인 의무로 별도 두었다. 앞 호의 투자신탁 등 제외 구절을 이 후단으로 확대하지 않는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.changeRegistrationSubmissionDutyMet",
+      "node": "KR:act:010513:20261209#182-8",
+      "what": "준용 함수의 등록신청, 등록 여부 결정, 보완요구, 등록부 기재ㆍ공고 등은 변경등록에 대응하는 사실 입력으로 읽는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.PurchasePlanFacts",
+      "node": "KR:decree:010817:20261209#209-0-1-1",
+      "what": "시행령 제209조제1호가목 「등록하려는 집합투자기구의 집합투자증권에 대한 … 매수 계획」의 「등록하려는」을 입력 칸 이름(purchasePlanForSecuritiesOfFundToBeRegistered…)에 담았다. 같은 호를 「출자」로 바꿔 읽는 칸(contributionPlanForFundToBeRegistered…)도 같다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.otherCapitalOrContributionRequirement",
+      "node": "KR:decree:010817:20261209#209-0-2-1",
+      "what": "「1억원 이상의 범위에서」를 금융위원회 고시 금액의 하한으로 옮겨, 고시 금액이 1억원 이상이고 등록 신청 당시의 자본금 또는 출자금이 그 고시 금액 이상인지로 받음. 따로 옮겨 비교(넷째 실행)에서 나 쪽은 1억원 하한을 자본금 또는 출자금에 걸어 읽어, 고시 금액이 1억원 미만인 입력에서만 갈림."
+    }
+  ],
+  "numbers_not_from_text": [
+    {
+      "lean_name": "KR.Act_010513.Art_182.principalBelowFiftyEok",
+      "value": "5000000000",
+      "why": "원문 50억원을 원 단위 정수로 환산한 값."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.fscDesignatedPrincipalBelowFiftyEokFundRatioAmongSameManagerOtherNonPrivateFundsOpenToAdditionalInvestmentDuringExistenceAfterOneYearSinceSetupOrEstablishmentAtMostFivePerHundred",
+      "value": "0",
+      "why": "비율 계산에서 양의 분모인 입력 영역을 검사하는 산술 경계. 분모 0의 법적 처리 기준은 원문에 없음."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.companyCapitalRequirement",
+      "value": "100000000",
+      "why": "원문 1억원을 원 단위 정수로 환산한 값."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.otherCapitalOrContributionRequirement",
+      "value": "100000000",
+      "why": "원문 1억원을 원 단위 정수로 환산한 값."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_182.changeWithinTwoWeeks",
+      "value": "7",
+      "why": "2주를 일 단위로 비교하기 위한 1주 7일의 단위 환산."
+    }
+  ],
+  "test_inputs": [],
+  "review_queue": [
+    {
+      "type": "scope_ambiguity",
+      "status": "검토 대기",
+      "nodes": [
+        "KR:decree:010817:20261209#209-0-1_2",
+        "KR:decree:010817:20261209#211-2-5"
+      ],
+      "quotes": [
+        "1의2. 투자회사의 경우: 다음 각 목의 요건. 다만, 법 제279조에 따라 등록하는 외국 집합투자기구 중 같은 조 제2항제1호에 따라 등록하는 외국 집합투자기구의 경우에는 가목의 요건으로 한정한다.",
+        "5. 제209조제1호가목, 같은 조 제1호의2다목 또는 같은 조 제2호나목에 따른 계획서"
+      ]
+    },
+    {
+      "type": "scope_ambiguity",
+      "status": "검토 대기",
+      "nodes": [
+        "KR:decree:010817:20261209#209-0-2",
+        "KR:decree:010817:20261209#211-2-5"
+      ],
+      "quotes": [
+        "2. 투자유한회사, 투자합자회사, 투자유한책임회사, 투자합자조합 및 투자익명조합의 경우: 다음 각 목의 요건. 다만, 법 제279조에 따라 등록하는 외국 집합투자기구 중 같은 조 제2항제1호에 따라 등록하는 외국 집합투자기구는 그렇지 않다.",
+        "5. 제209조제1호가목, 같은 조 제1호의2다목 또는 같은 조 제2호나목에 따른 계획서"
+      ]
+    },
+    {
+      "type": "scope_ambiguity",
+      "status": "검토 대기",
+      "nodes": [
+        "KR:act:010513:20261209#182-4",
+        "KR:decree:010817:20261209#211-5"
+      ],
+      "quotes": [
+        "④ 금융위원회는 제3항의 등록신청서를 접수한 경우에는 그 내용을 검토하여 20일 이내에 등록 여부를 결정하고, 그 결과와 이유를 지체 없이 신청인에게 문서로 통지하여야 한다. 이 경우 등록신청서에 흠결이 있는 때에는 보완을 요구할 수 있다. <개정 2008.2.29>",
+        "⑤ 투자신탁이나 투자익명조합의 집합투자업자 또는 투자회사등이 법 제182조제3항에 따른 등록신청서를 증권신고서와 함께 제출하는 경우에는 그 증권신고의 효력이 발생하는 때에 해당 집합투자기구가 등록된 것으로 본다."
+      ]
+    },
+    {
+      "type": "scope_ambiguity",
+      "status": "검토 대기",
+      "nodes": [
+        "KR:act:010513:20261209#182-8",
+        "KR:decree:010817:20261209#211-6"
+      ],
+      "quotes": [
+        "⑧ 투자신탁이나 투자익명조합의 집합투자업자 또는 투자회사등은 제1항에 따라 등록된 사항이 변경된 경우에는 투자자 보호를 해할 우려가 없는 경우로서 대통령령으로 정하는 경우를 제외하고는 2주 이내에 그 내용을 금융위원회에 변경등록하여야 한다. 이 경우 제2항부터 제7항까지의 규정을 준용한다. <개정 2008.2.29>",
+        "⑥ 투자신탁이나 투자익명조합의 집합투자업자 또는 투자회사등이 법 제122조제1항에 따른 정정신고서를 제출한 경우에는 법 제182조제8항에 따른 변경등록의 신청서를 제출한 것으로 본다. 이 경우 그 정정신고의 효력이 발생하는 때에 해당 집합투자기구가 변경등록된 것으로 본다."
+      ]
+    }
+  ],
+  "field_spans": [
+    {
+      "field": "Registrant.form",
+      "node": "KR:act:010513:20261209#182-1",
+      "span": "투자신탁이나 투자익명조합"
+    },
+    {
+      "field": "Registrant.form",
+      "node": "KR:act:010513:20261209#182-1",
+      "span": "투자회사ㆍ투자유한회사ㆍ투자합자회사ㆍ투자유한책임회사 및 투자합자조합(이하 이 편에서 \"투자회사등\"이라 한다)"
+    },
+    {
+      "field": "Registrant.isCollectiveInvestmentManagerOfFund",
+      "node": "KR:act:010513:20261209#182-1",
+      "span": "투자신탁이나 투자익명조합의 집합투자업자"
+    },
+    {
+      "field": "Registrant.isRelevantInvestmentCompanyEtc",
+      "node": "KR:act:010513:20261209#182-1",
+      "span": "투자회사ㆍ투자유한회사ㆍ투자합자회사ㆍ투자유한책임회사 및 투자합자조합(이하 이 편에서 \"투자회사등\"이라 한다)"
+    },
+    {
+      "field": "SuspensionFacts.fundAssetManagingCollectiveInvestmentManagerSuspended",
+      "node": "KR:act:010513:20261209#182-2-1",
+      "span": "다음 각 목의 자가 업무정지기간 중에 있지 아니할 것"
+    },
+    {
+      "field": "SuspensionFacts.fundAssetManagingCollectiveInvestmentManagerSuspended",
+      "node": "KR:act:010513:20261209#182-2-1-1",
+      "span": "그 집합투자재산을 운용하는 집합투자업자"
+    },
+    {
+      "field": "SuspensionFacts.fundAssetHoldingAndManagingTrusteeSuspended",
+      "node": "KR:act:010513:20261209#182-2-1",
+      "span": "다음 각 목의 자가 업무정지기간 중에 있지 아니할 것"
+    },
+    {
+      "field": "SuspensionFacts.fundAssetHoldingAndManagingTrusteeSuspended",
+      "node": "KR:act:010513:20261209#182-2-1-2",
+      "span": "그 집합투자재산을 보관ㆍ관리하는 신탁업자"
+    },
+    {
+      "field": "SuspensionFacts.fundSecuritiesSellingDealerOrBrokerSuspended",
+      "node": "KR:act:010513:20261209#182-2-1",
+      "span": "다음 각 목의 자가 업무정지기간 중에 있지 아니할 것"
+    },
+    {
+      "field": "SuspensionFacts.fundSecuritiesSellingDealerOrBrokerSuspended",
+      "node": "KR:act:010513:20261209#182-2-1-3",
+      "span": "그 집합투자증권을 판매하는 투자매매업자ㆍ투자중개업자"
+    },
+    {
+      "field": "SuspensionFacts.generalAdministratorDelegatedArticle184Paragraph6WorkByThatInvestmentCompanySuspended",
+      "node": "KR:act:010513:20261209#182-2-1",
+      "span": "다음 각 목의 자가 업무정지기간 중에 있지 아니할 것"
+    },
+    {
+      "field": "SuspensionFacts.generalAdministratorDelegatedArticle184Paragraph6WorkByThatInvestmentCompanySuspended",
+      "node": "KR:act:010513:20261209#182-2-1-4",
+      "span": "투자회사인 경우 그 투자회사로부터 제184조제6항의 업무를 위탁받은 일반사무관리회사(제254조에 따른 일반사무관리회사를 말한다. 이하 같다)"
+    },
+    {
+      "field": "OtherFundRatioFacts.otherFundManagedBySameManager",
+      "node": "KR:decree:010817:20261209#209-0-1-2",
+      "span": "해당 집합투자업자가 운용하는 다른 집합투자기구[존속하는 동안 투자금을 추가로 모집할 수 있는 집합투자기구(사모집합투자기구는 제외한다)로서 설정ㆍ설립 이후 1년이 지난 집합투자기구로 한정한다]"
+    },
+    {
+      "field": "OtherFundRatioFacts.canRaiseAdditionalInvestmentDuringExistence",
+      "node": "KR:decree:010817:20261209#209-0-1-2",
+      "span": "존속하는 동안 투자금을 추가로 모집할 수 있는 집합투자기구(사모집합투자기구는 제외한다)"
+    },
+    {
+      "field": "OtherFundRatioFacts.isPrivateCollectiveInvestmentScheme",
+      "node": "KR:decree:010817:20261209#209-0-1-2",
+      "span": "사모집합투자기구는 제외한다"
+    },
+    {
+      "field": "OtherFundRatioFacts.oneYearHasPassedSinceSetupOrEstablishment",
+      "node": "KR:decree:010817:20261209#209-0-1-2",
+      "span": "설정ㆍ설립 이후 1년이 지난 집합투자기구"
+    },
+    {
+      "field": "OtherFundRatioFacts.principalBelowFiftyEok",
+      "node": "KR:decree:010817:20261209#209-0-1-2",
+      "span": "원본액이 50억원 미만인 집합투자기구"
+    },
+    {
+      "field": "OtherFundRatioFacts.fundDesignatedByFscNotice",
+      "node": "KR:decree:010817:20261209#209-0-1-2",
+      "span": "원본액이 50억원 미만인 집합투자기구로서 금융위원회가 정하여 고시하는 집합투자기구"
+    },
+    {
+      "field": "PurchasePlanFacts.purchasePlanForSecuritiesOfFundToBeRegisteredEstablishedByThatManagerOrItsMajorShareholdersAffiliatesOrProspectusSpecifiedFundAssetManagers",
+      "node": "KR:decree:010817:20261209#209-0-1-1",
+      "span": "등록하려는 집합투자기구의 집합투자증권에 대한 해당 집합투자업자(집합투자업자의 대주주와 계열회사, 투자설명서상 집합투자재산의 운용업무를 담당하는 자를 포함한다)의 매수 계획으로서 매수 규모ㆍ기간 등에 관하여 금융위원회가 정하여 고시하는 기준을 충족하는 계획을 수립할 것"
+    },
+    {
+      "field": "PurchasePlanFacts.purchasePlanMeetsFscNoticeScaleAndPeriodEtc",
+      "node": "KR:decree:010817:20261209#209-0-1-1",
+      "span": "등록하려는 집합투자기구의 집합투자증권에 대한 해당 집합투자업자(집합투자업자의 대주주와 계열회사, 투자설명서상 집합투자재산의 운용업무를 담당하는 자를 포함한다)의 매수 계획으로서 매수 규모ㆍ기간 등에 관하여 금융위원회가 정하여 고시하는 기준을 충족하는 계획을 수립할 것"
+    },
+    {
+      "field": "ContributionPlanFacts.contributionPlanForFundToBeRegisteredEstablishedByThatManagerOrItsMajorShareholdersAffiliatesOrProspectusSpecifiedFundAssetManagers",
+      "node": "KR:decree:010817:20261209#209-0-1-1",
+      "span": "등록하려는 집합투자기구의 집합투자증권에 대한 해당 집합투자업자(집합투자업자의 대주주와 계열회사, 투자설명서상 집합투자재산의 운용업무를 담당하는 자를 포함한다)의 매수 계획으로서 매수 규모ㆍ기간 등에 관하여 금융위원회가 정하여 고시하는 기준을 충족하는 계획을 수립할 것"
+    },
+    {
+      "field": "ContributionPlanFacts.contributionPlanForFundToBeRegisteredEstablishedByThatManagerOrItsMajorShareholdersAffiliatesOrProspectusSpecifiedFundAssetManagers",
+      "node": "KR:decree:010817:20261209#209-0-1_2-3",
+      "span": "제1호의 요건. 이 경우 같은 호 가목 중 \"집합투자기구의 집합투자증권\"은 \"집합투자기구\"로, \"매수\"는 \"출자\"로 본다."
+    },
+    {
+      "field": "ContributionPlanFacts.contributionPlanForFundToBeRegisteredEstablishedByThatManagerOrItsMajorShareholdersAffiliatesOrProspectusSpecifiedFundAssetManagers",
+      "node": "KR:decree:010817:20261209#209-0-2-2",
+      "span": "제1호의 요건. 이 경우 같은 호 가목 중 \"집합투자기구의 집합투자증권\"은 \"집합투자기구\"로, \"매수\"는 \"출자\"로 본다."
+    },
+    {
+      "field": "ContributionPlanFacts.contributionPlanMeetsFscNoticeScaleAndPeriodEtc",
+      "node": "KR:decree:010817:20261209#209-0-1-1",
+      "span": "등록하려는 집합투자기구의 집합투자증권에 대한 해당 집합투자업자(집합투자업자의 대주주와 계열회사, 투자설명서상 집합투자재산의 운용업무를 담당하는 자를 포함한다)의 매수 계획으로서 매수 규모ㆍ기간 등에 관하여 금융위원회가 정하여 고시하는 기준을 충족하는 계획을 수립할 것"
+    },
+    {
+      "field": "ContributionPlanFacts.contributionPlanMeetsFscNoticeScaleAndPeriodEtc",
+      "node": "KR:decree:010817:20261209#209-0-1_2-3",
+      "span": "제1호의 요건. 이 경우 같은 호 가목 중 \"집합투자기구의 집합투자증권\"은 \"집합투자기구\"로, \"매수\"는 \"출자\"로 본다."
+    },
+    {
+      "field": "ContributionPlanFacts.contributionPlanMeetsFscNoticeScaleAndPeriodEtc",
+      "node": "KR:decree:010817:20261209#209-0-2-2",
+      "span": "제1호의 요건. 이 경우 같은 호 가목 중 \"집합투자기구의 집합투자증권\"은 \"집합투자기구\"로, \"매수\"는 \"출자\"로 본다."
+    },
+    {
+      "field": "RatioExceptionFacts.lowRiskOfHarmingSoundTradingOrderAndInvestorProtection",
+      "node": "KR:decree:010817:20261209#209-0-1",
+      "span": "건전한 거래질서 및 투자자 보호를 저해할 우려가 크지 않은 경우"
+    },
+    {
+      "field": "RatioExceptionFacts.fscNoticeCase",
+      "node": "KR:decree:010817:20261209#209-0-1",
+      "span": "건전한 거래질서 및 투자자 보호를 저해할 우려가 크지 않은 경우로서 금융위원회가 정하여 고시하는 경우"
+    },
+    {
+      "field": "RatioExceptionFacts.fscDesignatedPrincipalBelowFiftyEokFundRatioAmongSameManagerOtherNonPrivateFundsOpenToAdditionalInvestmentDuringExistenceAfterOneYearSinceSetupOrEstablishmentAtMostFivePerHundred",
+      "node": "KR:decree:010817:20261209#209-0-1-2",
+      "span": "해당 집합투자업자가 운용하는 다른 집합투자기구[존속하는 동안 투자금을 추가로 모집할 수 있는 집합투자기구(사모집합투자기구는 제외한다)로서 설정ㆍ설립 이후 1년이 지난 집합투자기구로 한정한다] 중 원본액이 50억원 미만인 집합투자기구로서 금융위원회가 정하여 고시하는 집합투자기구가 차지하는 비율이 100분의 5 이하일 것"
+    },
+    {
+      "field": "Decree209Facts.foreignFundRegisteredUnderAct279Paragraph2Item1",
+      "node": "KR:decree:010817:20261209#209-0-1_2",
+      "span": "법 제279조에 따라 등록하는 외국 집합투자기구 중 같은 조 제2항제1호에 따라 등록하는 외국 집합투자기구"
+    },
+    {
+      "field": "Decree209Facts.foreignFundRegisteredUnderAct279Paragraph2Item1",
+      "node": "KR:decree:010817:20261209#209-0-2",
+      "span": "법 제279조에 따라 등록하는 외국 집합투자기구 중 같은 조 제2항제1호에 따라 등록하는 외국 집합투자기구"
+    },
+    {
+      "field": "Decree209Facts.purchasePlan",
+      "node": "KR:decree:010817:20261209#209-0-1-1",
+      "span": "등록하려는 집합투자기구의 집합투자증권에 대한 해당 집합투자업자(집합투자업자의 대주주와 계열회사, 투자설명서상 집합투자재산의 운용업무를 담당하는 자를 포함한다)의 매수 계획으로서 매수 규모ㆍ기간 등에 관하여 금융위원회가 정하여 고시하는 기준을 충족하는 계획을 수립할 것"
+    },
+    {
+      "field": "Decree209Facts.contributionPlan",
+      "node": "KR:decree:010817:20261209#209-0-1-1",
+      "span": "등록하려는 집합투자기구의 집합투자증권에 대한 해당 집합투자업자(집합투자업자의 대주주와 계열회사, 투자설명서상 집합투자재산의 운용업무를 담당하는 자를 포함한다)의 매수 계획으로서 매수 규모ㆍ기간 등에 관하여 금융위원회가 정하여 고시하는 기준을 충족하는 계획을 수립할 것"
+    },
+    {
+      "field": "Decree209Facts.contributionPlan",
+      "node": "KR:decree:010817:20261209#209-0-1_2-3",
+      "span": "제1호의 요건. 이 경우 같은 호 가목 중 \"집합투자기구의 집합투자증권\"은 \"집합투자기구\"로, \"매수\"는 \"출자\"로 본다."
+    },
+    {
+      "field": "Decree209Facts.contributionPlan",
+      "node": "KR:decree:010817:20261209#209-0-2-2",
+      "span": "제1호의 요건. 이 경우 같은 호 가목 중 \"집합투자기구의 집합투자증권\"은 \"집합투자기구\"로, \"매수\"는 \"출자\"로 본다."
+    },
+    {
+      "field": "Decree209Facts.ratio",
+      "node": "KR:decree:010817:20261209#209-0-1",
+      "span": "건전한 거래질서 및 투자자 보호를 저해할 우려가 크지 않은 경우로서 금융위원회가 정하여 고시하는 경우에는 가목의 요건으로 한정한다"
+    },
+    {
+      "field": "Decree209Facts.ratio",
+      "node": "KR:decree:010817:20261209#209-0-1-2",
+      "span": "해당 집합투자업자가 운용하는 다른 집합투자기구[존속하는 동안 투자금을 추가로 모집할 수 있는 집합투자기구(사모집합투자기구는 제외한다)로서 설정ㆍ설립 이후 1년이 지난 집합투자기구로 한정한다] 중 원본액이 50억원 미만인 집합투자기구로서 금융위원회가 정하여 고시하는 집합투자기구가 차지하는 비율이 100분의 5 이하일 것"
+    },
+    {
+      "field": "Decree209Facts.supervisoryDirectorDisqualifiedUnderGovernanceActArticle5Paragraph1",
+      "node": "KR:decree:010817:20261209#209-0-1_2-1",
+      "span": "감독이사가 「금융회사의 지배구조에 관한 법률」 제5조제1항 각 호의 어느 하나에 해당하지 아니할 것"
+    },
+    {
+      "field": "Decree209Facts.companyCapitalRequirementMet",
+      "node": "KR:decree:010817:20261209#209-0-1_2-2",
+      "span": "등록 신청 당시의 자본금이 1억원 이상으로서 금융위원회가 정하여 고시하는 금액 이상일 것"
+    },
+    {
+      "field": "Decree209Facts.otherCapitalOrContributionRequirementMet",
+      "node": "KR:decree:010817:20261209#209-0-2-1",
+      "span": "등록 신청 당시의 자본금 또는 출자금이 1억원 이상의 범위에서 금융위원회가 정하여 고시하는 금액 이상일 것"
+    },
+    {
+      "field": "RegistrationRequirementsFacts.suspension",
+      "node": "KR:act:010513:20261209#182-2-1",
+      "span": "다음 각 목의 자가 업무정지기간 중에 있지 아니할 것"
+    },
+    {
+      "field": "RegistrationRequirementsFacts.suspension",
+      "node": "KR:act:010513:20261209#182-2-1-1",
+      "span": "그 집합투자재산을 운용하는 집합투자업자"
+    },
+    {
+      "field": "RegistrationRequirementsFacts.suspension",
+      "node": "KR:act:010513:20261209#182-2-1-2",
+      "span": "그 집합투자재산을 보관ㆍ관리하는 신탁업자"
+    },
+    {
+      "field": "RegistrationRequirementsFacts.suspension",
+      "node": "KR:act:010513:20261209#182-2-1-3",
+      "span": "그 집합투자증권을 판매하는 투자매매업자ㆍ투자중개업자"
+    },
+    {
+      "field": "RegistrationRequirementsFacts.suspension",
+      "node": "KR:act:010513:20261209#182-2-1-4",
+      "span": "투자회사인 경우 그 투자회사로부터 제184조제6항의 업무를 위탁받은 일반사무관리회사(제254조에 따른 일반사무관리회사를 말한다. 이하 같다)"
+    },
+    {
+      "field": "RegistrationRequirementsFacts.fundLawfullySetUpOrEstablishedUnderAct",
+      "node": "KR:act:010513:20261209#182-2-2",
+      "span": "집합투자기구가 이 법에 따라 적법하게 설정ㆍ설립되었을 것"
+    },
+    {
+      "field": "RegistrationRequirementsFacts.fundRulesViolateLawOrRegulations",
+      "node": "KR:act:010513:20261209#182-2-3",
+      "span": "집합투자규약이 법령을 위반하거나 투자자의 이익을 명백히 침해하지 아니할 것"
+    },
+    {
+      "field": "RegistrationRequirementsFacts.fundRulesClearlyHarmInvestorInterests",
+      "node": "KR:act:010513:20261209#182-2-3",
+      "span": "집합투자규약이 법령을 위반하거나 투자자의 이익을 명백히 침해하지 아니할 것"
+    },
+    {
+      "field": "RegistrationRequirementsFacts.decree",
+      "node": "KR:act:010513:20261209#182-2-4",
+      "span": "그 밖에 제9조제18항 각 호의 집합투자기구의 형태 등을 고려하여 대통령령으로 정하는 요건을 갖출 것"
+    },
+    {
+      "field": "RegistrationRequirementsFacts.decree",
+      "node": "KR:decree:010817:20261209#209-0",
+      "span": "법 제182조제2항제4호에서 \"대통령령으로 정하는 요건\"이란 다음 각 호의 요건을 말한다"
+    },
+    {
+      "field": "ReviewPeriodFacts.waitingForNecessaryDataFromOtherInstitutionsEtcToCheckRegistrationRequirements",
+      "node": "KR:rule:010820:20261020#19-0-1",
+      "span": "법 제182조제2항 각 호의 요건을 충족하는지를 확인하기 위하여 다른 기관 등으로부터 필요한 자료를 제공받는 데에 걸리는 기간"
+    },
+    {
+      "field": "ReviewPeriodFacts.periodForCorrectionOfApplicationDefectsRequestedUnder182Paragraph4",
+      "node": "KR:rule:010820:20261020#19-0-2",
+      "span": "법 제182조제4항 후단에 따른 등록신청서 흠결의 보완을 요구한 경우에는 그 보완기간"
+    },
+    {
+      "field": "DecisionNoticeFacts.isFsc",
+      "node": "KR:act:010513:20261209#182-4",
+      "span": "금융위원회"
+    },
+    {
+      "field": "DecisionNoticeFacts.receivedRegistrationApplication",
+      "node": "KR:act:010513:20261209#182-4",
+      "span": "제3항의 등록신청서를 접수한 경우"
+    },
+    {
+      "field": "DecisionNoticeFacts.reviewedRegistrationApplicationContents",
+      "node": "KR:act:010513:20261209#182-4",
+      "span": "제3항의 등록신청서를 접수한 경우에는 그 내용을 검토하여"
+    },
+    {
+      "field": "DecisionNoticeFacts.decidedWhetherToRegister",
+      "node": "KR:act:010513:20261209#182-4",
+      "span": "20일 이내에 등록 여부를 결정하고"
+    },
+    {
+      "field": "DecisionNoticeFacts.withinTwentyCountedReviewDaysExcludingRule19Periods",
+      "node": "KR:act:010513:20261209#182-4",
+      "span": "20일 이내에 등록 여부를 결정하고"
+    },
+    {
+      "field": "DecisionNoticeFacts.withinTwentyCountedReviewDaysExcludingRule19Periods",
+      "node": "KR:act:010513:20261209#182-5",
+      "span": "제4항의 검토기간을 산정함에 있어서 등록신청서 흠결의 보완기간 등 총리령으로 정하는 기간은 검토기간에 산입하지 아니한다"
+    },
+    {
+      "field": "DecisionNoticeFacts.withinTwentyCountedReviewDaysExcludingRule19Periods",
+      "node": "KR:rule:010820:20261020#19-0-1",
+      "span": "법 제182조제2항 각 호의 요건을 충족하는지를 확인하기 위하여 다른 기관 등으로부터 필요한 자료를 제공받는 데에 걸리는 기간"
+    },
+    {
+      "field": "DecisionNoticeFacts.withinTwentyCountedReviewDaysExcludingRule19Periods",
+      "node": "KR:rule:010820:20261020#19-0-2",
+      "span": "법 제182조제4항 후단에 따른 등록신청서 흠결의 보완을 요구한 경우에는 그 보완기간"
+    },
+    {
+      "field": "DecisionNoticeFacts.notifiedApplicantInWritingOfResultAndReasons",
+      "node": "KR:act:010513:20261209#182-4",
+      "span": "그 결과와 이유를 지체 없이 신청인에게 문서로 통지하여야 한다"
+    },
+    {
+      "field": "DecisionNoticeFacts.withoutDelay",
+      "node": "KR:act:010513:20261209#182-4",
+      "span": "지체 없이"
+    },
+    {
+      "field": "RefusalFacts.isFsc",
+      "node": "KR:act:010513:20261209#182-6",
+      "span": "금융위원회"
+    },
+    {
+      "field": "RefusalFacts.decidingWhetherToRegister",
+      "node": "KR:act:010513:20261209#182-6",
+      "span": "제4항의 등록 여부를 결정함에 있어서"
+    },
+    {
+      "field": "RefusalFacts.registrationApplicationFalselyPrepared",
+      "node": "KR:act:010513:20261209#182-6-2",
+      "span": "제3항의 등록신청서를 거짓으로 작성한 경우"
+    },
+    {
+      "field": "RefusalFacts.correctionRequestedUnderParagraph4",
+      "node": "KR:act:010513:20261209#182-4",
+      "span": "등록신청서에 흠결이 있는 때에는 보완을 요구할 수 있다"
+    },
+    {
+      "field": "RefusalFacts.correctionRequestedUnderParagraph4",
+      "node": "KR:act:010513:20261209#182-6-3",
+      "span": "제4항 후단의 보완요구"
+    },
+    {
+      "field": "RefusalFacts.correctionRequestPerformed",
+      "node": "KR:act:010513:20261209#182-6-3",
+      "span": "제4항 후단의 보완요구를 이행하지 아니한 경우"
+    },
+    {
+      "field": "PublicityFacts.isFsc",
+      "node": "KR:act:010513:20261209#182-7",
+      "span": "금융위원회"
+    },
+    {
+      "field": "PublicityFacts.decidedRegistrationUnderParagraph4",
+      "node": "KR:act:010513:20261209#182-7",
+      "span": "제4항에 따라 등록을 결정한 경우"
+    },
+    {
+      "field": "PublicityFacts.enteredNecessaryItemsInFundRegister",
+      "node": "KR:act:010513:20261209#182-7",
+      "span": "집합투자기구등록부에 필요한 사항을 기재하여야 하며"
+    },
+    {
+      "field": "PublicityFacts.announcedRegistrationContentsOnWebsiteEtc",
+      "node": "KR:act:010513:20261209#182-7",
+      "span": "등록내용을 인터넷 홈페이지 등에 공고하여야 한다"
+    },
+    {
+      "field": "ChangeExceptionFacts.changedRegisteredMattersPursuantToActAndDecreeAmendments",
+      "node": "KR:decree:010817:20261209#210-0-1",
+      "span": "법 및 이 영의 개정이나 금융위원회의 명령에 따라 등록한 사항을 변경하는 경우"
+    },
+    {
+      "field": "ChangeExceptionFacts.changedRegisteredMattersPursuantToFscOrder",
+      "node": "KR:decree:010817:20261209#210-0-1",
+      "span": "법 및 이 영의 개정이나 금융위원회의 명령에 따라 등록한 사항을 변경하는 경우"
+    },
+    {
+      "field": "ChangeExceptionFacts.changedRegisteredMattersMinorAsDesignatedByFscNotice",
+      "node": "KR:decree:010817:20261209#210-0-2",
+      "span": "등록한 사항의 단순한 자구수정 등 금융위원회가 정하여 고시하는 경미한 사항을 변경하는 경우"
+    },
+    {
+      "field": "ChangeRegistrationFacts.registeredMattersUnderParagraph1Changed",
+      "node": "KR:act:010513:20261209#182-8",
+      "span": "제1항에 따라 등록된 사항이 변경된 경우"
+    },
+    {
+      "field": "ChangeRegistrationFacts.noRiskOfHarmingInvestorProtection",
+      "node": "KR:act:010513:20261209#182-8",
+      "span": "투자자 보호를 해할 우려가 없는 경우"
+    },
+    {
+      "field": "ChangeRegistrationFacts.exceptionFacts",
+      "node": "KR:act:010513:20261209#182-8",
+      "span": "투자자 보호를 해할 우려가 없는 경우로서 대통령령으로 정하는 경우"
+    },
+    {
+      "field": "ChangeRegistrationFacts.exceptionFacts",
+      "node": "KR:decree:010817:20261209#210-0",
+      "span": "법 제182조제8항 전단에서 \"대통령령으로 정하는 경우\"란 다음 각 호의 어느 하나에 해당하는 경우를 말한다"
+    },
+    {
+      "field": "ChangeRegistrationFacts.exceptionFacts",
+      "node": "KR:decree:010817:20261209#210-0-1",
+      "span": "법 및 이 영의 개정이나 금융위원회의 명령에 따라 등록한 사항을 변경하는 경우"
+    },
+    {
+      "field": "ChangeRegistrationFacts.exceptionFacts",
+      "node": "KR:decree:010817:20261209#210-0-2",
+      "span": "등록한 사항의 단순한 자구수정 등 금융위원회가 정하여 고시하는 경미한 사항을 변경하는 경우"
+    },
+    {
+      "field": "ApplicationEntries.fundNameEnteredInRegistrationApplication",
+      "node": "KR:decree:010817:20261209#211-1",
+      "span": "법 제182조제3항에 따른 등록신청서에는 다음 각 호의 사항을 기재하여야 한다"
+    },
+    {
+      "field": "ApplicationEntries.fundNameEnteredInRegistrationApplication",
+      "node": "KR:decree:010817:20261209#211-1-1",
+      "span": "집합투자기구의 명칭"
+    },
+    {
+      "field": "ApplicationEntries.investmentPurposeAndPolicyAndStrategyEnteredInRegistrationApplication",
+      "node": "KR:decree:010817:20261209#211-1",
+      "span": "법 제182조제3항에 따른 등록신청서에는 다음 각 호의 사항을 기재하여야 한다"
+    },
+    {
+      "field": "ApplicationEntries.investmentPurposeAndPolicyAndStrategyEnteredInRegistrationApplication",
+      "node": "KR:decree:010817:20261209#211-1-2",
+      "span": "투자목적ㆍ투자방침 및 투자전략에 관한 사항"
+    },
+    {
+      "field": "ApplicationEntries.rightsAndInvestmentRiskFactorsEnteredInRegistrationApplication",
+      "node": "KR:decree:010817:20261209#211-1",
+      "span": "법 제182조제3항에 따른 등록신청서에는 다음 각 호의 사항을 기재하여야 한다"
+    },
+    {
+      "field": "ApplicationEntries.rightsAndInvestmentRiskFactorsEnteredInRegistrationApplication",
+      "node": "KR:decree:010817:20261209#211-1-3",
+      "span": "권리의 내용 및 투자위험요소에 관한 사항"
+    },
+    {
+      "field": "ApplicationEntries.managementCompensationAndSalesFeesAndSalesCompensationAndOtherCostsEnteredInRegistrationApplication",
+      "node": "KR:decree:010817:20261209#211-1",
+      "span": "법 제182조제3항에 따른 등록신청서에는 다음 각 호의 사항을 기재하여야 한다"
+    },
+    {
+      "field": "ApplicationEntries.managementCompensationAndSalesFeesAndSalesCompensationAndOtherCostsEnteredInRegistrationApplication",
+      "node": "KR:decree:010817:20261209#211-1-4",
+      "span": "운용보수, 판매수수료ㆍ판매보수, 그 밖의 비용에 관한 사항"
+    },
+    {
+      "field": "ApplicationEntries.contributionDetailsEnteredInRegistrationApplication",
+      "node": "KR:decree:010817:20261209#211-1",
+      "span": "법 제182조제3항에 따른 등록신청서에는 다음 각 호의 사항을 기재하여야 한다"
+    },
+    {
+      "field": "ApplicationEntries.contributionDetailsEnteredInRegistrationApplication",
+      "node": "KR:decree:010817:20261209#211-1-5",
+      "span": "출자금에 관한 사항(투자신탁인 경우는 제외한다)"
+    },
+    {
+      "field": "ApplicationEntries.financialDetailsEnteredInRegistrationApplication",
+      "node": "KR:decree:010817:20261209#211-1",
+      "span": "법 제182조제3항에 따른 등록신청서에는 다음 각 호의 사항을 기재하여야 한다"
+    },
+    {
+      "field": "ApplicationEntries.financialDetailsEnteredInRegistrationApplication",
+      "node": "KR:decree:010817:20261209#211-1-6",
+      "span": "재무에 관한 사항"
+    },
+    {
+      "field": "ApplicationEntries.collectiveInvestmentManagerDetailsEnteredInRegistrationApplication",
+      "node": "KR:decree:010817:20261209#211-1",
+      "span": "법 제182조제3항에 따른 등록신청서에는 다음 각 호의 사항을 기재하여야 한다"
+    },
+    {
+      "field": "ApplicationEntries.collectiveInvestmentManagerDetailsEnteredInRegistrationApplication",
+      "node": "KR:decree:010817:20261209#211-1-7",
+      "span": "집합투자업자(투자회사인 경우에는 발기인과 감독이사를 포함한다)에 관한 사항"
+    },
+    {
+      "field": "ApplicationEntries.promotersAndSupervisoryDirectorsDetailsEnteredInRegistrationApplication",
+      "node": "KR:decree:010817:20261209#211-1",
+      "span": "법 제182조제3항에 따른 등록신청서에는 다음 각 호의 사항을 기재하여야 한다"
+    },
+    {
+      "field": "ApplicationEntries.promotersAndSupervisoryDirectorsDetailsEnteredInRegistrationApplication",
+      "node": "KR:decree:010817:20261209#211-1-7",
+      "span": "집합투자업자(투자회사인 경우에는 발기인과 감독이사를 포함한다)에 관한 사항"
+    },
+    {
+      "field": "ApplicationEntries.investmentManagementPersonnelDetailsEnteredInRegistrationApplication",
+      "node": "KR:decree:010817:20261209#211-1",
+      "span": "법 제182조제3항에 따른 등록신청서에는 다음 각 호의 사항을 기재하여야 한다"
+    },
+    {
+      "field": "ApplicationEntries.investmentManagementPersonnelDetailsEnteredInRegistrationApplication",
+      "node": "KR:decree:010817:20261209#211-1-8",
+      "span": "투자운용인력에 관한 사항"
+    },
+    {
+      "field": "ApplicationEntries.fundAssetManagementDetailsEnteredInRegistrationApplication",
+      "node": "KR:decree:010817:20261209#211-1",
+      "span": "법 제182조제3항에 따른 등록신청서에는 다음 각 호의 사항을 기재하여야 한다"
+    },
+    {
+      "field": "ApplicationEntries.fundAssetManagementDetailsEnteredInRegistrationApplication",
+      "node": "KR:decree:010817:20261209#211-1-9",
+      "span": "집합투자재산의 운용에 관한 사항"
+    },
+    {
+      "field": "ApplicationEntries.fundSecuritiesSaleAndRedemptionDetailsEnteredInRegistrationApplication",
+      "node": "KR:decree:010817:20261209#211-1",
+      "span": "법 제182조제3항에 따른 등록신청서에는 다음 각 호의 사항을 기재하여야 한다"
+    },
+    {
+      "field": "ApplicationEntries.fundSecuritiesSaleAndRedemptionDetailsEnteredInRegistrationApplication",
+      "node": "KR:decree:010817:20261209#211-1-10",
+      "span": "집합투자증권의 판매 및 환매에 관한 사항"
+    },
+    {
+      "field": "ApplicationEntries.fundAssetValuationAndDisclosureEtcEnteredInRegistrationApplication",
+      "node": "KR:decree:010817:20261209#211-1",
+      "span": "법 제182조제3항에 따른 등록신청서에는 다음 각 호의 사항을 기재하여야 한다"
+    },
+    {
+      "field": "ApplicationEntries.fundAssetValuationAndDisclosureEtcEnteredInRegistrationApplication",
+      "node": "KR:decree:010817:20261209#211-1-11",
+      "span": "집합투자재산의 평가 및 공시 등에 관한 사항"
+    },
+    {
+      "field": "ApplicationEntries.profitLossDistributionAndTaxationEnteredInRegistrationApplication",
+      "node": "KR:decree:010817:20261209#211-1",
+      "span": "법 제182조제3항에 따른 등록신청서에는 다음 각 호의 사항을 기재하여야 한다"
+    },
+    {
+      "field": "ApplicationEntries.profitLossDistributionAndTaxationEnteredInRegistrationApplication",
+      "node": "KR:decree:010817:20261209#211-1-12",
+      "span": "손익분배 및 과세에 관한 사항"
+    },
+    {
+      "field": "ApplicationEntries.trusteeDetailsEnteredInRegistrationApplication",
+      "node": "KR:decree:010817:20261209#211-1",
+      "span": "법 제182조제3항에 따른 등록신청서에는 다음 각 호의 사항을 기재하여야 한다"
+    },
+    {
+      "field": "ApplicationEntries.trusteeDetailsEnteredInRegistrationApplication",
+      "node": "KR:decree:010817:20261209#211-1-13",
+      "span": "신탁업자 및 일반사무관리회사(일반사무관리회사가 있는 경우만 해당한다)에 관한 사항"
+    },
+    {
+      "field": "ApplicationEntries.hasGeneralAdministrator",
+      "node": "KR:decree:010817:20261209#211-1-13",
+      "span": "일반사무관리회사가 있는 경우만 해당한다"
+    },
+    {
+      "field": "ApplicationEntries.generalAdministratorDetailsEnteredInRegistrationApplication",
+      "node": "KR:decree:010817:20261209#211-1",
+      "span": "법 제182조제3항에 따른 등록신청서에는 다음 각 호의 사항을 기재하여야 한다"
+    },
+    {
+      "field": "ApplicationEntries.generalAdministratorDetailsEnteredInRegistrationApplication",
+      "node": "KR:decree:010817:20261209#211-1-13",
+      "span": "신탁업자 및 일반사무관리회사(일반사무관리회사가 있는 경우만 해당한다)에 관한 사항"
+    },
+    {
+      "field": "ApplicationEntries.hasArticle42Delegation",
+      "node": "KR:decree:010817:20261209#211-1-14",
+      "span": "법 제42조에 따른 업무위탁에 관한 사항(그 업무위탁이 있는 경우만 해당한다)"
+    },
+    {
+      "field": "ApplicationEntries.article42DelegationDetailsEnteredInRegistrationApplication",
+      "node": "KR:decree:010817:20261209#211-1",
+      "span": "법 제182조제3항에 따른 등록신청서에는 다음 각 호의 사항을 기재하여야 한다"
+    },
+    {
+      "field": "ApplicationEntries.article42DelegationDetailsEnteredInRegistrationApplication",
+      "node": "KR:decree:010817:20261209#211-1-14",
+      "span": "법 제42조에 따른 업무위탁에 관한 사항(그 업무위탁이 있는 경우만 해당한다)"
+    },
+    {
+      "field": "ApplicationEntries.additionalItemsDesignatedByFscNoticeEntered",
+      "node": "KR:decree:010817:20261209#211-1",
+      "span": "법 제182조제3항에 따른 등록신청서에는 다음 각 호의 사항을 기재하여야 한다"
+    },
+    {
+      "field": "ApplicationEntries.additionalItemsDesignatedByFscNoticeEntered",
+      "node": "KR:decree:010817:20261209#211-1-15",
+      "span": "그 밖에 투자자를 보호하기 위하여 필요한 사항으로서 금융위원회가 정하여 고시하는 사항"
+    },
+    {
+      "field": "AttachmentFacts.fundRulesIncludingAnnexesAttachedToRegistrationApplication",
+      "node": "KR:decree:010817:20261209#211-2",
+      "span": "제1항에 따른 등록신청서에는 다음 각 호의 서류를 첨부해야 한다"
+    },
+    {
+      "field": "AttachmentFacts.fundRulesIncludingAnnexesAttachedToRegistrationApplication",
+      "node": "KR:decree:010817:20261209#211-2-1",
+      "span": "집합투자규약(부속서류를 포함한다)"
+    },
+    {
+      "field": "AttachmentFacts.formationCanBeVerifiedByCorporateRegistryCertificate",
+      "node": "KR:decree:010817:20261209#211-2-2",
+      "span": "법인 등기사항증명서로 확인할 수 없는 경우로 한정하며, 투자신탁, 투자합자조합 및 투자익명조합의 경우는 제외한다"
+    },
+    {
+      "field": "AttachmentFacts.documentEquivalentToCorporateRegistryCertificateProvingCorporateFormationAttachedToRegistrationApplication",
+      "node": "KR:decree:010817:20261209#211-2",
+      "span": "제1항에 따른 등록신청서에는 다음 각 호의 서류를 첨부해야 한다"
+    },
+    {
+      "field": "AttachmentFacts.documentEquivalentToCorporateRegistryCertificateProvingCorporateFormationAttachedToRegistrationApplication",
+      "node": "KR:decree:010817:20261209#211-2-2",
+      "span": "법인 등기사항증명서에 준하는 것으로서 법인 설립을 증명할 수 있는 서류(법인 등기사항증명서로 확인할 수 없는 경우로 한정하며, 투자신탁, 투자합자조합 및 투자익명조합의 경우는 제외한다)"
+    },
+    {
+      "field": "AttachmentFacts.proofOfContributionPaymentAttachedToRegistrationApplication",
+      "node": "KR:decree:010817:20261209#211-2",
+      "span": "제1항에 따른 등록신청서에는 다음 각 호의 서류를 첨부해야 한다"
+    },
+    {
+      "field": "AttachmentFacts.proofOfContributionPaymentAttachedToRegistrationApplication",
+      "node": "KR:decree:010817:20261209#211-2-3",
+      "span": "출자금의 납입을 증명할 수 있는 서류(투자신탁인 경우는 제외한다)"
+    },
+    {
+      "field": "AttachmentFacts.managerDelegationContractCopyIncludingAnnexesAttachedToRegistrationApplication",
+      "node": "KR:decree:010817:20261209#211-2",
+      "span": "제1항에 따른 등록신청서에는 다음 각 호의 서류를 첨부해야 한다"
+    },
+    {
+      "field": "AttachmentFacts.managerDelegationContractCopyIncludingAnnexesAttachedToRegistrationApplication",
+      "node": "KR:decree:010817:20261209#211-2-4",
+      "span": "다음 각 목의 자와 체결한 업무위탁계약서(부속서류를 포함한다. 이하 이 호에서 같다)의 사본"
+    },
+    {
+      "field": "AttachmentFacts.managerDelegationContractCopyIncludingAnnexesAttachedToRegistrationApplication",
+      "node": "KR:decree:010817:20261209#211-2-4-1",
+      "span": "집합투자업자(투자신탁 및 투자익명조합인 경우는 제외한다)"
+    },
+    {
+      "field": "AttachmentFacts.trusteeDelegationContractCopyIncludingAnnexesAttachedToRegistrationApplication",
+      "node": "KR:decree:010817:20261209#211-2",
+      "span": "제1항에 따른 등록신청서에는 다음 각 호의 서류를 첨부해야 한다"
+    },
+    {
+      "field": "AttachmentFacts.trusteeDelegationContractCopyIncludingAnnexesAttachedToRegistrationApplication",
+      "node": "KR:decree:010817:20261209#211-2-4",
+      "span": "다음 각 목의 자와 체결한 업무위탁계약서(부속서류를 포함한다. 이하 이 호에서 같다)의 사본"
+    },
+    {
+      "field": "AttachmentFacts.trusteeDelegationContractCopyIncludingAnnexesAttachedToRegistrationApplication",
+      "node": "KR:decree:010817:20261209#211-2-4-2",
+      "span": "신탁업자"
+    },
+    {
+      "field": "AttachmentFacts.sameTrusteeContractCopyIncludingAnnexesAlreadyAttachedAndSubmittedInFiscalYear",
+      "node": "KR:decree:010817:20261209#211-2-4",
+      "span": "다음 각 목의 자와 체결한 업무위탁계약서(부속서류를 포함한다. 이하 이 호에서 같다)의 사본. 다만, 나목 또는 다목의 자와 체결한 업무위탁계약서 사본의 경우에는 해당 사업연도에 같은 내용의 업무위탁계약서 사본을 이미 첨부하여 제출하였으면 그 업무위탁계약서 사본으로 갈음할 수 있다."
+    },
+    {
+      "field": "AttachmentFacts.sameTrusteeContractCopyIncludingAnnexesAlreadyAttachedAndSubmittedInFiscalYear",
+      "node": "KR:decree:010817:20261209#211-2-4-2",
+      "span": "신탁업자"
+    },
+    {
+      "field": "AttachmentFacts.hasGeneralAdministratorDelegationContract",
+      "node": "KR:decree:010817:20261209#211-2-4-3",
+      "span": "일반사무관리회사(그 일반사무관리회사와 업무위탁계약을 체결한 경우만 해당한다)"
+    },
+    {
+      "field": "AttachmentFacts.generalAdministratorDelegationContractCopyIncludingAnnexesAttachedToRegistrationApplication",
+      "node": "KR:decree:010817:20261209#211-2",
+      "span": "제1항에 따른 등록신청서에는 다음 각 호의 서류를 첨부해야 한다"
+    },
+    {
+      "field": "AttachmentFacts.generalAdministratorDelegationContractCopyIncludingAnnexesAttachedToRegistrationApplication",
+      "node": "KR:decree:010817:20261209#211-2-4",
+      "span": "다음 각 목의 자와 체결한 업무위탁계약서(부속서류를 포함한다. 이하 이 호에서 같다)의 사본"
+    },
+    {
+      "field": "AttachmentFacts.generalAdministratorDelegationContractCopyIncludingAnnexesAttachedToRegistrationApplication",
+      "node": "KR:decree:010817:20261209#211-2-4-3",
+      "span": "일반사무관리회사(그 일반사무관리회사와 업무위탁계약을 체결한 경우만 해당한다)"
+    },
+    {
+      "field": "AttachmentFacts.sameAdministratorContractCopyIncludingAnnexesAlreadyAttachedAndSubmittedInFiscalYear",
+      "node": "KR:decree:010817:20261209#211-2-4",
+      "span": "다음 각 목의 자와 체결한 업무위탁계약서(부속서류를 포함한다. 이하 이 호에서 같다)의 사본. 다만, 나목 또는 다목의 자와 체결한 업무위탁계약서 사본의 경우에는 해당 사업연도에 같은 내용의 업무위탁계약서 사본을 이미 첨부하여 제출하였으면 그 업무위탁계약서 사본으로 갈음할 수 있다."
+    },
+    {
+      "field": "AttachmentFacts.sameAdministratorContractCopyIncludingAnnexesAlreadyAttachedAndSubmittedInFiscalYear",
+      "node": "KR:decree:010817:20261209#211-2-4-3",
+      "span": "일반사무관리회사(그 일반사무관리회사와 업무위탁계약을 체결한 경우만 해당한다)"
+    },
+    {
+      "field": "AttachmentFacts.hasArticle42DelegateContract",
+      "node": "KR:decree:010817:20261209#211-2-4-4",
+      "span": "법 제42조에 따른 업무수탁자(그 업무수탁자와 업무위탁계약을 체결한 경우만 해당한다)"
+    },
+    {
+      "field": "AttachmentFacts.article42DelegateContractCopyIncludingAnnexesAttached",
+      "node": "KR:decree:010817:20261209#211-2",
+      "span": "제1항에 따른 등록신청서에는 다음 각 호의 서류를 첨부해야 한다"
+    },
+    {
+      "field": "AttachmentFacts.article42DelegateContractCopyIncludingAnnexesAttached",
+      "node": "KR:decree:010817:20261209#211-2-4",
+      "span": "다음 각 목의 자와 체결한 업무위탁계약서(부속서류를 포함한다. 이하 이 호에서 같다)의 사본"
+    },
+    {
+      "field": "AttachmentFacts.article42DelegateContractCopyIncludingAnnexesAttached",
+      "node": "KR:decree:010817:20261209#211-2-4-4",
+      "span": "법 제42조에 따른 업무수탁자(그 업무수탁자와 업무위탁계약을 체결한 경우만 해당한다)"
+    },
+    {
+      "field": "AttachmentFacts.applicablePlanDocumentUnder209AttachedToRegistrationApplication",
+      "node": "KR:decree:010817:20261209#211-2",
+      "span": "제1항에 따른 등록신청서에는 다음 각 호의 서류를 첨부해야 한다"
+    },
+    {
+      "field": "AttachmentFacts.applicablePlanDocumentUnder209AttachedToRegistrationApplication",
+      "node": "KR:decree:010817:20261209#211-2-5",
+      "span": "제209조제1호가목, 같은 조 제1호의2다목 또는 같은 조 제2호나목에 따른 계획서"
+    },
+    {
+      "field": "AttachmentFacts.additionalDocumentsDesignatedByFscNoticeAttached",
+      "node": "KR:decree:010817:20261209#211-2",
+      "span": "제1항에 따른 등록신청서에는 다음 각 호의 서류를 첨부해야 한다"
+    },
+    {
+      "field": "AttachmentFacts.additionalDocumentsDesignatedByFscNoticeAttached",
+      "node": "KR:decree:010817:20261209#211-2-6",
+      "span": "그 밖에 투자자를 보호하기 위하여 필요한 서류로서 금융위원회가 정하여 고시하는 서류"
+    },
+    {
+      "field": "ChangeApplicationDocuments.changeReasonsAndDetailsEnteredInChangeRegistrationApplicationByFscNoticeMethod",
+      "node": "KR:decree:010817:20261209#211-3",
+      "span": "법 제182조제8항에 따른 변경등록의 신청서에는 금융위원회가 정하여 고시하는 방법에 따라 변경사유 및 변경내용을 기재하여야 하며"
+    },
+    {
+      "field": "ChangeApplicationDocuments.documentsProvingChangeDetailsAttached",
+      "node": "KR:decree:010817:20261209#211-3",
+      "span": "변경결의를 한 집합투자자총회나 이사회의사록 사본, 집합투자규약, 등기부 등본, 주요계약서 사본 등 변경내용을 증명할 수 있는 서류를 첨부하여야 한다"
+    },
+    {
+      "field": "ReviewProcedureFacts.isFsc",
+      "node": "KR:decree:010817:20261209#211-4",
+      "span": "금융위원회"
+    },
+    {
+      "field": "ReviewProcedureFacts.registrationOrChangeRegistrationApplication",
+      "node": "KR:decree:010817:20261209#211-4",
+      "span": "법 제182조제1항에 따른 등록 및 같은 조 제8항에 따른 변경등록의 신청내용"
+    },
+    {
+      "field": "ReviewProcedureFacts.registrationOrChangeRegistrationApplicationContentsFactsVerified",
+      "node": "KR:decree:010817:20261209#211-4",
+      "span": "법 제182조제1항에 따른 등록 및 같은 조 제8항에 따른 변경등록의 신청내용에 관한 사실 여부를 확인하고"
+    },
+    {
+      "field": "ReviewProcedureFacts.registrationOrChangeRegistrationRequirementsReviewed",
+      "node": "KR:decree:010817:20261209#211-4",
+      "span": "그 신청내용이 같은 조 제2항(같은 조 제8항에서 준용하는 경우를 포함한다)의 등록요건 및 변경등록요건을 충족하는지를 검토하여야 한다"
+    }
+  ]
+}

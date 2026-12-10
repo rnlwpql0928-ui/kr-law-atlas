@@ -1,0 +1,156 @@
+{
+  "schema": 2,
+  "lean_file": "LawSlice/KR/Act_010513/Art_175.lean",
+  "namespace": "KR.Act_010513.Art_175",
+  "sources": [
+    {
+      "law_id": "010513",
+      "mst": "289411",
+      "ef_yd": "20261209",
+      "article": "175",
+      "block_sha256": "8aa7381581c4e58cb6500d60c264f7ad5224951d41aa20d0bd218f916c15e1a8"
+    }
+  ],
+  "slots": [
+    {
+      "node": "KR:act:010513:20261209#175-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_175.compensationRequirements"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#175-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_175.limitationExpired",
+        "KR.Act_010513.Art_175.knowledgeLimitation",
+        "KR.Act_010513.Art_175.actLimitation",
+        "KR.Act_010513.Art_175.knowledgeTwoYearsElapsed",
+        "KR.Act_010513.Art_175.actFiveYearsElapsed"
+      ],
+      "reason": ""
+    }
+  ],
+  "definitions": [
+    {
+      "lean_name": "KR.Act_010513.Art_175.CompensationFacts",
+      "nodes": [
+        "KR:act:010513:20261209#175-1"
+      ],
+      "quote": "① 제174조를 위반한 자는 해당 특정증권등의 매매, 그 밖의 거래를 한 자가 그 매매, 그 밖의 거래와 관련하여 입은 손해를 배상할 책임을 진다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_175.compensationRequirements",
+      "nodes": [
+        "KR:act:010513:20261209#175-1"
+      ],
+      "quote": "① 제174조를 위반한 자는 해당 특정증권등의 매매, 그 밖의 거래를 한 자가 그 매매, 그 밖의 거래와 관련하여 입은 손해를 배상할 책임을 진다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_175.knowledgeTwoYearsElapsed",
+      "nodes": [
+        "KR:act:010513:20261209#175-2"
+      ],
+      "quote": "② 제1항에 따른 손해배상청구권은 청구권자가 제174조를 위반한 행위가 있었던 사실을 안 때부터 2년간 또는 그 행위가 있었던 때부터 5년간 이를 행사하지 아니한 경우에는 시효로 인하여 소멸한다. <개정 2018.3.27>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_175.actFiveYearsElapsed",
+      "nodes": [
+        "KR:act:010513:20261209#175-2"
+      ],
+      "quote": "② 제1항에 따른 손해배상청구권은 청구권자가 제174조를 위반한 행위가 있었던 사실을 안 때부터 2년간 또는 그 행위가 있었던 때부터 5년간 이를 행사하지 아니한 경우에는 시효로 인하여 소멸한다. <개정 2018.3.27>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_175.LimitationFacts",
+      "nodes": [
+        "KR:act:010513:20261209#175-2"
+      ],
+      "quote": "② 제1항에 따른 손해배상청구권은 청구권자가 제174조를 위반한 행위가 있었던 사실을 안 때부터 2년간 또는 그 행위가 있었던 때부터 5년간 이를 행사하지 아니한 경우에는 시효로 인하여 소멸한다. <개정 2018.3.27>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_175.knowledgeLimitation",
+      "nodes": [
+        "KR:act:010513:20261209#175-2"
+      ],
+      "quote": "② 제1항에 따른 손해배상청구권은 청구권자가 제174조를 위반한 행위가 있었던 사실을 안 때부터 2년간 또는 그 행위가 있었던 때부터 5년간 이를 행사하지 아니한 경우에는 시효로 인하여 소멸한다. <개정 2018.3.27>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_175.actLimitation",
+      "nodes": [
+        "KR:act:010513:20261209#175-2"
+      ],
+      "quote": "② 제1항에 따른 손해배상청구권은 청구권자가 제174조를 위반한 행위가 있었던 사실을 안 때부터 2년간 또는 그 행위가 있었던 때부터 5년간 이를 행사하지 아니한 경우에는 시효로 인하여 소멸한다. <개정 2018.3.27>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_175.limitationExpired",
+      "nodes": [
+        "KR:act:010513:20261209#175-2"
+      ],
+      "quote": "② 제1항에 따른 손해배상청구권은 청구권자가 제174조를 위반한 행위가 있었던 사실을 안 때부터 2년간 또는 그 행위가 있었던 때부터 5년간 이를 행사하지 아니한 경우에는 시효로 인하여 소멸한다. <개정 2018.3.27>"
+    }
+  ],
+  "assumptions": [
+    {
+      "lean_name": "KR.Act_010513.Art_175.CompensationFacts",
+      "node": "KR:act:010513:20261209#175-1",
+      "what": "제174조 위반 사실, 해당 특정증권등 거래, 손해 발생과 거래 관련성을 각각 입력한다. 위반 사실이나 손해액 자체는 여기서 판정 또는 산정하지 않는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_175.LimitationFacts",
+      "node": "KR:act:010513:20261209#175-2",
+      "what": "두 기간은 각각 제174조 위반 행위가 있었던 사실을 청구권자가 안 때와 그 행위가 있었던 때부터 법정 방식으로 계산한다. 기산점이 있는 경우 knowledgeTwoYearsElapsed 또는 actFiveYearsElapsed의 결과를 입력한다. 각 기간 내 행사하지 않은 사실은 각각 입력한다. 다른 법령에 따른 시효 중단·정지 등의 판단은 이 조 원문에 포함되지 않는다."
+    }
+  ],
+  "numbers_not_from_text": [],
+  "test_inputs": [],
+  "review_queue": [],
+  "field_spans": [
+    {
+      "field": "CompensationFacts.actorViolatedArticle174",
+      "node": "KR:act:010513:20261209#175-1",
+      "span": "제174조를 위반한 자"
+    },
+    {
+      "field": "CompensationFacts.claimantTradedRelevantSpecificSecurities",
+      "node": "KR:act:010513:20261209#175-1",
+      "span": "해당 특정증권등의 매매, 그 밖의 거래를 한 자"
+    },
+    {
+      "field": "CompensationFacts.claimantSufferedLoss",
+      "node": "KR:act:010513:20261209#175-1",
+      "span": "그 매매, 그 밖의 거래와 관련하여 입은 손해"
+    },
+    {
+      "field": "CompensationFacts.lossRelatedToTrade",
+      "node": "KR:act:010513:20261209#175-1",
+      "span": "그 매매, 그 밖의 거래와 관련하여 입은 손해"
+    },
+    {
+      "field": "LimitationFacts.claimUnderParagraphOne",
+      "node": "KR:act:010513:20261209#175-2",
+      "span": "제1항에 따른 손해배상청구권"
+    },
+    {
+      "field": "LimitationFacts.twoYearsSinceKnowledgeElapsed",
+      "node": "KR:act:010513:20261209#175-2",
+      "span": "청구권자가 제174조를 위반한 행위가 있었던 사실을 안 때부터 2년간"
+    },
+    {
+      "field": "LimitationFacts.notExercisedWithinKnowledgePeriod",
+      "node": "KR:act:010513:20261209#175-2",
+      "span": "청구권자가 제174조를 위반한 행위가 있었던 사실을 안 때부터 2년간 또는 그 행위가 있었던 때부터 5년간 이를 행사하지 아니한 경우"
+    },
+    {
+      "field": "LimitationFacts.fiveYearsSinceActElapsed",
+      "node": "KR:act:010513:20261209#175-2",
+      "span": "그 행위가 있었던 때부터 5년간"
+    },
+    {
+      "field": "LimitationFacts.notExercisedWithinActPeriod",
+      "node": "KR:act:010513:20261209#175-2",
+      "span": "청구권자가 제174조를 위반한 행위가 있었던 사실을 안 때부터 2년간 또는 그 행위가 있었던 때부터 5년간 이를 행사하지 아니한 경우"
+    }
+  ]
+}

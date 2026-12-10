@@ -1,0 +1,284 @@
+{
+  "schema": 2,
+  "lean_file": "LawSlice/KR/Act_010513/Art_178.lean",
+  "namespace": "KR.Act_010513.Art_178",
+  "sources": [
+    {
+      "law_id": "010513",
+      "mst": "289411",
+      "ef_yd": "20261209",
+      "article": "178",
+      "block_sha256": "04995b430d7f43b34b9c09b634b3032cd18dbceabc2067b11863db10c117cfda"
+    }
+  ],
+  "slots": [
+    {
+      "node": "KR:act:010513:20261209#178-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_178.coveredTrade",
+        "KR.Act_010513.Art_178.paragraphOneRequirements"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#178-1-1",
+      "status": "open_predicate",
+      "lean": [
+        "KR.Act_010513.Art_178.FraudulentMeansFacts",
+        "KR.Act_010513.Art_178.item1Conduct"
+      ],
+      "reason": "「부정한」 수단ㆍ계획ㆍ기교의 판단 기준은 원문에 정해져 있지 않아 각 해당 여부를 입력받음."
+    },
+    {
+      "node": "KR:act:010513:20261209#178-1-2",
+      "status": "open_predicate",
+      "lean": [
+        "KR.Act_010513.Art_178.MisstatementFacts",
+        "KR.Act_010513.Art_178.item2Conduct"
+      ],
+      "reason": "「중요사항」 및 오해 방지를 위하여 필요한 기재ㆍ표시인지의 판단 기준은 정해져 있지 않아 입력받음."
+    },
+    {
+      "node": "KR:act:010513:20261209#178-1-3",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_178.FalseQuoteFacts",
+        "KR.Act_010513.Art_178.item3Conduct"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#178-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_178.ParagraphTwoFacts",
+        "KR.Act_010513.Art_178.paragraphTwoRequirements"
+      ],
+      "reason": ""
+    }
+  ],
+  "definitions": [
+    {
+      "lean_name": "KR.Act_010513.Art_178.TradeFacts",
+      "nodes": [
+        "KR:act:010513:20261209#178-1",
+        "KR:act:010513:20261209#178-1-3",
+        "KR:act:010513:20261209#178-2"
+      ],
+      "quote": "① 누구든지 금융투자상품의 매매(증권의 경우 모집ㆍ사모ㆍ매출을 포함한다. 이하 이 조 및 제179조에서 같다), 그 밖의 거래와 관련하여 다음 각 호의 어느 하나에 해당하는 행위를 하여서는 아니 된다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178.coveredTrade",
+      "nodes": [
+        "KR:act:010513:20261209#178-1",
+        "KR:act:010513:20261209#178-1-3",
+        "KR:act:010513:20261209#178-2"
+      ],
+      "quote": "① 누구든지 금융투자상품의 매매(증권의 경우 모집ㆍ사모ㆍ매출을 포함한다. 이하 이 조 및 제179조에서 같다), 그 밖의 거래와 관련하여 다음 각 호의 어느 하나에 해당하는 행위를 하여서는 아니 된다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178.FraudulentMeansFacts",
+      "nodes": [
+        "KR:act:010513:20261209#178-1-1"
+      ],
+      "quote": "1. 부정한 수단, 계획 또는 기교를 사용하는 행위"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178.item1Conduct",
+      "nodes": [
+        "KR:act:010513:20261209#178-1-1"
+      ],
+      "quote": "1. 부정한 수단, 계획 또는 기교를 사용하는 행위"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178.MisstatementFacts",
+      "nodes": [
+        "KR:act:010513:20261209#178-1-2"
+      ],
+      "quote": "2. 중요사항에 관하여 거짓의 기재 또는 표시를 하거나 타인에게 오해를 유발시키지 아니하기 위하여 필요한 중요사항의 기재 또는 표시가 누락된 문서, 그 밖의 기재 또는 표시를 사용하여 금전, 그 밖의 재산상의 이익을 얻고자 하는 행위"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178.item2Conduct",
+      "nodes": [
+        "KR:act:010513:20261209#178-1-2"
+      ],
+      "quote": "2. 중요사항에 관하여 거짓의 기재 또는 표시를 하거나 타인에게 오해를 유발시키지 아니하기 위하여 필요한 중요사항의 기재 또는 표시가 누락된 문서, 그 밖의 기재 또는 표시를 사용하여 금전, 그 밖의 재산상의 이익을 얻고자 하는 행위"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178.FalseQuoteFacts",
+      "nodes": [
+        "KR:act:010513:20261209#178-1-3"
+      ],
+      "quote": "3. 금융투자상품의 매매, 그 밖의 거래를 유인할 목적으로 거짓의 시세를 이용하는 행위"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178.item3Conduct",
+      "nodes": [
+        "KR:act:010513:20261209#178-1-3"
+      ],
+      "quote": "3. 금융투자상품의 매매, 그 밖의 거래를 유인할 목적으로 거짓의 시세를 이용하는 행위"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178.paragraphOneRequirements",
+      "nodes": [
+        "KR:act:010513:20261209#178-1",
+        "KR:act:010513:20261209#178-1-1",
+        "KR:act:010513:20261209#178-1-2",
+        "KR:act:010513:20261209#178-1-3"
+      ],
+      "quote": "① 누구든지 금융투자상품의 매매(증권의 경우 모집ㆍ사모ㆍ매출을 포함한다. 이하 이 조 및 제179조에서 같다), 그 밖의 거래와 관련하여 다음 각 호의 어느 하나에 해당하는 행위를 하여서는 아니 된다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178.ParagraphTwoFacts",
+      "nodes": [
+        "KR:act:010513:20261209#178-2"
+      ],
+      "quote": "② 누구든지 금융투자상품의 매매, 그 밖의 거래를 할 목적이나 그 시세의 변동을 도모할 목적으로 풍문의 유포, 위계(僞計)의 사용, 폭행 또는 협박을 하여서는 아니 된다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178.paragraphTwoRequirements",
+      "nodes": [
+        "KR:act:010513:20261209#178-2"
+      ],
+      "quote": "② 누구든지 금융투자상품의 매매, 그 밖의 거래를 할 목적이나 그 시세의 변동을 도모할 목적으로 풍문의 유포, 위계(僞計)의 사용, 폭행 또는 협박을 하여서는 아니 된다."
+    }
+  ],
+  "assumptions": [
+    {
+      "lean_name": "KR.Act_010513.Art_178.item2Conduct",
+      "node": "KR:act:010513:20261209#178-1-2",
+      "what": "「거짓의 기재 또는 표시를 하거나 … 누락된 문서, 그 밖의 기재 또는 표시를 사용하여」를 사용 대상의 거짓 기재ㆍ표시 또는 필요한 기재ㆍ표시 누락으로 읽고, 사용과 재산상 이익 목적을 양쪽에 공통 적용함."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178.item3Conduct",
+      "node": "KR:act:010513:20261209#178-1-3",
+      "what": "목적 입력의 매매 범위에는 제1항 괄호의 증권 모집ㆍ사모ㆍ매출을 포함하며, 유인 대상 거래의 종류와 목적 판단은 입력으로 받음."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_178.paragraphTwoRequirements",
+      "node": "KR:act:010513:20261209#178-2",
+      "what": "거래 목적 입력은 제1항에서 정의한 매매 범위(증권 모집ㆍ사모ㆍ매출 포함)의 거래 목적을 뜻함."
+    }
+  ],
+  "numbers_not_from_text": [],
+  "review_queue": [],
+  "test_inputs": [],
+  "field_spans": [
+    {
+      "field": "TradeFacts.financialInvestmentProductSaleOrPurchase",
+      "node": "KR:act:010513:20261209#178-1",
+      "span": "금융투자상품의 매매(증권의 경우 모집ㆍ사모ㆍ매출을 포함한다. 이하 이 조 및 제179조에서 같다)"
+    },
+    {
+      "field": "TradeFacts.otherFinancialInvestmentProductTransaction",
+      "node": "KR:act:010513:20261209#178-1",
+      "span": "금융투자상품의 매매(증권의 경우 모집ㆍ사모ㆍ매출을 포함한다. 이하 이 조 및 제179조에서 같다), 그 밖의 거래"
+    },
+    {
+      "field": "TradeFacts.securityPublicOffering",
+      "node": "KR:act:010513:20261209#178-1",
+      "span": "증권의 경우 모집ㆍ사모ㆍ매출을 포함한다. 이하 이 조 및 제179조에서 같다"
+    },
+    {
+      "field": "TradeFacts.securityPrivatePlacement",
+      "node": "KR:act:010513:20261209#178-1",
+      "span": "증권의 경우 모집ㆍ사모ㆍ매출을 포함한다. 이하 이 조 및 제179조에서 같다"
+    },
+    {
+      "field": "TradeFacts.securitySaleOffering",
+      "node": "KR:act:010513:20261209#178-1",
+      "span": "증권의 경우 모집ㆍ사모ㆍ매출을 포함한다. 이하 이 조 및 제179조에서 같다"
+    },
+    {
+      "field": "FraudulentMeansFacts.usesFraudulentMeans",
+      "node": "KR:act:010513:20261209#178-1-1",
+      "span": "부정한 수단, 계획 또는 기교를 사용하는 행위"
+    },
+    {
+      "field": "FraudulentMeansFacts.usesFraudulentPlan",
+      "node": "KR:act:010513:20261209#178-1-1",
+      "span": "부정한 수단, 계획 또는 기교를 사용하는 행위"
+    },
+    {
+      "field": "FraudulentMeansFacts.usesFraudulentDevice",
+      "node": "KR:act:010513:20261209#178-1-1",
+      "span": "부정한 수단, 계획 또는 기교를 사용하는 행위"
+    },
+    {
+      "field": "MisstatementFacts.falseStatementOrMarkingOnMaterialMatter",
+      "node": "KR:act:010513:20261209#178-1-2",
+      "span": "중요사항에 관하여 거짓의 기재 또는 표시"
+    },
+    {
+      "field": "MisstatementFacts.omittedMaterialStatementOrMarkingNeededToAvoidMisleadingAnother",
+      "node": "KR:act:010513:20261209#178-1-2",
+      "span": "타인에게 오해를 유발시키지 아니하기 위하여 필요한 중요사항의 기재 또는 표시가 누락된 문서, 그 밖의 기재 또는 표시"
+    },
+    {
+      "field": "MisstatementFacts.usesDocumentOrOtherStatementOrMarking",
+      "node": "KR:act:010513:20261209#178-1-2",
+      "span": "중요사항에 관하여 거짓의 기재 또는 표시를 하거나 타인에게 오해를 유발시키지 아니하기 위하여 필요한 중요사항의 기재 또는 표시가 누락된 문서, 그 밖의 기재 또는 표시를 사용하여"
+    },
+    {
+      "field": "MisstatementFacts.purposeOfMonetaryGain",
+      "node": "KR:act:010513:20261209#178-1-2",
+      "span": "금전, 그 밖의 재산상의 이익을 얻고자 하는 행위"
+    },
+    {
+      "field": "MisstatementFacts.purposeOfOtherPropertyGain",
+      "node": "KR:act:010513:20261209#178-1-2",
+      "span": "금전, 그 밖의 재산상의 이익을 얻고자 하는 행위"
+    },
+    {
+      "field": "FalseQuoteFacts.purposeToInduceCoveredTrade",
+      "node": "KR:act:010513:20261209#178-1",
+      "span": "증권의 경우 모집ㆍ사모ㆍ매출을 포함한다. 이하 이 조 및 제179조에서 같다"
+    },
+    {
+      "field": "FalseQuoteFacts.purposeToInduceCoveredTrade",
+      "node": "KR:act:010513:20261209#178-1-3",
+      "span": "금융투자상품의 매매, 그 밖의 거래를 유인할 목적으로"
+    },
+    {
+      "field": "FalseQuoteFacts.usesFalseMarketQuote",
+      "node": "KR:act:010513:20261209#178-1-3",
+      "span": "거짓의 시세를 이용하는 행위"
+    },
+    {
+      "field": "ParagraphTwoFacts.purposeToMakeCoveredTrade",
+      "node": "KR:act:010513:20261209#178-1",
+      "span": "증권의 경우 모집ㆍ사모ㆍ매출을 포함한다. 이하 이 조 및 제179조에서 같다"
+    },
+    {
+      "field": "ParagraphTwoFacts.purposeToMakeCoveredTrade",
+      "node": "KR:act:010513:20261209#178-2",
+      "span": "금융투자상품의 매매, 그 밖의 거래를 할 목적"
+    },
+    {
+      "field": "ParagraphTwoFacts.purposeToChangeMarketQuoteOfFinancialInvestmentProduct",
+      "node": "KR:act:010513:20261209#178-2",
+      "span": "금융투자상품의 매매, 그 밖의 거래를 할 목적이나 그 시세의 변동을 도모할 목적으로"
+    },
+    {
+      "field": "ParagraphTwoFacts.spreadsRumor",
+      "node": "KR:act:010513:20261209#178-2",
+      "span": "풍문의 유포"
+    },
+    {
+      "field": "ParagraphTwoFacts.usesDeceptiveScheme",
+      "node": "KR:act:010513:20261209#178-2",
+      "span": "위계(僞計)의 사용"
+    },
+    {
+      "field": "ParagraphTwoFacts.usesViolence",
+      "node": "KR:act:010513:20261209#178-2",
+      "span": "폭행"
+    },
+    {
+      "field": "ParagraphTwoFacts.makesThreat",
+      "node": "KR:act:010513:20261209#178-2",
+      "span": "협박"
+    }
+  ]
+}

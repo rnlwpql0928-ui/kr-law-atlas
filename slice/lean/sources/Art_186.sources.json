@@ -1,0 +1,328 @@
+{
+  "schema": 2,
+  "lean_file": "LawSlice/KR/Act_010513/Art_186.lean",
+  "namespace": "KR.Act_010513.Art_186",
+  "sources": [
+    {
+      "law_id": "010513",
+      "mst": "289411",
+      "ef_yd": "20261209",
+      "article": "186",
+      "block_sha256": "2f2513875bb40a39b6c4e1cc5371bb0e3a984f8176990d8c0f520aff793b2f1a"
+    },
+    {
+      "law_id": "010817",
+      "mst": "292487",
+      "ef_yd": "20261209",
+      "article": "213",
+      "block_sha256": "2ce217c777e294f6ccbe3c5f0ff4389495972f66bd27f4c6c692b776d42c1cd9"
+    }
+  ],
+  "slots": [
+    {
+      "node": "KR:act:010513:20261209#186-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_186.acquisitionException",
+        "KR.Act_010513.Art_186.ownSecurityRestrictionSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#186-1-1",
+      "status": "open_predicate",
+      "lean": [
+        "KR.Act_010513.Art_186.OwnSecurityFacts",
+        "KR.Act_010513.Art_186.acquisitionException",
+        "KR.Act_010513.Art_186.disposalDutyRequired",
+        "KR.Act_010513.Art_186.disposalDutySatisfied"
+      ],
+      "reason": "담보권 실행 등 권리 행사에 필요한지에 대한 판단 기준은 별도로 정하지 않고 입력받음."
+    },
+    {
+      "node": "KR:act:010513:20261209#186-1-2",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_186.OwnSecurityFacts",
+        "KR.Act_010513.Art_186.acquisitionException"
+      ],
+      "reason": "제235조에 따른 환매인지 입력."
+    },
+    {
+      "node": "KR:act:010513:20261209#186-1-3",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_186.OwnSecurityFacts",
+        "KR.Act_010513.Art_186.acquisitionException"
+      ],
+      "reason": "제201조제4항에 따른 주식 매수인지 입력."
+    },
+    {
+      "node": "KR:act:010513:20261209#186-2",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_186.IncorporatedDutyFacts",
+        "KR.Act_010513.Art_186.incorporatedDutiesSatisfied"
+      ],
+      "reason": "준용 조문별 주체 치환 후 충족 여부를 외부 입력받음. 준용 조문의 본문은 현재 묶음 범위 밖."
+    },
+    {
+      "node": "KR:decree:010817:20261209#213-0",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_186.disposalWithinOneMonth",
+        "KR.Act_010513.Art_186.decreeDisposalRequirements"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#213-0-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_186.decreeDisposalRequirements"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#213-0-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_186.decreeDisposalRequirements"
+      ],
+      "reason": ""
+    }
+  ],
+  "definitions": [
+    {
+      "lean_name": "KR.Act_010513.Art_186.OwnSecurityFacts",
+      "nodes": [
+        "KR:act:010513:20261209#186-1",
+        "KR:act:010513:20261209#186-1-1",
+        "KR:act:010513:20261209#186-1-2",
+        "KR:act:010513:20261209#186-1-3"
+      ],
+      "quote": "① 투자회사등은 자기의 계산으로 자기가 발행한 집합투자증권을 취득하거나 질권의 목적으로 받지 못한다. 다만, 다음 각 호의 어느 하나에 해당하는 경우에는 자기의 계산으로 자기가 발행한 집합투자증권을 취득할 수 있다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_186.acquisitionException",
+      "nodes": [
+        "KR:act:010513:20261209#186-1",
+        "KR:act:010513:20261209#186-1-1",
+        "KR:act:010513:20261209#186-1-2",
+        "KR:act:010513:20261209#186-1-3"
+      ],
+      "quote": "① 투자회사등은 자기의 계산으로 자기가 발행한 집합투자증권을 취득하거나 질권의 목적으로 받지 못한다. 다만, 다음 각 호의 어느 하나에 해당하는 경우에는 자기의 계산으로 자기가 발행한 집합투자증권을 취득할 수 있다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_186.ownSecurityRestrictionSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#186-1"
+      ],
+      "quote": "① 투자회사등은 자기의 계산으로 자기가 발행한 집합투자증권을 취득하거나 질권의 목적으로 받지 못한다. 다만, 다음 각 호의 어느 하나에 해당하는 경우에는 자기의 계산으로 자기가 발행한 집합투자증권을 취득할 수 있다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_186.disposalWithinOneMonth",
+      "nodes": [
+        "KR:decree:010817:20261209#213-0"
+      ],
+      "quote": "투자회사등은 법 제186조제1항제1호 전단에 따라 취득한 자기집합투자증권을 취득일부터 1개월 이내에 다음 각 호의 어느 하나에 해당하는 방법으로 처분하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_186.DisposalFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#213-0-1",
+        "KR:decree:010817:20261209#213-0-2"
+      ],
+      "quote": "1. 소각"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_186.decreeDisposalRequirements",
+      "nodes": [
+        "KR:decree:010817:20261209#213-0",
+        "KR:decree:010817:20261209#213-0-1",
+        "KR:decree:010817:20261209#213-0-2"
+      ],
+      "quote": "투자회사등은 법 제186조제1항제1호 전단에 따라 취득한 자기집합투자증권을 취득일부터 1개월 이내에 다음 각 호의 어느 하나에 해당하는 방법으로 처분하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_186.disposalDutyRequired",
+      "nodes": [
+        "KR:act:010513:20261209#186-1-1"
+      ],
+      "quote": "1. 담보권의 실행 등 권리 행사에 필요한 경우. 이 경우 취득한 집합투자증권은 대통령령으로 정하는 방법에 따라 처분하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_186.disposalDutySatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#186-1-1"
+      ],
+      "quote": "1. 담보권의 실행 등 권리 행사에 필요한 경우. 이 경우 취득한 집합투자증권은 대통령령으로 정하는 방법에 따라 처분하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_186.IncorporatedDutyFacts",
+      "nodes": [
+        "KR:act:010513:20261209#186-2"
+      ],
+      "quote": "② 제87조 및 제89조부터 제92조까지의 규정은 투자회사등에 준용한다. 이 경우 제87조 중 \"집합투자업자(투자신탁이나 투자익명조합의 집합투자업자에 한한다. 이하 이 조에서 같다)는\"은 \"투자회사등(투자회사등이 의결권 행사를 집합투자업자에게 위탁한 경우에는 집합투자업자를 말한다. 이하 이 조에서 같다)은\"으로, \"집합투자업자\"는 각각 \"투자회사등\"으로 보고, 제89조제1항 중 \"투자신탁이나 투자익명조합의 집합투자업자는\"은 \"투자회사등은\"으로 보며, 제90조 및 제92조 중 \"집합투자업자(투자신탁이나 투자익명조합의 집합투자업자에 한한다. 이하 이 조에서 같다)는\" 및 \"집합투자업자는\"은 각각 \"투자회사등은\"으로 보고, 제91조 중 \"집합투자업자(투자신탁이나 투자익명조합의 집합투자업자에 한하며, 해당 집합투자증권을 판매한 투자매매업자 및 투자중개업자를 포함한다. 이하 이 조에서 같다)는\"은 \"투자회사등(해당 집합투자증권을 판매한 투자매매업자 및 투자중개업자를 포함한다. 이하 이 조에서 같다)은\"으로, \"집합투자업자\"는 각각 \"투자회사등\"으로 본다. <개정 2009.2.3>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_186.incorporatedDutiesSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#186-2"
+      ],
+      "quote": "② 제87조 및 제89조부터 제92조까지의 규정은 투자회사등에 준용한다. 이 경우 제87조 중 \"집합투자업자(투자신탁이나 투자익명조합의 집합투자업자에 한한다. 이하 이 조에서 같다)는\"은 \"투자회사등(투자회사등이 의결권 행사를 집합투자업자에게 위탁한 경우에는 집합투자업자를 말한다. 이하 이 조에서 같다)은\"으로, \"집합투자업자\"는 각각 \"투자회사등\"으로 보고, 제89조제1항 중 \"투자신탁이나 투자익명조합의 집합투자업자는\"은 \"투자회사등은\"으로 보며, 제90조 및 제92조 중 \"집합투자업자(투자신탁이나 투자익명조합의 집합투자업자에 한한다. 이하 이 조에서 같다)는\" 및 \"집합투자업자는\"은 각각 \"투자회사등은\"으로 보고, 제91조 중 \"집합투자업자(투자신탁이나 투자익명조합의 집합투자업자에 한하며, 해당 집합투자증권을 판매한 투자매매업자 및 투자중개업자를 포함한다. 이하 이 조에서 같다)는\"은 \"투자회사등(해당 집합투자증권을 판매한 투자매매업자 및 투자중개업자를 포함한다. 이하 이 조에서 같다)은\"으로, \"집합투자업자\"는 각각 \"투자회사등\"으로 본다. <개정 2009.2.3>"
+    }
+  ],
+  "assumptions": [
+    {
+      "lean_name": "KR.Act_010513.Art_186.ownSecurityRestrictionSatisfied",
+      "node": "KR:act:010513:20261209#186-1",
+      "what": "단서의 허용 범위는 취득에 한정하여 질권 목적으로 받는 행위는 별도로 금지 조건을 유지함."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_186.disposalDutyRequired",
+      "node": "KR:act:010513:20261209#186-1-1",
+      "what": "제1호 전단에 따른 자기증권 취득에 처분의무를 연결함."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_186.disposalWithinOneMonth",
+      "node": "KR:decree:010817:20261209#213-0",
+      "what": "취득일부터의 기간 계산은 올림 달력 개월 수 또는 기간 충족 여부를 입력받음."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_186.incorporatedDutiesSatisfied",
+      "node": "KR:act:010513:20261209#186-2",
+      "what": "제87조의 주체 치환과 의결권 위탁 시 집합투자업자, 제91조의 판매업자 포함 및 일반 참조 치환을 구분하여 준용 결과를 외부 입력받음."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_186.IncorporatedDutyFacts",
+      "node": "KR:act:010513:20261209#186-2",
+      "what": "제91조를 준용할 때 바꿔 읽는 「해당 집합투자증권을 판매한 투자매매업자 및 투자중개업자」를 입력 칸 이름(…IncludingDealerAndBrokerThatSoldThoseFundSecurities…)에 담았다."
+    }
+  ],
+  "numbers_not_from_text": [],
+  "review_queue": [],
+  "test_inputs": [],
+  "field_spans": [
+    {
+      "field": "OwnSecurityFacts.investmentCompanyEtc",
+      "node": "KR:act:010513:20261209#186-1",
+      "span": "투자회사등"
+    },
+    {
+      "field": "OwnSecurityFacts.forOwnAccount",
+      "node": "KR:act:010513:20261209#186-1",
+      "span": "자기의 계산으로"
+    },
+    {
+      "field": "OwnSecurityFacts.fundSecuritiesIssuedByItself",
+      "node": "KR:act:010513:20261209#186-1",
+      "span": "자기가 발행한 집합투자증권"
+    },
+    {
+      "field": "OwnSecurityFacts.acquires",
+      "node": "KR:act:010513:20261209#186-1",
+      "span": "자기의 계산으로 자기가 발행한 집합투자증권을 취득하거나 질권의 목적으로 받지 못한다"
+    },
+    {
+      "field": "OwnSecurityFacts.receivesForPurposeOfPledge",
+      "node": "KR:act:010513:20261209#186-1",
+      "span": "자기의 계산으로 자기가 발행한 집합투자증권을 취득하거나 질권의 목적으로 받지 못한다"
+    },
+    {
+      "field": "OwnSecurityFacts.necessaryForExerciseOfRightSuchAsEnforcingSecurityRight",
+      "node": "KR:act:010513:20261209#186-1-1",
+      "span": "담보권의 실행 등 권리 행사에 필요한 경우"
+    },
+    {
+      "field": "OwnSecurityFacts.redemptionOfItsFundSecuritiesUnderArticle235",
+      "node": "KR:act:010513:20261209#186-1-2",
+      "span": "제235조에 따라 투자회사등의 집합투자증권을 환매하는 경우"
+    },
+    {
+      "field": "OwnSecurityFacts.purchaseOfSharesUnderArticle201Para4",
+      "node": "KR:act:010513:20261209#186-1-3",
+      "span": "제201조제4항에 따라 주식을 매수하는 경우"
+    },
+    {
+      "field": "DisposalFacts.cancelledOwnFundSecuritiesAcquiredAsNecessaryForExerciseOfRight",
+      "node": "KR:decree:010817:20261209#213-0",
+      "span": "법 제186조제1항제1호 전단에 따라 취득한 자기집합투자증권"
+    },
+    {
+      "field": "DisposalFacts.cancelledOwnFundSecuritiesAcquiredAsNecessaryForExerciseOfRight",
+      "node": "KR:decree:010817:20261209#213-0-1",
+      "span": "소각"
+    },
+    {
+      "field": "DisposalFacts.soldOwnFundSecuritiesAcquiredAsNecessaryForExerciseOfRightThroughInvestmentDealer",
+      "node": "KR:decree:010817:20261209#213-0",
+      "span": "법 제186조제1항제1호 전단에 따라 취득한 자기집합투자증권"
+    },
+    {
+      "field": "DisposalFacts.soldOwnFundSecuritiesAcquiredAsNecessaryForExerciseOfRightThroughInvestmentDealer",
+      "node": "KR:decree:010817:20261209#213-0-2",
+      "span": "투자매매업자 또는 투자중개업자를 통한 매도"
+    },
+    {
+      "field": "DisposalFacts.soldOwnFundSecuritiesAcquiredAsNecessaryForExerciseOfRightThroughInvestmentBroker",
+      "node": "KR:decree:010817:20261209#213-0",
+      "span": "법 제186조제1항제1호 전단에 따라 취득한 자기집합투자증권"
+    },
+    {
+      "field": "DisposalFacts.soldOwnFundSecuritiesAcquiredAsNecessaryForExerciseOfRightThroughInvestmentBroker",
+      "node": "KR:decree:010817:20261209#213-0-2",
+      "span": "투자매매업자 또는 투자중개업자를 통한 매도"
+    },
+    {
+      "field": "DisposalFacts.disposedWithinOneMonthOfAcquisitionUnderArticle186Para1Item1FirstSentence",
+      "node": "KR:decree:010817:20261209#213-0",
+      "span": "법 제186조제1항제1호 전단에 따라 취득한 자기집합투자증권을 취득일부터 1개월 이내에 다음 각 호의 어느 하나에 해당하는 방법으로 처분하여야 한다"
+    },
+    {
+      "field": "IncorporatedDutyFacts.investmentCompanyEtc",
+      "node": "KR:act:010513:20261209#186-2",
+      "span": "투자회사등"
+    },
+    {
+      "field": "IncorporatedDutyFacts.votingRightsEntrustedToFundManager",
+      "node": "KR:act:010513:20261209#186-2",
+      "span": "투자회사등이 의결권 행사를 집합투자업자에게 위탁한 경우"
+    },
+    {
+      "field": "IncorporatedDutyFacts.article87AppliedWithInvestmentCompanyEtcAsPrimarySubjectAndGenericReference",
+      "node": "KR:act:010513:20261209#186-2",
+      "span": "제87조 및 제89조부터 제92조까지의 규정은 투자회사등에 준용한다. 이 경우 제87조 중 \"집합투자업자(투자신탁이나 투자익명조합의 집합투자업자에 한한다. 이하 이 조에서 같다)는\"은 \"투자회사등(투자회사등이 의결권 행사를 집합투자업자에게 위탁한 경우에는 집합투자업자를 말한다. 이하 이 조에서 같다)은\"으로, \"집합투자업자\"는 각각 \"투자회사등\"으로 보고"
+    },
+    {
+      "field": "IncorporatedDutyFacts.article87AppliedWithEntrustedManagerAsPrimarySubjectAndInvestmentCompanyEtcAsGenericReference",
+      "node": "KR:act:010513:20261209#186-2",
+      "span": "제87조 및 제89조부터 제92조까지의 규정은 투자회사등에 준용한다. 이 경우 제87조 중 \"집합투자업자(투자신탁이나 투자익명조합의 집합투자업자에 한한다. 이하 이 조에서 같다)는\"은 \"투자회사등(투자회사등이 의결권 행사를 집합투자업자에게 위탁한 경우에는 집합투자업자를 말한다. 이하 이 조에서 같다)은\"으로, \"집합투자업자\"는 각각 \"투자회사등\"으로 보고"
+    },
+    {
+      "field": "IncorporatedDutyFacts.article89Para1AppliedToInvestmentCompanyEtc",
+      "node": "KR:act:010513:20261209#186-2",
+      "span": "제89조제1항 중 \"투자신탁이나 투자익명조합의 집합투자업자는\"은 \"투자회사등은\"으로 보며"
+    },
+    {
+      "field": "IncorporatedDutyFacts.article89OtherParagraphsAppliedToInvestmentCompanyEtc",
+      "node": "KR:act:010513:20261209#186-2",
+      "span": "제87조 및 제89조부터 제92조까지의 규정은 투자회사등에 준용한다"
+    },
+    {
+      "field": "IncorporatedDutyFacts.article90AppliedToInvestmentCompanyEtc",
+      "node": "KR:act:010513:20261209#186-2",
+      "span": "제90조 및 제92조 중 \"집합투자업자(투자신탁이나 투자익명조합의 집합투자업자에 한한다. 이하 이 조에서 같다)는\" 및 \"집합투자업자는\"은 각각 \"투자회사등은\"으로 보고"
+    },
+    {
+      "field": "IncorporatedDutyFacts.article91AppliedToInvestmentCompanyEtcIncludingDealerAndBrokerThatSoldThoseFundSecuritiesAndCompanyAsGenericReference",
+      "node": "KR:act:010513:20261209#186-2",
+      "span": "제91조 중 \"집합투자업자(투자신탁이나 투자익명조합의 집합투자업자에 한하며, 해당 집합투자증권을 판매한 투자매매업자 및 투자중개업자를 포함한다. 이하 이 조에서 같다)는\"은 \"투자회사등(해당 집합투자증권을 판매한 투자매매업자 및 투자중개업자를 포함한다. 이하 이 조에서 같다)은\"으로, \"집합투자업자\"는 각각 \"투자회사등\"으로 본다"
+    },
+    {
+      "field": "IncorporatedDutyFacts.article92AppliedToInvestmentCompanyEtc",
+      "node": "KR:act:010513:20261209#186-2",
+      "span": "제90조 및 제92조 중 \"집합투자업자(투자신탁이나 투자익명조합의 집합투자업자에 한한다. 이하 이 조에서 같다)는\" 및 \"집합투자업자는\"은 각각 \"투자회사등은\"으로 보고"
+    }
+  ]
+}

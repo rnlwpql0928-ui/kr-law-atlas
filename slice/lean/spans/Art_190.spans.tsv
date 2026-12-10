@@ -1,0 +1,50 @@
+field	node	span
+MeetingConveningRequestFacts.requesterTrusteeKeepingAndManagingInvestmentTrustProperty	KR:act:010513:20261209#190-3	투자신탁재산을 보관ㆍ관리하는 신탁업자
+MeetingConveningRequestFacts.requesterBeneficiaryOwningAtLeastFivePercentOfTotalIssuedBeneficiaryCertificateUnits	KR:act:010513:20261209#190-3	발행된 수익증권의 총좌수의 100분의 5 이상을 소유한 수익자
+MeetingConveningRequestFacts.writtenStatementOfMeetingPurposeAndReasonForConveningSubmitted	KR:act:010513:20261209#190-3	수익자총회의 목적과 소집의 이유를 기재한 서면을 제출하여
+MeetingConveningRequestFacts.requestToEstablishingManagerToConveneBeneficiaryMeeting	KR:act:010513:20261209#190-3	수익자총회의 소집을 그 집합투자업자에 요청하는 경우
+FallbackMeetingConveningFacts.managerFailedToTakeProceduresToConveneBeneficiaryMeeting	KR:act:010513:20261209#190-3	집합투자업자가 정당한 사유 없이 수익자총회를 소집하기 위한 절차를 거치지 아니하는 경우
+FallbackMeetingConveningFacts.managerHasJustifiableReasonForNotTakingProceduresToConveneBeneficiaryMeeting	KR:act:010513:20261209#190-3	집합투자업자가 정당한 사유 없이 수익자총회를 소집하기 위한 절차를 거치지 아니하는 경우
+FallbackMeetingConveningFacts.requestingTrusteeOrFivePercentBeneficiaryObtainedFscApproval	KR:act:010513:20261209#190-3	그 신탁업자 또는 발행된 수익증권총좌수의 100분의 5 이상을 소유한 수익자는 금융위원회의 승인을 받아
+MeetingResolutionFacts.matterPrescribedInAct	KR:act:010513:20261209#190-1	이 법 또는 신탁계약에서 정한 사항에 대하여만 결의할 수 있다
+MeetingResolutionFacts.matterPrescribedInTrustContract	KR:act:010513:20261209#190-5	이 법에서 정한 수익자총회의 결의사항 외에 신탁계약으로 정한 수익자총회의 결의사항
+MeetingResolutionFacts.matterPrescribedInTrustContract	KR:act:010513:20261209#190-1	이 법 또는 신탁계약에서 정한 사항에 대하여만 결의할 수 있다
+MeetingResolutionFacts.affirmativeVotesMajorityOfAttendingBeneficiariesVotingRights	KR:act:010513:20261209#190-5	출석한 수익자의 의결권의 과반수
+Rule20PublishedContentFacts.allRequiredContentOmittedFromMaterialAlreadyPublishedInOfficialGazetteNewspaperEtc	KR:rule:010820:20261020#20-2	제1항 각 호의 사항 중 이미 관보ㆍ신문 등에 공고된 내용
+Rule20PublishedContentFacts.namesAndDatesOfOfficialGazetteNewspaperEtcForAllSuchOmittedContentIndicatedInMaterial	KR:rule:010820:20261020#20-2	공고된 관보ㆍ신문의 명칭과 일자를 자료에 표기하는 방법
+Rule20ReferenceMaterialsFacts.beneficiaryMeetingPurposeMatterConcernsTrustContractChange	KR:rule:010820:20261020#20-1-1	수익자총회의 목적사항이 신탁계약 변경에 관한 사항인 경우
+Rule20ReferenceMaterialsFacts.trustContractChangeMaterialSentToBeneficiary	KR:rule:010820:20261020#20-1	수익자에게 다음 각 호의 자료를 보내야 한다
+Rule20ReferenceMaterialsFacts.trustContractChangeMaterialSentToBeneficiary	KR:rule:010820:20261020#20-1-1	그 변경의 목적과 내용이 기재된 자료
+Rule20ReferenceMaterialsFacts.changePurposeAndContentFullyRecordedInMaterial	KR:rule:010820:20261020#20-1-1	그 변경의 목적과 내용이 기재된 자료
+Rule20ReferenceMaterialsFacts.beneficiaryMeetingPurposeMatterConcernsMerger	KR:rule:010820:20261020#20-1-2	수익자총회의 목적사항이 합병에 관한 사항인 경우
+Rule20ReferenceMaterialsFacts.mergerMaterialSentToBeneficiary	KR:rule:010820:20261020#20-1	수익자에게 다음 각 호의 자료를 보내야 한다
+Rule20ReferenceMaterialsFacts.mergerMaterialSentToBeneficiary	KR:rule:010820:20261020#20-1-2	합병의 목적ㆍ경위와 합병계약서의 주요내용이 기재된 자료
+Rule20ReferenceMaterialsFacts.mergerPurposeCircumstancesAndMajorContentsOfMergerAgreementFullyRecordedInMaterial	KR:rule:010820:20261020#20-1-2	합병의 목적ㆍ경위와 합병계약서의 주요내용이 기재된 자료
+Rule20ReferenceMaterialsFacts.documentsUnderActArt193Para4ItemsSentToBeneficiary	KR:rule:010820:20261020#20-1-2	법 제193조제4항 각 호의 서류
+Rule20ReferenceMaterialsFacts.documentsUnderActArt193Para4ItemsSentToBeneficiary	KR:rule:010820:20261020#20-1	수익자에게 다음 각 호의 자료를 보내야 한다
+Decree220WrittenFormDispatchFacts.electronicRegistrationInstitution	KR:decree:010817:20261209#220-2	전자등록기관
+Decree220WrittenFormDispatchFacts.meetingConveningNotifiedUnderPara1	KR:decree:010817:20261209#220-2	제1항에 따라 수익자총회의 소집을 통지하거나
+Decree220WrittenFormDispatchFacts.beneficiaryRequestedWrittenForm	KR:decree:010817:20261209#220-2	수익자의 청구가 있을 때에는
+Decree220WrittenFormDispatchFacts.writtenFormForVotingRightsExerciseUnderAct190Para6MainSent	KR:decree:010817:20261209#220-2	법 제190조제6항 각 호 외의 부분 본문에 따른 의결권 행사를 위한 서면을 보내야 한다
+Decree220WrittenFormContentsFacts.electronicRegistrationInstitutionSendingWrittenVotingFormUnderPara2	KR:decree:010817:20261209#220-3	전자등록기관은 제2항에 따라 의결권 행사를 위한 서면을 보내는 때에는
+Decree220WrittenFormContentsFacts.beneficiaryIntentClearlyExpressibleByForAgainstEtcMarks	KR:decree:010817:20261209#220-3	가부 등의 표시로 그 수익자의 의사가 명확히 표시될 수 있도록 하여야 하며
+Decree220WrittenFormContentsFacts.votingReferenceMaterialsReceivedFromCollectiveInvestmentManagerAndSent	KR:decree:010817:20261209#220-3	총리령으로 정하는 바에 따라 의결권 행사에 참고할 수 있는 자료를 집합투자업자로부터 제출받아 보내야 한다
+Decree220AdjournedMeetingNoticeFacts.managerOrTrusteeOrFivePercentBeneficiaryConveningUnderAct190Para3Latter	KR:decree:010817:20261209#220-1	집합투자업자(법 제190조제3항 후단에 따라 수익자총회를 소집하는 신탁업자 또는 발행된 수익증권의 총좌수의 100분의 5 이상을 소유한 수익자를 포함한다. 이하 이 조에서 같다)
+Decree220AdjournedMeetingNoticeFacts.intendsToConveneAdjournedMeetingUnderAct190Para7	KR:decree:010817:20261209#220-4	법 제190조제7항에 따른 연기수익자총회(이하 이 항에서 "연기수익자총회"라 한다)를 소집하려는 경우
+Decree220AdjournedMeetingNoticeFacts.adjournedMeetingConveningNoticeEntrustedToElectronicRegistrationInstitution	KR:decree:010817:20261209#220-1	수익자총회의 소집통지를 전자등록기관에 위탁하여야 한다
+Decree220AdjournedMeetingNoticeFacts.adjournedMeetingConveningNoticeEntrustedToElectronicRegistrationInstitution	KR:decree:010817:20261209#220-4	제1항에 따라 연기수익자총회의 소집을 통지하여야 한다
+Decree220AdjournedMeetingNoticeFacts.adjournedMeetingConveningNotifiedByOneWeekBeforeMeetingDateStatingAct190Para8Contents	KR:decree:010817:20261209#220-4	연기수익자총회일 1주 전까지 법 제190조제8항에 따른 내용을 명시하여 제1항에 따라 연기수익자총회의 소집을 통지하여야 한다
+Decree221WrittenVoteSubmissionFacts.beneficiaryIntendsToExerciseVotingRightsInWritingUnderAct190Para6Main	KR:decree:010817:20261209#221-1	법 제190조제6항 각 호 외의 부분 본문에 따라 서면에 의하여 의결권을 행사하려는 수익자
+Decree221WrittenVoteSubmissionFacts.votingRightsExerciseContentRecordedOnWrittenFormUnderDecree220Para2	KR:decree:010817:20261209#221-1	제220조제2항에 따른 서면에 의결권 행사의 내용을 기재하여
+Decree221WrittenVoteSubmissionFacts.writtenFormSubmittedByDayBeforeMeetingToManagerOrTrusteeOrFivePercentBeneficiaryConveningUnderAct190Para3Latter	KR:decree:010817:20261209#221-1	수익자총회일 전날까지 집합투자업자(법 제190조제3항 후단에 따라 수익자총회를 소집하는 신탁업자 또는 발행된 수익증권의 총좌수의 100분의 5 이상을 소유한 수익자를 포함한다)에 제출하여야 한다
+Decree221VotingNoticeMethodFacts.noticeConveysContentsRecordedInCollectiveInvestmentAgreementUnderAct190Para6Item2	KR:decree:010817:20261209#221-6	같은 항 제2호에 따라 집합투자규약에 적힌 내용을 알리는
+Decree221VotingNoticeMethodFacts.viaWriting	KR:decree:010817:20261209#221-6	같은 항 제2호에 따라 집합투자규약에 적힌 내용을 알리는 서면
+Decree221VotingNoticeMethodFacts.viaTelephoneTelegraphOrFax	KR:decree:010817:20261209#221-6	전화ㆍ전신ㆍ팩스
+Decree221VotingNoticeMethodFacts.viaEmail	KR:decree:010817:20261209#221-6	전자우편
+Decree221VotingNoticeMethodFacts.viaSimilarElectronicCommunication	KR:decree:010817:20261209#221-6	이와 비슷한 전자통신의 방법
+DeemedVotingFacts.votingRightsExerciseNoticeGivenToBeneficiary	KR:act:010513:20261209#190-6-1	수익자에게 대통령령으로 정하는 방법에 따라 의결권 행사에 관한 통지가 있었으나
+DeemedVotingFacts.beneficiaryDidNotExerciseVotingRights	KR:act:010513:20261209#190-6-1	의결권이 행사되지 아니하였을 것
+DeemedVotingFacts.deemedVotingMethodRecordedInCollectiveInvestmentAgreement	KR:act:010513:20261209#190-6-2	간주의결권행사의 방법이 집합투자규약에 기재되어 있을 것
+DeemedVotingFacts.beneficiaryCertificateUnitsForWhichVotingRightsExercisedAtMeetingAtLeastTenthOfTotalIssuedBeneficiaryCertificateUnits	KR:act:010513:20261209#190-6-3	수익자총회에서 의결권을 행사한 수익증권의 총좌수가 발행된 수익증권의 총좌수의 10분의 1 이상일 것
+DeemedVotingFacts.deemedVotingResultsUnderAct190Para6ProvisoProvidedToBeneficiariesAsNotifiedByFsc	KR:decree:010817:20261209#221-7	수익자의 이익 보호와 수익자총회 결의의 공정성 등을 위하여 같은 항 각 호 외의 부분 단서에 따른 간주의결권행사의 결과를 금융위원회가 정하여 고시하는 바에 따라 수익자에게 제공하는 것
+DeemedVotingFacts.deemedVotingResultsUnderAct190Para6ProvisoProvidedToBeneficiariesAsNotifiedByFsc	KR:act:010513:20261209#190-6-4	그 밖에 수익자를 보호하기 위하여 대통령령으로 정하는 방법 및 절차를 따를 것

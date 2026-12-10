@@ -1,0 +1,3 @@
+CMP jointLiabilitySubject inputs=10 diff=0 exhaustive=true
+CMP jointLiabilityRequired inputs=40 diff=0 exhaustive=true
+CMP_TOTAL functions=2 compared=2 skipped=0 with_diff=0

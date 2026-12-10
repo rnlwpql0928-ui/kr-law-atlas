@@ -1,0 +1,4 @@
+   Compiling lawslice v0.1.0 (C:\_compute\workspaces\lawatlas_root\slice\parser)
+    Finished `release` profile [optimized] target(s) in 1m 05s
+     Running `target\release\lawslice.exe build --law C:\_compute\workspaces\lawatlas_lawgokr\010513\289411_20261209 --decree C:\_compute\workspaces\lawatlas_lawgokr\010817\292487_20261209 --rule C:\_compute\workspaces\lawatlas_lawgokr\010820\291415_20261020 --all --out-dir C:\_compute\workspaces\lawatlas_root\data\graph --bundle C:\_compute\workspaces\lawatlas_root\data\graph_all.json`
+built C:\_compute\workspaces\lawatlas_root\data\graph: 12803 nodes, 12435 edges, 66 unresolved mentions

@@ -1,0 +1,1478 @@
+diff --git a/graph.json b/graph.json
+index 444293b..8936fdb 100644
+--- a/graph.json
++++ b/graph.json
+@@ -991,6 +991,83 @@
+         "end": 5420
+       }
+     },
++    {
++      "id": "KR:decree:010817:20261113#355",
++      "kind": "article",
++      "parent": "KR:decree:010817:20261113",
++      "label": "제355조",
++      "title": "이상거래",
++      "text": "",
++      "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
++      "chars": 0,
++      "deleted": false,
++      "source": {
++        "file": "decree.md",
++        "start": 9803,
++        "end": 9809
++      },
++      "block_sha256": "b98d6218a8eb97582f22f75c9992f05a4a2893f67df6fda4ea54c97270c95526"
++    },
++    {
++      "id": "KR:decree:010817:20261113#355-0",
++      "kind": "paragraph",
++      "parent": "KR:decree:010817:20261113#355",
++      "label": "본문",
++      "text": "법 제377조제1항제8호에서 \"대통령령으로 정하는 이상거래\"란 증권시장(다자간매매체결회사에서의 증권의 매매거래를 포함한다. 이하 이 조에서 같다)이나 파생상품시장에서 법 제174조ㆍ제176조ㆍ제178조ㆍ제178조의2 또는 제180조를 위반할 염려가 있는 거래 또는 행위로서 다음 각 호의 어느 하나에 해당하는 경우를 말한다. 이 경우 법 제404조에 따른 이상거래의 심리 또는 감리 중 발견된 법 제147조ㆍ제172조ㆍ제173조 또는 제173조의2제2항을 위반할 염려가 있는 거래 또는 행위는 이상거래로 본다. <개정 2009.2.3, 2013.8.27, 2015.6.30>",
++      "text_sha256": "4594a2c9c3ed71bda0a7121168d87d5eb1cb463c37a8d5800d5f88629b00133f",
++      "chars": 321,
++      "deleted": false,
++      "source": {
++        "file": "decree.md",
++        "start": 9805,
++        "end": 9805
++      }
++    },
++    {
++      "id": "KR:decree:010817:20261113#355-0-1",
++      "kind": "item",
++      "parent": "KR:decree:010817:20261113#355-0",
++      "label": "1.",
++      "text": "1. 증권 또는 장내파생상품 매매품목의 가격이나 거래량에 뚜렷한 변동이 있는 경우",
++      "text_sha256": "c61a3b6bd8607d90c32ac270fe9c525253d37b8b561862957aca82463700f034",
++      "chars": 45,
++      "deleted": false,
++      "source": {
++        "file": "decree.md",
++        "start": 9807,
++        "end": 9807
++      }
++    },
++    {
++      "id": "KR:decree:010817:20261113#355-0-2",
++      "kind": "item",
++      "parent": "KR:decree:010817:20261113#355-0",
++      "label": "2.",
++      "text": "2. 증권 또는 장내파생상품 매매품목의 가격 등에 영향을 미칠 수 있는 공시ㆍ풍문 또는 보도 등이 있는 경우",
++      "text_sha256": "e2c21fc56047fa78f7a1034c1f4fd24a57810945509119d3da9f47eeb58bc6ae",
++      "chars": 60,
++      "deleted": false,
++      "source": {
++        "file": "decree.md",
++        "start": 9808,
++        "end": 9808
++      }
++    },
++    {
++      "id": "KR:decree:010817:20261113#355-0-3",
++      "kind": "item",
++      "parent": "KR:decree:010817:20261113#355-0",
++      "label": "3.",
++      "text": "3. 그 밖에 증권시장 또는 파생상품시장에서의 공정한 거래질서를 해칠 염려가 있는 경우",
++      "text_sha256": "af00bee749facdd3987f818a097886f9b7ed384355db0c4b186c5c96af22c105",
++      "chars": 48,
++      "deleted": false,
++      "source": {
++        "file": "decree.md",
++        "start": 9809,
++        "end": 9809
++      }
++    },
+     {
+       "id": "KR:decree:010817:20261113#375",
+       "kind": "article",
+@@ -3609,15 +3686,15 @@
+       "from": "KR:act:010513:20261209#172-1",
+       "to": "KR:decree:010817:20261113#195",
+       "kind": "delegation",
+-      "evidence": "법 제172조제1항에 따른",
++      "evidence": "법 제172조제1항에 따른 이익은 다음 각 호의 방법으로 계산한다",
+       "resolved": true,
+       "target_label": "법 제172조제1항"
+     },
+     {
+-      "from": "KR:act:010513:20261209#172-1",
+-      "to": "KR:decree:010817:20261113#195",
+-      "kind": "delegation",
+-      "evidence": "법 제172조제1항 전단에 따른",
++      "from": "KR:decree:010817:20261113#195-1-1",
++      "to": "KR:act:010513:20261209#172-1",
++      "kind": "reference",
++      "evidence": "법 제172조제1항 전단",
+       "resolved": true,
+       "target_label": "법 제172조제1항 전단"
+     },
+@@ -3830,10 +3907,10 @@
+       "target_label": "제195조제4항"
+     },
+     {
+-      "from": "KR:act:010513:20261209#172-1",
+-      "to": "KR:decree:010817:20261113#195",
+-      "kind": "delegation",
+-      "evidence": "법 제172조제1항 전단에 따른",
++      "from": "KR:decree:010817:20261113#195-6",
++      "to": "KR:act:010513:20261209#172-1",
++      "kind": "reference",
++      "evidence": "법 제172조제1항 전단",
+       "resolved": true,
+       "target_label": "법 제172조제1항 전단"
+     },
+@@ -3934,18 +4011,18 @@
+       "target_label": "법 제172조제1항제2호"
+     },
+     {
+-      "from": "KR:act:010513:20261209#172-1-1",
+-      "to": "KR:decree:010817:20261113#198",
+-      "kind": "delegation",
+-      "evidence": "법 제172조제1항제1호에 따른",
++      "from": "KR:decree:010817:20261113#198-0-7",
++      "to": "KR:act:010513:20261209#172-1-1",
++      "kind": "reference",
++      "evidence": "법 제172조제1항제1호",
+       "resolved": true,
+       "target_label": "법 제172조제1항제1호"
+     },
+     {
+-      "from": "KR:act:010513:20261209#172-1-1",
+-      "to": "KR:decree:010817:20261113#198",
+-      "kind": "delegation",
+-      "evidence": "법 제172조제1항제1호에 따른",
++      "from": "KR:decree:010817:20261113#198-0-8",
++      "to": "KR:act:010513:20261209#172-1-1",
++      "kind": "reference",
++      "evidence": "법 제172조제1항제1호",
+       "resolved": true,
+       "target_label": "법 제172조제1항제1호"
+     },
+@@ -3973,22 +4050,6 @@
+       "resolved": false,
+       "target_label": "「근로복지기본법」 제36조"
+     },
+-    {
+-      "from": "KR:decree:010817:20261113#198-0-10",
+-      "to": "KR:?:근로복지기본법#37",
+-      "kind": "external_reference",
+-      "evidence": "「근로복지기본법」 제36조부터 제39조까지",
+-      "resolved": false,
+-      "target_label": "「근로복지기본법」 제37조"
+-    },
+-    {
+-      "from": "KR:decree:010817:20261113#198-0-10",
+-      "to": "KR:?:근로복지기본법#38",
+-      "kind": "external_reference",
+-      "evidence": "「근로복지기본법」 제36조부터 제39조까지",
+-      "resolved": false,
+-      "target_label": "「근로복지기본법」 제38조"
+-    },
+     {
+       "from": "KR:decree:010817:20261113#198-0-10",
+       "to": "KR:?:근로복지기본법#39",
+@@ -4017,7 +4078,7 @@
+       "from": "KR:act:010513:20261209#172-7",
+       "to": "KR:decree:010817:20261113#199",
+       "kind": "delegation",
+-      "evidence": "법 제172조제7항에 규정된",
++      "evidence": "법 제172조제7항에 규정된 내부자의 단기매매차익반환의 투자매매업자에 대한 준용규정은 투자매매업자가 인수계약을 체결한 날부터 3개월 이내에 매수 또는 매도하여 그 날부터 6개월 이내에 매도 또는 매수하는 경우(제198조제4호의 경우는 제외한다)에 준용한다",
+       "resolved": true,
+       "target_label": "법 제172조제7항"
+     },
+@@ -4037,6 +4098,102 @@
+       "resolved": true,
+       "target_label": "제198조제3호"
+     },
++    {
++      "from": "KR:decree:010817:20261113#355-0",
++      "to": "KR:act:010513:20261209#377-1-8",
++      "kind": "reference",
++      "evidence": "법 제377조제1항제8호",
++      "resolved": false,
++      "target_label": "법 제377조제1항제8호"
++    },
++    {
++      "from": "KR:decree:010817:20261113#355-0",
++      "to": "KR:decree:010817:20261113#355",
++      "kind": "reference",
++      "evidence": "이 조",
++      "resolved": true,
++      "target_label": "이 조"
++    },
++    {
++      "from": "KR:decree:010817:20261113#355-0",
++      "to": "KR:act:010513:20261209#174",
++      "kind": "reference",
++      "evidence": "법 제174조",
++      "resolved": false,
++      "target_label": "법 제174조"
++    },
++    {
++      "from": "KR:decree:010817:20261113#355-0",
++      "to": "KR:act:010513:20261209#176",
++      "kind": "reference",
++      "evidence": "제176조",
++      "resolved": false,
++      "target_label": "제176조"
++    },
++    {
++      "from": "KR:decree:010817:20261113#355-0",
++      "to": "KR:act:010513:20261209#178",
++      "kind": "reference",
++      "evidence": "제178조",
++      "resolved": false,
++      "target_label": "제178조"
++    },
++    {
++      "from": "KR:decree:010817:20261113#355-0",
++      "to": "KR:act:010513:20261209#178_2",
++      "kind": "reference",
++      "evidence": "제178조의2",
++      "resolved": false,
++      "target_label": "제178조의2"
++    },
++    {
++      "from": "KR:decree:010817:20261113#355-0",
++      "to": "KR:act:010513:20261209#180",
++      "kind": "reference",
++      "evidence": "제180조",
++      "resolved": false,
++      "target_label": "제180조"
++    },
++    {
++      "from": "KR:decree:010817:20261113#355-0",
++      "to": "KR:act:010513:20261209#404",
++      "kind": "reference",
++      "evidence": "법 제404조",
++      "resolved": false,
++      "target_label": "법 제404조"
++    },
++    {
++      "from": "KR:decree:010817:20261113#355-0",
++      "to": "KR:act:010513:20261209#147",
++      "kind": "reference",
++      "evidence": "법 제147조",
++      "resolved": false,
++      "target_label": "법 제147조"
++    },
++    {
++      "from": "KR:decree:010817:20261113#355-0",
++      "to": "KR:act:010513:20261209#172",
++      "kind": "reference",
++      "evidence": "제172조",
++      "resolved": true,
++      "target_label": "제172조"
++    },
++    {
++      "from": "KR:decree:010817:20261113#355-0",
++      "to": "KR:act:010513:20261209#173",
++      "kind": "reference",
++      "evidence": "제173조",
++      "resolved": false,
++      "target_label": "제173조"
++    },
++    {
++      "from": "KR:decree:010817:20261113#355-0",
++      "to": "KR:act:010513:20261209#173_2-2",
++      "kind": "reference",
++      "evidence": "제173조의2제2항",
++      "resolved": false,
++      "target_label": "제173조의2제2항"
++    },
+     {
+       "from": "KR:decree:010817:20261113#375-0",
+       "to": "KR:act:010513:20261209#172",
+@@ -4053,6 +4210,22 @@
+       "resolved": false,
+       "target_label": "법 제173조"
+     },
++    {
++      "from": "KR:decree:010817:20261113#375-0",
++      "to": "KR:act:010513:20261209#173_2",
++      "kind": "reference",
++      "evidence": "법 제172조부터 제174조까지",
++      "resolved": false,
++      "target_label": "법 제173조의2"
++    },
++    {
++      "from": "KR:decree:010817:20261113#375-0",
++      "to": "KR:act:010513:20261209#173_3",
++      "kind": "reference",
++      "evidence": "법 제172조부터 제174조까지",
++      "resolved": false,
++      "target_label": "법 제173조의3"
++    },
+     {
+       "from": "KR:decree:010817:20261113#375-0",
+       "to": "KR:act:010513:20261209#174",
+@@ -4189,6 +4362,22 @@
+       "resolved": false,
+       "target_label": "법 제173조"
+     },
++    {
++      "from": "KR:decree:010817:20261113#384-1",
++      "to": "KR:act:010513:20261209#173_2",
++      "kind": "reference",
++      "evidence": "법 제172조부터 제174조까지",
++      "resolved": false,
++      "target_label": "법 제173조의2"
++    },
++    {
++      "from": "KR:decree:010817:20261113#384-1",
++      "to": "KR:act:010513:20261209#173_3",
++      "kind": "reference",
++      "evidence": "법 제172조부터 제174조까지",
++      "resolved": false,
++      "target_label": "법 제173조의3"
++    },
+     {
+       "from": "KR:decree:010817:20261113#384-1",
+       "to": "KR:act:010513:20261209#174",
+@@ -4910,10 +5099,10 @@
+       "target_label": "법 제169조"
+     },
+     {
+-      "from": "KR:act:010513:20261209#172-3",
+-      "to": "KR:decree:010817:20261113#387_2",
+-      "kind": "delegation",
+-      "evidence": "법 제172조제3항에 따른",
++      "from": "KR:decree:010817:20261113#387_2-1-21_2",
++      "to": "KR:act:010513:20261209#172-3",
++      "kind": "reference",
++      "evidence": "법 제172조제3항",
+       "resolved": true,
+       "target_label": "법 제172조제3항"
+     },
+@@ -6034,7 +6223,7 @@
+       "to": "KR:decree:010817:20261113#355",
+       "kind": "reference",
+       "evidence": "이 영 제355조",
+-      "resolved": false,
++      "resolved": true,
+       "target_label": "이 영 제355조"
+     },
+     {
+@@ -6197,17 +6386,18 @@
+       "line": 3095
+     }
+   ],
++  "delegation_phrase_not_found": [],
+   "stats": {
+-    "nodes": 224,
++    "nodes": 229,
+     "edges_by_kind": {
+-      "delegation": 11,
+-      "external_reference": 15,
++      "delegation": 6,
++      "external_reference": 13,
+       "notice_delegation": 7,
+-      "reference": 312
++      "reference": 333
+     },
+     "articles_by_law": {
+       "KR:act:010513:20261209": 1,
+-      "KR:decree:010817:20261113": 9,
++      "KR:decree:010817:20261113": 10,
+       "KR:rule:010820:20261020": 0
+     }
+   }
+diff --git a/parser/src/lib.rs b/parser/src/lib.rs
+index d1ddf66..32d1100 100644
+--- a/parser/src/lib.rs
++++ b/parser/src/lib.rs
+@@ -188,6 +188,8 @@ pub struct Graph {
+     pub nodes: Vec<Node>,
+     pub edges: Vec<Edge>,
+     pub unresolved_mentions: Vec<Mention>,
++    #[serde(default)]
++    pub delegation_phrase_not_found: Vec<Mention>,
+     pub stats: Stats,
+ }
+ pub struct Input<'a> {
+diff --git a/parser/src/parse.rs b/parser/src/parse.rs
+index 56b0b2a..f0ce17e 100644
+--- a/parser/src/parse.rs
++++ b/parser/src/parse.rs
+@@ -139,7 +139,7 @@ fn blocks(lines: &[&str], after_header: usize) -> Result<Vec<Block>, Error> {
+             if !seen.insert(number) {
+                 return Err(err(format!("duplicate article {number}, line {}", i + 1)));
+             }
+-            if let Some(previous) = result.last_mut() {
++            if let Some(previous) = result.last_mut().filter(|b| b.end == lines.len()) {
+                 previous.end = i;
+             }
+             result.push(Block {
+@@ -148,22 +148,21 @@ fn blocks(lines: &[&str], after_header: usize) -> Result<Vec<Block>, Error> {
+                 start: i,
+                 end: lines.len(),
+             });
++        } else if line.starts_with('#') {
++            if let Some(previous) = result.last_mut().filter(|b| b.end == lines.len()) {
++                previous.end = i;
++            }
+         }
+     }
+     if result.is_empty() {
+         return Err(err("no article headings"));
+     }
+-    Ok(result)
+-}
+-fn mentions_focus(s: &str, focus: ArticleNo) -> bool {
+-    s.match_indices("법 ").any(|(i, _)| {
+-        // Do not treat the last character of a quoted law title as the short-form prefix.
+-        let prior = s[..i].chars().next_back();
+-        if prior.is_some_and(|c| c.is_alphanumeric()) {
+-            return false;
++    for block in &mut result {
++        while block.end > block.start + 1 && lines[block.end - 1].trim().is_empty() {
++            block.end -= 1;
+         }
+-        article_prefix(&s[i + "법 ".len()..]).is_some_and(|(n, _)| n == focus)
+-    })
++    }
++    Ok(result)
+ }
+ pub(crate) const MOK: &str = "가나다라마바사아자차카타파하거너더러머버서어저처커터퍼허고노도로모보소오조초코토포호구누두루무부수우주추쿠투푸후";
+ pub(crate) fn mok_number(ch: char) -> Option<usize> {
+@@ -209,10 +208,37 @@ fn clean(s: &str) -> String {
+         .replace('\\', "")
+ }
+ fn is_deleted(text: &str, label: &str) -> bool {
+-    if let Some(body) = text.strip_prefix(label) {
+-        return body.trim_start().starts_with("삭제");
++    let text = text.strip_prefix(label).map_or(text, |body| body).trim();
++    if text.contains('\n') {
++        return false;
+     }
+-    text.trim_start().starts_with("삭제")
++    let Some(rest) = text.strip_prefix("삭제") else {
++        return false;
++    };
++    let rest = rest.trim();
++    if rest.is_empty() {
++        return true;
++    }
++    let Some(date) = rest.strip_prefix('<').and_then(|s| s.strip_suffix('>')) else {
++        return false;
++    };
++    let date = date.trim();
++    let date = if date.contains('.') {
++        date.strip_suffix('.').map_or(date, |body| body)
++    } else {
++        date
++    };
++    let parts: Vec<_> = date
++        .split(if date.contains('.') { '.' } else { '-' })
++        .map(str::trim)
++        .collect();
++    matches!(parts.as_slice(), [year, month, day]
++        if year.len() == 4 && year.bytes().all(|b| b.is_ascii_digit())
++        && month.parse::<u32>().is_ok_and(|m| (1..=12).contains(&m))
++        && day.parse::<u32>().is_ok_and(|d| (1..=31).contains(&d))
++        && month.len() <= 2 && day.len() <= 2
++        && month.bytes().all(|b| b.is_ascii_digit())
++        && day.bytes().all(|b| b.is_ascii_digit()))
+ }
+ fn node(
+     id: String,
+@@ -266,10 +292,7 @@ fn tree(law: &Law, lines: &[&str], block: &Block) -> Result<Vec<Node>, Error> {
+         block.start + 1,
+     );
+     art.title = block.title.clone();
+-    let end = (block.start..block.end)
+-        .rev()
+-        .find(|i| !lines[*i].is_empty())
+-        .map_or(block.start + 1, |i| i + 1);
++    let end = block.end;
+     art.source.end = end;
+     art.block_sha256 = Some(sha256(lines[block.start..end].join("\n").as_bytes()));
+     let mut result = vec![art];
+@@ -280,10 +303,6 @@ fn tree(law: &Law, lines: &[&str], block: &Block) -> Result<Vec<Node>, Error> {
+         if raw.trim().is_empty() {
+             continue;
+         }
+-        // Section headers following the article are included in its block hash, not its node text.
+-        if raw.starts_with('#') {
+-            break;
+-        }
+         let trimmed = raw.trim_start_matches([' ', '\t']);
+         let indent = raw.len() - trimmed.len();
+         let text = clean(raw);
+@@ -355,6 +374,9 @@ fn tree(law: &Law, lines: &[&str], block: &Block) -> Result<Vec<Node>, Error> {
+         let ci = current.ok_or_else(|| err("missing current node"))?;
+         set_text(&mut result[ci], text, i + 1);
+     }
++    if result.len() == 2 && result[1].label == "본문" && result[1].deleted {
++        result[0].deleted = true;
++    }
+     Ok(result)
+ }
+ 
+@@ -367,12 +389,14 @@ pub fn build(inputs: [Input<'_>; 3], article: ArticleNo) -> Result<Graph, Error>
+         nodes: Vec::new(),
+         edges: Vec::new(),
+         unresolved_mentions: Vec::new(),
++        delegation_phrase_not_found: Vec::new(),
+         stats: Stats {
+             nodes: 0,
+             edges_by_kind: BTreeMap::new(),
+             articles_by_law: BTreeMap::new(),
+         },
+     };
++    let mut catalog = BTreeMap::new();
+     for (input, expected_tier) in inputs.iter().zip([Tier::Act, Tier::Decree, Tier::Rule]) {
+         if input.tier != expected_tier {
+             return Err(err("inputs must be act, decree, rule"));
+@@ -396,13 +420,15 @@ pub fn build(inputs: [Input<'_>; 3], article: ArticleNo) -> Result<Graph, Error>
+             ..law_node
+         });
+         let mut count = 0;
+-        for block in blocks(&lines, after_header)? {
++        let blocks = blocks(&lines, after_header)?;
++        catalog.insert(law.id.clone(), blocks.iter().map(|b| b.number).collect());
++        for block in blocks {
+             let selected = if law.tier == Tier::Act {
+                 block.number == article
+             } else {
+-                lines[block.start + 1..block.end]
+-                    .iter()
+-                    .any(|s| mentions_focus(s, article))
++                let act = graph.laws.first().ok_or_else(|| err("missing act"))?;
++                let text = lines[block.start + 1..block.end].join("\n");
++                references::mentions_focus(&text, &law, act, article, &catalog)
+             };
+             if selected {
+                 graph.nodes.extend(tree(&law, &lines, &block)?);
+@@ -427,7 +453,7 @@ pub fn build(inputs: [Input<'_>; 3], article: ArticleNo) -> Result<Graph, Error>
+             return Err(err(format!("duplicate node id: {}", node.id)));
+         }
+     }
+-    references::add_references(&mut graph)?;
++    references::add_references(&mut graph, &catalog)?;
+     graph.stats.nodes = graph.nodes.len();
+     for kind in [
+         EdgeKind::Delegation,
+@@ -450,6 +476,127 @@ pub fn build(inputs: [Input<'_>; 3], article: ArticleNo) -> Result<Graph, Error>
+ #[cfg(test)]
+ mod tests {
+     use super::*;
++    #[test]
++    fn fix04_select_lists_ranges_and_named_act() -> Result<(), Error> {
++        let a = format!("{}##### 제171조\n내용\n##### 제172조\n내용\n##### 제172조의2\n내용\n##### 제173조\n내용\n", meta());
++        let d = format!(
++            "{}{}",
++            meta()
++                .replace("제목: 법률명", "제목: 시행령")
++                .replace("000001", "000002")
++                .replace("법령구분: 법률", "법령구분: 대통령령"),
++            concat!(
++                "##### 제1조\n법 제171조 및 제172조.\n",
++                "##### 제2조\n법 제171조부터 제173조까지.\n",
++                "##### 제3조\n「법률명」 제172조.\n",
++                "##### 제4조\n법 제172조의2.\n",
++                "##### 제5조\n「외부법」 제172조.\n",
++                "##### 제6조\n법 제171조부터 제173조까지. 제172조의2.\n",
++                "##### 제7조\n법 제171조 및 제172조의2.\n",
++                "##### 제8조\n법 제172조의2부터 제173조까지.\n",
++                "##### 제9조\n법 제171조 및\n제172조.\n",
++            )
++        );
++        let r = format!(
++            "{}##### 제1조\n내용",
++            meta()
++                .replace("제목: 법률명", "제목: 시행규칙")
++                .replace("000001", "000003")
++                .replace("법령구분: 법률", "법령구분: 총리령")
++        );
++        let g = build(
++            [
++                Input {
++                    tier: Tier::Act,
++                    file: "law.md",
++                    text: &a,
++                },
++                Input {
++                    tier: Tier::Decree,
++                    file: "decree.md",
++                    text: &d,
++                },
++                Input {
++                    tier: Tier::Rule,
++                    file: "rule.md",
++                    text: &r,
++                },
++            ],
++            "172".parse()?,
++        )?;
++        let selected: Vec<_> = g
++            .nodes
++            .iter()
++            .filter(|n| n.kind == NodeKind::Article && n.id.starts_with("KR:decree:"))
++            .map(|n| n.label.as_str())
++            .collect();
++        assert_eq!(selected, ["제1조", "제2조", "제3조", "제6조", "제9조"]);
++        Ok(())
++    }
++    #[test]
++    fn fix05_deleted_article_is_marked() -> Result<(), Error> {
++        let m = meta();
++        let (law, _) = header(
++            &m.lines().collect::<Vec<_>>(),
++            &Input {
++                tier: Tier::Act,
++                file: "law.md",
++                text: &m,
++            },
++        )?;
++        let lines = ["##### 제172조", "", "삭제 <2020.1.1>", "", "##### 제173조"];
++        let bs = blocks(&lines, 0)?;
++        let ns = tree(&law, &lines, &bs[0])?;
++        assert!(ns[0].deleted);
++        assert!(ns[1].deleted);
++        Ok(())
++    }
++    #[test]
++    fn fix06_deleted_requires_complete_marker() {
++        assert!(is_deleted("① 삭제", "①"));
++        assert!(is_deleted("1. 삭제 <2020.1.1>", "1."));
++        for text in [
++            "① 삭제된 정보는 보존한다.",
++            "① 삭제 <개정 2020.1.1>",
++            "① 삭제 <2020.1.1> 추가 문장",
++            "① 삭제 <2020.1.1>\n추가 본문",
++            "① 삭제 <날짜 아님>",
++        ] {
++            assert!(!is_deleted(text, "①"), "{text}");
++        }
++    }
++    #[test]
++    fn fix09_block_ends_before_section_heading() -> Result<(), Error> {
++        let m = meta();
++        let (law, _) = header(
++            &m.lines().collect::<Vec<_>>(),
++            &Input {
++                tier: Tier::Act,
++                file: "law.md",
++                text: &m,
++            },
++        )?;
++        let lines = [
++            "##### 제172조",
++            "",
++            "본문",
++            "  ",
++            "### 제2장 제목",
++            "",
++            "#### 제1절 제목",
++            "##### 제173조",
++            "본문",
++        ];
++        let bs = blocks(&lines, 0)?;
++        assert_eq!(bs[0].end, 3);
++        let ns = tree(&law, &lines, &bs[0])?;
++        assert_eq!(ns[0].source.end, 3);
++        assert_eq!(
++            ns[0].block_sha256.as_deref(),
++            Some(sha256(lines[..3].join("\n").as_bytes()).as_str())
++        );
++        Ok(())
++    }
+     fn meta() -> String {
+         "---\n제목: 법률명\n법령MST: 123\n법령ID: '000001'\n법령구분: 법률\n공포일자: 2026-01-01\n공포번호: \"123\"\n시행일자: 2026-01-02\n출처: https://example.invalid\n---\n".to_owned()
+     }
+@@ -481,8 +628,8 @@ mod tests {
+         assert!(header(&[], &input).is_err());
+         assert!(header(&["not YAML"], &input).is_err());
+         let focus = "172".parse()?;
+-        assert!(mentions_focus("법 제172조제1항", focus));
+-        assert!(!mentions_focus("법 제172조의2", focus));
++        assert!(article_prefix("제172조제1항").is_some_and(|(n, _)| n == focus));
++        assert!(!article_prefix("제172조의2").is_some_and(|(n, _)| n == focus));
+         Ok(())
+     }
+     #[test]
+diff --git a/parser/src/references.rs b/parser/src/references.rs
+index 392643f..5f1b6af 100644
+--- a/parser/src/references.rs
++++ b/parser/src/references.rs
+@@ -245,13 +245,17 @@ fn parse_ref(
+     base: &Location,
+     previous: Option<&Location>,
+     act: &str,
++    laws: &[Law],
+ ) -> Option<Parsed> {
+     if let Some(rest) = s.strip_prefix('「') {
+         let (name, tail) = rest.split_once('」')?;
+         let offset = s.len() - tail.len();
+         let start = offset + trim_space(tail);
+-        let ext = Location::law(format!("KR:?:{name}"), true);
+-        return parse_location(&s[start..], &ext).map(|(loc, len)| Parsed::Ref(loc, start + len));
++        let law = laws.iter().find(|law| law.name == name).map_or_else(
++            || Location::law(format!("KR:?:{name}"), true),
++            |law| Location::law(law.id.clone(), false),
++        );
++        return parse_location(&s[start..], &law).map(|(loc, len)| Parsed::Ref(loc, start + len));
+     }
+     if let Some(tail) = s.strip_prefix("법 ") {
+         let offset = s.len() - tail.len();
+@@ -275,6 +279,9 @@ fn parse_ref(
+         ("이 장", 5, false),
+     ] {
+         if let Some(tail) = s.strip_prefix(prefix) {
++            if level != 5 && !relative_boundary(tail) {
++                continue;
++            }
+             let next = prefix.len() + trim_space(tail);
+             if level == 5 {
+                 return Some(Parsed::Unresolved(prefix.len() + without_context(tail)));
+@@ -293,6 +300,55 @@ fn parse_ref(
+     parse_location(s, base).map(|(v, n)| Parsed::Ref(v, n))
+ }
+ 
++fn word_boundary(s: &str) -> bool {
++    s.chars().next().is_none_or(|c| !c.is_alphanumeric())
++}
++fn relative_boundary(s: &str) -> bool {
++    word_boundary(s)
++        || without_context(s) > 0
++        || suffix(s) > 0
++        || [
++            "에",
++            "에서",
++            "에서의",
++            "에서는",
++            "에게",
++            "에도",
++            "에만",
++            "의",
++            "을",
++            "를",
++            "은",
++            "는",
++            "이",
++            "가",
++            "과",
++            "와",
++            "도",
++            "만",
++            "로",
++            "으로",
++            "으로부터",
++            "부터",
++            "까지",
++            "까지는",
++            "보다",
++            "이나",
++            "나",
++            "와는",
++        ]
++        .iter()
++        .any(|p| s.strip_prefix(*p).is_some_and(word_boundary))
++}
++fn embedded_prefix(s: &str, pos: usize) -> bool {
++    let tail = &s[pos..];
++    (tail.starts_with("법 ") || tail.starts_with("같은 ") || tail.starts_with("이 "))
++        && s[..pos]
++            .chars()
++            .next_back()
++            .is_some_and(char::is_alphanumeric)
++}
++
+ fn suffix(s: &str) -> usize {
+     let mut end = 0;
+     loop {
+@@ -327,7 +383,8 @@ fn range_nums(start: ArticleNo, end: ArticleNo) -> Option<Vec<ArticleNo>> {
+         _ => None,
+     }
+ }
+-fn expand(start: &Location, end: &Location) -> Option<Vec<Location>> {
++pub(crate) type ArticleCatalog = BTreeMap<String, Vec<ArticleNo>>;
++fn expand(start: &Location, end: &Location, catalog: &ArticleCatalog) -> Option<Vec<Location>> {
+     let level = start.level();
+     if level == 0 || level != end.level() || start.at_level(level - 1) != end.at_level(level - 1) {
+         return None;
+@@ -357,8 +414,25 @@ fn expand(start: &Location, end: &Location) -> Option<Vec<Location>> {
+         ),
+         _ => return None,
+     };
+-    Some(
++    let numbers = if level == 1 {
++        if let Some(articles) = catalog.get(&start.law) {
++            let first = articles.iter().position(|n| *n == a)?;
++            let last = articles.iter().position(|n| *n == b)?;
++            articles.get(first..=last)?.to_vec()
++        } else if a <= b {
++            if a == b {
++                vec![a]
++            } else {
++                vec![a, b]
++            }
++        } else {
++            return None;
++        }
++    } else {
+         range_nums(a, b)?
++    };
++    Some(
++        numbers
+             .into_iter()
+             .map(|n| {
+                 let mut loc = start.clone();
+@@ -377,35 +451,199 @@ fn expand(start: &Location, end: &Location) -> Option<Vec<Location>> {
+ fn connector(s: &str) -> bool {
+     matches!(s.trim(), "및" | "또는" | "," | "ㆍ" | "·")
+ }
+-fn delegation_tail(s: &str, target: &Node) -> Option<usize> {
++
++// Selection and edge resolution use the same citation grammar and article inventory.
++pub(crate) fn mentions_focus(
++    s: &str,
++    law: &Law,
++    act: &Law,
++    focus: ArticleNo,
++    catalog: &ArticleCatalog,
++) -> bool {
++    if !s.contains("법 ") && !s.contains('「') {
++        return false;
++    }
++    let current = Location::law(law.id.clone(), false);
++    let laws = std::slice::from_ref(act);
++    let matches = |loc: &Location| loc.law == act.id && loc.article == Some(focus);
++    let mut previous = None;
++    let mut pos = 0;
++    let mut prev_end = 0;
++    while pos < s.len() {
++        let base = previous
++            .as_ref()
++            .filter(|_| connector(&s[prev_end..pos]))
++            .map_or(&current, |v| v);
++        match (!embedded_prefix(s, pos))
++            .then(|| parse_ref(&s[pos..], &current, base, previous.as_ref(), &act.id, laws))
++            .flatten()
++        {
++            Some(Parsed::Ref(loc, n)) => {
++                let end = pos + n + suffix(&s[pos + n..]);
++                let rstart = end + trim_space(&s[end..]);
++                if let Some(after) = s[rstart..].strip_prefix("부터") {
++                    let next = s.len() - after.len() + trim_space(after);
++                    pos = next;
++                    previous = None;
++                    if let Some(Parsed::Ref(last, m)) =
++                        parse_ref(&s[next..], &current, &loc, Some(&loc), &act.id, laws)
++                    {
++                        let rend = next + m + suffix(&s[next + m..]);
++                        pos = rend;
++                        let until = rend + trim_space(&s[rend..]);
++                        if s[until..].starts_with("까지") {
++                            pos = until + "까지".len();
++                            pos += suffix(&s[pos..]);
++                            if let Some(locs) = expand(&loc, &last, catalog) {
++                                if locs.iter().any(matches) {
++                                    return true;
++                                }
++                                previous = Some(last);
++                            }
++                        }
++                    }
++                } else {
++                    if matches(&loc) {
++                        return true;
++                    }
++                    previous = Some(loc);
++                    pos = end;
++                }
++                prev_end = pos;
++            }
++            Some(Parsed::Unresolved(n)) => {
++                pos += n + suffix(&s[pos + n..]);
++                previous = None;
++                prev_end = pos;
++            }
++            None => {
++                if let Some(c) = s[pos..].chars().next() {
++                    pos += c.len_utf8();
++                } else {
++                    break;
++                }
++            }
++        }
++    }
++    false
++}
++
++#[derive(Debug, PartialEq, Eq)]
++enum DelegationTail<'a> {
++    Matched(usize),
++    PhraseNotFound { phrase: &'a str, offset: usize },
++}
++const AUTHORITY_PHRASES: [&str; 2] = ["대통령령으로 정하는 ", "총리령으로 정하는 "];
++fn quoted_delegation<'a>(
++    s: &'a str,
++    start: usize,
++    targets: &[&str],
++    require_definition: bool,
++) -> Option<DelegationTail<'a>> {
++    let quoted = &s[start..];
++    for (left, right) in [('"', '"'), ('“', '”')] {
++        if let Some(body) = quoted.strip_prefix(left) {
++            if let Some((phrase, after)) = body.split_once(right) {
++                if AUTHORITY_PHRASES.iter().any(|p| phrase.contains(*p)) {
++                    let ending = ["이란", "란"].iter().find(|word| after.starts_with(**word));
++                    if require_definition && ending.is_none() {
++                        return None;
++                    }
++                    let len = ending.map_or(0, |word| word.len());
++                    return Some(if targets.iter().any(|text| text.contains(phrase)) {
++                        DelegationTail::Matched(s.len() - after.len() + len)
++                    } else {
++                        DelegationTail::PhraseNotFound {
++                            phrase,
++                            offset: start + left.len_utf8(),
++                        }
++                    });
++                }
++            }
++        }
++    }
++    None
++}
++fn sentence(s: &str) -> &str {
++    s.split(['\n', '.', '。', ';'])
++        .next()
++        .map_or(s, |part| part)
++}
++fn delegation_tail<'a>(s: &'a str, targets: &[&str]) -> Option<DelegationTail<'a>> {
+     let start = trim_space(s);
+     let tail = &s[start..];
+     if let Some(rest) = tail.strip_prefix("에서") {
+         let offset = s.len() - rest.len();
+         let qstart = offset + trim_space(rest);
+-        let quoted = &s[qstart..];
+-        for (left, right) in [('"', '"'), ('“', '”')] {
+-            if let Some(body) = quoted.strip_prefix(left) {
+-                if let Some((quote, after)) = body.split_once(right) {
+-                    if quote.contains("으로 정하는 ") {
+-                        if let Some(len) = ["이란", "란"]
+-                            .iter()
+-                            .find(|word| after.starts_with(**word))
+-                            .map(|w| w.len())
+-                        {
+-                            return Some(s.len() - after.len() + len);
+-                        }
+-                    }
++        if let Some(result) = quoted_delegation(s, qstart, targets, true) {
++            return Some(result);
++        }
++    }
++    if let Some(rest) = tail.strip_prefix("에 따라") {
++        let offset = s.len() - rest.len();
++        let clause = sentence(rest);
++        // Check complete quoted wording before considering an unquoted phrase.
++        for (i, _) in clause.match_indices(['"', '“']) {
++            if let Some(result) = quoted_delegation(s, offset + i, targets, false) {
++                return Some(result);
++            }
++        }
++        for phrase in AUTHORITY_PHRASES {
++            if let Some(i) = clause.find(phrase) {
++                let noun = &clause[i + phrase.len()..];
++                let Some(word) = noun.split(|c: char| !c.is_alphanumeric()).next() else {
++                    continue;
++                };
++                if word.is_empty() {
++                    continue;
++                }
++                let stems = [
++                    Some(word),
++                    word.strip_suffix("은"),
++                    word.strip_suffix("는"),
++                    word.strip_suffix("이란"),
++                    word.strip_suffix("란"),
++                ];
++                if targets.iter().any(|text| {
++                    text.match_indices(phrase).any(|(at, _)| {
++                        let body = &text[at + phrase.len()..];
++                        stems.iter().flatten().any(|stem| {
++                            !stem.is_empty()
++                                && body.strip_prefix(*stem).is_some_and(relative_boundary)
++                        })
++                    })
++                }) {
++                    return Some(DelegationTail::Matched(
++                        offset + i + phrase.len() + word.len(),
++                    ));
+                 }
+             }
+         }
+     }
+-    if target.text.contains("대통령령으로 정") || target.text.contains("총리령으로 정")
++    // The unquoted forms must define the delegated subject, not merely cite a paragraph
++    // that happens to contain an unrelated authorization.
++    let clause = sentence(tail);
++    if clause.starts_with("에 따른 이익은")
++        && targets.iter().any(|text| {
++            text.split('.')
++                .any(|part| part.contains("이익의 산정기준") && part.contains("대통령령으로 정"))
++        })
+     {
+-        for term in ["에 따른", "에 규정된"] {
+-            if tail.starts_with(term) {
+-                return Some(start + term.len());
+-            }
++        if let Some(i) = clause.find("방법으로 계산한다") {
++            return Some(DelegationTail::Matched(
++                start + i + "방법으로 계산한다".len(),
++            ));
++        }
++    }
++    if clause.starts_with("에 규정된 ")
++        && clause.contains("준용규정은")
++        && clause.contains("이내에")
++        && targets
++            .iter()
++            .any(|text| text.contains("대통령령으로 정하는 기간 동안 준용"))
++    {
++        if let Some(i) = clause.find("에 준용한다") {
++            return Some(DelegationTail::Matched(start + i + "에 준용한다".len()));
+         }
+     }
+     None
+@@ -413,10 +651,13 @@ fn delegation_tail(s: &str, target: &Node) -> Option<usize> {
+ 
+ struct Scan<'a> {
+     act: &'a str,
++    laws: &'a [Law],
++    catalog: &'a ArticleCatalog,
+     nodes: BTreeMap<&'a str, &'a Node>,
+     focus: &'a str,
+     edges: Vec<Edge>,
+     mentions: Vec<Mention>,
++    phrase_not_found: Vec<Mention>,
+ }
+ impl Scan<'_> {
+     fn mention(&mut self, node: &Node, start: usize, end: usize) {
+@@ -440,9 +681,23 @@ impl Scan<'_> {
+         if current.law != self.act
+             && loc.law == self.act
+             && loc.article_id().as_deref() == Some(self.focus)
++            && !(evidence.contains("부터") && evidence.contains("까지"))
+         {
+-            if let Some(target) = self.nodes.get(id.as_str()) {
+-                if let Some(n) = delegation_tail(tail, target) {
++            let targets: Vec<_> = match self.nodes.get(id.as_str()) {
++                Some(target) if target.kind == NodeKind::Article => self
++                    .nodes
++                    .values()
++                    .filter(|n| {
++                        n.id.strip_prefix(&id)
++                            .is_some_and(|rest| rest.starts_with('-'))
++                    })
++                    .map(|n| n.text.as_str())
++                    .collect(),
++                Some(target) => vec![target.text.as_str()],
++                None => Vec::new(),
++            };
++            match delegation_tail(tail, &targets) {
++                Some(DelegationTail::Matched(n)) if resolved && !evidence.starts_with('「') => {
+                     let to = current
+                         .article_id()
+                         .ok_or_else(|| err("delegation outside article"))?;
+@@ -456,6 +711,16 @@ impl Scan<'_> {
+                     });
+                     return Ok(());
+                 }
++                Some(DelegationTail::PhraseNotFound { phrase, offset }) => {
++                    let start = node.text.len() - tail.len() + offset;
++                    self.phrase_not_found.push(Mention {
++                        node: node.id.clone(),
++                        text: phrase.to_owned(),
++                        line: node.source.start
++                            + node.text[..start].bytes().filter(|b| *b == b'\n').count(),
++                    });
++                }
++                _ => {}
+             }
+         }
+         self.edges.push(Edge {
+@@ -490,16 +755,10 @@ impl Scan<'_> {
+                 .as_ref()
+                 .filter(|_| connector(&s[prev_end..pos]))
+                 .map_or(&current, |v| v);
+-            // "법 " inside a title or ordinary word must not be treated as the short form.
+-            let embedded_law = tail.starts_with("법 ")
+-                && s[..pos]
+-                    .chars()
+-                    .next_back()
+-                    .is_some_and(char::is_alphanumeric);
+-            let parsed = if embedded_law {
++            let parsed = if embedded_prefix(s, pos) {
+                 None
+             } else {
+-                parse_ref(tail, &current, base, previous.as_ref(), self.act)
++                parse_ref(tail, &current, base, previous.as_ref(), self.act, self.laws)
+             };
+             match parsed {
+                 Some(Parsed::Unresolved(n)) => {
+@@ -517,7 +776,7 @@ impl Scan<'_> {
+                         let next = s.len() - after.len() + trim_space(after);
+                         let mut incomplete_end = next;
+                         if let Some(Parsed::Ref(last, m)) =
+-                            parse_ref(&s[next..], &current, &loc, Some(&loc), self.act)
++                            parse_ref(&s[next..], &current, &loc, Some(&loc), self.act, self.laws)
+                         {
+                             let rend = next + m + suffix(&s[next + m..]);
+                             incomplete_end = rend;
+@@ -525,7 +784,7 @@ impl Scan<'_> {
+                             if s[until..].starts_with("까지") {
+                                 let range_end = until + "까지".len();
+                                 let finish = range_end + suffix(&s[range_end..]);
+-                                if let Some(locs) = expand(&loc, &last) {
++                                if let Some(locs) = expand(&loc, &last, self.catalog) {
+                                     for (index, v) in locs.iter().enumerate() {
+                                         let mut label = v.label(&current, self.act);
+                                         if index == 0 {
+@@ -606,7 +865,7 @@ impl Scan<'_> {
+     }
+ }
+ 
+-pub fn add_references(graph: &mut Graph) -> Result<(), Error> {
++pub(crate) fn add_references(graph: &mut Graph, catalog: &ArticleCatalog) -> Result<(), Error> {
+     let act = graph
+         .laws
+         .iter()
+@@ -615,10 +874,13 @@ pub fn add_references(graph: &mut Graph) -> Result<(), Error> {
+     let ids: BTreeSet<_> = graph.nodes.iter().map(|n| n.id.as_str()).collect();
+     let mut scan = Scan {
+         act: &act.id,
++        laws: &graph.laws,
++        catalog,
+         nodes: graph.nodes.iter().map(|n| (n.id.as_str(), n)).collect(),
+         focus: &graph.focus,
+         edges: Vec::new(),
+         mentions: Vec::new(),
++        phrase_not_found: Vec::new(),
+     };
+     let mut previous = None;
+     for node in &graph.nodes {
+@@ -633,12 +895,163 @@ pub fn add_references(graph: &mut Graph) -> Result<(), Error> {
+     }
+     graph.edges = scan.edges;
+     graph.unresolved_mentions = scan.mentions;
++    graph.delegation_phrase_not_found = scan.phrase_not_found;
+     Ok(())
+ }
+ 
+ #[cfg(test)]
+ mod tests {
+     use super::*;
++    fn fixture_graph(act: &str, decree: &str) -> Result<Graph, Error> {
++        let doc = |name: &str, kind: &str, id: &str, body: &str| {
++            format!("---\n제목: {name}\n법령MST: 1\n법령ID: {id}\n법령구분: {kind}\n공포일자: 2026-01-01\n공포번호: 1\n시행일자: 2026-01-02\n출처: https://example.invalid\n---\n{body}\n")
++        };
++        let a = doc("시험법", "법률", "1", act);
++        let d = doc("시험법 시행령", "대통령령", "2", decree);
++        let r = doc("시험법 시행규칙", "총리령", "3", "##### 제1조\n내용");
++        build(
++            [
++                Input {
++                    tier: Tier::Act,
++                    file: "law.md",
++                    text: &a,
++                },
++                Input {
++                    tier: Tier::Decree,
++                    file: "decree.md",
++                    text: &d,
++                },
++                Input {
++                    tier: Tier::Rule,
++                    file: "rule.md",
++                    text: &r,
++                },
++            ],
++            "172".parse()?,
++        )
++    }
++    #[test]
++    fn fix01_delegation_requires_implementing_language() -> Result<(), Error> {
++        let g = fixture_graph(
++            "##### 제172조\n**①** 대통령령으로 정하는 증권을 제외한다. 이익의 산정기준은 대통령령으로 정한다.\n**②** 대통령령으로 정하는 기간 동안 준용한다.",
++            concat!(
++                "##### 제1조\n법 제172조제1항에 따른 증권을 취득하는 경우.\n",
++                "##### 제2조\n법 제172조제1항에 따른 이익은 다음 각 호의 방법으로 계산한다.\n",
++                "##### 제3조\n법 제172조제2항에 규정된 준용규정은 그 날부터 6개월 이내에 매수하는 경우에 준용한다.\n",
++                "##### 제4조\n법 제172조제1항에서 \"대통령령으로 정하는 증권\"이란 다음과 같다.\n",
++                "##### 제5조\n법 제172조제1항에 따라 대통령령으로 정하는 증권은 다음과 같다.\n",
++                "##### 제6조\n법 제172조제1항에 따른 신고를 한다. 다른 사안은 대통령령으로 정하는 바에 따른다."
++            ),
++        )?;
++        let delegated: Vec<_> = g
++            .edges
++            .iter()
++            .filter(|e| e.kind == EdgeKind::Delegation)
++            .filter_map(|e| e.to.as_deref())
++            .collect();
++        assert_eq!(
++            delegated,
++            [
++                "KR:decree:2:20260102#2",
++                "KR:decree:2:20260102#3",
++                "KR:decree:2:20260102#4",
++                "KR:decree:2:20260102#5"
++            ]
++        );
++        assert!(g
++            .edges
++            .iter()
++            .any(|e| e.from.ends_with("#1-0") && e.kind == EdgeKind::Reference && e.resolved));
++        Ok(())
++    }
++    #[test]
++    fn fix02_delegation_phrase_must_exist_at_target() -> Result<(), Error> {
++        let g = fixture_graph(
++            "##### 제172조\n**①** 대통령령으로 정하는 증권.\n  1\\. 대통령령으로 정하는 자.",
++            "##### 제1조\n법 제172조제1항에서 \"대통령령으로 정하는 자\"란 다음.\n##### 제2조\n법 제172조제1항제1호에서 “대통령령으로 정하는 자”란 다음.\n##### 제3조\n법 제172조제1항에 따라 “대통령령으로 정하는 자”는 다음과 같다.",
++        )?;
++        assert!(g
++            .edges
++            .iter()
++            .any(|e| e.from.ends_with("#1-0") && e.kind == EdgeKind::Reference && e.resolved));
++        assert_eq!(
++            g.edges
++                .iter()
++                .filter(|e| e.kind == EdgeKind::Delegation)
++                .count(),
++            1
++        );
++        let j = serde_json::to_value(&g)?;
++        let m = &j["delegation_phrase_not_found"];
++        assert_eq!(m.as_array().map(Vec::len), Some(2));
++        assert_eq!(m[0]["node"], "KR:decree:2:20260102#1-0");
++        assert_eq!(m[0]["text"], "대통령령으로 정하는 자");
++        assert_eq!(m[0]["line"], 12);
++        assert_eq!(m[1]["node"], "KR:decree:2:20260102#3-0");
++        assert_eq!(m[1]["text"], "대통령령으로 정하는 자");
++        assert_eq!(m[1]["line"], 16);
++        Ok(())
++    }
++    #[test]
++    fn fix03_quoted_input_law_names_are_internal() -> Result<(), Error> {
++        let g = fixture_graph(
++            "##### 제172조\n「시험법」 제172조. 「시험법 시행령」 제1조. 「시험법 시행령」 제99조. 「시험법 시행규칙」 제1조. 「외부법」 제1조. 대통령령으로 정하는 자.",
++            "##### 제1조\n법 제172조에 따른 사항. 「시험법」 제172조에서 \"대통령령으로 정하는 자\"란 다음.",
++        )?;
++        for (id, resolved) in [
++            ("KR:act:1:20260102#172", true),
++            ("KR:decree:2:20260102#1", true),
++            ("KR:decree:2:20260102#99", false),
++            ("KR:rule:3:20260102#1", false),
++        ] {
++            assert!(g.edges.iter().any(|e| e.kind == EdgeKind::Reference
++                && e.to.as_deref() == Some(id)
++                && e.resolved == resolved));
++        }
++        assert!(g.edges.iter().any(|e| e.kind == EdgeKind::ExternalReference
++            && e.to.as_deref() == Some("KR:?:외부법#1")
++            && !e.resolved));
++        assert!(g.edges.iter().any(|e| e.kind == EdgeKind::Reference
++            && e.evidence == "「시험법」 제172조"
++            && e.resolved));
++        assert!(!g.edges.iter().any(|e| e.kind == EdgeKind::Delegation));
++        Ok(())
++    }
++    #[test]
++    fn fix07_relative_word_boundaries() -> Result<(), Error> {
++        let g = fixture_graph(
++            "##### 제172조\n**①** 제172조 같은 종류, 같은 항목, 같은 호칭, 같은 법률, 이 조문, 이 항목, 같은 조에 따른 것, 이 항의 사항.",
++            "##### 제1조\n내용.",
++        )?;
++        let evidence: Vec<_> = g.edges.iter().map(|e| e.evidence.as_str()).collect();
++        assert_eq!(evidence, ["제172조", "같은 조", "이 항"]);
++        assert!(g.unresolved_mentions.is_empty());
++        Ok(())
++    }
++    #[test]
++    fn fix08_article_ranges_use_document_inventory() -> Result<(), Error> {
++        let g = fixture_graph(
++            "##### 제171조의2\n내용\n##### 제172조\n제171조의2부터 제174조의2까지. 「외부법」 제3조부터 제6조까지.\n##### 제172조의2\n내용\n##### 제174조의2\n내용",
++            "##### 제1조\n내용.",
++        )?;
++        let actual: Vec<_> = g
++            .edges
++            .iter()
++            .map(|e| (e.to.as_deref(), e.resolved))
++            .collect();
++        assert_eq!(
++            actual,
++            [
++                (Some("KR:act:1:20260102#171_2"), false),
++                (Some("KR:act:1:20260102#172"), true),
++                (Some("KR:act:1:20260102#172_2"), false),
++                (Some("KR:act:1:20260102#174_2"), false),
++                (Some("KR:?:외부법#3"), false),
++                (Some("KR:?:외부법#6"), false),
++            ]
++        );
++        Ok(())
++    }
+     fn loc(id: &str) -> Result<Location, Error> {
+         Location::from_id(id)
+     }
+@@ -647,7 +1060,7 @@ mod tests {
+         base: &Location,
+         previous: Option<&Location>,
+     ) -> Result<(Location, usize), Error> {
+-        match parse_ref(s, base, base, previous, "KR:act:1:20261209") {
++        match parse_ref(s, base, base, previous, "KR:act:1:20261209", &[]) {
+             Some(Parsed::Ref(l, n)) => Ok((l, n)),
+             _ => Err(err(format!("failed to parse {s}"))),
+         }
+@@ -683,11 +1096,11 @@ mod tests {
+             "KR:act:1:20261209#172-2"
+         );
+         assert!(matches!(
+-            parse_ref("같은 법 제173조", &current, &current, None, "act"),
++            parse_ref("같은 법 제173조", &current, &current, None, "act", &[]),
+             Some(Parsed::Unresolved(_))
+         ));
+         assert!(matches!(
+-            parse_ref("이 장", &current, &current, None, "act"),
++            parse_ref("이 장", &current, &current, None, "act", &[]),
+             Some(Parsed::Unresolved(_))
+         ));
+         Ok(())
+@@ -696,12 +1109,13 @@ mod tests {
+     fn ranges_and_qualifiers() -> Result<(), Error> {
+         let a = loc("KR:decree:2:20261113#196-0-1")?;
+         let b = loc("KR:decree:2:20261113#196-0-3")?;
+-        assert_eq!(expand(&a, &b).map(|v| v.len()), Some(3));
+-        assert_eq!(expand(&a, &a).map(|v| v.len()), Some(1));
+-        assert!(expand(&b, &a).is_none());
++        let catalog = ArticleCatalog::new();
++        assert_eq!(expand(&a, &b, &catalog).map(|v| v.len()), Some(3));
++        assert_eq!(expand(&a, &a, &catalog).map(|v| v.len()), Some(1));
++        assert!(expand(&b, &a, &catalog).is_none());
+         let p = loc("KR:decree:2:20261113#36")?;
+         let q = loc("KR:decree:2:20261113#39")?;
+-        assert_eq!(expand(&p, &q).map(|v| v.len()), Some(4));
++        assert_eq!(expand(&p, &q, &catalog).map(|v| v.len()), Some(2));
+         for t in [" 각 호 외의 부분 전단", " 후단", " 본문", " 단서"] {
+             assert_eq!(suffix(t), t.len());
+         }
+@@ -729,12 +1143,18 @@ mod tests {
+         };
+         let mut other = node.clone();
+         other.text = "일반 인용".into();
+-        assert!(delegation_tail("에서 \"대통령령으로 정하는 자\"란 다음", &other).is_some());
+-        assert!(delegation_tail("에서 “총리령으로 정하는 사항”이란", &other).is_some());
+-        assert!(delegation_tail("에 따른 이익", &node).is_some());
+-        assert!(delegation_tail("에 규정된 이익", &node).is_some());
+-        assert!(delegation_tail("에 따른 이익", &other).is_none());
+-        assert!(delegation_tail("의 이익", &node).is_none());
++        assert!(matches!(
++            delegation_tail("에서 \"대통령령으로 정하는 자\"란 다음", &[&node.text]),
++            Some(DelegationTail::Matched(_))
++        ));
++        assert!(matches!(
++            delegation_tail("에서 “총리령으로 정하는 사항”이란", &[&other.text]),
++            Some(DelegationTail::PhraseNotFound { .. })
++        ));
++        assert!(delegation_tail("에 따른 이익", &[&node.text]).is_none());
++        assert!(delegation_tail("에 규정된 이익", &[&node.text]).is_none());
++        assert!(delegation_tail("에 따른 이익", &[&other.text]).is_none());
++        assert!(delegation_tail("의 이익", &[&node.text]).is_none());
+     }
+     #[test]
+     fn reference_graph_rules() -> Result<(), Error> {
+@@ -816,7 +1236,7 @@ mod tests {
+             .iter()
+             .any(|m| m.text == "같은 법 제3조"));
+         assert!(g.unresolved_mentions.iter().any(|m| m.text == "이 장"));
+-        for n in 36..=39 {
++        for n in [36, 39] {
+             assert!(edge(
+                 EdgeKind::ExternalReference,
+                 "「근로복지기본법」 제36조부터 제39조까지",
+@@ -858,9 +1278,9 @@ mod tests {
+             &format!("{a}-2")
+         ));
+         assert!(edge(
+-            EdgeKind::Delegation,
+-            "법 제172조제1항에 따른",
+-            &format!("{d}196")
++            EdgeKind::Reference,
++            "법 제172조제1항",
++            &format!("{a}-1")
+         ));
+         Ok(())
+     }
+diff --git a/parser/tests/cli.rs b/parser/tests/cli.rs
+index de120b2..77dfb5d 100644
+--- a/parser/tests/cli.rs
++++ b/parser/tests/cli.rs
+@@ -129,19 +129,56 @@ fn actual_inputs_determinism_and_invariants() {
+             .count(),
+         4
+     );
++    assert_eq!(
++        g.nodes
++            .iter()
++            .find(|n| n.id == g.focus)
++            .and_then(|n| n.block_sha256.as_deref()),
++        Some("d1543bd104dca45785584d75ea5bb9f175d229cf3f73c4efd2387627ea53fab8")
++    );
++}
++#[test]
++fn fix10_compare_actual_expected_values() {
++    let case = Case::new("compare-real");
++    let root = PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("..");
++    let out = case.path("graph.json");
++    let three = root.join("raw/three_tier_art172.json");
++    ok(build(
++        &root.join("input/law.md"),
++        &root.join("input/decree.md"),
++        &root.join("input/rule.md"),
++        "172",
++        &out,
++    ));
++    let raw: serde_json::Value =
++        serde_json::from_slice(&fs::read(&three).expect("three-tier")).expect("JSON");
++    assert_eq!(raw["시행령_조문"].as_array().expect("decree rows").len(), 6);
++    assert_eq!(raw["시행규칙_조문"].as_array().expect("rule rows").len(), 0);
+     let report = ok(compare(
+         &out,
+-        &root.join("raw/three_tier_art172.json"),
++        &three,
+         &root.join("raw/law_hierarchy_010513.json"),
+     ));
+-    assert!(report.contains("[delegation vs three-tier]"));
+-    assert!(report.lines().any(|l| l.starts_with("match=")
+-        && l.contains("graph_only=")
+-        && l.contains("three_tier_only=")));
+-    assert!(report.contains("[laws vs hierarchy]"));
++    let rows: Vec<_> = report
++        .lines()
++        .filter(|l| l.contains(" | true | true | match"))
++        .collect();
++    let expected: Vec<_> = (194..=199)
++        .map(|n| {
++            format!("자본시장과 금융투자업에 관한 법률 시행령 | 제{n}조 | true | true | match")
++        })
++        .collect();
++    assert_eq!(rows, expected);
++    assert!(report
++        .lines()
++        .any(|l| l == "match=6 graph_only=0 three_tier_only=0"));
++    assert!(report
++        .lines()
++        .any(|l| l == "010817 | mst | 291669 | 292487 | mismatch"));
+     assert!(report
+         .lines()
+-        .any(|l| l.starts_with("match=") && l.contains("mismatch=")));
++        .any(|l| l == "010817 | effective | 2026-11-13 | 20261209 | mismatch"));
++    assert!(report.lines().any(|l| l == "match=10 mismatch=2"));
+ }
+ #[test]
+ fn unicode_paths_bom_crlf_and_branch() {

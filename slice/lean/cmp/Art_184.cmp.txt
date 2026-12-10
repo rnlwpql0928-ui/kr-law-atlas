@@ -1,0 +1,16 @@
+CMP votingRightsExerciseSatisfied inputs=256 diff=0 exhaustive=true
+CMP managementDutySatisfied inputs=128 diff=0 exhaustive=true
+CMP custodyEntrustmentDutySatisfied inputs=4 diff=0 exhaustive=true
+CMP selfCustodyProhibitionSatisfied inputs=4 diff=0 exhaustive=true
+CMP directSaleException inputs=128 diff=0 exhaustive=true
+CMP saleContractDutySatisfied inputs=128 diff=36 exhaustive=true
+DIFF saleContractDutySatisfied A=false B=true input=f={trustOrSilentPartnershipManager=true, investmentCompanyEtc=true, intendsToSellFundSecurities=true, sellsFundSecuritiesAsInvestmentDealer=true, sellsFundSecuritiesAsInvestmentBroker=true, salesContractWithInvestmentDealer=true, entrustedSalesContractWithInvestmentBroker=true}
+DIFF saleContractDutySatisfied A=false B=true input=f={trustOrSilentPartnershipManager=true, investmentCompanyEtc=true, intendsToSellFundSecurities=true, sellsFundSecuritiesAsInvestmentDealer=true, sellsFundSecuritiesAsInvestmentBroker=true, salesContractWithInvestmentDealer=true, entrustedSalesContractWithInvestmentBroker=false}
+DIFF saleContractDutySatisfied A=false B=true input=f={trustOrSilentPartnershipManager=true, investmentCompanyEtc=true, intendsToSellFundSecurities=true, sellsFundSecuritiesAsInvestmentDealer=true, sellsFundSecuritiesAsInvestmentBroker=true, salesContractWithInvestmentDealer=false, entrustedSalesContractWithInvestmentBroker=true}
+DIFF saleContractDutySatisfied A=false B=true input=f={trustOrSilentPartnershipManager=true, investmentCompanyEtc=true, intendsToSellFundSecurities=true, sellsFundSecuritiesAsInvestmentDealer=true, sellsFundSecuritiesAsInvestmentBroker=false, salesContractWithInvestmentDealer=true, entrustedSalesContractWithInvestmentBroker=true}
+DIFF saleContractDutySatisfied A=false B=true input=f={trustOrSilentPartnershipManager=true, investmentCompanyEtc=true, intendsToSellFundSecurities=true, sellsFundSecuritiesAsInvestmentDealer=true, sellsFundSecuritiesAsInvestmentBroker=false, salesContractWithInvestmentDealer=true, entrustedSalesContractWithInvestmentBroker=false}
+CMP decreeAdministrativeWork inputs=4 diff=0 exhaustive=true
+CMP administrativeWork inputs=64 diff=0 exhaustive=true
+CMP administrativeEntrustmentDutySatisfied inputs=256 diff=0 exhaustive=true
+CMP staffingAndOfficeRestrictionsSatisfied inputs=16 diff=0 exhaustive=true
+CMP_TOTAL functions=10 compared=10 skipped=0 with_diff=1

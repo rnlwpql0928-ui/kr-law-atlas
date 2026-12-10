@@ -1,0 +1,887 @@
+{
+  "schema": 2,
+  "lean_file": "LawSlice/KR/Act_010513/Art_180_2.lean",
+  "namespace": "KR.Act_010513.Art_180_2",
+  "sources": [
+    {
+      "law_id": "010513",
+      "mst": "289411",
+      "ef_yd": "20261209",
+      "article": "180_2",
+      "block_sha256": "2e2c5e381edf6f37a3dd15f4ac1925f3942096823834c23a40971cc804cdafc1"
+    },
+    {
+      "law_id": "010817",
+      "mst": "292487",
+      "ef_yd": "20261209",
+      "article": "208_2",
+      "block_sha256": "6475825da5c3eb825ce187ef6d92b1303f92934a90e4e96786ae48794137bf63"
+    }
+  ],
+  "slots": [
+    {
+      "node": "KR:act:010513:20261209#180_2-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_180_2.sellerEligible",
+        "KR.Act_010513.Art_180_2.reportRequired",
+        "KR.Act_010513.Art_180_2.reportDeliveryComplete"
+      ],
+      "reason": "매도자의 범위와 구체적인 보고 기준은 위임받은 시행령 함수로 연결한다. 그 밖의 필요한 보고 사항은 고시 등 해당 자료에서 입력한다."
+    },
+    {
+      "node": "KR:act:010513:20261209#180_2-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_180_2.correctionOrderGrounds",
+        "KR.Act_010513.Art_180_2.correctionOrderConditions"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#180_2-3",
+      "status": "open_predicate",
+      "lean": [
+        "KR.Act_010513.Art_180_2.retentionRequired",
+        "KR.Act_010513.Art_180_2.retentionPeriodMet",
+        "KR.Act_010513.Art_180_2.retentionCompleted",
+        "KR.Act_010513.Art_180_2.recordSubmissionRequired",
+        "KR.Act_010513.Art_180_2.promptRecordSubmission"
+      ],
+      "reason": "지체 없이 제출하였는지의 판단은 열린 입력으로 둔다. 전문투자자 및 제1항 보고의무자라는 주체 요건을 보관·제출 모두에 적용한다."
+    },
+    {
+      "node": "KR:act:010513:20261209#180_2-4",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_180_2.sellerEligible",
+        "KR.Act_010513.Art_180_2.netBalance",
+        "KR.Act_010513.Art_180_2.reportThreshold",
+        "KR.Act_010513.Art_180_2.reportRequired"
+      ],
+      "reason": "매도자 범위, 순보유잔고 산출방법 및 보고 기준은 위임받은 시행령에 연결한다. 그 밖의 필요한 보고 사항 및 금융위원회 고시의 절차·방법은 범위 원문만으로 특정하지 않는다."
+    },
+    {
+      "node": "KR:decree:010817:20261209#208_2-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_180_2.excludedTrade"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#208_2-1-1",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_180_2.ExcludedTradeFacts"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#208_2-1-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_180_2.excludedLiquidityMarketMakingTrade"
+      ],
+      "reason": "증권시장업무규정 및 파생상품시장업무규정의 구체적 내용은 입력한다."
+    },
+    {
+      "node": "KR:decree:010817:20261209#208_2-1-3",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_180_2.excludedHedgingTrade"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#208_2-1-4",
+      "status": "open_predicate",
+      "lean": [
+        "KR.Act_010513.Art_180_2.excludedOtherTrade"
+      ],
+      "reason": "원활한 운영을 위하여 불가피한지 및 시장 영향이 경미한지는 열린 입력이다. 금융위원회 고시가 정하는 거래인지도 입력한다."
+    },
+    {
+      "node": "KR:decree:010817:20261209#208_2-2",
+      "status": "value",
+      "lean": [
+        "KR.Act_010513.Art_180_2.retentionYears"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#208_2-3",
+      "status": "computed_input",
+      "lean": [
+        "KR.Act_010513.Art_180_2.netBalance"
+      ],
+      "reason": "종목별 보유총잔고와 차입총잔고의 각 구성 수량은 계산 결과 입력으로 받으며, 원문 차감식은 명시한다."
+    },
+    {
+      "node": "KR:decree:010817:20261209#208_2-3-1",
+      "status": "computed_input",
+      "lean": [
+        "KR.Act_010513.Art_180_2.HoldingAmounts",
+        "KR.Act_010513.Art_180_2.holdingTotal"
+      ],
+      "reason": "고시 기준시점의 각 목의 수량을 받는다."
+    },
+    {
+      "node": "KR:decree:010817:20261209#208_2-3-1-1",
+      "status": "computed_input",
+      "lean": [
+        "KR.Act_010513.Art_180_2.HoldingAmounts",
+        "KR.Act_010513.Art_180_2.ownAccountCountable"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#208_2-3-1-2",
+      "status": "computed_input",
+      "lean": [
+        "KR.Act_010513.Art_180_2.HoldingAmounts"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#208_2-3-1-3",
+      "status": "computed_input",
+      "lean": [
+        "KR.Act_010513.Art_180_2.HoldingAmounts"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#208_2-3-1-4",
+      "status": "computed_input",
+      "lean": [
+        "KR.Act_010513.Art_180_2.HoldingAmounts"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#208_2-3-2",
+      "status": "computed_input",
+      "lean": [
+        "KR.Act_010513.Art_180_2.BorrowingAmounts",
+        "KR.Act_010513.Art_180_2.borrowingTotal"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#208_2-3-2-1",
+      "status": "computed_input",
+      "lean": [
+        "KR.Act_010513.Art_180_2.BorrowingAmounts",
+        "KR.Act_010513.Art_180_2.unrepaidBorrowingCountable"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#208_2-3-2-2",
+      "status": "computed_input",
+      "lean": [
+        "KR.Act_010513.Art_180_2.BorrowingAmounts"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#208_2-4",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_180_2.reportThreshold"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#208_2-4-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_180_2.negativeRatio",
+        "KR.Act_010513.Art_180_2.ratioMagnitudeAtLeastOneTenThousandth",
+        "KR.Act_010513.Art_180_2.dailyNetBalanceValuationUnderFscNotifiedMethodAtLeastOneHundredMillion",
+        "KR.Act_010513.Art_180_2.reportThresholdItemOne"
+      ],
+      "reason": "일별 평가액은 고시 산정 방법에 따른 결과를 받는다."
+    },
+    {
+      "node": "KR:decree:010817:20261209#208_2-4-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_180_2.negativeRatio",
+        "KR.Act_010513.Art_180_2.dailyNetBalanceValuationUnderFscNotifiedMethodAtLeastOneBillion",
+        "KR.Act_010513.Art_180_2.reportThresholdItemTwo"
+      ],
+      "reason": "일별 평가액은 고시 산정 방법에 따른 결과를 받는다."
+    },
+    {
+      "node": "KR:decree:010817:20261209#208_2-5",
+      "status": "unlinked",
+      "lean": [],
+      "reason": "금융위원회 고시의 보고 시기·절차·방법에 관한 세부 원문이 범위에 없다."
+    }
+  ],
+  "definitions": [
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.ExcludedTradeFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#208_2-1",
+        "KR:decree:010817:20261209#208_2-1-1",
+        "KR:decree:010817:20261209#208_2-1-2",
+        "KR:decree:010817:20261209#208_2-1-3",
+        "KR:decree:010817:20261209#208_2-1-4"
+      ],
+      "quote": "① 법 제180조의2제1항에서 \"대통령령으로 정하는 거래\"란 다음 각 호의 어느 하나에 해당하는 거래를 말한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.excludedLiquidityMarketMakingTrade",
+      "nodes": [
+        "KR:decree:010817:20261209#208_2-1-2"
+      ],
+      "quote": "2. 증권시장업무규정 및 법 제393조제2항에 따른 파생상품시장업무규정에서 정한 유동성 공급 및 시장조성을 위한 상장주권의 거래"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.excludedHedgingTrade",
+      "nodes": [
+        "KR:decree:010817:20261209#208_2-1-3"
+      ],
+      "quote": "3. 제2호에 따른 유동성공급 및 시장조성으로 인하여 미래에 발생할 수 있는 경제적 손실을 부분적 또는 전체적으로 줄이기 위한 상장주권의 거래"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.excludedOtherTrade",
+      "nodes": [
+        "KR:decree:010817:20261209#208_2-1-4"
+      ],
+      "quote": "4. 그 밖에 증권시장의 원활한 운영을 위하여 불가피하고 증권시장에 미치는 영향이 경미한 경우로서 금융위원회가 정하여 고시하는 상장주권의 거래"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.excludedTrade",
+      "nodes": [
+        "KR:decree:010817:20261209#208_2-1",
+        "KR:decree:010817:20261209#208_2-1-1",
+        "KR:decree:010817:20261209#208_2-1-2",
+        "KR:decree:010817:20261209#208_2-1-3",
+        "KR:decree:010817:20261209#208_2-1-4"
+      ],
+      "quote": "① 법 제180조의2제1항에서 \"대통령령으로 정하는 거래\"란 다음 각 호의 어느 하나에 해당하는 거래를 말한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.sellerEligible",
+      "nodes": [
+        "KR:act:010513:20261209#180_2-1",
+        "KR:decree:010817:20261209#208_2-1"
+      ],
+      "quote": "① 제180조제1항 각 호 외의 부분 단서에 따라 상장증권을 차입공매도한 자(대통령령으로 정하는 거래에 따라 증권을 차입공매도한 자는 제외하며, 이하 이 장에서 \"매도자\"라 한다)는 해당 증권에 관한 매수, 그 밖의 거래에 따라 보유하게 된 순보유잔고(이하 이 장에서 \"순보유잔고\"라 한다)가 발행주식 수의 일정 비율을 초과하는 경우에는 매도자의 순보유잔고에 관한 사항과 그 밖에 필요한 사항을 금융위원회와 거래소에 보고하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.retentionYears",
+      "nodes": [
+        "KR:decree:010817:20261209#208_2-2"
+      ],
+      "quote": "② 법 제180조의2제3항에서 \"대통령령으로 정하는 기간\"이란 5년을 말한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.retentionPeriodMet",
+      "nodes": [
+        "KR:act:010513:20261209#180_2-3",
+        "KR:decree:010817:20261209#208_2-2"
+      ],
+      "quote": "③ 전문투자자로서 제1항에 따른 보고의무가 있는 자는 대통령령으로 정하는 기간 동안 순보유잔고 산정에 관한 자료를 보관하여야 하며, 금융위원회가 자료제출을 요구하는 경우 이를 지체 없이 제출하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.OwnAccountFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#208_2-3-1-1"
+      ],
+      "quote": "가. 누구의 명의이든 자기의 계산으로 소유하고 있는 증권(법률의 규정이나 금전의 신탁계약ㆍ투자일임계약, 그 밖의 계약 등에 따라 해당 증권의 취득이나 처분에 대한 권한을 타인이 행사하는 경우는 제외한다)의 수량"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.ownAccountCountable",
+      "nodes": [
+        "KR:decree:010817:20261209#208_2-3-1-1"
+      ],
+      "quote": "가. 누구의 명의이든 자기의 계산으로 소유하고 있는 증권(법률의 규정이나 금전의 신탁계약ㆍ투자일임계약, 그 밖의 계약 등에 따라 해당 증권의 취득이나 처분에 대한 권한을 타인이 행사하는 경우는 제외한다)의 수량"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.HoldingAmounts",
+      "nodes": [
+        "KR:decree:010817:20261209#208_2-3-1",
+        "KR:decree:010817:20261209#208_2-3-1-1",
+        "KR:decree:010817:20261209#208_2-3-1-2",
+        "KR:decree:010817:20261209#208_2-3-1-3",
+        "KR:decree:010817:20261209#208_2-3-1-4"
+      ],
+      "quote": "1. 보유총잔고: 법 제180조의2제1항에 따른 매도자(이하 이 조에서 \"매도자\"라 한다)가 금융위원회가 정하여 고시하는 시점(이하 \"기준시점\"이라 한다)에 보유하고 있는 다음 각 목의 증권의 수량을 합한 수량"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.holdingTotal",
+      "nodes": [
+        "KR:decree:010817:20261209#208_2-3-1",
+        "KR:decree:010817:20261209#208_2-3-1-1",
+        "KR:decree:010817:20261209#208_2-3-1-2",
+        "KR:decree:010817:20261209#208_2-3-1-3",
+        "KR:decree:010817:20261209#208_2-3-1-4"
+      ],
+      "quote": "1. 보유총잔고: 법 제180조의2제1항에 따른 매도자(이하 이 조에서 \"매도자\"라 한다)가 금융위원회가 정하여 고시하는 시점(이하 \"기준시점\"이라 한다)에 보유하고 있는 다음 각 목의 증권의 수량을 합한 수량"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.BorrowedSecurityFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#208_2-3-2-1"
+      ],
+      "quote": "가. 기준시점 전에 차입하고 기준시점에 해당 차입증권을 상환하지 아니한 증권의 수량"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.unrepaidBorrowingCountable",
+      "nodes": [
+        "KR:decree:010817:20261209#208_2-3-2-1"
+      ],
+      "quote": "가. 기준시점 전에 차입하고 기준시점에 해당 차입증권을 상환하지 아니한 증권의 수량"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.BorrowingAmounts",
+      "nodes": [
+        "KR:decree:010817:20261209#208_2-3-2",
+        "KR:decree:010817:20261209#208_2-3-2-1",
+        "KR:decree:010817:20261209#208_2-3-2-2"
+      ],
+      "quote": "2. 차입총잔고: 매도자가 기준시점에 인도할 의무가 있는 다음 각 목의 증권의 수량을 합한 수량"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.borrowingTotal",
+      "nodes": [
+        "KR:decree:010817:20261209#208_2-3-2",
+        "KR:decree:010817:20261209#208_2-3-2-1",
+        "KR:decree:010817:20261209#208_2-3-2-2"
+      ],
+      "quote": "2. 차입총잔고: 매도자가 기준시점에 인도할 의무가 있는 다음 각 목의 증권의 수량을 합한 수량"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.netBalance",
+      "nodes": [
+        "KR:decree:010817:20261209#208_2-3",
+        "KR:decree:010817:20261209#208_2-3-1",
+        "KR:decree:010817:20261209#208_2-3-2"
+      ],
+      "quote": "③ 법 제180조의2제1항에 따른 순보유잔고(이하 \"순보유잔고\"라 한다)는 상장증권의 종목별로 제1호의 수량에서 제2호의 수량을 차감하여 산정한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.negativeRatio",
+      "nodes": [
+        "KR:decree:010817:20261209#208_2-4-1",
+        "KR:decree:010817:20261209#208_2-4-2"
+      ],
+      "quote": "1. 해당 증권의 종목별 발행총수(기준시점에 증권시장에 상장되어 있는 수량으로 한정한다)에 대한 일별 순보유잔고의 비율(이하 \"순보유잔고 비율\"이라 한다)이 음수로서 그 절댓값이 1만분의 1 이상인 자. 다만, 금융위원회가 정하여 고시하는 방법에 따라 산정한 일별 순보유잔고의 평가액이 1억원 미만인 자는 제외한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.ratioMagnitudeAtLeastOneTenThousandth",
+      "nodes": [
+        "KR:decree:010817:20261209#208_2-4-1"
+      ],
+      "quote": "1. 해당 증권의 종목별 발행총수(기준시점에 증권시장에 상장되어 있는 수량으로 한정한다)에 대한 일별 순보유잔고의 비율(이하 \"순보유잔고 비율\"이라 한다)이 음수로서 그 절댓값이 1만분의 1 이상인 자. 다만, 금융위원회가 정하여 고시하는 방법에 따라 산정한 일별 순보유잔고의 평가액이 1억원 미만인 자는 제외한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.dailyNetBalanceValuationUnderFscNotifiedMethodAtLeastOneHundredMillion",
+      "nodes": [
+        "KR:decree:010817:20261209#208_2-4-1"
+      ],
+      "quote": "1. 해당 증권의 종목별 발행총수(기준시점에 증권시장에 상장되어 있는 수량으로 한정한다)에 대한 일별 순보유잔고의 비율(이하 \"순보유잔고 비율\"이라 한다)이 음수로서 그 절댓값이 1만분의 1 이상인 자. 다만, 금융위원회가 정하여 고시하는 방법에 따라 산정한 일별 순보유잔고의 평가액이 1억원 미만인 자는 제외한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.dailyNetBalanceValuationUnderFscNotifiedMethodAtLeastOneBillion",
+      "nodes": [
+        "KR:decree:010817:20261209#208_2-4-2"
+      ],
+      "quote": "2. 해당 증권의 순보유잔고 비율이 음수인 경우로서 금융위원회가 정하여 고시하는 방법에 따라 산정한 일별 순보유잔고의 평가액이 10억원 이상인 자"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.ThresholdFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#208_2-4",
+        "KR:decree:010817:20261209#208_2-4-1",
+        "KR:decree:010817:20261209#208_2-4-2"
+      ],
+      "quote": "④ 다음 각 호의 어느 하나에 해당하는 매도자는 순보유잔고에 관한 사항을 기재한 보고서를 금융위원회와 해당 증권이 상장된 거래소에 제출하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.reportThresholdItemOne",
+      "nodes": [
+        "KR:decree:010817:20261209#208_2-4-1"
+      ],
+      "quote": "1. 해당 증권의 종목별 발행총수(기준시점에 증권시장에 상장되어 있는 수량으로 한정한다)에 대한 일별 순보유잔고의 비율(이하 \"순보유잔고 비율\"이라 한다)이 음수로서 그 절댓값이 1만분의 1 이상인 자. 다만, 금융위원회가 정하여 고시하는 방법에 따라 산정한 일별 순보유잔고의 평가액이 1억원 미만인 자는 제외한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.reportThresholdItemTwo",
+      "nodes": [
+        "KR:decree:010817:20261209#208_2-4-2"
+      ],
+      "quote": "2. 해당 증권의 순보유잔고 비율이 음수인 경우로서 금융위원회가 정하여 고시하는 방법에 따라 산정한 일별 순보유잔고의 평가액이 10억원 이상인 자"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.reportThreshold",
+      "nodes": [
+        "KR:decree:010817:20261209#208_2-4",
+        "KR:decree:010817:20261209#208_2-4-1",
+        "KR:decree:010817:20261209#208_2-4-2"
+      ],
+      "quote": "④ 다음 각 호의 어느 하나에 해당하는 매도자는 순보유잔고에 관한 사항을 기재한 보고서를 금융위원회와 해당 증권이 상장된 거래소에 제출하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.reportRequired",
+      "nodes": [
+        "KR:act:010513:20261209#180_2-1",
+        "KR:act:010513:20261209#180_2-4",
+        "KR:decree:010817:20261209#208_2-1",
+        "KR:decree:010817:20261209#208_2-4"
+      ],
+      "quote": "① 제180조제1항 각 호 외의 부분 단서에 따라 상장증권을 차입공매도한 자(대통령령으로 정하는 거래에 따라 증권을 차입공매도한 자는 제외하며, 이하 이 장에서 \"매도자\"라 한다)는 해당 증권에 관한 매수, 그 밖의 거래에 따라 보유하게 된 순보유잔고(이하 이 장에서 \"순보유잔고\"라 한다)가 발행주식 수의 일정 비율을 초과하는 경우에는 매도자의 순보유잔고에 관한 사항과 그 밖에 필요한 사항을 금융위원회와 거래소에 보고하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.ReportDeliveryFacts",
+      "nodes": [
+        "KR:act:010513:20261209#180_2-1",
+        "KR:act:010513:20261209#180_2-4",
+        "KR:decree:010817:20261209#208_2-4"
+      ],
+      "quote": "① 제180조제1항 각 호 외의 부분 단서에 따라 상장증권을 차입공매도한 자(대통령령으로 정하는 거래에 따라 증권을 차입공매도한 자는 제외하며, 이하 이 장에서 \"매도자\"라 한다)는 해당 증권에 관한 매수, 그 밖의 거래에 따라 보유하게 된 순보유잔고(이하 이 장에서 \"순보유잔고\"라 한다)가 발행주식 수의 일정 비율을 초과하는 경우에는 매도자의 순보유잔고에 관한 사항과 그 밖에 필요한 사항을 금융위원회와 거래소에 보고하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.reportDeliveryComplete",
+      "nodes": [
+        "KR:act:010513:20261209#180_2-1",
+        "KR:decree:010817:20261209#208_2-4"
+      ],
+      "quote": "① 제180조제1항 각 호 외의 부분 단서에 따라 상장증권을 차입공매도한 자(대통령령으로 정하는 거래에 따라 증권을 차입공매도한 자는 제외하며, 이하 이 장에서 \"매도자\"라 한다)는 해당 증권에 관한 매수, 그 밖의 거래에 따라 보유하게 된 순보유잔고(이하 이 장에서 \"순보유잔고\"라 한다)가 발행주식 수의 일정 비율을 초과하는 경우에는 매도자의 순보유잔고에 관한 사항과 그 밖에 필요한 사항을 금융위원회와 거래소에 보고하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.CorrectionFacts",
+      "nodes": [
+        "KR:act:010513:20261209#180_2-2"
+      ],
+      "quote": "② 금융위원회는 제1항에 따라 제출된 보고서에 거짓의 기재 또는 표시가 있거나 기재사항이 누락된 경우에는 그 이유를 제시하고 그 보고서의 정정을 명할 수 있다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.correctionOrderGrounds",
+      "nodes": [
+        "KR:act:010513:20261209#180_2-2"
+      ],
+      "quote": "② 금융위원회는 제1항에 따라 제출된 보고서에 거짓의 기재 또는 표시가 있거나 기재사항이 누락된 경우에는 그 이유를 제시하고 그 보고서의 정정을 명할 수 있다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.correctionOrderConditions",
+      "nodes": [
+        "KR:act:010513:20261209#180_2-2"
+      ],
+      "quote": "② 금융위원회는 제1항에 따라 제출된 보고서에 거짓의 기재 또는 표시가 있거나 기재사항이 누락된 경우에는 그 이유를 제시하고 그 보고서의 정정을 명할 수 있다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.RetentionFacts",
+      "nodes": [
+        "KR:act:010513:20261209#180_2-3",
+        "KR:decree:010817:20261209#208_2-2"
+      ],
+      "quote": "③ 전문투자자로서 제1항에 따른 보고의무가 있는 자는 대통령령으로 정하는 기간 동안 순보유잔고 산정에 관한 자료를 보관하여야 하며, 금융위원회가 자료제출을 요구하는 경우 이를 지체 없이 제출하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.retentionRequired",
+      "nodes": [
+        "KR:act:010513:20261209#180_2-3"
+      ],
+      "quote": "③ 전문투자자로서 제1항에 따른 보고의무가 있는 자는 대통령령으로 정하는 기간 동안 순보유잔고 산정에 관한 자료를 보관하여야 하며, 금융위원회가 자료제출을 요구하는 경우 이를 지체 없이 제출하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.retentionCompleted",
+      "nodes": [
+        "KR:act:010513:20261209#180_2-3",
+        "KR:decree:010817:20261209#208_2-2"
+      ],
+      "quote": "③ 전문투자자로서 제1항에 따른 보고의무가 있는 자는 대통령령으로 정하는 기간 동안 순보유잔고 산정에 관한 자료를 보관하여야 하며, 금융위원회가 자료제출을 요구하는 경우 이를 지체 없이 제출하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.recordSubmissionRequired",
+      "nodes": [
+        "KR:act:010513:20261209#180_2-3"
+      ],
+      "quote": "③ 전문투자자로서 제1항에 따른 보고의무가 있는 자는 대통령령으로 정하는 기간 동안 순보유잔고 산정에 관한 자료를 보관하여야 하며, 금융위원회가 자료제출을 요구하는 경우 이를 지체 없이 제출하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.promptRecordSubmission",
+      "nodes": [
+        "KR:act:010513:20261209#180_2-3"
+      ],
+      "quote": "③ 전문투자자로서 제1항에 따른 보고의무가 있는 자는 대통령령으로 정하는 기간 동안 순보유잔고 산정에 관한 자료를 보관하여야 하며, 금융위원회가 자료제출을 요구하는 경우 이를 지체 없이 제출하여야 한다."
+    }
+  ],
+  "assumptions": [
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.ExcludedTradeFacts",
+      "node": "KR:decree:010817:20261209#208_2-1",
+      "what": "동일한 차입공매도 거래에 대하여 상장주권 여부와 해당 거래 유형을 입력한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.excludedLiquidityMarketMakingTrade",
+      "node": "KR:decree:010817:20261209#208_2-1-2",
+      "what": "증권시장업무규정 및 파생상품시장업무규정에서 정한 유동성 공급 및 시장조성을 위한 거래인지 입력하며, 두 이음말을 모두 And로 둔다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.excludedHedgingTrade",
+      "node": "KR:decree:010817:20261209#208_2-1-3",
+      "what": "제2호에 따른 유동성공급 및 시장조성으로 인한 미래 경제적 손실을 일부 또는 전부 줄이기 위한 별개의 해당 거래인지 입력한다. 제3호 거래 자체가 제2호 거래일 것을 요구하지 않는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.excludedOtherTrade",
+      "node": "KR:decree:010817:20261209#208_2-1-4",
+      "what": "불가피성ㆍ경미성ㆍ고시 지정 여부를 각각 입력한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.HoldingAmounts",
+      "node": "KR:decree:010817:20261209#208_2-3-1",
+      "what": "같은 매도자·종목 및 금융위원회 고시 기준시점에 해당하는 각 목별 수량을 산출하여 입력한다. 고시 시점의 상세 및 중복 귀속 문제는 사본에서 정하지 않는다. 합계는 원문에 명시된 덧셈만 수행한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.ownAccountCountable",
+      "node": "KR:decree:010817:20261209#208_2-3-1-1",
+      "what": "타인이 취득 또는 처분에 대한 권한을 행사하는 경우의 제외는 가목의 자기 계산 소유 증권에만 건다. sellerOwnAccountSecurityQuantityAtReferenceTimeRegardlessOfNameExcludingAcquisitionOrDisposalAuthorityExercisedByOthersUnderLawOrContract는 해당 제외를 반영한 수량이다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.BorrowingAmounts",
+      "node": "KR:decree:010817:20261209#208_2-3-2",
+      "what": "같은 매도자·종목 및 기준시점에 인도할 의무가 있는 수량을 각 목별 계산 결과로 입력한다. 가목은 기준시점 전 차입과 기준시점 미상환을 모두 반영한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.netBalance",
+      "node": "KR:decree:010817:20261209#208_2-3",
+      "what": "보유 및 차입의 수량은 자연수이며 차감 결과는 음수를 보존하는 정수이다. 같은 종목·기준시점의 수량만 합산한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.negativeRatio",
+      "node": "KR:decree:010817:20261209#208_2-4-1",
+      "what": "종목별 발행총수는 기준시점 상장 수량이며 양수일 때만 비율을 정의한다. 0은 정의역 밖으로 두며 음수 부호와 절댓값을 별도 판정한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.ratioMagnitudeAtLeastOneTenThousandth",
+      "node": "KR:decree:010817:20261209#208_2-4-1",
+      "what": "양수 분모에서 절댓값 1만분의 1 이상을 나눗셈의 반올림 없이 정수 교차곱으로 비교한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.ThresholdFacts",
+      "node": "KR:decree:010817:20261209#208_2-4-1",
+      "what": "같은 종목의 일별 순보유잔고·상장 발행총수·고시 방식으로 산정한 일별 평가액(원 단위)의 계산 결과를 수치 함수에서 받아 Boolean 칸에 넣는다. 평가액 자체의 산정식은 정하지 않는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.reportThresholdItemOne",
+      "node": "KR:decree:010817:20261209#208_2-4-1",
+      "what": "1억원 미만 제외는 제1호에만 건다. 제2호는 별도 선택지이며 각 호에서 음수 조건을 별도로 유지한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.reportRequired",
+      "node": "KR:act:010513:20261209#180_2-1",
+      "what": "매도자 범위는 제180조제1항 단서에 따른 동일 상장증권 차입공매도 사실을 입력하고 시행령 제208조의2제1항 제외를 적용한다. 비율 등의 구체 기준은 제4항 위임에 따라 시행령 제208조의2제4항 각 호로 연결한다. 법문 초과와 시행령 이상, 금액 독립 기준은 검토 대기 목록에 둔다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.ReportDeliveryFacts",
+      "node": "KR:act:010513:20261209#180_2-1",
+      "what": "보고 내용 및 제출 상대방만 판정한다. 그 밖의 필요한 보고 사항의 충족 여부를 외부 규정에 따라 입력하며 고시 절차·방법을 이 판정에서 결정하지 않는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.correctionOrderConditions",
+      "node": "KR:act:010513:20261209#180_2-2",
+      "what": "정정 명령의 주체는 금융위원회로 두고 보고서 거짓 기재·거짓 표시·기재 누락의 사실 및 이유 제시를 입력한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.retentionPeriodMet",
+      "node": "KR:act:010513:20261209#180_2-3",
+      "what": "순보유잔고 산정 자료의 보관 완료 연수는 해당 기간 산정 결과를 입력한다. 보관 기간 기산점 및 계산 방법은 사본에서 별도 정하지 않는다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.RetentionFacts",
+      "node": "KR:act:010513:20261209#180_2-3",
+      "what": "reportDutyUnderParagraphOne은 reportRequired 판정 결과, calculationRecordsRetainedForPrescribedPeriod는 같은 자료의 보관이 retentionPeriodMet의 기간을 충족했는지 입력한다. 진행 중인 기간의 보관 여부와 보관 완료 여부는 구별하며 제출 요구가 있더라도 동일한 전문투자자·보고의무자 주체에 한정한다."
+    }
+  ],
+  "numbers_not_from_text": [
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.negativeRatio",
+      "value": "0",
+      "why": "음수의 부호 비교 및 발행총수 분모가 양수인 정의역 확인을 위한 수학적 기준이다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_180_2.ratioMagnitudeAtLeastOneTenThousandth",
+      "value": "0",
+      "why": "발행총수가 0이면 비율이 정의되지 않으므로 분모의 양수 정의역을 확인하기 위한 수학적 기준이다."
+    }
+  ],
+  "review_queue": [
+    {
+      "type": "scope_gap",
+      "status": "검토 대기",
+      "nodes": [
+        "KR:act:010513:20261209#180_2-1",
+        "KR:decree:010817:20261209#208_2-4-1"
+      ],
+      "quotes": [
+        "① 제180조제1항 각 호 외의 부분 단서에 따라 상장증권을 차입공매도한 자(대통령령으로 정하는 거래에 따라 증권을 차입공매도한 자는 제외하며, 이하 이 장에서 \"매도자\"라 한다)는 해당 증권에 관한 매수, 그 밖의 거래에 따라 보유하게 된 순보유잔고(이하 이 장에서 \"순보유잔고\"라 한다)가 발행주식 수의 일정 비율을 초과하는 경우에는 매도자의 순보유잔고에 관한 사항과 그 밖에 필요한 사항을 금융위원회와 거래소에 보고하여야 한다.",
+        "1. 해당 증권의 종목별 발행총수(기준시점에 증권시장에 상장되어 있는 수량으로 한정한다)에 대한 일별 순보유잔고의 비율(이하 \"순보유잔고 비율\"이라 한다)이 음수로서 그 절댓값이 1만분의 1 이상인 자. 다만, 금융위원회가 정하여 고시하는 방법에 따라 산정한 일별 순보유잔고의 평가액이 1억원 미만인 자는 제외한다."
+      ]
+    },
+    {
+      "type": "scope_gap",
+      "status": "검토 대기",
+      "nodes": [
+        "KR:act:010513:20261209#180_2-1",
+        "KR:decree:010817:20261209#208_2-4-2"
+      ],
+      "quotes": [
+        "① 제180조제1항 각 호 외의 부분 단서에 따라 상장증권을 차입공매도한 자(대통령령으로 정하는 거래에 따라 증권을 차입공매도한 자는 제외하며, 이하 이 장에서 \"매도자\"라 한다)는 해당 증권에 관한 매수, 그 밖의 거래에 따라 보유하게 된 순보유잔고(이하 이 장에서 \"순보유잔고\"라 한다)가 발행주식 수의 일정 비율을 초과하는 경우에는 매도자의 순보유잔고에 관한 사항과 그 밖에 필요한 사항을 금융위원회와 거래소에 보고하여야 한다.",
+        "2. 해당 증권의 순보유잔고 비율이 음수인 경우로서 금융위원회가 정하여 고시하는 방법에 따라 산정한 일별 순보유잔고의 평가액이 10억원 이상인 자"
+      ]
+    }
+  ],
+  "field_spans": [
+    {
+      "field": "ExcludedTradeFacts.nonListedShareSecurityTrade",
+      "node": "KR:decree:010817:20261209#208_2-1-1",
+      "span": "상장주권이 아닌 증권의 거래"
+    },
+    {
+      "field": "ExcludedTradeFacts.listedShareTrade",
+      "node": "KR:decree:010817:20261209#208_2-1-2",
+      "span": "증권시장업무규정 및 법 제393조제2항에 따른 파생상품시장업무규정에서 정한 유동성 공급 및 시장조성을 위한 상장주권의 거래"
+    },
+    {
+      "field": "ExcludedTradeFacts.listedShareTrade",
+      "node": "KR:decree:010817:20261209#208_2-1-3",
+      "span": "제2호에 따른 유동성공급 및 시장조성으로 인하여 미래에 발생할 수 있는 경제적 손실을 부분적 또는 전체적으로 줄이기 위한 상장주권의 거래"
+    },
+    {
+      "field": "ExcludedTradeFacts.listedShareTrade",
+      "node": "KR:decree:010817:20261209#208_2-1-4",
+      "span": "그 밖에 증권시장의 원활한 운영을 위하여 불가피하고 증권시장에 미치는 영향이 경미한 경우로서 금융위원회가 정하여 고시하는 상장주권의 거래"
+    },
+    {
+      "field": "ExcludedTradeFacts.liquiditySupplyAndMarketMakingUnderMarketAndDerivativeMarketRules",
+      "node": "KR:decree:010817:20261209#208_2-1-2",
+      "span": "증권시장업무규정 및 법 제393조제2항에 따른 파생상품시장업무규정에서 정한 유동성 공급 및 시장조성을 위한 상장주권의 거래"
+    },
+    {
+      "field": "ExcludedTradeFacts.reducesFutureLossPartlyOrFullyFromItemTwoLiquiditySupplyAndMarketMaking",
+      "node": "KR:decree:010817:20261209#208_2-1-3",
+      "span": "제2호에 따른 유동성공급 및 시장조성으로 인하여 미래에 발생할 수 있는 경제적 손실을 부분적 또는 전체적으로 줄이기 위한 상장주권의 거래"
+    },
+    {
+      "field": "ExcludedTradeFacts.unavoidableForSmoothMarketOperation",
+      "node": "KR:decree:010817:20261209#208_2-1-4",
+      "span": "증권시장의 원활한 운영을 위하여 불가피하고"
+    },
+    {
+      "field": "ExcludedTradeFacts.minorImpactOnSecuritiesMarket",
+      "node": "KR:decree:010817:20261209#208_2-1-4",
+      "span": "증권시장에 미치는 영향이 경미한 경우"
+    },
+    {
+      "field": "ExcludedTradeFacts.specifiedByFscNotice",
+      "node": "KR:decree:010817:20261209#208_2-1-4",
+      "span": "그 밖에 증권시장의 원활한 운영을 위하여 불가피하고 증권시장에 미치는 영향이 경미한 경우로서 금융위원회가 정하여 고시하는 상장주권의 거래"
+    },
+    {
+      "field": "OwnAccountFacts.ownedForOwnAccountRegardlessOfName",
+      "node": "KR:decree:010817:20261209#208_2-3-1-1",
+      "span": "누구의 명의이든 자기의 계산으로 소유하고 있는 증권(법률의 규정이나 금전의 신탁계약ㆍ투자일임계약, 그 밖의 계약 등에 따라 해당 증권의 취득이나 처분에 대한 권한을 타인이 행사하는 경우는 제외한다)"
+    },
+    {
+      "field": "OwnAccountFacts.acquisitionOrDisposalAuthorityExercisedByOtherUnderLawOrContract",
+      "node": "KR:decree:010817:20261209#208_2-3-1-1",
+      "span": "법률의 규정이나 금전의 신탁계약ㆍ투자일임계약, 그 밖의 계약 등에 따라 해당 증권의 취득이나 처분에 대한 권한을 타인이 행사하는 경우는 제외한다"
+    },
+    {
+      "field": "HoldingAmounts.sellerOwnAccountSecurityQuantityAtReferenceTimeRegardlessOfNameExcludingAcquisitionOrDisposalAuthorityExercisedByOthersUnderLawOrContract",
+      "node": "KR:decree:010817:20261209#208_2-3-1",
+      "span": "법 제180조의2제1항에 따른 매도자(이하 이 조에서 \"매도자\"라 한다)가 금융위원회가 정하여 고시하는 시점(이하 \"기준시점\"이라 한다)에 보유하고 있는 다음 각 목의 증권의 수량"
+    },
+    {
+      "field": "HoldingAmounts.sellerOwnAccountSecurityQuantityAtReferenceTimeRegardlessOfNameExcludingAcquisitionOrDisposalAuthorityExercisedByOthersUnderLawOrContract",
+      "node": "KR:decree:010817:20261209#208_2-3-1-1",
+      "span": "누구의 명의이든 자기의 계산으로 소유하고 있는 증권(법률의 규정이나 금전의 신탁계약ㆍ투자일임계약, 그 밖의 계약 등에 따라 해당 증권의 취득이나 처분에 대한 권한을 타인이 행사하는 경우는 제외한다)의 수량"
+    },
+    {
+      "field": "HoldingAmounts.sellerSecurityQuantityOnLoanToOthersUnderLawOrContractAtReferenceTime",
+      "node": "KR:decree:010817:20261209#208_2-3-1",
+      "span": "법 제180조의2제1항에 따른 매도자(이하 이 조에서 \"매도자\"라 한다)가 금융위원회가 정하여 고시하는 시점(이하 \"기준시점\"이라 한다)에 보유하고 있는 다음 각 목의 증권의 수량"
+    },
+    {
+      "field": "HoldingAmounts.sellerSecurityQuantityOnLoanToOthersUnderLawOrContractAtReferenceTime",
+      "node": "KR:decree:010817:20261209#208_2-3-1-2",
+      "span": "법률의 규정이나 계약에 따라 타인에게 대여 중인 증권의 수량"
+    },
+    {
+      "field": "HoldingAmounts.sellerSecurityQuantityAtReferenceTimeCorrespondingToAcquisitionOrDisposalAuthorityForOthersUnderLawOrContract",
+      "node": "KR:decree:010817:20261209#208_2-3-1",
+      "span": "법 제180조의2제1항에 따른 매도자(이하 이 조에서 \"매도자\"라 한다)가 금융위원회가 정하여 고시하는 시점(이하 \"기준시점\"이라 한다)에 보유하고 있는 다음 각 목의 증권의 수량"
+    },
+    {
+      "field": "HoldingAmounts.sellerSecurityQuantityAtReferenceTimeCorrespondingToAcquisitionOrDisposalAuthorityForOthersUnderLawOrContract",
+      "node": "KR:decree:010817:20261209#208_2-3-1-3",
+      "span": "법률의 규정이나 금전의 신탁계약ㆍ투자일임계약, 그 밖의 계약 등에 따라 타인을 위하여 해당 증권의 취득이나 처분의 권한을 가지는 경우 그에 상응하는 증권의 수량"
+    },
+    {
+      "field": "HoldingAmounts.sellerOtherSecurityQuantityReceivableUnderLawOrContractAtReferenceTime",
+      "node": "KR:decree:010817:20261209#208_2-3-1",
+      "span": "법 제180조의2제1항에 따른 매도자(이하 이 조에서 \"매도자\"라 한다)가 금융위원회가 정하여 고시하는 시점(이하 \"기준시점\"이라 한다)에 보유하고 있는 다음 각 목의 증권의 수량"
+    },
+    {
+      "field": "HoldingAmounts.sellerOtherSecurityQuantityReceivableUnderLawOrContractAtReferenceTime",
+      "node": "KR:decree:010817:20261209#208_2-3-1-4",
+      "span": "그 밖에 법률의 규정이나 계약 등에 따라 인도받을 증권의 수량"
+    },
+    {
+      "field": "BorrowedSecurityFacts.borrowedBeforeReferenceTime",
+      "node": "KR:decree:010817:20261209#208_2-3-2-1",
+      "span": "기준시점 전에 차입하고"
+    },
+    {
+      "field": "BorrowedSecurityFacts.notRepaidAtReferenceTime",
+      "node": "KR:decree:010817:20261209#208_2-3-2-1",
+      "span": "기준시점 전에 차입하고 기준시점에 해당 차입증권을 상환하지 아니한 증권"
+    },
+    {
+      "field": "BorrowingAmounts.quantityBorrowedBeforeAndNotRepaidAtReferenceTime",
+      "node": "KR:decree:010817:20261209#208_2-3-2",
+      "span": "매도자가 기준시점에 인도할 의무가 있는 다음 각 목의 증권의 수량"
+    },
+    {
+      "field": "BorrowingAmounts.quantityBorrowedBeforeAndNotRepaidAtReferenceTime",
+      "node": "KR:decree:010817:20261209#208_2-3-2-1",
+      "span": "기준시점 전에 차입하고 기준시점에 해당 차입증권을 상환하지 아니한 증권의 수량"
+    },
+    {
+      "field": "BorrowingAmounts.sellerOtherSecurityQuantityOwedForDeliveryUnderLawOrContractAtReferenceTime",
+      "node": "KR:decree:010817:20261209#208_2-3-2",
+      "span": "매도자가 기준시점에 인도할 의무가 있는 다음 각 목의 증권의 수량"
+    },
+    {
+      "field": "BorrowingAmounts.sellerOtherSecurityQuantityOwedForDeliveryUnderLawOrContractAtReferenceTime",
+      "node": "KR:decree:010817:20261209#208_2-3-2-2",
+      "span": "그 밖에 법률의 규정이나 계약 등에 따라 인도할 의무가 있는 증권의 수량"
+    },
+    {
+      "field": "ThresholdFacts.dailyNetBalanceRatioToIssueSpecificIssuedCountListedAtReferenceTimeIsNegative",
+      "node": "KR:decree:010817:20261209#208_2-4-1",
+      "span": "해당 증권의 종목별 발행총수(기준시점에 증권시장에 상장되어 있는 수량으로 한정한다)에 대한 일별 순보유잔고의 비율(이하 \"순보유잔고 비율\"이라 한다)이 음수로서"
+    },
+    {
+      "field": "ThresholdFacts.dailyNetBalanceRatioToIssueSpecificIssuedCountListedAtReferenceTimeIsNegative",
+      "node": "KR:decree:010817:20261209#208_2-4-2",
+      "span": "해당 증권의 순보유잔고 비율이 음수인 경우"
+    },
+    {
+      "field": "ThresholdFacts.absoluteDailyNetBalanceRatioToIssueSpecificIssuedCountListedAtReferenceTimeAtLeastOneTenThousandth",
+      "node": "KR:decree:010817:20261209#208_2-4-1",
+      "span": "해당 증권의 종목별 발행총수(기준시점에 증권시장에 상장되어 있는 수량으로 한정한다)에 대한 일별 순보유잔고의 비율(이하 \"순보유잔고 비율\"이라 한다)이 음수로서 그 절댓값이 1만분의 1 이상인 자"
+    },
+    {
+      "field": "ThresholdFacts.dailyNetBalanceValuationUnderFscNotifiedMethodAtLeastOneHundredMillion",
+      "node": "KR:decree:010817:20261209#208_2-4-1",
+      "span": "금융위원회가 정하여 고시하는 방법에 따라 산정한 일별 순보유잔고의 평가액이 1억원 미만인 자는 제외한다."
+    },
+    {
+      "field": "ThresholdFacts.dailyNetBalanceValuationUnderFscNotifiedMethodAtLeastOneBillion",
+      "node": "KR:decree:010817:20261209#208_2-4-2",
+      "span": "금융위원회가 정하여 고시하는 방법에 따라 산정한 일별 순보유잔고의 평가액이 10억원 이상인 자"
+    },
+    {
+      "field": "ReportDeliveryFacts.submittedToFsc",
+      "node": "KR:act:010513:20261209#180_2-1",
+      "span": "금융위원회와 거래소에 보고하여야 한다."
+    },
+    {
+      "field": "ReportDeliveryFacts.submittedToFsc",
+      "node": "KR:decree:010817:20261209#208_2-4",
+      "span": "금융위원회와 해당 증권이 상장된 거래소에 제출하여야 한다."
+    },
+    {
+      "field": "ReportDeliveryFacts.submittedToExchangeWhereSecurityListed",
+      "node": "KR:act:010513:20261209#180_2-1",
+      "span": "금융위원회와 거래소에 보고하여야 한다."
+    },
+    {
+      "field": "ReportDeliveryFacts.submittedToExchangeWhereSecurityListed",
+      "node": "KR:decree:010817:20261209#208_2-4",
+      "span": "금융위원회와 해당 증권이 상장된 거래소에 제출하여야 한다."
+    },
+    {
+      "field": "ReportDeliveryFacts.includesSellerNetBalance",
+      "node": "KR:act:010513:20261209#180_2-1",
+      "span": "매도자의 순보유잔고에 관한 사항"
+    },
+    {
+      "field": "ReportDeliveryFacts.includesSellerNetBalance",
+      "node": "KR:decree:010817:20261209#208_2-4",
+      "span": "순보유잔고에 관한 사항을 기재한 보고서"
+    },
+    {
+      "field": "ReportDeliveryFacts.includesOtherRequiredReportMatters",
+      "node": "KR:act:010513:20261209#180_2-1",
+      "span": "그 밖에 필요한 사항"
+    },
+    {
+      "field": "ReportDeliveryFacts.includesOtherRequiredReportMatters",
+      "node": "KR:act:010513:20261209#180_2-4",
+      "span": "그 밖에 필요한 보고 사항"
+    },
+    {
+      "field": "CorrectionFacts.reportSubmittedUnderParagraphOne",
+      "node": "KR:act:010513:20261209#180_2-2",
+      "span": "제1항에 따라 제출된 보고서"
+    },
+    {
+      "field": "CorrectionFacts.falseEntry",
+      "node": "KR:act:010513:20261209#180_2-2",
+      "span": "제1항에 따라 제출된 보고서에 거짓의 기재 또는 표시가 있거나"
+    },
+    {
+      "field": "CorrectionFacts.falseDisplay",
+      "node": "KR:act:010513:20261209#180_2-2",
+      "span": "제1항에 따라 제출된 보고서에 거짓의 기재 또는 표시가 있거나"
+    },
+    {
+      "field": "CorrectionFacts.omittedRequiredEntry",
+      "node": "KR:act:010513:20261209#180_2-2",
+      "span": "제1항에 따라 제출된 보고서에 거짓의 기재 또는 표시가 있거나 기재사항이 누락된 경우"
+    },
+    {
+      "field": "CorrectionFacts.correctionReasonPresented",
+      "node": "KR:act:010513:20261209#180_2-2",
+      "span": "그 이유를 제시하고"
+    },
+    {
+      "field": "RetentionFacts.professionalInvestor",
+      "node": "KR:act:010513:20261209#180_2-3",
+      "span": "전문투자자로서"
+    },
+    {
+      "field": "RetentionFacts.reportDutyUnderParagraphOne",
+      "node": "KR:act:010513:20261209#180_2-3",
+      "span": "제1항에 따른 보고의무가 있는 자"
+    },
+    {
+      "field": "RetentionFacts.calculationRecordsRetainedForPrescribedPeriod",
+      "node": "KR:act:010513:20261209#180_2-3",
+      "span": "대통령령으로 정하는 기간 동안 순보유잔고 산정에 관한 자료를 보관하여야 하며"
+    },
+    {
+      "field": "RetentionFacts.calculationRecordsRetainedForPrescribedPeriod",
+      "node": "KR:decree:010817:20261209#208_2-2",
+      "span": "법 제180조의2제3항에서 \"대통령령으로 정하는 기간\"이란 5년을 말한다."
+    },
+    {
+      "field": "RetentionFacts.fscRequestedCalculationRecords",
+      "node": "KR:act:010513:20261209#180_2-3",
+      "span": "순보유잔고 산정에 관한 자료를 보관하여야 하며, 금융위원회가 자료제출을 요구하는 경우"
+    },
+    {
+      "field": "RetentionFacts.submittedCalculationRecordsWithoutDelay",
+      "node": "KR:act:010513:20261209#180_2-3",
+      "span": "순보유잔고 산정에 관한 자료를 보관하여야 하며, 금융위원회가 자료제출을 요구하는 경우 이를 지체 없이 제출하여야 한다."
+    }
+  ]
+}
