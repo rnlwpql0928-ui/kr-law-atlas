@@ -1,0 +1,11 @@
+CMP representationAndExecutionSatisfied inputs=8 diff=0 exhaustive=true
+CMP boardResolutionRequiredBusiness inputs=16 diff=0 exhaustive=true
+CMP boardResolutionDutySatisfied inputs=128 diff=0 exhaustive=true
+CMP atLeastOnceEveryThreeMonths inputs=5 diff=0 exhaustive=false
+CMP periodicBoardReportDutySatisfied inputs=8 diff=0 exhaustive=true
+CMP dutyPerformerAppointmentPermitted inputs=32 diff=2 exhaustive=true
+DIFF dutyPerformerAppointmentPermitted A=true B=false input=f={isCorporateDirector=true, specifiedCorporateDirectorDuties=true, personToPerformThoseDutiesIsAmongItsOfficersAndEmployees=true, appointedPersonFromItsOfficersAndEmployeesToPerformThoseDuties=false, collectiveInvestmentBusinessEntityNotifiedInvestmentCompanyInWritingOfThatAppointment=true}
+DIFF dutyPerformerAppointmentPermitted A=true B=false input=f={isCorporateDirector=true, specifiedCorporateDirectorDuties=true, personToPerformThoseDutiesIsAmongItsOfficersAndEmployees=true, appointedPersonFromItsOfficersAndEmployeesToPerformThoseDuties=false, collectiveInvestmentBusinessEntityNotifiedInvestmentCompanyInWritingOfThatAppointment=false}
+CMP dutyPerformerNoticeDutySatisfied inputs=32 diff=0 exhaustive=true
+CMP deemedCorporateDirectorAct inputs=4 diff=0 exhaustive=true
+CMP_TOTAL functions=8 compared=8 skipped=0 with_diff=1

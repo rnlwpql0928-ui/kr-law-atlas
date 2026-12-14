@@ -1,0 +1,22 @@
+field	node	span
+RepresentationFacts.isCorporateDirector	KR:act:010513:20261209#198-1	법인이사
+RepresentationFacts.representsInvestmentCompany	KR:act:010513:20261209#198-1	투자회사를 대표
+RepresentationFacts.executesInvestmentCompanyBusiness	KR:act:010513:20261209#198-1	투자회사의 업무를 집행
+BoardResolutionBusinessFacts.conclusionOfBusinessConsignmentContractIncludingAmendmentWithManagerTrusteeDealerBrokerAndGeneralAdministrator	KR:act:010513:20261209#198-2-1	집합투자업자ㆍ신탁업자ㆍ투자매매업자ㆍ투자중개업자 및 일반사무관리회사와의 업무위탁계약(변경계약을 포함한다)의 체결
+BoardResolutionBusinessFacts.paymentOfFeesArisingFromAssetManagementOrCustodyEtc	KR:act:010513:20261209#198-2-2	자산의 운용 또는 보관 등에 따르는 보수의 지급
+BoardResolutionBusinessFacts.matterConcerningDistributionOfMoneyAndDividendOfShares	KR:act:010513:20261209#198-2-3	금전의 분배 및 주식의 배당에 관한 사항
+BoardResolutionBusinessFacts.matterImportantToInvestmentCompanyOperationSetByArticlesOfIncorporation	KR:act:010513:20261209#198-2-4	투자회사의 운영상 중요하다고 인정되는 사항으로서 정관이 정하는 사항
+BoardResolutionDutyFacts.isCorporateDirector	KR:act:010513:20261209#198-2	법인이사
+BoardResolutionDutyFacts.intendsToExecuteThatBusiness	KR:act:010513:20261209#198-2	다음 각 호의 어느 하나에 해당하는 업무를 집행하고자 하는 경우
+BoardResolutionDutyFacts.wentThroughBoardResolution	KR:act:010513:20261209#198-2	이사회 결의를 거쳐야 한다
+PeriodicBoardReportFacts.isCorporateDirector	KR:act:010513:20261209#198-3	법인이사
+PeriodicBoardReportFacts.reportedToBoardAtLeastOnceEveryThreeMonths	KR:act:010513:20261209#198-3	3개월마다 1회 이상
+PeriodicBoardReportFacts.reportedToBoardAtLeastOnceEveryThreeMonths	KR:act:010513:20261209#198-3	이사회에 보고하여야 한다
+PeriodicBoardReportFacts.reportCoversItsBusinessExecutionStatusAndAssetManagementDetails	KR:act:010513:20261209#198-3	그 업무의 집행상황 및 자산의 운용 내용
+DutyPerformerFacts.isCorporateDirector	KR:act:010513:20261209#198-4	법인이사
+DutyPerformerFacts.specifiedCorporateDirectorDuties	KR:act:010513:20261209#198-4	법인이사의 직무를 정하여
+DutyPerformerFacts.personToPerformThoseDutiesIsAmongItsOfficersAndEmployees	KR:act:010513:20261209#198-4	그 직무를 수행할 자를 그 임직원 중에서
+DutyPerformerFacts.appointedPersonFromItsOfficersAndEmployeesToPerformThoseDuties	KR:act:010513:20261209#198-4	그 직무를 수행할 자를 그 임직원 중에서 선임
+DutyPerformerFacts.collectiveInvestmentBusinessEntityNotifiedInvestmentCompanyInWritingOfThatAppointment	KR:act:010513:20261209#198-4	집합투자업자는 이를 투자회사에 서면으로 통보
+DeemedActFacts.personNotifiedToInvestmentCompanyUnderParagraph4	KR:act:010513:20261209#198-5	제4항에 의하여 투자회사에 통보된 자
+DeemedActFacts.actDoneWithinScopeOfThoseDuties	KR:act:010513:20261209#198-5	그 직무 범위에서 행한 행위

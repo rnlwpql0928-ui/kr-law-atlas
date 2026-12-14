@@ -1,0 +1,275 @@
+{
+  "schema": 2,
+  "lean_file": "LawSlice/KR/Act_010513/Art_200.lean",
+  "namespace": "KR.Act_010513.Art_200",
+  "sources": [
+    {
+      "law_id": "010513",
+      "mst": "289411",
+      "ef_yd": "20261209",
+      "article": "200",
+      "block_sha256": "c351a509d6c9cf3782ac4c33deb4c0f867b94e81c7488780e038c7fd09b10ff3"
+    }
+  ],
+  "slots": [
+    {
+      "node": "KR:act:010513:20261209#200-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_200.BoardConvenerFacts",
+        "KR.Act_010513.Art_200.boardConvenerEligible"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#200-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_200.noticeByThreeDaysBeforeMeetingDate",
+        "KR.Act_010513.Art_200.ConveningNoticeFacts",
+        "KR.Act_010513.Art_200.conveningNoticeDutySatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#200-3",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_200.BoardResolutionScopeFacts",
+        "KR.Act_010513.Art_200.boardResolutionScopeSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#200-4",
+      "status": "open_predicate",
+      "lean": [
+        "KR.Act_010513.Art_200.VacancyMeetingFacts",
+        "KR.Act_010513.Art_200.vacancyMeetingDutySatisfied"
+      ],
+      "reason": "「즉시」의 판단 기준이 원문에 없음."
+    },
+    {
+      "node": "KR:act:010513:20261209#200-5",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_200.directorMajorityAttendanceThreshold",
+        "KR.Act_010513.Art_200.attendingDirectorMajorityApprovalThreshold",
+        "KR.Act_010513.Art_200.BoardResolutionFacts",
+        "KR.Act_010513.Art_200.boardResolutionAdopted"
+      ],
+      "reason": ""
+    }
+  ],
+  "definitions": [
+    {
+      "lean_name": "KR.Act_010513.Art_200.BoardConvenerFacts",
+      "nodes": [
+        "KR:act:010513:20261209#200-1"
+      ],
+      "quote": "① 이사회는 각 이사가 소집한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_200.boardConvenerEligible",
+      "nodes": [
+        "KR:act:010513:20261209#200-1"
+      ],
+      "quote": "① 이사회는 각 이사가 소집한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_200.noticeByThreeDaysBeforeMeetingDate",
+      "nodes": [
+        "KR:act:010513:20261209#200-2"
+      ],
+      "quote": "② 이사는 이사회를 소집하고자 하는 경우에는 그 회의일 3일 전까지 각 이사에게 소집을 통지하여야 한다. 다만, 정관이 정하는 바에 따라 통지기간을 단축할 수 있다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_200.ConveningNoticeFacts",
+      "nodes": [
+        "KR:act:010513:20261209#200-2"
+      ],
+      "quote": "② 이사는 이사회를 소집하고자 하는 경우에는 그 회의일 3일 전까지 각 이사에게 소집을 통지하여야 한다. 다만, 정관이 정하는 바에 따라 통지기간을 단축할 수 있다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_200.conveningNoticeDutySatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#200-2"
+      ],
+      "quote": "② 이사는 이사회를 소집하고자 하는 경우에는 그 회의일 3일 전까지 각 이사에게 소집을 통지하여야 한다. 다만, 정관이 정하는 바에 따라 통지기간을 단축할 수 있다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_200.BoardResolutionScopeFacts",
+      "nodes": [
+        "KR:act:010513:20261209#200-3"
+      ],
+      "quote": "③ 이사회는 이 법과 정관이 정하는 사항에 대하여만 결의한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_200.boardResolutionScopeSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#200-3"
+      ],
+      "quote": "③ 이사회는 이 법과 정관이 정하는 사항에 대하여만 결의한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_200.VacancyMeetingFacts",
+      "nodes": [
+        "KR:act:010513:20261209#200-4"
+      ],
+      "quote": "④ 이사회는 이사가 결원된 경우 이사를 선임하기 위한 주주총회를 즉시 소집하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_200.vacancyMeetingDutySatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#200-4"
+      ],
+      "quote": "④ 이사회는 이사가 결원된 경우 이사를 선임하기 위한 주주총회를 즉시 소집하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_200.directorMajorityAttendanceThreshold",
+      "nodes": [
+        "KR:act:010513:20261209#200-5"
+      ],
+      "quote": "⑤ 이사회 결의는 이사 과반수의 출석과 출석한 이사 과반수의 찬성으로 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_200.attendingDirectorMajorityApprovalThreshold",
+      "nodes": [
+        "KR:act:010513:20261209#200-5"
+      ],
+      "quote": "⑤ 이사회 결의는 이사 과반수의 출석과 출석한 이사 과반수의 찬성으로 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_200.BoardResolutionFacts",
+      "nodes": [
+        "KR:act:010513:20261209#200-5"
+      ],
+      "quote": "⑤ 이사회 결의는 이사 과반수의 출석과 출석한 이사 과반수의 찬성으로 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_200.boardResolutionAdopted",
+      "nodes": [
+        "KR:act:010513:20261209#200-5"
+      ],
+      "quote": "⑤ 이사회 결의는 이사 과반수의 출석과 출석한 이사 과반수의 찬성으로 한다."
+    }
+  ],
+  "assumptions": [
+    {
+      "lean_name": "KR.Act_010513.Art_200.boardConvenerEligible",
+      "node": "KR:act:010513:20261209#200-1",
+      "what": "「각 이사가 소집한다」를 소집하는 자가 이사인지 가리는 자격 함수로 옮김."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_200.noticeByThreeDaysBeforeMeetingDate",
+      "node": "KR:act:010513:20261209#200-2",
+      "what": "통지일부터 회의일까지의 날 수 계산 결과를 받고, 「그 회의일 3일 전까지」를 그 날 수가 3 이상인 것으로 봄."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_200.conveningNoticeDutySatisfied",
+      "node": "KR:act:010513:20261209#200-2",
+      "what": "단서 「정관이 정하는 바에 따라 통지기간을 단축할 수 있다」는 정관이 단축을 정하고 그 단축된 기간대로 통지한 경우 본문의 3일 요건을 대신하는 것으로 옮김."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_200.boardResolutionScopeSatisfied",
+      "node": "KR:act:010513:20261209#200-3",
+      "what": "「이 법과 정관이 정하는 사항」을 원문 그대로 한 칸으로 받음."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_200.directorMajorityAttendanceThreshold",
+      "node": "KR:act:010513:20261209#200-5",
+      "what": "「이사 과반수」의 분모인 이사 수를 입력으로 받음."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_200.boardResolutionAdopted",
+      "node": "KR:act:010513:20261209#200-5",
+      "what": "결의의 성립 요건을 가리는 함수라 출석 요건과 찬성 요건을 &&로 건다."
+    }
+  ],
+  "numbers_not_from_text": [
+    {
+      "lean_name": "KR.Act_010513.Art_200.directorMajorityAttendanceThreshold",
+      "value": "2",
+      "why": "과반수를 출석 이사 수의 두 배가 이사 수보다 큰 것으로 정수 비교함."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_200.attendingDirectorMajorityApprovalThreshold",
+      "value": "2",
+      "why": "과반수를 찬성 이사 수의 두 배가 출석 이사 수보다 큰 것으로 정수 비교함."
+    }
+  ],
+  "review_queue": [],
+  "test_inputs": [],
+  "field_spans": [
+    {
+      "field": "BoardConvenerFacts.convenerIsDirector",
+      "node": "KR:act:010513:20261209#200-1",
+      "span": "각 이사"
+    },
+    {
+      "field": "ConveningNoticeFacts.isDirector",
+      "node": "KR:act:010513:20261209#200-2",
+      "span": "이사"
+    },
+    {
+      "field": "ConveningNoticeFacts.intendsToConveneBoard",
+      "node": "KR:act:010513:20261209#200-2",
+      "span": "이사회를 소집하고자 하는 경우"
+    },
+    {
+      "field": "ConveningNoticeFacts.notifiedEachDirectorOfConvening",
+      "node": "KR:act:010513:20261209#200-2",
+      "span": "각 이사에게 소집을 통지"
+    },
+    {
+      "field": "ConveningNoticeFacts.noticeGivenByThreeDaysBeforeMeetingDate",
+      "node": "KR:act:010513:20261209#200-2",
+      "span": "그 회의일 3일 전까지"
+    },
+    {
+      "field": "ConveningNoticeFacts.articlesOfIncorporationProvideShortenedNoticePeriod",
+      "node": "KR:act:010513:20261209#200-2",
+      "span": "정관이 정하는 바에 따라 통지기간을 단축"
+    },
+    {
+      "field": "ConveningNoticeFacts.noticeGivenWithinPeriodShortenedAsArticlesProvide",
+      "node": "KR:act:010513:20261209#200-2",
+      "span": "정관이 정하는 바에 따라 통지기간을 단축할 수 있다"
+    },
+    {
+      "field": "BoardResolutionScopeFacts.boardResolvesOnThatMatter",
+      "node": "KR:act:010513:20261209#200-3",
+      "span": "사항에 대하여만 결의한다"
+    },
+    {
+      "field": "BoardResolutionScopeFacts.matterPrescribedByThisActAndArticlesOfIncorporation",
+      "node": "KR:act:010513:20261209#200-3",
+      "span": "이 법과 정관이 정하는 사항"
+    },
+    {
+      "field": "VacancyMeetingFacts.directorVacancyOccurred",
+      "node": "KR:act:010513:20261209#200-4",
+      "span": "이사가 결원된 경우"
+    },
+    {
+      "field": "VacancyMeetingFacts.boardConvenedShareholdersMeetingToElectDirector",
+      "node": "KR:act:010513:20261209#200-4",
+      "span": "이사를 선임하기 위한 주주총회"
+    },
+    {
+      "field": "VacancyMeetingFacts.conveningOfThatMeetingWasImmediate",
+      "node": "KR:act:010513:20261209#200-4",
+      "span": "즉시 소집"
+    },
+    {
+      "field": "BoardResolutionFacts.majorityOfDirectorsAttended",
+      "node": "KR:act:010513:20261209#200-5",
+      "span": "이사 과반수의 출석"
+    },
+    {
+      "field": "BoardResolutionFacts.majorityOfAttendingDirectorsApproved",
+      "node": "KR:act:010513:20261209#200-5",
+      "span": "출석한 이사 과반수의 찬성"
+    }
+  ]
+}

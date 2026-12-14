@@ -1,0 +1,5 @@
+CMP directorThatIsCollectiveInvestmentBusinessEntityCountMet inputs=3 diff=1 exhaustive=false
+DIFF directorThatIsCollectiveInvestmentBusinessEntityCountMet A=false B=true input=numberOfDirectorsThatAreCollectiveInvestmentBusinessEntities=2
+CMP corporateDirectorPlacementSatisfied inputs=4 diff=0 exhaustive=true
+CMP incorporatedArticle198Satisfied inputs=4 diff=0 exhaustive=true
+CMP_TOTAL functions=3 compared=3 skipped=0 with_diff=1

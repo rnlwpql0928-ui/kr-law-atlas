@@ -1,0 +1,14 @@
+{
+  "law": {
+    "id": "KR:act:000001:20260101",
+    "law_id": "000001",
+    "tier": "act",
+    "name": "시험에 관한 법률",
+    "kind_name": "법률",
+    "mst": "123",
+    "effective": "20260101",
+    "source_url": "https://www.law.go.kr",
+    "promulgated": "20251201",
+    "promulgation_no": "123"
+  }
+}

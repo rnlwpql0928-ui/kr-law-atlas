@@ -1,0 +1,122 @@
+{
+  "schema": 2,
+  "lean_file": "LawSlice/KR/Act_010513/Art_217_4.lean",
+  "namespace": "KR.Act_010513.Art_217_4",
+  "sources": [
+    {
+      "law_id": "010513",
+      "mst": "289411",
+      "ef_yd": "20261209",
+      "article": "217_4",
+      "block_sha256": "6f6f7e60d49279d67377240ad77194b44397b0c5427c18a7e8d8480003cd866d"
+    }
+  ],
+  "slots": [
+    {
+      "node": "KR:act:010513:20261209#217_4-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_217_4.requiredNumberOfExecutiveOfficers",
+        "KR.Act_010513.Art_217_4.executiveOfficerCountMet",
+        "KR.Act_010513.Art_217_4.ExecutiveOfficerFacts",
+        "KR.Act_010513.Art_217_4.executiveOfficerPlacementSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#217_4-2",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_217_4.IncorporatedArticle198Facts",
+        "KR.Act_010513.Art_217_4.incorporatedArticle198Satisfied"
+      ],
+      "reason": "준용되는 제198조제1항ㆍ제4항 및 제5항의 충족 여부를 용어를 바꿔 읽은 뒤 입력으로 받음. 제198조의 Lean 파일은 불러오지 않음."
+    }
+  ],
+  "definitions": [
+    {
+      "lean_name": "KR.Act_010513.Art_217_4.requiredNumberOfExecutiveOfficers",
+      "nodes": [
+        "KR:act:010513:20261209#217_4-1"
+      ],
+      "quote": "① 투자유한책임회사는 사원 또는 사원이 아닌 자로 업무집행자(이하 이 관에서 \"업무집행자\"라 한다) 1인을 두어야 한다. 이 경우 업무집행자는 집합투자업자이어야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_217_4.executiveOfficerCountMet",
+      "nodes": [
+        "KR:act:010513:20261209#217_4-1"
+      ],
+      "quote": "① 투자유한책임회사는 사원 또는 사원이 아닌 자로 업무집행자(이하 이 관에서 \"업무집행자\"라 한다) 1인을 두어야 한다. 이 경우 업무집행자는 집합투자업자이어야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_217_4.ExecutiveOfficerFacts",
+      "nodes": [
+        "KR:act:010513:20261209#217_4-1"
+      ],
+      "quote": "① 투자유한책임회사는 사원 또는 사원이 아닌 자로 업무집행자(이하 이 관에서 \"업무집행자\"라 한다) 1인을 두어야 한다. 이 경우 업무집행자는 집합투자업자이어야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_217_4.executiveOfficerPlacementSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#217_4-1"
+      ],
+      "quote": "① 투자유한책임회사는 사원 또는 사원이 아닌 자로 업무집행자(이하 이 관에서 \"업무집행자\"라 한다) 1인을 두어야 한다. 이 경우 업무집행자는 집합투자업자이어야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_217_4.IncorporatedArticle198Facts",
+      "nodes": [
+        "KR:act:010513:20261209#217_4-2"
+      ],
+      "quote": "② 제198조제1항ㆍ제4항 및 제5항은 투자유한책임회사의 업무집행자에게 준용한다. 이 경우 \"법인이사\"는 각각 \"업무집행자\"로, \"투자회사\"는 각각 \"투자유한책임회사\"로 본다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_217_4.incorporatedArticle198Satisfied",
+      "nodes": [
+        "KR:act:010513:20261209#217_4-2"
+      ],
+      "quote": "② 제198조제1항ㆍ제4항 및 제5항은 투자유한책임회사의 업무집행자에게 준용한다. 이 경우 \"법인이사\"는 각각 \"업무집행자\"로, \"투자회사\"는 각각 \"투자유한책임회사\"로 본다."
+    }
+  ],
+  "assumptions": [
+    {
+      "lean_name": "KR.Act_010513.Art_217_4.executiveOfficerPlacementSatisfied",
+      "node": "KR:act:010513:20261209#217_4-1",
+      "what": "업무집행자 1인 설치 의무와 집합투자업자 자격을 함께 요구함."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_217_4.incorporatedArticle198Satisfied",
+      "node": "KR:act:010513:20261209#217_4-2",
+      "what": "제198조제1항·제4항·제5항의 치환 적용 충족 여부를 사실 입력으로 받음."
+    }
+  ],
+  "numbers_not_from_text": [],
+  "review_queue": [],
+  "test_inputs": [],
+  "field_spans": [
+    {
+      "field": "ExecutiveOfficerFacts.investmentLimitedLiabilityCompany",
+      "node": "KR:act:010513:20261209#217_4-1",
+      "span": "투자유한책임회사"
+    },
+    {
+      "field": "ExecutiveOfficerFacts.oneExecutiveOfficerPlacedFromMemberOrNonMember",
+      "node": "KR:act:010513:20261209#217_4-1",
+      "span": "사원 또는 사원이 아닌 자로 업무집행자(이하 이 관에서 \"업무집행자\"라 한다) 1인을 두어야 한다"
+    },
+    {
+      "field": "ExecutiveOfficerFacts.executiveOfficerIsCollectiveInvestmentBusinessEntity",
+      "node": "KR:act:010513:20261209#217_4-1",
+      "span": "업무집행자는 집합투자업자이어야 한다"
+    },
+    {
+      "field": "IncorporatedArticle198Facts.executiveOfficerOfInvestmentLimitedLiabilityCompany",
+      "node": "KR:act:010513:20261209#217_4-2",
+      "span": "투자유한책임회사의 업무집행자"
+    },
+    {
+      "field": "IncorporatedArticle198Facts.article198Paras1And4And5SatisfiedForExecutiveOfficerOfInvestmentLimitedLiabilityCompanyWithSubstitutedTerms",
+      "node": "KR:act:010513:20261209#217_4-2",
+      "span": "제198조제1항ㆍ제4항 및 제5항은 투자유한책임회사의 업무집행자에게 준용한다"
+    }
+  ]
+}

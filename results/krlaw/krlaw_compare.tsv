@@ -1,0 +1,374 @@
+src	id	family	class	verdict	grade	citing_law	citing_art	target_law	target_art	match	ours_ids	negative_control
+final	K00001	reference	articleDeleted	broken	certain	폐기물처리시설 설치촉진 및 주변지역지원 등에 관한 법률	제4조	폐기물관리법	제9조	both	refToInactive:KR:act:000156:20251001#4-0:KR:act:001771:20261112#9:12ede66d3761f171	no
+final	K00002	outdated	articleDeleted	stale_saved	certain	사회복지사업법	제19조	지방재정법	제97조	both	refToInactive:KR:act:000202:20251002#19-1-1_7:KR:act:001652:20261020#97:5072046ee3055db0	no
+final	K00003	reference	paraDeleted	broken	certain	보건의료기술 진흥법	제14조	국가재정법	제53조제5항	both	refToInactive:KR:act:000219:20260212#14-2:KR:act:010301:20260911#53-5:4e05f00a844558c8	no
+final	K00004	outdated	articleDeleted	stale_saved	certain	농어촌정비법	제86조의2	전기사업법	제66조	both	refToInactive:KR:act:000478:20260911#86_2-0-5:KR:act:001854:20260918#66:47d1f265325b3ab3	no
+final	K00005	reference	articleDeleted	broken	certain	화재로 인한 재해보상과 보험가입에 관한 법률	제20조	보험업법	제13조	both	refToInactive:KR:act:000520:20230922#20-1:KR:act:001532:20250131#13:b37f6cb8c5cced08	no
+final	K00006	reference	articleDeleted	broken	certain	금융산업의 구조개선에 관한 법률	제13조	상법	제370조제2항	both	danglingRef:KR:act:000534:20251001#13-0:KR:act:001702:20260910#370-2:ec384adabde666f3	no
+final	K00007	reference	articleDeleted	broken	certain	금융산업의 구조개선에 관한 법률	제23조의8	상법	제370조제2항	both	danglingRef:KR:act:000534:20251001#23_8-1:KR:act:001702:20260910#370-2:ef483e3720103593	no
+final	K00008	outdated	articleMissing	stale_saved	certain	보조금 관리에 관한 법률	제26조의8	고용정책 기본법	제13조의3제1항	both	danglingRef:KR:act:000729:20260602#26_8-1-9:KR:act:000123:20260102#13_3-1:77869de9fb69a222	no
+final	K00009	outdated	articleMissing	stale_saved	certain	산업교육진흥 및 산학연협력촉진에 관한 법률	제36조의4	독점규제 및 공정거래에 관한 법률	제8조의2제1항	both	danglingRef:KR:act:000865:20250621#36_4-4:KR:act:001591:20261002#8_2-1-2:85becf783c4113fb	no
+final	K00010	reference	articleDeleted	broken	certain	자연재해대책법	제14조의2	매장유산 보호 및 조사에 관한 법률	제8조	both	refToInactive:KR:act:000959:20260102#14_2-2-13:KR:act:011152:20261029#8:8efc5736b8e993be	no
+final	K00011	outdated	articleMissing	stale_saved	certain	자유무역지역의 지정 및 운영에 관한 법률	제45조	주세법	제31조제1항	both	danglingRef:KR:act:001466:20260102#45-1:KR:act:001566:20250101#31-1-1:575db7d5485aaecc	no
+final	K00012	excluded	actRepealed	not_yet	excluded	자유무역지역의 지정 및 운영에 관한 법률	제45조	교통ㆍ에너지ㆍ환경세법	제13조제1항	krlaw_only		yes
+final	K00013	excluded	actRepealed	not_yet	excluded	관세법	제224조	교통ㆍ에너지ㆍ환경세법	제25조제1항	krlaw_only		yes
+final	K00014	outdated	articleDeleted	stale_saved	certain	농어촌특별세법	제4조	조세특례제한법	제30조의2	both	refToInactive:KR:act:001569:20260512#4-0-11_3:KR:act:001584:20260918#30_2:b7a3639fa07bcbcb	no
+final	K00015	excluded	actRepealed	not_yet	excluded	부가가치세법	제8조	교통ㆍ에너지ㆍ환경세법	제18조제1항	krlaw_only		yes
+final	K00016	excluded	actRepealed	not_yet	excluded	부가가치세법	제8조	교통ㆍ에너지ㆍ환경세법	제18조제1항	krlaw_only		yes
+final	K00017	excluded	actRepealed	not_yet	excluded	부가가치세법	제8조	교통ㆍ에너지ㆍ환경세법	제18조제3항	krlaw_only		yes
+final	K00018	excluded	actRepealed	not_yet	excluded	부가가치세법	제8조	교통ㆍ에너지ㆍ환경세법	제18조제2항	krlaw_only		yes
+final	K00019	excluded	actRepealed	not_yet	excluded	조세범 처벌법	제4조	교통ㆍ에너지ㆍ환경세법	제15조제1항	krlaw_only		yes
+final	K00020	outdated	articleDeleted	stale_saved	certain	조세특례제한법	제104조의21	법인세법	제49조	both	refToInactive:KR:act:001584:20260918#104_21-3:KR:act:001563:20260701#49:00fc7e8d5cd23439	no
+final	K00021	excluded	actRepealed	not_yet	excluded	조세특례제한법	제111조의5	교통ㆍ에너지ㆍ환경세법	제2조제1항	krlaw_only		yes
+final	K00022	excluded	actRepealed	not_yet	excluded	조세특례제한법	제111조의5	교통ㆍ에너지ㆍ환경세법	제3조	krlaw_only		yes
+final	K00023	excluded	actRepealed	not_yet	excluded	조세특례제한법	제113조의2	교통ㆍ에너지ㆍ환경세법	제15조제1항	krlaw_only		yes
+final	K00024	outdated	articleDeleted	stale_saved	certain	국민체육진흥법	제18조의3	지방재정법	제32조의4	both	refToInactive:KR:act:001605:20261203#18_3-3-1-4:KR:act:001652:20261020#32_4:2253b2931b405e5d	no
+final	K00025	excluded	actRepealed	not_yet	excluded	지방세법	제135조	교통ㆍ에너지ㆍ환경세법	제3조	krlaw_only		yes
+final	K00026	excluded	actRepealed	not_yet	excluded	지방세법	제137조	교통ㆍ에너지ㆍ환경세법	제8조	krlaw_only		yes
+final	K00027	excluded	actRepealed	not_yet	excluded	지방세법	제137조의2	교통ㆍ에너지ㆍ환경세법	제3조	krlaw_only		yes
+final	K00028	reference	articleDeleted	broken	certain	사법경찰관리의 직무를 수행할 자와 그 직무범위에 관한 법률	제6조	화장품법	제7조	both	refToInactive:KR:act:001670:20261208#6-0-14-6:KR:act:002015:20261127#7:b372796a0d7a6907	no
+final	K00029	reference	articleDeleted	broken	certain	형사소송법	제229조	형법	제241조	both	refToInactive:KR:act:001671:20261002#229-1:KR:act:001692:20261002#241:b3184ee083a5dbb3	no
+final	K00030	outdated	articleDeleted	stale_inert	probable	부동산등기법	제29조	지방세법	제20조의2	both	refToInactive:KR:act:001697:20250131#29-0-10:KR:act:001649:20260701#20_2:fab45c7ea69458a8	no
+final	K00031	outdated	articleDeleted	stale_inert	probable	변호사법	제58조의17	상법	제545조	both	refToInactive:KR:act:001708:20261002#58_17-1:KR:act:001702:20260910#545:1fc2459c29a8a6ca	no
+final	K00032	outdated	paraDeleted	stale_inert	probable	공직선거법	제261조	질서위반행위규제법	제17조제3항	both	refToInactive:KR:act:001725:20261023#261-11-2:KR:act:010592:20261002#17-3:317f4baa00947189	no
+final	K00033	outdated	articleDeleted	stale_inert	probable	자산재평가법	제26조	상법	제452조	both	refToInactive:KR:act:001728:20200828#26-0:KR:act:001702:20260910#452:192458800c4d470e	no
+final	K00034	excluded	actRepealed	not_yet	excluded	교육세법	제12조	교통ㆍ에너지ㆍ환경세법	제17조	krlaw_only		yes
+final	K00035	outdated	articleDeleted	stale_saved	certain	항만법	제34조	전기사업법	제65조	krlaw_only		no
+final	K00036	outdated	articleDeleted	stale_saved	certain	항만법	제98조	전기사업법	제62조	krlaw_only		no
+final	K00037	excluded	actRepealed	not_yet	excluded	해운법	제41조	교통ㆍ에너지ㆍ환경세법	제2조제1항	krlaw_only		yes
+final	K00038	outdated	articleDeleted	stale_inert	probable	관광진흥법	제16조	학교보건법	제6조제1항	both	danglingRef:KR:act:001744:20261203#16-6:KR:act:000890:20251001#6-1:75356d67794224e5,danglingRef:KR:act:001744:20261203#16-7-1:KR:act:000890:20251001#6-1-12:f5aa32dc5a95b474,danglingRef:KR:act:001744:20261203#16-7-1:KR:act:000890:20251001#6-1-14:16eb4388b56effb3,danglingRef:KR:act:001744:20261203#16-7-1:KR:act:000890:20251001#6-1-16:aa2e3dfdc4efbdd7,danglingRef:KR:act:001744:20261203#16-7-1:KR:act:000890:20251001#6-1-18:896e367f49c80346,danglingRef:KR:act:001744:20261203#16-7-1:KR:act:000890:20251001#6-1-20:e058154dbfd206f9,danglingRef:KR:act:001744:20261203#16-7:KR:act:000890:20251001#6-1-13:ce154606ee2fe173,danglingRef:KR:act:001744:20261203#16-8:KR:act:000890:20251001#6-1-13:b5235035c3f65a0d,danglingRef:KR:act:001744:20261203#16-9:KR:act:000890:20251001#6-1-13:58ad9e674929754a	no
+final	K00039	outdated	articleDeleted	stale_inert	probable	관광진흥법	제16조	학교보건법	제6조제1항	both	danglingRef:KR:act:001744:20261203#16-6:KR:act:000890:20251001#6-1:75356d67794224e5,danglingRef:KR:act:001744:20261203#16-7-1:KR:act:000890:20251001#6-1-12:f5aa32dc5a95b474,danglingRef:KR:act:001744:20261203#16-7-1:KR:act:000890:20251001#6-1-14:16eb4388b56effb3,danglingRef:KR:act:001744:20261203#16-7-1:KR:act:000890:20251001#6-1-16:aa2e3dfdc4efbdd7,danglingRef:KR:act:001744:20261203#16-7-1:KR:act:000890:20251001#6-1-18:896e367f49c80346,danglingRef:KR:act:001744:20261203#16-7-1:KR:act:000890:20251001#6-1-20:e058154dbfd206f9,danglingRef:KR:act:001744:20261203#16-7:KR:act:000890:20251001#6-1-13:ce154606ee2fe173,danglingRef:KR:act:001744:20261203#16-8:KR:act:000890:20251001#6-1-13:b5235035c3f65a0d,danglingRef:KR:act:001744:20261203#16-9:KR:act:000890:20251001#6-1-13:58ad9e674929754a	no
+final	K00040	outdated	articleDeleted	stale_inert	probable	관광진흥법	제16조	학교보건법	제6조제1항	both	danglingRef:KR:act:001744:20261203#16-6:KR:act:000890:20251001#6-1:75356d67794224e5,danglingRef:KR:act:001744:20261203#16-7-1:KR:act:000890:20251001#6-1-12:f5aa32dc5a95b474,danglingRef:KR:act:001744:20261203#16-7-1:KR:act:000890:20251001#6-1-14:16eb4388b56effb3,danglingRef:KR:act:001744:20261203#16-7-1:KR:act:000890:20251001#6-1-16:aa2e3dfdc4efbdd7,danglingRef:KR:act:001744:20261203#16-7-1:KR:act:000890:20251001#6-1-18:896e367f49c80346,danglingRef:KR:act:001744:20261203#16-7-1:KR:act:000890:20251001#6-1-20:e058154dbfd206f9,danglingRef:KR:act:001744:20261203#16-7:KR:act:000890:20251001#6-1-13:ce154606ee2fe173,danglingRef:KR:act:001744:20261203#16-8:KR:act:000890:20251001#6-1-13:b5235035c3f65a0d,danglingRef:KR:act:001744:20261203#16-9:KR:act:000890:20251001#6-1-13:58ad9e674929754a	no
+final	K00041	outdated	articleDeleted	stale_inert	probable	관광진흥법	제16조	학교보건법	제6조제1항	both	danglingRef:KR:act:001744:20261203#16-6:KR:act:000890:20251001#6-1:75356d67794224e5,danglingRef:KR:act:001744:20261203#16-7-1:KR:act:000890:20251001#6-1-12:f5aa32dc5a95b474,danglingRef:KR:act:001744:20261203#16-7-1:KR:act:000890:20251001#6-1-14:16eb4388b56effb3,danglingRef:KR:act:001744:20261203#16-7-1:KR:act:000890:20251001#6-1-16:aa2e3dfdc4efbdd7,danglingRef:KR:act:001744:20261203#16-7-1:KR:act:000890:20251001#6-1-18:896e367f49c80346,danglingRef:KR:act:001744:20261203#16-7-1:KR:act:000890:20251001#6-1-20:e058154dbfd206f9,danglingRef:KR:act:001744:20261203#16-7:KR:act:000890:20251001#6-1-13:ce154606ee2fe173,danglingRef:KR:act:001744:20261203#16-8:KR:act:000890:20251001#6-1-13:b5235035c3f65a0d,danglingRef:KR:act:001744:20261203#16-9:KR:act:000890:20251001#6-1-13:58ad9e674929754a	no
+final	K00042	outdated	articleDeleted	stale_inert	probable	관광진흥법	제16조	학교보건법	제6조제1항	both	danglingRef:KR:act:001744:20261203#16-6:KR:act:000890:20251001#6-1:75356d67794224e5,danglingRef:KR:act:001744:20261203#16-7-1:KR:act:000890:20251001#6-1-12:f5aa32dc5a95b474,danglingRef:KR:act:001744:20261203#16-7-1:KR:act:000890:20251001#6-1-14:16eb4388b56effb3,danglingRef:KR:act:001744:20261203#16-7-1:KR:act:000890:20251001#6-1-16:aa2e3dfdc4efbdd7,danglingRef:KR:act:001744:20261203#16-7-1:KR:act:000890:20251001#6-1-18:896e367f49c80346,danglingRef:KR:act:001744:20261203#16-7-1:KR:act:000890:20251001#6-1-20:e058154dbfd206f9,danglingRef:KR:act:001744:20261203#16-7:KR:act:000890:20251001#6-1-13:ce154606ee2fe173,danglingRef:KR:act:001744:20261203#16-8:KR:act:000890:20251001#6-1-13:b5235035c3f65a0d,danglingRef:KR:act:001744:20261203#16-9:KR:act:000890:20251001#6-1-13:58ad9e674929754a	no
+final	K00043	outdated	articleDeleted	stale_inert	probable	관광진흥법	제17조	학교보건법	제6조제1항	both	danglingRef:KR:act:001744:20261203#17-3-3:KR:act:000890:20251001#6-1-13:af59b266435dd533	no
+final	K00044	outdated	articleDeleted	stale_saved	certain	관광진흥법	제18조의2	학교보건법	제6조제1항	both	danglingRef:KR:act:001744:20261203#18_2-0-1:KR:act:000890:20251001#6-1-12:fcf0d8c635fdf580,danglingRef:KR:act:001744:20261203#18_2-0-1:KR:act:000890:20251001#6-1-14:7e720fa663815401,danglingRef:KR:act:001744:20261203#18_2-0-1:KR:act:000890:20251001#6-1-16:fccb9187fa529349,danglingRef:KR:act:001744:20261203#18_2-0-1:KR:act:000890:20251001#6-1-18:a571767128344a85,danglingRef:KR:act:001744:20261203#18_2-0-1:KR:act:000890:20251001#6-1-20:44be1d20e51c50c7,danglingRef:KR:act:001744:20261203#18_2-0:KR:act:000890:20251001#6-1-13:074e32ec71fd2e1b	no
+final	K00045	outdated	articleDeleted	stale_saved	certain	관광진흥법	제18조의2	학교보건법	제6조제1항	both	danglingRef:KR:act:001744:20261203#18_2-0-1:KR:act:000890:20251001#6-1-12:fcf0d8c635fdf580,danglingRef:KR:act:001744:20261203#18_2-0-1:KR:act:000890:20251001#6-1-14:7e720fa663815401,danglingRef:KR:act:001744:20261203#18_2-0-1:KR:act:000890:20251001#6-1-16:fccb9187fa529349,danglingRef:KR:act:001744:20261203#18_2-0-1:KR:act:000890:20251001#6-1-18:a571767128344a85,danglingRef:KR:act:001744:20261203#18_2-0-1:KR:act:000890:20251001#6-1-20:44be1d20e51c50c7,danglingRef:KR:act:001744:20261203#18_2-0:KR:act:000890:20251001#6-1-13:074e32ec71fd2e1b	no
+final	K00046	reference	articleDeleted	broken	certain	자동차관리법	제9조	액화석유가스의 안전관리 및 사업법	제28조	both	refToInactive:KR:act:001747:20261203#9-0-4:KR:act:001849:20251128#28:44b191673189b197	no
+final	K00047	excluded	actRepealed	not_yet	excluded	화물자동차 운수사업법	제43조	교통ㆍ에너지ㆍ환경세법	제2조제1항	krlaw_only		yes
+final	K00048	excluded	actRepealed	not_yet	excluded	여객자동차 운수사업법	제50조	교통ㆍ에너지ㆍ환경세법	제2조제1항	krlaw_only		yes
+final	K00049	outdated	articleDeleted	stale_saved	certain	대기환경보전법	제35조	지방세징수법	제30조	both	refToInactive:KR:act:001773:20261210#35-6:KR:act:012708:20261002#30:4af08fd1399108d1	no
+final	K00050	outdated	articleDeleted	stale_saved	certain	환경기술 및 환경산업 지원법	제5조의2	과학기술기본법	제11조의2제1항	both	danglingRef:KR:act:001774:20261210#5_2-1:KR:act:009177:20260701#11_2-1:3d69488369198502,danglingRef:KR:act:001774:20261210#5_2-6:KR:act:009177:20260701#11_2-1-1:b8ca0b2077479454	no
+final	K00051	outdated	articleDeleted	stale_saved	certain	환경기술 및 환경산업 지원법	제5조의2	과학기술기본법	제11조의2제1항	both	danglingRef:KR:act:001774:20261210#5_2-1:KR:act:009177:20260701#11_2-1:3d69488369198502,danglingRef:KR:act:001774:20261210#5_2-6:KR:act:009177:20260701#11_2-1-1:b8ca0b2077479454	no
+final	K00052	reference	paraDeleted	broken	certain	의료법	제21조	장애인복지법	제32조제7항	both	refToInactive:KR:act:001788:20261210#21-3-15:KR:act:000187:20261002#32-7:ea20ebe32b53d02f	no
+final	K00053	reference	paraMissing	broken	certain	감염병의 예방 및 관리에 관한 법률	제76조의2	위치정보의 보호 및 이용 등에 관한 법률	제5조제7항	both	danglingRef:KR:act:001792:20261210#76_2-2:KR:act:009882:20251001#5-7:3bbaf7e989c41ee5	no
+final	K00054	outdated	articleMissing	stale_saved	certain	건설산업기본법	제29조의3	산업안전보건법	제9조의2제1항	both	danglingRef:KR:act:001808:20251127#29_3-1-4:KR:act:001766:20261208#9_2-1:19864bf2eb152d8f	no
+final	K00055	reference	paraDeleted	broken	certain	하수도법	제71조	관광진흥법	제4조제2항	both	refToInactive:KR:act:001815:20251001#71-2:KR:act:001744:20261203#4-2:1627a0e4d03080e3	no
+final	K00056	reference	articleDeleted	broken	certain	도로법	제29조	매장유산 보호 및 조사에 관한 법률	제8조	both	refToInactive:KR:act:001821:20260918#29-1-8:KR:act:011152:20261029#8:0b23b35c0b5e07da	no
+final	K00057	outdated	articleDeleted	stale_saved	certain	개발이익 환수에 관한 법률	제21조	지방세징수법	제30조	both	refToInactive:KR:act:001829:20260602#21-2:KR:act:012708:20261002#30:e09000097294683b	no
+final	K00058	excluded	actRepealed	not_yet	excluded	석유 및 석유대체연료 사업법	제39조	교통ㆍ에너지ㆍ환경세법	제15조제1항	krlaw_only		yes
+final	K00059	outdated	articleDeleted	stale_saved	certain	국가통합교통체계효율화법	제82조	전기통신기본법	제29조	both	refToInactive:KR:act:001968:20260201#82-1-3:KR:act:001734:20190625#29:c58dff050e1942db	no
+final	K00060	outdated	articleDeleted	stale_saved	certain	국가통합교통체계효율화법	제96조	전기통신기본법	제29조	both	refToInactive:KR:act:001968:20260201#96-1-3:KR:act:001734:20190625#29:bd8a4174fed0ca89	no
+final	K00061	outdated	articleDeleted	stale_saved	certain	국민기초생활 보장법	제19조	사회복지사업법	제14조	both	refToInactive:KR:act:001973:20251001#19-4:KR:act:000202:20251002#14:2696b601aca58fa4	no
+final	K00062	outdated	articleDeleted	stale_inert	probable	문화산업진흥 기본법	제45조	상법	제545조	both	refToInactive:KR:act:001983:20260729#45-0:KR:act:001702:20260910#545:79c87e8c3307c50b	no
+final	K00063	reference	articleDeleted	broken	certain	특정범죄신고자 등 보호법	제2조	특정범죄 가중처벌 등에 관한 법률	제5조의8	both	refToInactive:KR:act:002009:20261002#2-0-1-3:KR:act:001676:20250702#5_8:0589b4d25d0ed0ed	no
+final	K00064	outdated	paraDeleted	stale_saved	certain	소재ㆍ부품ㆍ장비산업 경쟁력 강화 및 공급망 안정화를 위한 특별조치법	제60조	과학기술기본법	제11조제3항	both	refToInactive:KR:act:009190:20260102#60-0:KR:act:009177:20260701#11-3:9716f1f28ce4f6c5	no
+final	K00065	outdated	articleDeleted	stale_inert	probable	부동산투자회사법	제35조	자본시장과 금융투자업에 관한 법률	제24조	both	refToInactive:KR:act:009205:20251128#35-2:KR:act:010513:20261209#24:5482970ef7fa39b7	no
+final	K00066	reference	paraMissing	broken	certain	콘텐츠산업 진흥법	제24조	전기통신사업법	제5조제4항	both	danglingRef:KR:act:009280:20260201#24-2:KR:act:001733:20261120#5-4:3b8f1680b106e710	no
+final	K00067	reference	articleMissing	broken	certain	학교폭력예방 및 대책에 관한 법률	제11조의4	교원의 지위 향상 및 교육활동 보호를 위한 특별법	제14조의2	both	danglingRef:KR:act:009620:20260602#11_4-2:KR:act:000886:20261203#14_2:572785901f3525c0	no
+final	K00068	outdated	articleDeleted	stale_saved	certain	인터넷주소자원에 관한 법률	제15조	정보통신망 이용촉진 및 정보보호 등에 관한 법률	제22조	both	refToInactive:KR:act:009627:20261001#15-2:KR:act:000030:20261002#22:da7a433e02830129	no
+final	K00069	outdated	articleDeleted	stale_inert	probable	채무자 회생 및 파산에 관한 법률	제206조	보험업법	제19조	both	refToInactive:KR:act:009930:20261002#206-4-2:KR:act:001532:20250131#19:5474f61609dd67ad	no
+final	K00070	reference	articleDeleted	broken	certain	채무자 회생 및 파산에 관한 법률	제207조	상법	제360조의6	both	refToInactive:KR:act:009930:20261002#207-0-9:KR:act:001702:20260910#360_6:f21a1d9691cb7805	no
+final	K00071	outdated	articleDeleted	stale_inert	probable	채무자 회생 및 파산에 관한 법률	제267조	상법	제471조	both	refToInactive:KR:act:009930:20261002#267-2:KR:act:001702:20260910#471:3e7384fc090a156d	no
+final	K00072	outdated	articleDeleted	stale_inert	probable	채무자 회생 및 파산에 관한 법률	제267조	상법	제470조	both	refToInactive:KR:act:009930:20261002#267-3:KR:act:001702:20260910#470:0bf9af74eb27b48e	no
+final	K00073	outdated	articleDeleted	stale_saved	certain	실종아동등의 보호 및 지원에 관한 법률	제6조	사회복지사업법	제14조	both	refToInactive:KR:act:009942:20260512#6-1-4:KR:act:000202:20251002#14:ce77c01243b6a389	no
+final	K00074	reference	paraMissing	broken	certain	실종아동등의 보호 및 지원에 관한 법률	제9조	위치정보의 보호 및 이용 등에 관한 법률	제5조제7항	both	danglingRef:KR:act:009942:20260512#9-2-1:KR:act:009882:20251001#5-7:0bea9ce95dced32c	no
+final	K00075	outdated	articleDeleted	stale_saved	certain	긴급복지지원법	제11조	사회복지사업법	제7조의2	both	refToInactive:KR:act:010111:20251023#11-3:KR:act:000202:20251002#7_2:5f2284d4eb86ca0c	no
+final	K00076	outdated	articleDeleted	stale_inert	probable	제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법	제305조	액화석유가스의 안전관리 및 사업법	제28조	both	refToInactive:KR:act:010162:20261208#305-1:KR:act:001849:20251128#28:20f4aa32f5775019,refToInactive:KR:act:010162:20261208#305-2:KR:act:001849:20251128#28:8f7bc8a4956fddfb,refToInactive:KR:act:010162:20261208#305-3:KR:act:001849:20251128#28:8f4cf309b2256d7d	no
+final	K00077	reference	articleDeleted	broken	certain	제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법	제305조	액화석유가스의 안전관리 및 사업법	제28조	both	refToInactive:KR:act:010162:20261208#305-1:KR:act:001849:20251128#28:20f4aa32f5775019,refToInactive:KR:act:010162:20261208#305-2:KR:act:001849:20251128#28:8f7bc8a4956fddfb,refToInactive:KR:act:010162:20261208#305-3:KR:act:001849:20251128#28:8f4cf309b2256d7d	no
+final	K00078	reference	paraDeleted	broken	certain	제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법	제325조	아동복지법	제16조제4항	both	danglingRef:KR:act:010162:20261208#325-0:KR:act:000190:20261002#16-4-3:72619e60e53dfeeb	no
+final	K00079	reference	articleDeleted	broken	certain	제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법	제327조	노인복지법	제23조의2제3항	both	danglingRef:KR:act:010162:20261208#327-0:KR:act:001777:20261002#23_2-3:db625916abec3483	no
+final	K00080	reference	paraDeleted	broken	certain	제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법	제411조	시설물의 안전 및 유지관리에 관한 특별법	제31조제2항	both	refToInactive:KR:act:010162:20261208#411-1:KR:act:000237:20260828#31-2:9b86658a5b1c9362	no
+final	K00081	outdated	articleDeleted	stale_saved	certain	제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법	제436조	연안관리법	제9조제4항	both	danglingRef:KR:act:010162:20261208#436-0:KR:act:001994:20251001#9-4:591e4c3ec020728b	no
+final	K00082	outdated	articleDeleted	stale_inert	probable	자본시장과 금융투자업에 관한 법률	제340조	상법	제470조	both	refToInactive:KR:act:010513:20261209#340-1:KR:act:001702:20260910#470:d9b3b50b9979c74b	no
+final	K00083	reference	articleDeleted	broken	certain	산업단지 인ㆍ허가 절차 간소화를 위한 특례법	제7조	매장유산 보호 및 조사에 관한 법률	제6조제1항	both	danglingRef:KR:act:010759:20251001#7-3:KR:act:011152:20261029#6-1:c26c942ca94250a6	no
+final	K00084	reference	articleMissing	broken	certain	농업인등의 농외소득 활동 지원에 관한 법률	제2조	지방세법	제197조	both	danglingRef:KR:act:011021:20260616#2-0-2:KR:act:001649:20260701#197:b2b278b8d82001bc	no
+final	K00085	outdated	articleDeleted	stale_saved	certain	농수산물의 원산지 표시 등에 관한 법률	제5조	소금산업 진흥법	제40조	both	refToInactive:KR:act:011154:20261022#5-2-2_2:KR:act:000319:20240501#40:650b2cfa5c453bbd	no
+final	K00086	outdated	articleDeleted	stale_saved	certain	농수산물의 원산지 표시 등에 관한 법률	제5조	소금산업 진흥법	제41조	both	refToInactive:KR:act:011154:20261022#5-2-3:KR:act:000319:20240501#41:acfd2a327bc62788	no
+final	K00087	outdated	articleDeleted	stale_saved	certain	지방세특례제한법	제57조의2	농업협동조합법	제134조의2	both	refToInactive:KR:act:011178:20260602#57_2-6-3:KR:act:001519:20261002#134_2:9d4047107a3c0855	no
+final	K00088	outdated	articleDeleted	stale_saved	certain	장애인활동 지원에 관한 법률	제8조	사회복지사업법	제7조제3항	both	danglingRef:KR:act:011330:20241220#8-5:KR:act:000202:20251002#7-3:034d4d78bde291d6	no
+final	K00089	outdated	articleDeleted	stale_saved	certain	장애인활동 지원에 관한 법률	제15조	사회복지사업법	제14조	both	refToInactive:KR:act:011330:20241220#15-2:KR:act:000202:20251002#14:6c3e8a36b22c92ec	no
+final	K00090	outdated	articleMissing	stale_saved	certain	석면안전관리법	제30조의4	산업안전보건법	제38조의5제1항	both	danglingRef:KR:act:011384:20251001#30_4-1-2:KR:act:001766:20261208#38_5-1:1d3515afe857bdbb	no
+final	K00091	outdated	articleMissing	stale_saved	certain	석면안전관리법	제30조의4	산업안전보건법	제38조의5제3항	both	danglingRef:KR:act:011384:20251001#30_4-2-3:KR:act:001766:20261208#38_5-3:7471b5921227479f	no
+final	K00092	reference	articleDeleted	broken	certain	장애아동 복지지원법	제19조	장애인복지법	제36조	both	refToInactive:KR:act:011443:20251221#19-3:KR:act:000187:20261002#36:88f410a8069390f5	no
+final	K00093	reference	articleDeleted	broken	certain	장애아동 복지지원법	제20조	장애인복지법	제66조	both	refToInactive:KR:act:011443:20251221#20-2:KR:act:000187:20261002#66:0999f8da70218cfb	no
+final	K00094	outdated	articleDeleted	stale_saved	certain	2018 평창 동계올림픽대회 및 동계패럴림픽대회 지원 등에 관한 특별법	제33조	전기사업법	제62조	both	refToInactive:KR:act:011532:20241022#33-1-9:KR:act:001854:20260918#62:35c751d5eca72f35	no
+final	K00095	reference	articleDeleted	broken	certain	식물신품종 보호법	제50조	국민기초생활 보장법	제5조	both	refToInactive:KR:act:011633:20251001#50-0-3:KR:act:001973:20251001#5:6306077be7b90036	no
+final	K00096	reference	articleDeleted	broken	certain	식물신품종 보호법	제126조	국민기초생활 보장법	제5조	both	refToInactive:KR:act:011633:20251001#126-1:KR:act:001973:20251001#5:027d63e3920b3570	no
+final	K00097	outdated	articleDeleted	stale_saved	certain	주거급여법	제6조	사회복지사업법	제14조	both	refToInactive:KR:act:011995:20231019#6-3:KR:act:000202:20251002#14:697794de49e6fe42	no
+final	K00098	excluded	articleMissing	data_issue	excluded	지방대학 및 지역균형인재 육성에 관한 법률	제5조	고등교육법	제59조의3	krlaw_only		yes
+final	K00099	excluded	articleMissing	data_issue	excluded	지방대학 및 지역균형인재 육성에 관한 법률	제5조	고등교육법	제59조의6	krlaw_only		yes
+final	K00100	excluded	articleMissing	data_issue	excluded	지방대학 및 지역균형인재 육성에 관한 법률	제6조	고등교육법	제59조의3	krlaw_only		yes
+final	K00101	excluded	articleMissing	data_issue	excluded	지방대학 및 지역균형인재 육성에 관한 법률	제6조의2	고등교육법	제59조의6	krlaw_only		yes
+final	K00102	excluded	articleMissing	data_issue	excluded	지방대학 및 지역균형인재 육성에 관한 법률	제6조의3	고등교육법	제59조의6	krlaw_only		yes
+final	K00103	excluded	articleMissing	data_issue	excluded	지방대학 및 지역균형인재 육성에 관한 법률	제13조	고등교육법	제59조의6	krlaw_only		yes
+final	K00104	excluded	articleMissing	data_issue	excluded	지방대학 및 지역균형인재 육성에 관한 법률	제17조	고등교육법	제59조의6	krlaw_only		yes
+final	K00105	excluded	articleMissing	data_issue	excluded	지방대학 및 지역균형인재 육성에 관한 법률	제17조	고등교육법	제59조의10	krlaw_only		yes
+final	K00106	reference	articleDeleted	broken	certain	택시운송사업의 발전에 관한 법률	제15조	액화석유가스의 안전관리 및 사업법	제28조	both	refToInactive:KR:act:012003:20261113#15-2-3:KR:act:001849:20251128#28:c1390e500065d902	no
+final	K00107	reference	articleDeleted	broken	certain	노후거점산업단지의 활력증진 및 경쟁력강화를 위한 특별법	제2조	중소기업진흥에 관한 법률	제37조	both	refToInactive:KR:act:012227:20260918#2-0-4-2-4:KR:act:001476:20260701#37:8595e4a09e1fe485	no
+final	K00108	reference	articleDeleted	broken	certain	소규모 공공시설 안전관리 등에 관한 법률	제13조	매장유산 보호 및 조사에 관한 법률	제8조	both	refToInactive:KR:act:012334:20240915#13-1-6:KR:act:011152:20261029#8:e07ab7f8aeef31fe	no
+final	K00109	outdated	articleDeleted	stale_saved	certain	국토교통과학기술 육성법	제4조	과학기술기본법	제9조제1항	both	danglingRef:KR:act:012440:20260201#4-2:KR:act:009177:20260701#9-1:59b83073d4c47827	no
+final	K00110	reference	paraMissing	broken	certain	국민보호와 공공안전을 위한 테러방지법	제9조	위치정보의 보호 및 이용 등에 관한 법률	제5조제7항	both	danglingRef:KR:act:012508:20240209#9-3:KR:act:009882:20251001#5-7:d68ba6930754c533	no
+final	K00111	reference	articleDeleted	broken	certain	주식ㆍ사채 등의 전자등록에 관한 법률	제19조	은행법	제5조	both	refToInactive:KR:act:012514:20241231#19-0-2-2:KR:act:001549:20260701#5:ce9b053443751996	no
+final	K00112	reference	articleDeleted	broken	certain	빈집 및 소규모주택 정비에 관한 특례법	제53조	건축법	제35조의2	both	refToInactive:KR:act:012805:20260701#53-2-3:KR:act:001823:20261112#35_2:0b9fabb1e44ed653	no
+final	K00113	outdated	articleDeleted	stale_saved	certain	양식산업발전법	제26조	해양환경관리법	제23조제1항	both	danglingRef:KR:act:013574:20261001#26-1-5:KR:act:010379:20260828#23-1:dca8accdf4555eb2	no
+final	K00114	outdated	articleDeleted	stale_saved	certain	도시 공업지역의 관리 및 활성화에 관한 특별법	제47조	지방세징수법	제30조	both	refToInactive:KR:act:013970:20250604#47-6:KR:act:012708:20261002#30:13a5da78fed7f388	no
+final	K00115	reference	articleDeleted	broken	certain	생활물류서비스산업발전법	제35조	산업재해보상보험법	제125조	both	refToInactive:KR:act:013994:20261203#35-6:KR:act:001760:20260701#125:2768b7fa7fad96d5	no
+final	K00116	excluded	articleMissing	data_issue	excluded	디지털 기반의 원격교육 활성화 기본법	제18조	고등교육법	제11조의4제2항	krlaw_only		yes
+final	K00117	reference	articleDeleted	broken	certain	국가첨단전략산업 경쟁력 강화 및 보호에 관한 특별조치법	제19조	매장유산 보호 및 조사에 관한 법률	제8조	both	refToInactive:KR:act:014238:20260602#19-1-4:KR:act:011152:20261029#8:72e3e1fdd23ea468	no
+final	K00118	excluded	articleDeleted	data_issue	excluded	도심항공교통 활용 촉진 및 지원에 관한 법률	제23조	기초연구진흥 및 기술개발지원에 관한 법률	제14조의2제1항	krlaw_only		yes
+final	I00001	outdated	paraDeleted	stale_saved	certain	가정폭력방지 및 피해자보호 등에 관한 법률	제22조	가정폭력방지 및 피해자보호 등에 관한 법률	제22조제1항	both	refToInactive:KR:act:000182:20260708#22-3:KR:act:000182:20260708#22-1:915be0f765113dc0	no
+final	I00002	reference	articleDeleted	broken	certain	상호저축은행법	제40조	상호저축은행법	제18조의5제3항	both	danglingRef:KR:act:001539:20260701#40-1-5_2:KR:act:001539:20260701#18_5-3:aa1ed69326277a62	no
+final	I00003	reference	paraDeleted	broken	certain	법인세법	제98조의3	법인세법	제98조제3항	both	refToInactive:KR:act:001563:20260701#98_3-5:KR:act:001563:20260701#98-3:a0e09c5847b08f2e	no
+final	I00004	outdated	articleDeleted	stale_inert	probable	조세특례제한법	제72조	조세특례제한법	제63조의3	both	refToInactive:KR:act:001584:20260918#72-2:KR:act:001584:20260918#63_3:ab12bbf722cb383c	no
+final	I00005	reference	paraDeleted	broken	certain	공인중개사법	제40조	공인중개사법	제51조제1항	both	refToInactive:KR:act:001654:20260828#40-2:KR:act:001654:20260828#51-1:8e6e0301661769e4	no
+final	I00006	reference	articleDeleted	broken	certain	출입국관리법	제26조	출입국관리법	제25조의3	both	refToInactive:KR:act:001707:20261002#26-0:KR:act:001707:20261002#25_3:b40baf6c972e1380	no
+final	I00007	reference	articleDeleted	broken	certain	출입국관리법	제26조	출입국관리법	제25조의4	both	refToInactive:KR:act:001707:20261002#26-0:KR:act:001707:20261002#25_4:a909d78c7738212e	no
+final	I00008	reference	paraDeleted	broken	certain	선박안전법	제89조	선박안전법	제89조제1항	both	refToInactive:KR:act:001742:20230628#89-4:KR:act:001742:20230628#89-1:72196ead806853cc	no
+final	I00009	reference	articleDeleted	broken	certain	약사법	제85조의3	약사법	제94조의2	both	refToInactive:KR:act:001783:20261127#85_3-3:KR:act:001783:20261127#94_2:94012e630f1fb658	no
+final	I00010	reference	articleDeleted	broken	certain	약사법	제97조	약사법	제94조의2	both	refToInactive:KR:act:001783:20261127#97-0:KR:act:001783:20261127#94_2:a928c2319c47aa71	no
+final	I00011	reference	paraMissing	broken	certain	전자문서 및 전자거래 기본법	제31조의2	전자문서 및 전자거래 기본법	제31조의9제6항	both	danglingRef:KR:act:002000:20221020#31_2-3:KR:act:002000:20221020#31_9-6:a50ece6e93ad07fa	no
+final	I00012	excluded	articleMissing	not_yet	excluded	아동ㆍ청소년의 성보호에 관한 법률	제57조	아동ㆍ청소년의 성보호에 관한 법률	제35조의2	both	danglingRef:KR:act:002044:20261210#57-3-16:KR:act:002044:20261210#35_2:c3234530207b9734	yes
+final	I00013	reference	paraDeleted	broken	certain	산림자원의 조성 및 관리에 관한 법률	제78조	산림자원의 조성 및 관리에 관한 법률	제74조제3항	both	refToInactive:KR:act:010005:20261001#78-0:KR:act:010005:20261001#74-3:f784b58d89eefad0	no
+final	I00014	reference	paraDeleted	broken	certain	제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법	제24조	제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법	제394조제2항	both	refToInactive:KR:act:010162:20261208#24-0-1:KR:act:010162:20261208#394-2:c70c18bdd92a23ff	no
+final	I00015	reference	paraDeleted	broken	certain	제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법	제24조	제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법	제440조제2항	both	refToInactive:KR:act:010162:20261208#24-0-3:KR:act:010162:20261208#440-2:2bee5849a8058106	no
+final	I00016	reference	paraDeleted	broken	certain	제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법	제24조	제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법	제394조제3항	both	refToInactive:KR:act:010162:20261208#24-0-5:KR:act:010162:20261208#394-3:5c7c0eaaed8f8e30	no
+final	I00017	reference	articleDeleted	broken	certain	해양환경관리법	제132조	해양환경관리법	제76조제5항	both	danglingRef:KR:act:010379:20260828#132-4-17_2:KR:act:010379:20260828#76-5:8b7fa3677da644ae	no
+final	I00018	outdated	articleDeleted	stale_inert	probable	자본시장과 금융투자업에 관한 법률	제117조의6	자본시장과 금융투자업에 관한 법률	제28조	both	refToInactive:KR:act:010513:20261209#117_6-3:KR:act:010513:20261209#28:e644c3c833c19374	no
+final	I00019	outdated	articleDeleted	stale_inert	probable	자본시장과 금융투자업에 관한 법률	제117조의6	자본시장과 금융투자업에 관한 법률	제29조	both	refToInactive:KR:act:010513:20261209#117_6-3:KR:act:010513:20261209#29:39d1500367900e36	no
+final	I00020	reference	articleDeleted	broken	certain	자본시장과 금융투자업에 관한 법률	제117조의9	자본시장과 금융투자업에 관한 법률	제57조	both	refToInactive:KR:act:010513:20261209#117_9-3:KR:act:010513:20261209#57:3ce0ac79ec005ca9	no
+final	I00021	reference	articleDeleted	broken	certain	식품산업진흥법	제38조	식품산업진흥법	제19조의5제2항	both	danglingRef:KR:act:010607:20261113#38-3:KR:act:010607:20261113#19_5-2:f2bf4e8e62d08aad	no
+final	I00022	reference	paraMissing	broken	certain	수산자원관리법	제33조	수산자원관리법	제33조제30항	both	danglingRef:KR:act:010965:20260918#33-2:KR:act:010965:20260918#33-30:9ea1297e6f9b7ef5	no
+final	I00023	excluded	paraMissing	ambiguous	excluded	수산자원관리법	제33조	수산자원관리법	제33조제3항	both	danglingRef:KR:act:010965:20260918#33-2:KR:act:010965:20260918#33-3:79d3dea92e606d6c	yes
+final	I00024	reference	paraDeleted	broken	certain	정보통신산업 진흥법	제52조	정보통신산업 진흥법	제52조제1항	both	refToInactive:KR:act:011006:20260603#52-3:KR:act:011006:20260603#52-1:aed7e107760d3691	no
+final	I00025	reference	articleDeleted	broken	certain	매장유산 보호 및 조사에 관한 법률	제24조	매장유산 보호 및 조사에 관한 법률	제6조	both	refToInactive:KR:act:011152:20261029#24-4:KR:act:011152:20261029#6:2ce2d45c041ea682	no
+final	I00026	reference	articleDeleted	broken	certain	매장유산 보호 및 조사에 관한 법률	제35조	매장유산 보호 및 조사에 관한 법률	제6조	both	refToInactive:KR:act:011152:20261029#35-1:KR:act:011152:20261029#6:5c60bce0977be6fc	no
+final	I00027	reference	articleDeleted	broken	certain	제약산업 육성 및 지원에 관한 특별법	제9조	제약산업 육성 및 지원에 관한 특별법	제17조	both	refToInactive:KR:act:011366:20251001#9-3:KR:act:011366:20251001#17:b8ffc504ba6fe5c7	no
+final	I00028	reference	articleDeleted	broken	certain	정보통신 진흥 및 융합 활성화 등에 관한 특별법	제42조	정보통신 진흥 및 융합 활성화 등에 관한 특별법	제24조	both	refToInactive:KR:act:011902:20260421#42-0-6:KR:act:011902:20260421#24:eb7ad3b3a0b4b45e	no
+final	I00029	reference	paraDeleted	broken	certain	정보통신 진흥 및 융합 활성화 등에 관한 특별법	제46조	정보통신 진흥 및 융합 활성화 등에 관한 특별법	제38조의3제3항	both	refToInactive:KR:act:011902:20260421#46-1-3:KR:act:011902:20260421#38_3-3:7aea47afe33a8462	no
+final	I00030	reference	paraDeleted	broken	certain	국제항해선박 등에 대한 해적행위 피해예방에 관한 법률	제12조	국제항해선박 등에 대한 해적행위 피해예방에 관한 법률	제12조제7항	both	refToInactive:KR:act:012709:20220218#12-2:KR:act:012709:20220218#12-7:871562a54642f189	no
+final	I00031	excluded	paraMissing	not_yet	excluded	생활화학제품 및 살생물제의 안전관리에 관한 법률	제11조	생활화학제품 및 살생물제의 안전관리에 관한 법률	제11조제6항	krlaw_only		yes
+outdated	N00001	outdated	staleActName	renamed_deemed	probable	물류시설의 개발 및 운영에 관한 법률	제52조	총포ㆍ도검ㆍ화약류 등 단속법	제25조제1항	both	KR:act:000091:20261203#52-1-14	no
+outdated	N00002	outdated	staleActName	renamed_deemed	probable	폐기물처리시설 설치촉진 및 주변지역지원 등에 관한 법률	제4조	지역균형개발 및 지방중소기업 육성에 관한 법률	제5조	both	KR:act:000156:20251001#4-0	no
+outdated	N00003	outdated	staleActName	renamed_deemed	probable	토양환경보전법	제15조의8	잔류성유기오염물질 관리법	제2조	both	KR:act:000160:20260331#15_8-1	no
+outdated	N00004	outdated	staleActName	renamed_deemed	probable	화학물질관리법	제3조	총포ㆍ도검ㆍ화약류 등 단속법	제2조제3항	both	KR:act:000162:20261008#3-1-9	no
+outdated	N00005	outdated	staleActName	renamed_deemed	probable	소음ㆍ진동관리법	제2조	도시계획법	제12조제1항	both	KR:act:000167:20251001#2-0-7	no
+outdated	N00006	outdated	staleActName	renamed_no_deeming	certain	독도 등 도서지역의 생태계 보전에 관한 특별법	제8조	도서개발 촉진법	제6조제3항	both	KR:act:000168:20260926#8-2-4	no
+outdated	N00007	outdated	staleActName	renamed_deemed	probable	재해구호법	제2조	기부금품의 모집 및 사용에 관한 법률	제2조	both	KR:act:000179:20240731#2-0-5	no
+outdated	N00008	excluded	staleActName	not_yet_in_force	excluded	장애인복지법	제59조의3	장애인평생교육법	제18조	krlaw_only		yes
+outdated	N00009	excluded	staleActName	not_yet_in_force	excluded	장애인복지법	제59조의4	장애인평생교육법	제18조	krlaw_only		yes
+outdated	N00010	wording	staleActName	typo_or_variant	certain	에너지 및 자원사업 특별회계법	제5조	수소경제 및 수소 안전관리에 관한 법률	제25조의8제1항	krlaw_only		no
+outdated	N00011	outdated	staleActName	renamed_deemed	probable	산업기술단지 지원에 관한 특례법	제17조	산업교육진흥 및 산학협력촉진에 관한 법률	제25조	both	KR:act:000318:20200512#17-3	no
+outdated	N00012	outdated	staleActName	renamed_deemed	probable	산업기술단지 지원에 관한 특례법	제17조	산업교육진흥 및 산학협력촉진에 관한 법률	제32조	both	KR:act:000318:20200512#17-3	no
+outdated	N00013	outdated	staleActName	renamed_deemed	probable	산업기술단지 지원에 관한 특례법	제18조	산업교육진흥 및 산학협력촉진에 관한 법률	제25조	both	KR:act:000318:20200512#18-3	no
+outdated	N00014	outdated	staleActName	renamed_deemed	probable	산업기술단지 지원에 관한 특례법	제18조	산업교육진흥 및 산학협력촉진에 관한 법률	제32조	both	KR:act:000318:20200512#18-3	no
+outdated	N00015	excluded	staleActName	not_an_act	excluded	배타적 경제수역에서의 외국인어업 등에 대한 주권적 권리의 행사에 관한 법률	제14조	해양법에 관한 국제연합협약	제77조제4항	ours_unresolved	KR:act:000380:20260512#14-1	yes
+outdated	N00016	excluded	staleActName	not_an_act	excluded	배타적 경제수역에서의 외국인어업 등에 대한 주권적 권리의 행사에 관한 법률	제15조	해양법에 관한 국제연합협약	제66조제1항	ours_unresolved	KR:act:000380:20260512#15-0	yes
+outdated	N00017	outdated	staleActName	renamed_deemed	probable	초지법	제23조	지역특화발전특구에 대한 규제특례법	제9조제1항	both	KR:act:000408:20260616#23-1-7	no
+outdated	N00018	excluded	staleActName	not_yet_in_force	excluded	농수산물 유통 및 가격안정에 관한 법률	제27조	농수산물 온라인 도매거래 촉진에 관한 법률	제28조제3항	krlaw_only		yes
+outdated	N00019	excluded	staleActName	not_yet_in_force	excluded	농수산물 유통 및 가격안정에 관한 법률	제27조	농수산물 온라인 도매거래 촉진에 관한 법률	제28조제3항	krlaw_only		yes
+outdated	N00020	excluded	staleActName	not_yet_in_force	excluded	농수산물 유통 및 가격안정에 관한 법률	제82조	농수산물 온라인 도매거래 촉진에 관한 법률	제28조제3항	krlaw_only		yes
+outdated	N00021	outdated	staleActName	renamed_no_deeming	certain	농어촌정비법	제106조	도서개발 촉진법	제6조	both	KR:act:000478:20260911#106-1-5	no
+outdated	N00022	wording	staleActName	typo_or_variant	certain	한국농수산식품유통공사법	제10조	농업ㆍ농촌 및 농식품산업 기본법	제3조	both	KR:act:000497:20210219#10-1-5	no
+outdated	N00023	outdated	staleActName	renamed_no_deeming	certain	한국농수산식품유통공사법	제10조	전자거래기본법	제2조	both	KR:act:000497:20210219#10-1-8	no
+outdated	N00024	wording	staleActName	typo_or_variant	certain	인삼산업법	제4조	농수산자조금의 조성 및 운영에 관한 법률	제2조	both	KR:act:000579:20260917#4-6	no
+outdated	N00025	outdated	staleActName	renamed_deemed	probable	과학관의 설립ㆍ운영 및 육성에 관한 법률	제19조의2	기부금품의 모집 및 사용에 관한 법률	제5조제2항	both	KR:act:000767:20250423#19_2-1	no
+outdated	N00026	wording	staleActName	typo_or_variant	certain	한국마사회법	제36조	공공기관 운영에 관한 법률	제4조	both	KR:act:000812:20250131#36-0-12	no
+outdated	N00027	outdated	staleActName	renamed_deemed	probable	도서관법	제47조	기부금품의 모집 및 사용에 관한 법률	제5조제2항	both	KR:act:000830:20261203#47-2	no
+outdated	N00028	excluded	staleActName	not_yet_in_force	excluded	평생교육법	제10조	장애인평생교육법	제9조	krlaw_only		yes
+outdated	N00029	outdated	staleActName	renamed_deemed	probable	자연재해대책법	제52조	보조금의 예산 및 관리에 관한 법률	제22조	both	KR:act:000959:20260102#52-1	no
+outdated	N00030	excluded	staleActName	already_amended	excluded	유선 및 도선 사업법	제12조	해사안전법	제41조제5항	krlaw_only		yes
+outdated	N00031	excluded	staleActName	already_amended	excluded	유선 및 도선 사업법	제16조	해사안전법	제41조제5항	krlaw_only		yes
+outdated	N00032	outdated	staleActName	renamed_deemed	probable	기부금품의 모집ㆍ사용 및 기부문화 활성화에 관한 법률	제14조	주식회사의 외부감사에 관한 법률	제2조	both	KR:act:001021:20240731#14-3	no
+outdated	N00033	outdated	staleActName	renamed_no_deeming	certain	형사보상 및 명예회복에 관한 법률	제26조	치료감호법	제7조	both	KR:act:001118:20261002#26-1-2	no
+outdated	N00034	outdated	staleActName	renamed_deemed	probable	환경범죄 등의 단속 및 가중처벌에 관한 법률	제15조의2	잔류성유기오염물질 관리법	제32조	both	KR:act:001143:20261210#15_2-1-36	no
+outdated	N00035	outdated	staleActName	repealed	certain	등기특별회계법	제3조	국유재산관리특별회계법	제6조	both	KR:act:001179:20170919#3-1-1,KR:act:001179:20170919#3-2-1	no
+outdated	N00036	outdated	staleActName	repealed	certain	등기특별회계법	제3조	국유재산관리특별회계법	제6조	both	KR:act:001179:20170919#3-1-1,KR:act:001179:20170919#3-2-1	no
+outdated	N00037	outdated	staleActName	renamed_deemed	probable	5ㆍ18민주화운동 관련자 보상 등에 관한 법률	제20조	기부금품의 모집 및 사용에 관한 법률	제4조	both	KR:act:001234:20260915#20-2	no
+outdated	N00038	outdated	staleActName	renamed_no_deeming	certain	법무사법	제23조	공인중개사의 업무 및 부동산 거래신고에 관한 법률	제9조	both	KR:act:001291:20261002#23-2-6	no
+outdated	N00039	outdated	staleActName	renamed_deemed	probable	국회도서관법	제11조	기부금품의 모집 및 사용에 관한 법률	제5조	both	KR:act:001401:20260112#11-2	no
+outdated	N00040	outdated	staleActName	renamed_deemed	probable	북한이탈주민의 보호 및 정착지원에 관한 법률	제26조의4	근로자복지기본법	제17조	both	KR:act:001432:20260911#26_4-0	no
+outdated	N00041	excluded	staleActName	not_an_act	excluded	특허법	제55조	공업소유권의 보호를 위한 파리 협약	제4조	ours_unresolved	KR:act:001455:20251111#55-5-2	yes
+outdated	N00042	excluded	staleActName	already_amended	excluded	산업기술혁신 촉진법	제5조	지방자치분권 및 지역균형발전에 관한 특별법	제6조	krlaw_only		yes
+outdated	N00043	excluded	staleActName	already_amended	excluded	산업집적활성화 및 공장설립에 관한 법률	제3조	지방자치분권 및 지역균형발전에 관한 특별법	제6조	krlaw_only		yes
+outdated	N00044	excluded	staleActName	already_amended	excluded	산업집적활성화 및 공장설립에 관한 법률	제22조의8	지방자치분권 및 지역균형발전에 관한 특별법	제86조	krlaw_only		yes
+outdated	N00045	excluded	staleActName	already_amended	excluded	산업집적활성화 및 공장설립에 관한 법률	제45조의11	지방자치분권 및 지역균형발전에 관한 특별법	제29조	krlaw_only		yes
+outdated	N00046	outdated	staleActName	renamed_deemed	probable	유통산업발전법	제12조의5	주식회사의 외부감사에 관한 법률	제3조제1항	both	KR:act:001469:20260310#12_5-1	no
+outdated	N00047	excluded	staleActName	already_amended	excluded	중소기업창업 지원법	제10조	지방자치분권 및 지역균형발전에 관한 특별법	제2조	krlaw_only		yes
+outdated	N00048	outdated	staleActName	renamed_deemed	probable	상공회의소법	제48조의2	주식회사의 외부감사에 관한 법률	제3조	both	KR:act:001479:20260303#48_2-1	no
+outdated	N00049	excluded	staleActName	intentional_old_version	excluded	축산물 위생관리법	제22조	도축장 구조조정법	제10조제1항	both	KR:act:001507:20261008#22-3-6	yes
+outdated	N00050	outdated	staleActName	renamed_deemed	probable	축산법	제12조	정신보건법	제3조	both	KR:act:001509:20260915#12-2-2	no
+outdated	N00051	outdated	staleActName	renamed_deemed	probable	신용협동조합법	제47조	주식회사의 외부감사에 관한 법률	제3조	both	KR:act:001538:20261022#47-5	no
+outdated	N00052	outdated	staleActName	renamed_deemed	probable	신용협동조합법	제47조	주식회사의 외부감사에 관한 법률	제4조제1항	both	KR:act:001538:20261022#47-7	no
+outdated	N00053	outdated	staleActName	renamed_deemed	probable	신용협동조합법	제47조	주식회사의 외부감사에 관한 법률	제4조의4	both	KR:act:001538:20261022#47-7	no
+outdated	N00054	outdated	staleActName	renamed_deemed	probable	신용협동조합법	제81조	주식회사의 외부감사에 관한 법률	제3조	both	KR:act:001538:20261022#81-2	no
+outdated	N00055	outdated	staleActName	renamed_deemed	probable	은행법	제33조의3	공사채 등록법	제3조	both	KR:act:001549:20260701#33_3-2	no
+outdated	N00056	excluded	staleActName	not_an_act	excluded	법인세법	제24조	사회적기업 육성법	제2조	krlaw_only		yes
+outdated	N00057	excluded	staleActName	already_amended	excluded	개별소비세법	제1조	폐광지역 개발 지원에 관한 특별법	제11조	krlaw_only		yes
+outdated	N00058	excluded	staleActName	already_amended	excluded	개별소비세법	제1조	폐광지역개발 지원에 관한 특별법	제11조	krlaw_only		yes
+outdated	N00059	excluded	staleActName	already_amended	excluded	개별소비세법	제19조의2	폐광지역개발 지원에 관한 특별법	제11조	krlaw_only		yes
+outdated	N00060	excluded	staleActName	already_amended	excluded	조세특례제한법	제2조	지방자치분권 및 지역균형발전에 관한 특별법	제2조	krlaw_only		yes
+outdated	N00061	excluded	staleActName	already_amended	excluded	조세특례제한법	제71조의2	지방자치분권 및 지역균형발전에 관한 특별법	제2조	krlaw_only		yes
+outdated	N00062	outdated	staleActName	renamed_deemed	probable	조세특례제한법	제85조의3	신발전지역 육성을 위한 투자촉진 특별법	제2조	both	KR:act:001584:20260918#85_3-1-2	no
+outdated	N00063	excluded	staleActName	already_amended	excluded	조세특례제한법	제99조의4	지방자치분권 및 지역균형발전에 관한 특별법	제2조	krlaw_only		yes
+outdated	N00064	outdated	staleActName	repealed	certain	조세특례제한법	제104조의2	어업협정체결에 따른 어업인 등의 지원 및 수산업발전특별법	제5조제1항	both	KR:act:001584:20260918#104_2-1-1,KR:act:001584:20260918#104_2-1-2	no
+outdated	N00065	outdated	staleActName	repealed	certain	조세특례제한법	제104조의2	어업협정체결에 따른 어업인 등의 지원 및 수산업발전특별법	제4조제3항	both	KR:act:001584:20260918#104_2-1-1,KR:act:001584:20260918#104_2-2	no
+outdated	N00066	outdated	staleActName	renamed_deemed	certain	조세특례제한법	제104조의9	여수세계박람회 지원 및 사후활용에 관한 특별법	제2조	both	KR:act:001584:20260918#104_9-1,KR:act:001584:20260918#104_9-3-1	no
+outdated	N00067	outdated	staleActName	renamed_deemed	certain	조세특례제한법	제109조의3	여수세계박람회 지원 및 사후활용에 관한 특별법	제2조	both	KR:act:001584:20260918#109_3-1	no
+outdated	N00068	outdated	staleActName	renamed_deemed	probable	문화유산의 보존 및 활용에 관한 법률	제69조의4	기부금품의 모집 및 사용에 관한 법률	제5조제2항	both	KR:act:001607:20260624#69_4-2	no
+outdated	N00069	outdated	staleActName	renamed_deemed	probable	새마을금고법	제79조	주식회사의 외부감사에 관한 법률	제3조제1항	both	KR:act:001645:20261013#79-4	no
+outdated	N00070	wording	staleActName	typo_or_variant	certain	지방재정법	제27조의5	보조금의 관리에 관한 법률	제12조제2항	both	KR:act:001652:20261020#27_5-2	no
+outdated	N00071	outdated	staleActName	renamed_no_deeming	certain	해운법	제44조	도서개발 촉진법	제2조	both	KR:act:001743:20261027#44-2	no
+outdated	N00072	outdated	staleActName	renamed_deemed	probable	자동차관리법	제68조의13	총포ㆍ도검ㆍ화약류 등 단속법	제25조제1항	both	KR:act:001747:20261203#68_13-1-10	no
+outdated	N00073	outdated	staleActName	renamed_deemed	probable	자동차관리법	제68조의13	총포ㆍ도검ㆍ화약류 등 단속법	제43조	both	KR:act:001747:20261203#68_13-3-8	no
+outdated	N00074	outdated	staleActName	renamed_deemed	probable	자동차관리법	제85조	사법경찰관리의 직무를 행할 자와 그 직무범위에 관한 법률	제5조	both	KR:act:001747:20261203#85-4	no
+outdated	N00075	outdated	staleActName	renamed_deemed	probable	도시철도법	제8조	건설기술관리법	제5조	both	KR:act:001751:20240109#8-1-1	no
+outdated	N00076	excluded	staleActName	already_amended	excluded	폐기물관리법	제54조	신에너지 및 재생에너지 개발ㆍ이용ㆍ보급 촉진법	제2조	krlaw_only		yes
+outdated	N00077	outdated	staleActName	renamed_no_deeming	certain	농어촌 등 보건의료를 위한 특별조치법	제8조	도서개발 촉진법	제2조	both	KR:act:001786:20250321#8-2-2-1	no
+outdated	N00078	outdated	staleActName	renamed_no_deeming	certain	농어촌 등 보건의료를 위한 특별조치법	제20조	도서개발 촉진법	제2조	both	KR:act:001786:20250321#20-1-2-1	no
+outdated	N00079	excluded	staleActName	not_yet_in_force	excluded	의료법	제4조	환자기본법	제4조	krlaw_only		yes
+outdated	N00080	outdated	staleActName	renamed_deemed	probable	도시공원 및 녹지 등에 관한 법률	제14조	지역균형개발 및 지방중소기업 육성에 관한 법률	제38조의3	both	KR:act:001813:20260827#14-2-7	no
+outdated	N00081	wording	staleActName	typo_or_variant	certain	하수도법	제10조	공익사업을 위한 토지 등의 취득 및 손실보상에 관한 법률	제3조	both	KR:act:001815:20251001#10-1	no
+outdated	N00082	excluded	staleActName	already_amended	excluded	도로법	제5조	지방자치분권 및 지역균형발전에 관한 특별법	제6조제1항	krlaw_only		yes
+outdated	N00083	outdated	staleActName	renamed_deemed	probable	한국수자원공사법	제4조	국유재산의 현물출자에 관한 법률	제4조	both	KR:act:001846:20260918#4-6	no
+outdated	N00084	outdated	staleActName	renamed_deemed	probable	광산안전법	제10조	총포ㆍ도검ㆍ화약류 등 단속법	제28조	both	KR:act:001859:20251001#10-1,KR:act:001859:20251001#10-2	no
+outdated	N00085	outdated	staleActName	renamed_deemed	probable	광업법	제35조	광산보안법	제15조의2	both	KR:act:001865:20260310#35-3-5	no
+outdated	N00086	outdated	staleActName	renamed_deemed	probable	국가통합교통체계효율화법	제65조	소음ㆍ진동규제법	제8조	both	KR:act:001968:20260201#65-1-4	no
+outdated	N00087	outdated	staleActName	renamed_deemed	certain	국가통합교통체계효율화법	제65조	소음ㆍ진동규제법	제13조	both	KR:act:001968:20260201#65-3-3	no
+outdated	N00088	excluded	staleActName	not_yet_in_force	excluded	한국농어촌공사 및 농지관리기금법	제24조	농어촌 빈집 정비 및 관리에 관한 특별법	제2조	krlaw_only		yes
+outdated	N00089	outdated	staleActName	renamed_deemed	probable	문화산업진흥 기본법	제28조	공유수면관리법	제5조	both	KR:act:001983:20260729#28-1-2	no
+outdated	N00090	outdated	staleActName	renamed_deemed	probable	책임운영기관의 설치ㆍ운영에 관한 법률	제39조의2	기부금품의 모집 및 사용에 관한 법률	제5조제2항	both	KR:act:002006:20260102#39_2-1	no
+outdated	N00091	outdated	staleActName	renamed_deemed	probable	민주화운동 관련자 명예회복 및 보상 등에 관한 법률	제22조	기부금품의 모집 및 사용에 관한 법률	제4조	both	KR:act:002028:20150518#22-2	no
+outdated	N00092	outdated	staleActName	renamed_deemed	probable	제주4ㆍ3사건 진상규명 및 희생자 명예회복에 관한 특별법	제28조	기부금품의 모집 및 사용에 관한 법률	제5조제2항	both	KR:act:002040:20260102#28-1	no
+outdated	N00093	outdated	staleActName	renamed_deemed	probable	수목원ㆍ정원의 조성 및 진흥에 관한 법률	제18조의23	기부금품의 모집 및 사용에 관한 법률	제5조제2항	both	KR:act:009201:20261001#18_23-1	no
+outdated	N00094	outdated	staleActName	renamed_no_deeming	certain	해양수산발전 기본법	제6조	도서개발 촉진법	제4조	both	KR:act:009323:20251001#6-2-7	no
+outdated	N00095	outdated	staleActName	renamed_deemed	probable	기술의 이전 및 사업화 촉진에 관한 법률	제2조	산업교육진흥 및 산학협력촉진에 관한 법률	제25조	both	KR:act:009371:20261127#2-0-10	no
+outdated	N00096	outdated	staleActName	renamed_deemed	probable	기술의 이전 및 사업화 촉진에 관한 법률	제21조의2	산업교육진흥 및 산학협력촉진에 관한 법률	제25조	both	KR:act:009371:20261127#21_2-1-2	no
+outdated	N00097	excluded	staleActName	already_amended	excluded	도시 및 주거환경정비법	제39조	지방자치분권 및 지역균형발전에 관한 특별법	제25조	krlaw_only		yes
+outdated	N00098	excluded	staleActName	already_amended	excluded	도시 및 주거환경정비법	제76조	지방자치분권 및 지역균형발전에 관한 특별법	제25조	krlaw_only		yes
+outdated	N00099	outdated	staleActName	renamed_deemed	probable	경제자유구역의 지정 및 운영에 관한 특별법	제7조의6	수도권신공항건설 촉진법	제4조	both	KR:act:009411:20260602#7_6-1-10	no
+outdated	N00100	outdated	staleActName	renamed_deemed	probable	중소기업 인력지원 특별법	제16조	산업교육진흥 및 산학협력촉진에 관한 법률	제37조	both	KR:act:009557:20260201#16-0	no
+outdated	N00101	outdated	staleActName	renamed_no_deeming	certain	백두대간 보호에 관한 법률	제7조	수목원 조성 및 진흥에 관한 법률	제2조	both	KR:act:009588:20260918#7-2-2	no
+outdated	N00102	excluded	staleActName	not_yet_in_force	excluded	농어업인 삶의 질 향상 및 농어촌지역 개발촉진에 관한 특별법	제29조	농어촌 빈집 정비 및 관리에 관한 특별법	제2조	krlaw_only		yes
+outdated	N00103	excluded	staleActName	not_an_act	excluded	자유무역협정 체결에 따른 농어업인 등의 지원에 관한 특별법	제2조	농업에 관한 협정	제2조	ours_unresolved	KR:act:009637:20260421#2-0-9	yes
+outdated	N00104	outdated	staleActName	renamed_deemed	probable	자유무역협정 체결에 따른 농어업인 등의 지원에 관한 특별법	제2조	수산물품질관리법	제2조	both	KR:act:009637:20260421#2-0-10	no
+outdated	N00105	excluded	staleActName	already_amended	excluded	규제자유특구 및 지역특화발전특구에 관한 규제특례법	제74조	지방자치분권 및 지역균형발전에 관한 특별법	제7조	krlaw_only		yes
+outdated	N00106	excluded	staleActName	already_amended	excluded	규제자유특구 및 지역특화발전특구에 관한 규제특례법	제74조	지방자치분권 및 지역균형발전에 관한 특별법	제67조제1항	krlaw_only		yes
+outdated	N00107	excluded	staleActName	already_amended	excluded	규제자유특구 및 지역특화발전특구에 관한 규제특례법	제75조	지방자치분권 및 지역균형발전에 관한 특별법	제62조	krlaw_only		yes
+outdated	N00108	excluded	staleActName	already_amended	excluded	규제자유특구 및 지역특화발전특구에 관한 규제특례법	제76조	지방자치분권 및 지역균형발전에 관한 특별법	제27조제2항	krlaw_only		yes
+outdated	N00109	excluded	staleActName	already_amended	excluded	규제자유특구 및 지역특화발전특구에 관한 규제특례법	제77조	지방자치분권 및 지역균형발전에 관한 특별법	제67조제2항	krlaw_only		yes
+outdated	N00110	outdated	staleActName	renamed_deemed	probable	야생생물 보호 및 관리에 관한 법률	제2조	문화재보호법	제25조	both	KR:act:009683:20261210#2-0-4-8	no
+outdated	N00111	outdated	staleActName	renamed_no_deeming	certain	야생생물 보호 및 관리에 관한 법률	제35조	수목원 조성 및 진흥에 관한 법률	제9조	both	KR:act:009683:20261210#35-1	no
+outdated	N00112	outdated	staleActName	renamed_no_deeming	certain	야생생물 보호 및 관리에 관한 법률	제37조	수목원 조성 및 진흥에 관한 법률	제4조	both	KR:act:009683:20261210#37-2	no
+outdated	N00113	outdated	staleActName	renamed_no_deeming	certain	야생생물 보호 및 관리에 관한 법률	제54조	수목원 조성 및 진흥에 관한 법률	제4조	both	KR:act:009683:20261210#54-0-10	no
+outdated	N00114	excluded	staleActName	already_amended	excluded	연구개발특구의 육성에 관한 특별법	제19조	지방자치분권 및 지역균형발전에 관한 특별법	제7조	krlaw_only		yes
+outdated	N00115	outdated	staleActName	renamed_deemed	probable	어촌ㆍ어항법	제58조의5	기부금품의 모집 및 사용에 관한 법률	제5조제2항	both	KR:act:009943:20260701#58_5-1-3	no
+outdated	N00116	excluded	staleActName	not_an_act	excluded	자유무역협정의 이행을 위한 관세법의 특례에 관한 법률	제2조	1994년도 관세 및 무역에 관한 일반협정	제24조	ours_unresolved	KR:act:010097:20260102#2-1-1	yes
+outdated	N00117	excluded	staleActName	not_an_act	excluded	주한미군 공여구역주변지역 등 지원 특별법	제2조	대한민국과아메리카합중국간의상호방위조약제4조에의한시설과구역및대한민국에서의합중국군대의지위에관한협정	제2조	ours_unresolved	KR:act:010163:20251001#2-0-1	yes
+outdated	N00118	outdated	staleActName	renamed_deemed	certain	에너지법	제5조	저탄소 녹색성장 기본법	제39조	both	KR:act:010164:20260918#5-0	no
+outdated	N00119	outdated	staleActName	renamed_deemed	certain	에너지법	제7조	저탄소 녹색성장 기본법	제41조	both	KR:act:010164:20260918#7-1	no
+outdated	N00120	outdated	staleActName	renamed_deemed	certain	에너지법	제10조	저탄소 녹색성장 기본법	제41조제2항	both	KR:act:010164:20260918#10-0-1	no
+outdated	N00121	outdated	staleActName	renamed_deemed	probable	아시아문화중심도시 조성에 관한 특별법	제39조	농어촌발전 특별조치법	제2조	both	KR:act:010294:20260701#39-3	no
+outdated	N00122	wording	staleActName	typo_or_variant	certain	해양생태계의 보전 및 관리에 관한 법률	제32조	국가보위에 관한 특별조치법	제5조제4항	both	KR:act:010298:20250807#32-1	no
+outdated	N00123	outdated	staleActName	renamed_deemed	probable	기간제 및 단시간근로자 보호 등에 관한 법률	제4조	고령자고용촉진법	제2조	both	KR:act:010356:20261208#4-1-4	no
+outdated	N00124	excluded	staleActName	intentional_old_version	excluded	부도공공건설임대주택 임차인 보호를 위한 특별법	제2조	임대주택법	제2조	both	KR:act:010378:20151229#2-1	yes
+outdated	N00125	excluded	staleActName	intentional_old_version	excluded	부도공공건설임대주택 임차인 보호를 위한 특별법	제3조	임대주택법	제2조	both	KR:act:010378:20151229#3-0	yes
+outdated	N00126	excluded	staleActName	intentional_old_version	excluded	부도공공건설임대주택 임차인 보호를 위한 특별법	제6조	임대주택법	제30조	both	KR:act:010378:20151229#6-1	yes
+outdated	N00127	excluded	staleActName	intentional_old_version	excluded	부도공공건설임대주택 임차인 보호를 위한 특별법	제6조	임대주택법	제33조	both	KR:act:010378:20151229#6-4	yes
+outdated	N00128	excluded	staleActName	intentional_old_version	excluded	부도공공건설임대주택 임차인 보호를 위한 특별법	제10조	임대주택법	제2조	both	KR:act:010378:20151229#10-1,KR:act:010378:20151229#10-3	yes
+outdated	N00129	excluded	staleActName	intentional_old_version	excluded	부도공공건설임대주택 임차인 보호를 위한 특별법	제10조	임대주택법	제19조	both	KR:act:010378:20151229#10-3,KR:act:010378:20151229#10-5	yes
+outdated	N00130	excluded	staleActName	intentional_old_version	excluded	부도공공건설임대주택 임차인 보호를 위한 특별법	제12조	임대주택법	제22조	both	KR:act:010378:20151229#12-0	yes
+outdated	N00131	wording	staleActName	typo_or_variant	probable	해양환경관리법	제2조	선박평형수 관리법	제2조	krlaw_only		no
+outdated	N00132	outdated	staleActName	renamed_deemed	probable	장애인차별금지 및 권리구제 등에 관한 법률	제3조	정보격차해소에 관한 법률	제9조	both	KR:act:010420:20251111#3-0-3	no
+outdated	N00133	excluded	staleActName	already_amended	excluded	개성공업지구 지원에 관한 법률	제12조의4	지방자치분권 및 지역균형발전에 관한 특별법	제24조제1항	krlaw_only		yes
+outdated	N00134	excluded	staleActName	not_an_act	excluded	용산공원 조성 특별법	제20조의2	대한민국과 아메리카합중국간의 상호방위조약 제4조에 의한 시설과 구역 및 대한민국에서의 합중국 군대의 지위에 관한 협정	제2조	ours_unresolved	KR:act:010479:20260102#20_2-0	yes
+outdated	N00135	excluded	staleActName	intentional_old_version	excluded	하천편입토지 보상 등에 관한 특별조치법	제2조	하천구역편입토지 보상에 관한 특별조치법	제3조	both	KR:act:010948:20251111#2-0	yes
+outdated	N00136	outdated	staleActName	renamed_deemed	probable	농업생산기반시설 및 주변지역 활용에 관한 특별법	제15조	소음ㆍ진동규제법	제8조	both	KR:act:011020:20260918#15-1-12	no
+outdated	N00137	outdated	staleActName	renamed_deemed	probable	농업인등의 농외소득 활동 지원에 관한 법률	제11조	소음ㆍ진동규제법	제8조	both	KR:act:011021:20260616#11-2-2	no
+outdated	N00138	outdated	staleActName	renamed_deemed	certain	농업인등의 농외소득 활동 지원에 관한 법률	제11조	소음ㆍ진동규제법	제13조	both	KR:act:011021:20260616#11-3-2	no
+outdated	N00139	outdated	staleActName	renamed_deemed	probable	형사사법절차 전자화 촉진법	제4조	국가정보화 기본법	제6조제4항	both	KR:act:011139:20261002#4-0	no
+outdated	N00140	outdated	staleActName	renamed_no_deeming	certain	디엔에이신원확인정보의 이용 및 보호에 관한 법률	제13조	치료감호법	제7조	both	KR:act:011143:20261002#13-2-1,KR:act:011143:20261002#13-2-3	no
+outdated	N00141	outdated	staleActName	renamed_no_deeming	certain	디엔에이신원확인정보의 이용 및 보호에 관한 법률	제13조	치료감호법	제7조	both	KR:act:011143:20261002#13-2-1,KR:act:011143:20261002#13-2-3	no
+outdated	N00142	excluded	staleActName	intentional_old_version	excluded	대일항쟁기 강제동원 피해조사 및 국외강제동원 희생자 등 지원에 관한 특별법	제19조	일제강점하 강제동원피해 진상규명 등에 관한 특별법	제12조	both	KR:act:011169:20190117#19-2	yes
+outdated	N00143	outdated	staleActName	renamed_deemed	certain	지방세특례제한법	제47조의3	신에너지 및 재생에너지 개발ㆍ이용ㆍ보급 촉진법	제12조의2제1항	both	KR:act:011178:20260602#47_3-1	no
+outdated	N00144	outdated	staleActName	renamed_deemed	probable	지방세특례제한법	제75조	지역균형개발 및 지방중소기업 육성에 관한 법률	제9조	both	KR:act:011178:20260602#75-0	no
+outdated	N00145	excluded	staleActName	not_an_act	excluded	지방세특례제한법	제81조의2	대한민국과 아메리카합중국 간의 상호방위조약 제4조에 의한 시설과 구역 및 대한민국에서의 합중국 군대의 지위에 관한 협정	제17조	ours_unresolved	KR:act:011178:20260602#81_2-1-1-1	yes
+outdated	N00146	excluded	staleActName	not_an_act	excluded	지방세특례제한법	제81조의2	대한민국과 미합중국간의 한국노무단의 지위에 관한 협정	제1조	ours_unresolved	KR:act:011178:20260602#81_2-1-1-2	yes
+outdated	N00147	outdated	staleActName	renamed_deemed	probable	지방세특례제한법	제99조	국가정보화 기본법	제3조	both	KR:act:011178:20260602#99-1-3	no
+outdated	N00148	outdated	staleActName	renamed_deemed	certain	공유수면 관리 및 매립에 관한 법률	제13조	국가균형발전 특별법	제17조제2항	both	KR:act:011186:20260918#13-1-14	no
+outdated	N00149	outdated	staleActName	renamed_deemed	probable	물의 재이용 촉진 및 지원에 관한 법률	제18조	환경기술개발 및 지원에 관한 법률	제15조제1항	both	KR:act:011209:20261210#18-2-2	no
+outdated	N00150	outdated	staleActName	renamed_no_deeming	certain	국제과학비즈니스벨트 조성 및 지원에 관한 특별법	제30조	특수임무수행자 지원 및 단체설립에 관한 법률	제21조	both	KR:act:011329:20261127#30-1	no
+outdated	N00151	excluded	staleActName	already_amended	excluded	국제과학비즈니스벨트 조성 및 지원에 관한 특별법	제35조	지방자치분권 및 지역균형발전에 관한 특별법	제7조	krlaw_only		yes
+outdated	N00152	outdated	staleActName	renamed_no_deeming	certain	대규모유통업에서의 거래 공정화에 관한 법률	제6조	전자거래기본법	제2조	both	KR:act:011491:20261002#6-1	no
+outdated	N00153	outdated	staleActName	renamed_deemed	probable	예술인 복지법	제10조의6	기부금품의 모집 및 사용에 관한 법률	제5조제2항	both	KR:act:011492:20261029#10_6-2	no
+outdated	N00154	outdated	staleActName	renamed_deemed	probable	2018 평창 동계올림픽대회 및 동계패럴림픽대회 지원 등에 관한 특별법	제6조의2	기부금품의 모집 및 사용에 관한 법률	제5조제2항	both	KR:act:011532:20241022#6_2-1	no
+outdated	N00155	outdated	staleActName	renamed_deemed	probable	2018 평창 동계올림픽대회 및 동계패럴림픽대회 지원 등에 관한 특별법	제57조	지역균형개발 및 지방중소기업 육성에 관한 법률	제38조의4	both	KR:act:011532:20241022#57-1-35	no
+outdated	N00156	excluded	staleActName	not_an_act	excluded	난민법	제3조	고문 및 그 밖의 잔혹하거나 비인도적 또는 굴욕적인 대우나 처벌의 방지에 관한 협약	제3조	ours_unresolved	KR:act:011546:20161220#3-0	yes
+outdated	N00157	excluded	staleActName	not_an_act	excluded	해양경비법	제13조	해양법에 관한 국제연합 협약	제111조	ours_unresolved	KR:act:011562:20251023#13-0	yes
+outdated	N00158	outdated	staleActName	renamed_no_deeming	certain	어촌특화발전 지원 특별법	제15조	도서개발 촉진법	제6조	both	KR:act:011621:20230628#15-1-5	no
+outdated	N00159	outdated	staleActName	renamed_deemed	probable	화학물질의 등록 및 평가 등에 관한 법률	제3조	총포ㆍ도검ㆍ화약류 등 단속법	제2조제3항	both	KR:act:011857:20260512#3-0-9	no
+outdated	N00160	excluded	staleActName	already_amended	excluded	도시재생 활성화 및 지원에 관한 특별법	제27조	지방자치분권 및 지역균형발전에 관한 특별법	제74조	krlaw_only		yes
+outdated	N00161	outdated	staleActName	renamed_deemed	probable	부마민주항쟁 관련자의 명예회복 및 보상 등에 관한 법률	제17조	기부금품의 모집 및 사용에 관한 법률	제5조제2항	both	KR:act:011871:20220727#17-1	no
+outdated	N00162	excluded	staleActName	already_amended	excluded	지방대학 및 지역균형인재 육성에 관한 법률	제7조	지방자치분권 및 지역균형발전에 관한 특별법	제6조	krlaw_only		yes
+outdated	N00163	excluded	staleActName	not_an_act	excluded	문화다양성의 보호와 증진에 관한 법률	제10조	문화적 표현의 다양성 보호와 증진에 관한 협약	제9조	ours_unresolved	KR:act:012051:20201210#10-1	yes
+outdated	N00164	outdated	staleActName	renamed_deemed	probable	해수욕장의 이용 및 관리에 관한 법률	제22조	총포ㆍ도검ㆍ화약류 등 단속법	제2조제3항	both	KR:act:012065:20260701#22-1-8	no
+outdated	N00165	outdated	staleActName	renamed_no_deeming	certain	지역 개발 및 지원에 관한 법률	제16조	도서개발 촉진법	제6조	both	KR:act:012067:20260602#16-3-7	no
+outdated	N00166	outdated	staleActName	renamed_deemed	probable	농촌융복합산업 육성 및 지원에 관한 법률	제32조	지역특화발전특구에 대한 규제특례법	제9조	both	KR:act:012069:20240724#32-1-5	no
+outdated	N00167	outdated	staleActName	renamed_deemed	probable	환경오염피해 배상책임 및 구제에 관한 법률	제35조	기부금품의 모집 및 사용에 관한 법률	제5조제2항	both	KR:act:012198:20260512#35-4	no
+outdated	N00168	excluded	staleActName	already_amended	excluded	노후거점산업단지의 활력증진 및 경쟁력강화를 위한 특별법	제9조	지방자치분권 및 지역균형발전에 관한 특별법	제6조	krlaw_only		yes
+outdated	N00169	outdated	staleActName	renamed_deemed	probable	생물자원관의 설립 및 운영에 관한 법률	제18조	기부금품의 모집 및 사용에 관한 법률	제5조제2항	both	KR:act:012239:20251001#18-1	no
+outdated	N00170	outdated	staleActName	renamed_deemed	probable	4ㆍ16세월호참사 피해구제 및 지원 등을 위한 특별법	제41조	기부금품의 모집 및 사용에 관한 법률	제5조제2항	both	KR:act:012245:20260701#41-1	no
+outdated	N00171	outdated	staleActName	renamed_no_deeming	certain	무형유산의 보전 및 진흥에 관한 법률	제36조	이북5도에 관한 특별조치법	제5조	both	KR:act:012265:20260517#36-1	no
+outdated	N00172	outdated	staleActName	renamed_deemed	probable	공동주택관리법	제20조	환경분쟁 조정법	제4조	both	KR:act:012345:20260701#20-11	no
+outdated	N00173	outdated	staleActName	renamed_deemed	probable	환경오염시설의 통합관리에 관한 법률	제2조	잔류성유기오염물질 관리법	제2조	both	KR:act:012414:20261210#2-0-1-7,KR:act:012414:20261210#2-0-2-9	no
+outdated	N00174	outdated	staleActName	renamed_deemed	probable	환경오염시설의 통합관리에 관한 법률	제2조	잔류성유기오염물질 관리법	제2조	both	KR:act:012414:20261210#2-0-1-7,KR:act:012414:20261210#2-0-2-9	no
+outdated	N00175	outdated	staleActName	renamed_deemed	probable	국토교통과학기술 육성법	제2조	항공법	제2조	both	KR:act:012440:20260201#2-0-3	no
+outdated	N00176	wording	staleActName	typo_or_variant	certain	희귀질환관리법	제13조	신용정보의 이용 및 보험에 관한 법률	제35조	both	KR:act:012443:20250604#13-4	no
+outdated	N00177	outdated	staleActName	renamed_deemed	probable	문학진흥법	제30조의3	기부금품의 모집 및 사용에 관한 법률	제5조제2항	both	KR:act:012490:20250801#30_3-2	no
+outdated	N00178	excluded	staleActName	already_amended	excluded	기업 활력 제고를 위한 특별법	제2조	지방자치분권 및 지역균형발전에 관한 특별법	제2조	krlaw_only		yes
+outdated	N00179	excluded	staleActName	already_amended	excluded	기업 활력 제고를 위한 특별법	제31조의3	지방자치분권 및 지역균형발전에 관한 특별법	제24조	krlaw_only		yes
+outdated	N00180	outdated	staleActName	renamed_deemed	probable	북한인권법	제11조	기부금품의 모집 및 사용에 관한 법률	제5조제2항	both	KR:act:012507:20240417#11-2	no
+outdated	N00181	outdated	staleActName	renamed_deemed	probable	서민의 금융생활 지원에 관한 법률	제37조	기부금품의 모집 및 사용에 관한 법률	제5조제2항	both	KR:act:012513:20260929#37-1	no
+outdated	N00182	excluded	staleActName	not_an_act	excluded	항공사업법	제58조	대한민국과 아메리카합중국 간의 상호방위조약	제4조	ours_unresolved	KR:act:012523:20260603#58-0	yes
+outdated	N00183	excluded	staleActName	not_an_act	excluded	항공안전법	제3조	대한민국과 아메리카합중국 간의 상호방위조약	제4조	ours_unresolved	KR:act:012524:20261113#3-3	yes
+outdated	N00184	outdated	staleActName	renamed_deemed	probable	동물원 및 수족관의 관리에 관한 법률	제26조	기부금품의 모집 및 사용에 관한 법률	제5조제2항	both	KR:act:012566:20251001#26-1	no
+outdated	N00185	outdated	staleActName	renamed_deemed	probable	수중레저활동의 안전 및 활성화 등에 관한 법률	제21조	정신보건법	제3조	both	KR:act:012568:20260423#21-3-1	no
+outdated	N00186	excluded	staleActName	already_amended	excluded	빈집 및 소규모주택 정비에 관한 특례법	제33조	지방자치분권 및 지역균형발전에 관한 특별법	제25조	krlaw_only		yes
+outdated	N00187	outdated	staleActName	renamed_deemed	probable	생활화학제품 및 살생물제의 안전관리에 관한 법률	제48조의14	기부금품의 모집 및 사용에 관한 법률	제5조제2항	both	KR:act:013098:20260701#48_14-4	no
+outdated	N00188	outdated	staleActName	renamed_deemed	probable	기계설비법	제7조	국가정보화 기본법	제6조	both	KR:act:013114:20200609#7-3	no
+outdated	N00189	outdated	staleActName	renamed_deemed	probable	물관리기술 발전 및 물산업 진흥에 관한 법률	제7조	국가정보화 기본법	제6조	both	KR:act:013137:20260708#7-3	no
+outdated	N00190	outdated	staleActName	renamed_deemed	certain	대기관리권역의 대기환경개선에 관한 특별법	제11조	저탄소 녹색성장 기본법	제41조	both	KR:act:013458:20251001#11-0-2	no
+outdated	N00191	outdated	staleActName	renamed_deemed	probable	교육시설 등의 안전 및 유지관리 등에 관한 법률	제10조의2	화재예방, 소방시설 설치ㆍ유지 및 안전관리에 관한 법률	제2조제1항	both	KR:act:013614:20250207#10_2-1	no
+outdated	N00192	outdated	staleActName	renamed_deemed	probable	지능형 해상교통정보서비스의 제공 및 이용 활성화에 관한 법률	제2조	국가정보화 기본법	제3조	both	KR:act:013662:20230611#2-0-2	no
+outdated	N00193	excluded	staleActName	not_an_act	excluded	주한미군 소속 한국인 근로자의 지원을 위한 특별법	제2조	대한민국과 미합중국간의 한국노무단의 지위에 관한 협정	제1조	ours_unresolved	KR:act:013755:20200820#2-0-2	yes
+outdated	N00194	excluded	staleActName	intentional_old_version	excluded	내수면 가두리양식어업 면허기간 연장불허에 따른 손실보상에 관한 특별법	제3조	내수면어업개발촉진법	제7조제1항	ours_unresolved	KR:act:013763:20251217#3-0	yes
+outdated	N00195	outdated	staleActName	renamed_no_deeming	certain	역사문화권 정비 등에 관한 특별법	제17조	도서개발 촉진법	제6조	both	KR:act:013779:20261203#17-6-6	no
+outdated	N00196	excluded	staleActName	already_amended	excluded	생활물류서비스산업발전법	제29조	지방자치분권 및 지역균형발전에 관한 특별법	제2조	krlaw_only		yes
+outdated	N00197	excluded	staleActName	already_amended	excluded	기후위기 대응을 위한 탄소중립ㆍ녹색성장 기본법	제2조	신에너지 및 재생에너지 개발ㆍ이용ㆍ보급 촉진법	제2조	krlaw_only		yes
+outdated	N00198	outdated	staleActName	renamed_deemed	probable	국가첨단전략산업 경쟁력 강화 및 보호에 관한 특별조치법	제38조	근로자직업능력 개발법	제38조	both	KR:act:014238:20260602#38-3	no
+outdated	N00199	excluded	staleActName	already_amended	excluded	전북특별자치도 설치 및 글로벌생명경제도시 조성을 위한 특별법	제103조	지방자치분권 및 지역균형발전에 관한 특별법	제45조제2항	krlaw_only		yes
+outdated	N00200	excluded	staleActName	already_amended	excluded	전북특별자치도 설치 및 글로벌생명경제도시 조성을 위한 특별법	제103조	지방자치분권 및 지역균형발전에 관한 특별법	제54조	krlaw_only		yes
+outdated	N00201	outdated	staleActName	renamed_deemed	probable	농촌공간 재구조화 및 재생지원에 관한 법률	제31조	문화재보호법	제35조제1항	both	KR:act:014414:20260701#31-1-11	no
+outdated	N00202	excluded	staleActName	already_amended	excluded	농촌공간 재구조화 및 재생지원에 관한 법률	제42조	지방자치분권 및 지역균형발전에 관한 특별법	제2조	krlaw_only		yes
+outdated	N00203	excluded	staleActName	already_amended	excluded	지방자치분권 및 균형성장에 관한 특별법	제6조	저출산ㆍ고령사회기본법	제20조	krlaw_only		yes
+outdated	N00204	outdated	staleActName	renamed_deemed	probable	미술진흥법	제28조	기부금품의 모집 및 사용에 관한 법률	제5조제2항	both	KR:act:014478:20260726#28-1	no
+outdated	N00205	excluded	staleActName	not_an_act	excluded	개발도상국 산림을 통한 온실가스 배출 감축 및 탄소 축적 증진 지원에 관한 법률	제1조	파리협정	제5조	ours_unresolved	KR:act:014492:20240217#1-0	yes
+outdated	N00206	excluded	staleActName	already_amended	excluded	도심융합특구 조성 및 육성에 관한 특별법	제7조	지방자치분권 및 지역균형발전에 관한 특별법	제62조	krlaw_only		yes
+outdated	N00207	excluded	staleActName	already_amended	excluded	도심융합특구 조성 및 육성에 관한 특별법	제24조	지방자치분권 및 지역균형발전에 관한 특별법	제31조	krlaw_only		yes
+outdated	N00208	outdated	staleActName	renamed_deemed	probable	위기 임신 및 보호출산 지원과 아동 보호에 관한 특별법	제13조	입양특례법	제11조제1항	both	KR:act:014531:20260512#13-1	no
+outdated	N00209	outdated	staleActName	renamed_deemed	probable	위기 임신 및 보호출산 지원과 아동 보호에 관한 특별법	제13조	입양특례법	제16조	both	KR:act:014531:20260512#13-2	no
+outdated	N00210	excluded	staleActName	already_amended	excluded	노후계획도시 정비 및 지원에 관한 특별법	제21조	지방자치분권 및 지역균형발전에 관한 특별법	제74조	krlaw_only		yes
+outdated	N00211	outdated	staleActName	renamed_deemed	probable	그린바이오산업 육성에 관한 법률	제12조	벤처기업육성에 관한 특별조치법	제2조제1항	both	KR:act:014567:20251001#12-0	no
+outdated	N00212	outdated	staleActName	renamed_deemed	probable	자율운항선박 개발 및 상용화 촉진에 관한 법률	제2조	해사안전법	제2조	both	KR:act:014568:20260701#2-3	no
+outdated	N00213	excluded	staleActName	already_amended	excluded	미래자동차 부품산업의 전환촉진 및 생태계 육성에 관한 특별법	제26조	지방자치분권 및 지역균형발전에 관한 특별법	제24조	krlaw_only		yes
+outdated	N00214	outdated	staleActName	renamed_deemed	probable	우주항공청의 설치 및 운영에 관한 특별법	제17조	기부금품의 모집 및 사용에 관한 법률	제5조제3항	both	KR:act:014602:20260701#17-5	no
+outdated	N00215	wording	staleActName	typo_or_variant	certain	철도지하화 및 철도부지 통합개발에 관한 특별법	제14조	철도의 건설 및 유지관리에 관한 법률	제2조	both	KR:act:014609:20250131#14-4	no
+outdated	N00216	wording	staleActName	typo_or_variant	certain	국가유산영향진단법	제3조	문화유산 보존 및 활용에 관한 법률	제2조제7항	both	KR:act:014620:20250214#3-0-3	no
+outdated	N00217	outdated	staleActName	renamed_deemed	probable	10ㆍ29이태원참사 피해자 권리보장과 진상규명 및 재발방지를 위한 특별법	제72조	기부금품의 모집 및 사용에 관한 법률	제5조제2항	both	KR:act:014656:20260915#72-1	no
+outdated	N00218	excluded	staleActName	already_amended	excluded	부산 해양수도 이전기관 지원에 관한 특별법	제2조	지방자치분권 및 지역균형발전에 관한 특별법	제2조	krlaw_only		yes
+outdated	N00219	excluded	staleActName	already_amended	excluded	반도체산업 경쟁력 강화 및 지원에 관한 특별법	제11조	지방자치분권 및 지역균형발전에 관한 특별법	제2조	krlaw_only		yes
+outdated	N00220	excluded	staleActName	already_amended	excluded	반도체산업 경쟁력 강화 및 지원에 관한 특별법	제15조	지방자치분권 및 지역균형발전에 관한 특별법	제86조	krlaw_only		yes
+outdated	N00221	excluded	staleActName	already_amended	excluded	반도체산업 경쟁력 강화 및 지원에 관한 특별법	제40조	지방자치분권 및 지역균형발전에 관한 특별법	제74조	krlaw_only		yes
+outdated	N00222	outdated	staleActName	renamed_deemed	probable	전남광주통합특별시 설치를 위한 특별법	제227조	신에너지 및 재생에너지 개발ㆍ이용ㆍ보급 촉진법	제7조	both	KR:act:015064:20261203#227-1	no
+outdated	N00223	outdated	staleActName	renamed_deemed	probable	전남광주통합특별시 설치를 위한 특별법	제229조	신에너지 및 재생에너지 개발ㆍ이용ㆍ보급 촉진법	제2조	both	KR:act:015064:20261203#229-1,KR:act:015064:20261203#229-4	no
+outdated	N00224	outdated	staleActName	renamed_deemed	probable	전남광주통합특별시 설치를 위한 특별법	제233조	신에너지 및 재생에너지 개발ㆍ이용ㆍ보급 촉진법	제2조	both	KR:act:015064:20261203#233-1	no

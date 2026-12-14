@@ -1,0 +1,130 @@
+{
+  "schema": 2,
+  "lean_file": "LawSlice/KR/Act_010513/Art_197.lean",
+  "namespace": "KR.Act_010513.Art_197",
+  "sources": [
+    {
+      "law_id": "010513",
+      "mst": "289411",
+      "ef_yd": "20261209",
+      "article": "197",
+      "block_sha256": "f272e82993f22c5bf99455805f25a3ea8cbb2ee5ab357a40f43fcc3fc7ea7ec6"
+    }
+  ],
+  "slots": [
+    {
+      "node": "KR:act:010513:20261209#197-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_197.InvestmentCompanyDirectorKind",
+        "KR.Act_010513.Art_197.DirectorClassificationFacts",
+        "KR.Act_010513.Art_197.isCorporateDirector"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#197-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_197.corporateDirectorCountRequirement",
+        "KR.Act_010513.Art_197.supervisoryDirectorCountRequirement",
+        "KR.Act_010513.Art_197.DirectorAppointmentFacts",
+        "KR.Act_010513.Art_197.directorAppointmentDutySatisfied"
+      ],
+      "reason": ""
+    }
+  ],
+  "definitions": [
+    {
+      "lean_name": "KR.Act_010513.Art_197.InvestmentCompanyDirectorKind",
+      "nodes": [
+        "KR:act:010513:20261209#197-1"
+      ],
+      "quote": "① 투자회사의 이사는 집합투자업자인 이사(이하 이 관에서 \"법인이사\"라 한다)와 감독이사로 구분한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_197.DirectorClassificationFacts",
+      "nodes": [
+        "KR:act:010513:20261209#197-1"
+      ],
+      "quote": "① 투자회사의 이사는 집합투자업자인 이사(이하 이 관에서 \"법인이사\"라 한다)와 감독이사로 구분한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_197.isCorporateDirector",
+      "nodes": [
+        "KR:act:010513:20261209#197-1"
+      ],
+      "quote": "① 투자회사의 이사는 집합투자업자인 이사(이하 이 관에서 \"법인이사\"라 한다)와 감독이사로 구분한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_197.corporateDirectorCountRequirement",
+      "nodes": [
+        "KR:act:010513:20261209#197-2"
+      ],
+      "quote": "② 투자회사는 법인이사 1인과 감독이사 2인 이상을 선임하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_197.supervisoryDirectorCountRequirement",
+      "nodes": [
+        "KR:act:010513:20261209#197-2"
+      ],
+      "quote": "② 투자회사는 법인이사 1인과 감독이사 2인 이상을 선임하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_197.DirectorAppointmentFacts",
+      "nodes": [
+        "KR:act:010513:20261209#197-2"
+      ],
+      "quote": "② 투자회사는 법인이사 1인과 감독이사 2인 이상을 선임하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_197.directorAppointmentDutySatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#197-2"
+      ],
+      "quote": "② 투자회사는 법인이사 1인과 감독이사 2인 이상을 선임하여야 한다."
+    }
+  ],
+  "assumptions": [
+    {
+      "lean_name": "KR.Act_010513.Art_197.isCorporateDirector",
+      "node": "KR:act:010513:20261209#197-1",
+      "what": "「집합투자업자인 이사」를 가리는 구분 요건 함수라 투자회사의 이사임과 집합투자업자임을 &&로 건다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_197.corporateDirectorCountRequirement",
+      "node": "KR:act:010513:20261209#197-2",
+      "what": "「법인이사 1인과 감독이사 2인 이상」의 「이상」은 바로 앞 「감독이사 2인」에만 걸고, 법인이사는 선임 수가 1과 같은지로 본다."
+    }
+  ],
+  "numbers_not_from_text": [],
+  "review_queue": [],
+  "test_inputs": [],
+  "field_spans": [
+    {
+      "field": "DirectorClassificationFacts.isDirectorOfInvestmentCompany",
+      "node": "KR:act:010513:20261209#197-1",
+      "span": "투자회사의 이사"
+    },
+    {
+      "field": "DirectorClassificationFacts.directorIsCollectiveInvestmentBusinessEntity",
+      "node": "KR:act:010513:20261209#197-1",
+      "span": "집합투자업자인 이사"
+    },
+    {
+      "field": "DirectorAppointmentFacts.isInvestmentCompany",
+      "node": "KR:act:010513:20261209#197-2",
+      "span": "투자회사"
+    },
+    {
+      "field": "DirectorAppointmentFacts.appointedOneCorporateDirector",
+      "node": "KR:act:010513:20261209#197-2",
+      "span": "법인이사 1인"
+    },
+    {
+      "field": "DirectorAppointmentFacts.appointedTwoOrMoreSupervisoryDirectors",
+      "node": "KR:act:010513:20261209#197-2",
+      "span": "감독이사 2인 이상"
+    }
+  ]
+}

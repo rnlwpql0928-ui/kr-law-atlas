@@ -20,12 +20,12 @@ example : specialMergerOppositionWithinTwentyDays 20 = true := by decide
 example : specialMergerOppositionWithinTwentyDays 21 = false := by decide
 
 structure ResolutionClaimFacts where
-  opposesBeneficiaryMeetingResolutionOnTrustContractChangeUnder188_2OrMergerUnder193_2 : Bool
+  opposesBeneficiaryMeetingResolutionOnTrustContractChangeUnder188_2ChapeauLatterSentenceOrMergerUnder193_2 : Bool
   gaveWrittenNoticeOfOppositionToRelevantManagerBeforeBeneficiaryMeeting : Bool
-  claimsPurchaseWithinTwentyDaysOfBeneficiaryMeetingResolution : Bool
+  claimsPurchaseOfBeneficiaryCertificatesWithinTwentyDaysOfBeneficiaryMeetingResolution : Bool
 
 def resolutionOppositionGround (f : ResolutionClaimFacts) : Bool :=
-  f.opposesBeneficiaryMeetingResolutionOnTrustContractChangeUnder188_2OrMergerUnder193_2 && f.gaveWrittenNoticeOfOppositionToRelevantManagerBeforeBeneficiaryMeeting && f.claimsPurchaseWithinTwentyDaysOfBeneficiaryMeetingResolution
+  f.opposesBeneficiaryMeetingResolutionOnTrustContractChangeUnder188_2ChapeauLatterSentenceOrMergerUnder193_2 && f.gaveWrittenNoticeOfOppositionToRelevantManagerBeforeBeneficiaryMeeting && f.claimsPurchaseOfBeneficiaryCertificatesWithinTwentyDaysOfBeneficiaryMeetingResolution
 
 example : resolutionOppositionGround ⟨true, true, true⟩ = true := by decide
 example : resolutionOppositionGround ⟨true, false, true⟩ = false := by decide

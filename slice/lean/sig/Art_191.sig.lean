@@ -11,9 +11,9 @@ def specialMergerOppositionWithinTwentyDays (daysSinceManagerNoticeUnder225_2_2 
   BODY
 
 structure ResolutionClaimFacts where
-  opposesBeneficiaryMeetingResolutionOnTrustContractChangeUnder188_2OrMergerUnder193_2 : Bool
+  opposesBeneficiaryMeetingResolutionOnTrustContractChangeUnder188_2ChapeauLatterSentenceOrMergerUnder193_2 : Bool
   gaveWrittenNoticeOfOppositionToRelevantManagerBeforeBeneficiaryMeeting : Bool
-  claimsPurchaseWithinTwentyDaysOfBeneficiaryMeetingResolution : Bool
+  claimsPurchaseOfBeneficiaryCertificatesWithinTwentyDaysOfBeneficiaryMeetingResolution : Bool
 
 -- nodes: KR:act:010513:20261209#191-1-1
 def resolutionOppositionGround (f : ResolutionClaimFacts) : Bool :=

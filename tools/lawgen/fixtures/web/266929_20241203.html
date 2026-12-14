@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="ko">
+ <head>
+  <script type="text/javascript">
+    $(document).ready(function () {
+        fn_law();
+    });
+</script> 
+ </head>
+ <body>
+  <input type="hidden" id="lsNm" name="lsNm" value="난민법 시행규칙" /> 
+  <input type="hidden" id="lsId" name="lsId" value="011885" /> 
+  <input type="hidden" id="lsiSeq" name="lsiSeq" value="266929" /> 
+  <input type="hidden" id="ancYd" name="ancYd" value="20241203" /> 
+  <input type="hidden" id="efYd" name="efYd" value="20241203" /> 
+  <input type="hidden" id="ancNo" name="ancNo" value="01084" /> 
+  <input type="hidden" id="lsBdyChrCls" name="lsBdyChrCls" value="010202" /> 
+  <input type="hidden" id="lumIsConOrdin" value="" /> 
+  <input type="hidden" id="nwYnValue" value="Y" /> 
+  <input type="hidden" id="hstLnkDpYn" value="0" /> 
+  <script type="text/javascript">
+$(document).ready(function(){
+	fn_law(); // 구 이미지 치환
+
+	var isEtc = $("#viewWrap").hasClass("casePop");
+
+	// 조 트리 1depth 호출
+	//법령비교 아니고 본문 외 조회가 아닐때
+	if($("#asideLawNm").length > 0 && !isEtc){
+		if(isEng !== "Y"){
+			fSelectJoListAncInfoPTree('liBgcolorSpanJo','999','Y','266929','20241203','','','','');
+		}else{
+			fSelectJoList('liBgcolorSpanJo', '1', 'Y', '266929');
+		}
+	}
+
+});
+
+function fileLayer(temp){
+	var tempStr = $("#hwptext"+temp).attr("value");
+	if(tempStr.length > 32){
+ 		$("#hwptext"+temp).css("width", "80%").css("text-overflow", "ellipsis").css("overflow","hidden").css("white-space","nowrap");
+ 		$("#hwpxtext"+temp).css("width", "80%").css("text-overflow", "ellipsis").css("overflow","hidden").css("white-space","nowrap");
+ 		$("#pdftext"+temp).css("width", "80%").css("text-overflow", "ellipsis").css("overflow","hidden").css("white-space","nowrap");
+ 	}
+
+ 	$(".byl_pop").css("display","none");
+
+ 	//레이어높이값
+ 	var height = $("#fileSaveLayer"+temp).height();
+ 	//본문 제일 하단 위치값 
+	var pagePos = document.querySelector('#center');
+	pagePos = pagePos.getBoundingClientRect().bottom;
+	//레이어버튼위치값
+	var layPos =document.querySelector('#imgPos'+temp);
+	layPos = layPos.getBoundingClientRect().bottom;
+	var lay_pop = $('#fileSaveLayer'+temp);
+	var pos = $('#imgPos'+temp).position();
+	
+	if(pagePos > height+layPos){ //레이어가 잘리지 않을 때 
+		lay_pop.css('top', (pos.top)+25 + 'px');
+		lay_pop.css('left', '250px')
+	}else{ //레이어가 잘릴 때
+		lay_pop.css('top', ((pos.top)-height)+ 'px');
+		lay_pop.css('left', (pos.left)+25+'px');
+	}
+	document.getElementById("fileSaveLayer"+temp).style.display="block";
+}
+
+function copyToClipBoard(temp2){
+	var content = document.getElementById('textarea'+temp2);
+	content.select();
+	document.execCommand('copy');
+	alert("주소가 클립보드에 저장되었습니다.");
+	content.setSelectionRange(0,0);
+}
+
+function delLayer(temp){
+	document.getElementById("fileSaveLayer"+temp).style.display="none";
+}
+var isDark = document.body.classList.contains("dark");
+fn_darkImage(isDark);
+
+new MutationObserver(function(){
+	if (document.body.classList.contains('dark')) return;
+	$('iframe[src*="viewer/skin/"]').each(function (){
+		this.src = this.src.replace('viewer/skin/', 'viewer/skin_light/');
+	});
+}).observe(document.body, {childList:true, subtree:true, attributes:true, attributeFilter:['src']});
+</script> 
+  <div id="contentBody" class="scr_ctrl contentBody"> 
+   <div id="sideCenter" class="cont_area sideCenter" style="width: 1635px; opacity: 1;"> 
+    <!-- 연혁법령 안내문구 --> 
+    <!-- 법령명 --> 
+    <div id="conTop" class="cont_top conTop"> 
+     <a id="top"></a> 
+     <!-- 국민신문고 연결배너 출력 --> 
+     <h2> 난민법 시행규칙 </h2> 
+     <div class="ct_sub"> 
+      <span> [시행 2024. 12. 3.] [법무부령 제1084호, 2024. 12. 3., 일부개정] </span> 
+     </div> 
+    </div> 
+    <!-- 소관부처 --> 
+    <div id="conScroll" class="scr_area conScroll" style="overflow-y: auto; height: 561px; width: 1635px;"> 
+     <div class="cont_subtit"> 
+      <p> <a title="팝업으로 이동" onclick="cptOfiPop('http://www.moj.go.kr'); return false;" href="#AJAX" target="_blank"> <span title="http://www.moj.go.kr" style="cursor: pointer;"> 법무부 </span> (<span title="" style="cursor: pointer;">난민과</span>), 02-2110-4160 </a> </p> 
+     </div> 
+     <!-- 조문정보 --> 
+     <a name="J1:0" id="J1:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('266929', '0001', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000100" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="1:0:000100:91002409" /> <span class="bl"><label for="Y000100"> 제1조(목적) </label> </span> 이 규칙은 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1026021605','ALLJO','');" href="javascript:;">「난민법」</a> 및 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1026021603','ALLJO','');" href="javascript:;">같은 법 시행령</a>에서 위임된 사항과 그 시행에 필요한 사항을 규정함을 목적으로 한다. </p> 
+      </div> 
+     </div> 
+     <a name="J2:0" id="J2:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('266929', '0002', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '011885', '266929', '91002411', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000200" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="2:0:000200:91002411" /> <span class="bl"><label for="Y000200"> 제2조(난민인정 신청의 방법과 절차 등) </label> </span> ① 「난민법」(이하 “법”이라 한다) <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1026021733','JO','');" href="javascript:;">제5조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1026021739','JO','');" href="javascript:;">제1항</a> 또는 <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1026021813','JO','');" href="javascript:;">제6조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1026021811','JO','');" href="javascript:;">제1항</a>에 따라 난민인정을 신청하려는 사람은 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1026021737','BF','');" href="javascript:;">별지 제1호서식</a>의 난민인정신청서에 다음 각 호의 서류를 첨부하여 출입국ㆍ외국인청장(이하 “청장”이라 한다), 출입국ㆍ외국인사무소장(이하 “사무소장”이라 한다), 출입국ㆍ외국인청 출장소장이나 출입국ㆍ외국인사무소 출장소장(이하 “출장소장”이라 한다) 또는 외국인보호소장(<a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1026021769','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1026021773','JO','');" href="javascript:;">제6조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1026021771','JO','');" href="javascript:;">제1항</a>에 따라 난민인정을 신청하려는 경우는 제외한다. 이하 같다)에게 제출하여야 한다. <span class="sfon">&lt;개정 2018. 5. 15., 2019. 12. 31.&gt;</span> </p>
+       <p class="pty1_de2h">1. 여권 또는 외국인등록증. 다만, 이를 제시할 수 없는 경우에는 그 사유서 </p> 
+       <p class="pty1_de2h">2. 난민인정 심사에 참고할 만한 문서 등 자료가 있는 경우 그 자료 </p> 
+       <p class="pty1_de2h">3. 최근 6개월 이내에 찍은 사진(3.5센티미터 × 4.5센티미터) 1장 </p> 
+       <p class="pty1_de2_1">② 제1항에 따른 난민인정신청서를 제출하였던 사람이 다시 난민인정 신청을 하려는 경우에는 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1026021735','BF','');" href="javascript:;">별지 제2호서식</a>의 난민인정신청서(재신청자용)에 제1항 각 호의 서류를 첨부하여 제출하여야 한다. <span class="sfon">&lt;신설 2019. 12. 31.&gt;</span> </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J3:0" id="J3:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('266929', '0003', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '011885', '266929', '91002413', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000300" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="3:0:000300:91002413" /> <span class="bl"><label for="Y000300"> 제3조(난민인정 신청 접수증) </label> </span> 청장, 사무소장, 출장소장 또는 외국인보호소장(이하 “청장등”이라 한다)이 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1026021861','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1026021857','JO','');" href="javascript:;">제5조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1026021859','JO','');" href="javascript:;">제5항</a> 및 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1026021853','ALLJO','');" href="javascript:;">「난민법 시행령」</a>(이하 “영”이라 한다) <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1026021855','JO','');" href="javascript:;">제5조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1026021851','JO','');" href="javascript:;">제6항</a>에 따라 교부하는 난민인정 신청 접수증은 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1026021849','BF','');" href="javascript:;">별지 제3호서식</a>에 따른다. <span class="sfon">&lt;개정 2018. 5. 15., 2023. 12. 27.&gt;</span> </p> 
+      </div> 
+     </div> 
+     <a name="J3:2" id="J3:2"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('266929', '0003', '02' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000302" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="3:2:000302:91002415" /> <span class="bl"><label for="Y000302"> 제3조의2(난민인정 심사 불회부결정의 통지) </label> </span> 법무부장관이 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1026021743','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1026021749','JO','');" href="javascript:;">제6조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1026021753','JO','');" href="javascript:;">제3항</a> 및 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1026021745','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1026021747','JO','');" href="javascript:;">제5조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1026021751','JO','');" href="javascript:;">제7항</a>에 따라 발급하는 난민인정 심사 불회부결정통지서는 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1026021741','BF','');" href="javascript:;">별지 제3호의2서식</a>에 따른다. </p>
+       <p class="pty1_de2"> <span class="sfon">[본조신설 2019. 12. 31.]</span> </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J4:0" id="J4:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('266929', '0004', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '011885', '266929', '91002417', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000400" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="4:0:000400:91002417" /> <span class="bl"><label for="Y000400"> 제4조(난민인정 신청에 필요한 사항의 게시 방법 등) </label> </span> ① 청장등은 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1026021653','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1026021649','JO','');" href="javascript:;">제7조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1026021651','JO','');" href="javascript:;">제1항</a>에 따라 난민인정신청에 필요한 서류를 한국어 및 영어를 포함한 2개 이상의 언어로 작성하여 출입국ㆍ외국인청, 출입국ㆍ외국인사무소, 출입국ㆍ외국인청 출장소, 출입국ㆍ외국인사무소 출장소 또는 외국인보호소(이하 “청등”이라 한다)의 사람들이 잘 볼 수 있는 곳에 비치하여야 한다. <span class="sfon">&lt;개정 2018. 5. 15.&gt;</span> </p>
+       <p class="pty1_de2_1">② 청장등은 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1026021643','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1026021645','JO','');" href="javascript:;">제7조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1026021647','JO','');" href="javascript:;">제1항</a>에 따라 다음 각 호의 사항을 청등과 해당 기관의 인터넷 홈페이지 등에 한국어 및 영어를 포함한 2개 이상의 언어로 게시하여야 한다. <span class="sfon">&lt;개정 2018. 5. 15., 2019. 12. 31.&gt;</span> </p> 
+       <p class="pty1_de2h">1. 난민인정신청서(재신청자용을 포함한다)를 작성하여 제출하는 방법 </p> 
+       <p class="pty1_de2h">2. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1026021637','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1026021639','JO','');" href="javascript:;">제8조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1026021641','JO','');" href="javascript:;">제6항</a>에 따라 출석요구에도 불구하고 3회 이상 연속하여 출석하지 아니하는 경우에는 난민인정 심사를 종료할 수 있다는 사실 </p> 
+       <p class="pty1_de2h">3. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1026021633','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1026021635','JO','');" href="javascript:;">제40조부터 제43조</a>까지의 규정에 따른 난민인정을 신청한 사람(이하 “난민신청자”라 한다)에 대한 처우에 관한 사항 </p> 
+       <p class="pty1_de2h">4. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1026021629','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1026021631','JO','');" href="javascript:;">제44조</a>에 따른 난민신청자에 대한 처우의 일부 제한에 관한 사항 </p> 
+       <p class="pty1_de2h">5. 그 밖에 난민인정 신청 및 접수방법 등과 관련하여 <a href="#AJAX" title="팝업으로 이동" class="delegatedAdmRul_link_not" onclick="javascript:joDelegatePop('266929','0004','00','010102','NOT','법무부장관이 정하는','11351');">법무부장관이 정하는</a> 사항 </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J5:0" id="J5:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('266929', '0005', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '011885', '266929', '91002419', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000500" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="5:0:000500:91002419" /> <span class="bl"><label for="Y000500"> 제5조(출석요구서 및 출석요구 대장) </label> </span> ① 난민심사관 및 법무부 내 난민전담공무원은 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1026021881','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1026021883','JO','');" href="javascript:;">제8조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1026021885','JO','');" href="javascript:;">제1항</a>에 따른 면접을 실시하기 위해 난민신청자에게 출석을 요구하거나 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1026021873','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1026021875','JO','');" href="javascript:;">제10조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1026021877','JO','');" href="javascript:;">제2항</a>에 따라 난민신청자, 그 밖에 관계인(이하 “난민신청자등”이라 한다)의 출석을 요구할 때에는 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1026021879','BF','');" href="javascript:;">별지 제4호서식</a>의 출석요구서를 난민신청자등에게 송달하고, 그 내용을 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1026021871','BF','');" href="javascript:;">별지 제5호서식</a>의 출석요구 대장에 기록해야 한다. <span class="sfon">&lt;개정 2024. 12. 3.&gt;</span> </p>
+       <p class="pty1_de2_1">② 제1항에 따른 출석요구 대장은 전자적 처리가 불가능한 특별한 사유가 없으면 전자적 방법에 따라 작성하고 관리하여야 한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J6:0" id="J6:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('266929', '0006', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '011885', '266929', '91002421', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000600" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="6:0:000600:91002421" /> <span class="bl"><label for="Y000600"> 제6조(난민면접조서) </label> </span> <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1026021887','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1026021889','JO','');" href="javascript:;">제7조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1026021891','JO','');" href="javascript:;">제4항</a>에 따른 난민면접조서는 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1026021893','BF','');" href="javascript:;">별지 제6호서식</a>에 따른다. <span class="sfon">&lt;개정 2024. 12. 3.&gt;</span> </p> 
+      </div> 
+     </div> 
+     <a name="J7:0" id="J7:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('266929', '0007', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '011885', '266929', '91002423', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000700" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="7:0:000700:91002423" /> <span class="bl"><label for="Y000700"> 제7조(열람ㆍ복사 신청 등) </label> </span> ① <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1026021657','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1026021667','JO','');" href="javascript:;">제9조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1026021659','JO','');" href="javascript:;">제1항</a>에 따라 본인이 제출한 자료나 난민면접조서(이하 “면접조서등”이라 한다)의 열람이나 복사를 요청하려는 난민신청자는 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1026021655','BF','');" href="javascript:;">별지 제7호서식</a>의 열람ㆍ복사 신청서를 출입국관리공무원에게 제출하여야 한다. </p>
+       <p class="pty1_de2_1">② 제1항에 따라 열람ㆍ복사 신청서를 제출받은 출입국관리공무원은 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1026021755','BF','');" href="javascript:;">별지 제7호의2서식</a>의 열람ㆍ복사 대장에 그 내용을 기록해야 한다. <span class="sfon">&lt;신설 2019. 12. 31.&gt;</span> </p> 
+       <p class="pty1_de2_1">③ 제2항에 따른 열람ㆍ복사 대장은 전자적 처리가 불가능한 특별한 사유가 없으면 전자적 방법에 따라 작성하고 관리해야 한다. <span class="sfon">&lt;신설 2019. 12. 31.&gt;</span> </p> 
+       <p class="pty1_de2_1">④ <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1026021815','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1026021817','JO','');" href="javascript:;">제9조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1026021819','JO','');" href="javascript:;">제5항</a>에 따라 면접조서등의 열람이나 복사를 요청하려는 난민신청자는 다음 각 호의 구분에 따른 수수료를 내야 한다. <span class="sfon">&lt;개정 2019. 12. 31.&gt;</span> </p> 
+       <p class="pty1_de2h">1. 열람: 1회당 500원 </p> 
+       <p class="pty1_de2h">2. 복사: 1매당 50원 </p> 
+       <p class="pty1_de2_1">⑤ 제4항에도 불구하고 청장등은 인도적인 사유 등을 고려하여 필요하다고 인정하는 경우 수수료의 납부를 면제할 수 있다. <span class="sfon">&lt;개정 2018. 5. 15., 2019. 12. 31.&gt;</span> </p> 
+       <p class="pty1_de2_1">⑥ 제4항에 따른 수수료는 수입인지로 납부한다. <span class="sfon">&lt;개정 2019. 12. 31.&gt;</span> </p> 
+       <p class="pty1_de2"> <span class="sfon">[제목개정 2019. 12. 31.]</span> </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J8:0" id="J8:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('266929', '0008', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '011885', '266929', '91002425', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000800" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="8:0:000800:91002425" /> <span class="bl"><label for="Y000800"> 제8조(난민인정증명서 등) </label> </span> ① 청장등은 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1026021681','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1026021683','JO','');" href="javascript:;">제18조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1026021685','JO','');" href="javascript:;">제1항</a>에 따라 난민으로 인정된 사람(이하 “난민인정자”라 한다)에게 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1026021673','BF','');" href="javascript:;">별지 제8호서식</a>의 난민인정증명서를 교부하고, 그 내용을 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1026021669','BF','');" href="javascript:;">별지 제9호서식</a>의 난민인정증명서 발급대장에 기록하여야 한다. <span class="sfon">&lt;개정 2018. 5. 15.&gt;</span> </p>
+       <p class="pty1_de2_1">② 청장등은 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1026021675','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1026021677','JO','');" href="javascript:;">제18조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1026021679','JO','');" href="javascript:;">제2항</a>에 따라 난민에 해당하지 아니한다고 결정된 난민신청자에게 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1026021671','BF','');" href="javascript:;">별지 제10호서식</a>의 난민불인정결정통지서를 교부하여야 한다. <span class="sfon">&lt;개정 2018. 5. 15.&gt;</span> </p> 
+       <p class="pty1_de2_1">③ 제1항에 따라 난민인정증명서를 교부받은 난민인정자가 난민인정증명서를 분실하거나 훼손한 경우에는 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1026021687','BF','');" href="javascript:;">별지 제11호서식</a>의 난민인정증명서 재발급 신청서에 다음 각 호의 서류를 첨부하여 청장등에게 난민인정증명서의 재발급을 신청하여야 한다. <span class="sfon">&lt;개정 2018. 5. 15.&gt;</span> </p> 
+       <p class="pty1_de2h">1. 재발급 신청 사유를 소명하는 자료 </p> 
+       <p class="pty1_de2h">2. 난민인정증명서(훼손한 경우만 해당한다) </p> 
+       <p class="pty1_de2h">3. 최근 6개월 이내에 찍은 사진(3.5센티미터 × 4.5센티미터) 1장 </p> 
+       <p class="pty1_de2_1">④ 제3항에 따라 난민인정증명서 재발급 신청을 받은 청장등은 난민인정자에게 난민인정증명서를 재발급하고, 그 내용을 제1항에 따른 난민인정증명서 발급대장에 기록해야 한다. <span class="sfon">&lt;개정 2018. 5. 15., 2019. 12. 31.&gt;</span> </p> 
+       <p class="pty1_de2_1">⑤ 제1항에 따른 난민인정증명서 발급대장은 전자적 처리가 불가능한 특별한 사유가 없으면 전자적 방법에 따라 작성하고 관리하여야 한다. <span class="sfon">&lt;개정 2019. 12. 31.&gt;</span> </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J9:0" id="J9:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('266929', '0009', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '011885', '266929', '91002427', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000900" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="9:0:000900:91002427" /> <span class="bl"><label for="Y000900"> 제9조(난민인정 심사기간 연장 통지서) </label> </span> 청장등이 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1026021691','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1026021693','JO','');" href="javascript:;">제18조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1026021695','JO','');" href="javascript:;">제4항</a> 단서에 따라 난민인정 심사기간을 연장한 때에는 <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1026021863','JO','');" href="javascript:;">같은 조</a> <a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1026021865','JO','');" href="javascript:;">제5항</a>에 따라 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1026021697','BF','');" href="javascript:;">별지 제13호서식</a>의 난민인정 심사기간 연장 통지서를 난민신청자에게 통지하여야 한다. <span class="sfon">&lt;개정 2018. 5. 15.&gt;</span> </p> 
+      </div> 
+     </div> 
+     <a name="J10:0" id="J10:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('266929', '0010', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '011885', '266929', '91002429', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y001000" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="10:0:001000:91002429" /> <span class="bl"><label for="Y001000"> 제10조(이의신청 절차 등) </label> </span> ① <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1026021775','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1026021793','JO','');" href="javascript:;">제21조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1026021787','JO','');" href="javascript:;">제1항</a>에 따라 난민불인정결정이나 난민인정 취소 또는 철회에 대하여 이의를 신청하려는 사람은 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1026021783','BF','');" href="javascript:;">별지 제14호서식</a>의 이의신청서(이하 “이의신청서”라 한다)에 다음 각 호의 서류 및 자료를 첨부하여 청장등에게 제출하여야 한다. 다만, <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1026021807','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1026021809','JO','');" href="javascript:;">제9조의3</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1026021805','JO','');" href="javascript:;">제1항</a>에 따른 전자민원창구를 통하여 접수하는 경우에는 제1호의 서류를 첨부하지 않는다. <span class="sfon">&lt;개정 2018. 5. 15., 2021. 7. 29.&gt;</span> </p>
+       <p class="pty1_de2h">1. 여권 또는 외국인등록증. 다만, 이를 첨부할 수 없는 경우에는 그 사유서 </p> 
+       <p class="pty1_de2h">2. 이의신청 사유를 소명하는 자료 </p> 
+       <p class="pty1_de2h">3. 법정대리인의 자격을 증명하는 서류(법정대리인이 이의신청을 대리하는 경우만 해당한다) </p> 
+       <p class="pty1_de2_1">② 청장등은 제1항에 따라 이의신청서를 제출받은 때에는 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1026021789','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1026021799','JO','');" href="javascript:;">제9조의2</a>에 따라 즉시 신청자에게 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1026021801','BF','');" href="javascript:;">별지 제14호의2서식</a>의 이의신청 접수증을 발급하고, 그 이의신청서를 지체 없이 법무부장관에게 보내야 한다. <span class="sfon">&lt;개정 2018. 5. 15., 2019. 12. 31.&gt;</span> </p> 
+       <p class="pty1_de2_1">③ <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1026021777','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1026021795','JO','');" href="javascript:;">제11조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1026021797','JO','');" href="javascript:;">제3항</a>의 이의신청 기각ㆍ각하결정통지서는 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1026021803','BF','');" href="javascript:;">별지 제15호서식</a>에 따른다. <span class="sfon">&lt;개정 2021. 7. 29.&gt;</span> </p> 
+       <p class="pty1_de2_1">④ 법무부장관이 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1026021779','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1026021791','JO','');" href="javascript:;">제21조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1026021781','JO','');" href="javascript:;">제7항</a> 단서에 따라 이의신청 심사기간을 연장하였을 때에는 <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1026021867','JO','');" href="javascript:;">같은 조</a> <a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1026021869','JO','');" href="javascript:;">제8항</a>에 따라 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1026021785','BF','');" href="javascript:;">별지 제16호서식</a>의 이의신청 심사기간 연장 통지서를 이의신청을 한 사람에게 통지하여야 한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J11:0" id="J11:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('266929', '0011', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li><a href="javascript:;" onclick="openCtlInfoList('266929', '011885', '0011', '00');return false;" style="text-decoration: none;" title="관련규정 팝업으로 이동"> <img src="/LSW/assets/images/viewer/btn-gyu.svg" alt="관련규제버튼" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y001100" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="11:0:001100:91002431" /> <span class="bl"><label for="Y001100"> 제11조(난민인정취소ㆍ철회 통지서) </label> </span> <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1026021607','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1026021609','JO','');" href="javascript:;">제22조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1026021611','JO','');" href="javascript:;">제3항</a>의 난민인정취소ㆍ철회통지서는 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1026021613','BF','');" href="javascript:;">별지 제17호서식</a>에 따른다. </p> 
+      </div> 
+     </div> 
+     <a name="J12:0" id="J12:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('266929', '0012', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '011885', '266929', '91002433', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+       <li><a href="javascript:;" onclick="joDelegatePop('266929', '0012', '00', '010102');return false; " style="text-decoration: none;" title="위임행정규칙 팝업으로 이동"> <img src="/LSW/assets/images/viewer/btn-haeng.svg" alt="위임행정규칙버튼" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y001200" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="12:0:001200:91002433" /> <span class="bl"><label for="Y001200"> 제12조(난민위원회의 구성 및 운영 등) </label> </span> ① <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1026021909','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1026021911','JO','');" href="javascript:;">제25조</a>에 따른 난민위원회(이하 “위원회”라 한다)의 위원장(이하 “위원장”이라 한다)은 위원회를 대표하고 위원회의 업무를 총괄한다. </p>
+       <p class="pty1_de2_1">② 위원장이 부득이한 사유로 직무를 수행할 수 없을 때에는 법무부장관이 지명하는 위원이 그 직무를 대행한다. </p> 
+       <p class="pty1_de2_1">③ 법무부장관은 위원회의 위원이 다음 각 호의 어느 하나에 해당하는 경우에는 해임하거나 위촉을 해제할 수 있다. <span class="sfon">&lt;개정 2023. 2. 27., 2024. 12. 3.&gt;</span> </p> 
+       <p class="pty1_de2h">1. 심신쇠약 등으로 직무수행이 불가능하거나 현저히 곤란하다고 인정되는 경우 </p> 
+       <p class="pty1_de2h">2. 직무 태만, 품위 손상, 그 밖의 사유로 인하여 위원으로서 직무를 수행하기에 적합하지 아니하다고 인정되는 경우 </p> 
+       <p class="pty1_de2h">3. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1026021899','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1026021901','JO','');" href="javascript:;">제17조</a>의 금지사항을 위반한 경우 </p> 
+       <p class="pty1_de2h">4. <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1026021895','JO','');" href="javascript:;">제12조의2</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1026021897','JO','');" href="javascript:;">제1항</a> 각 호의 어느 하나에 해당하는데도 불구하고 회피하지 않은 경우 </p> 
+       <p class="pty1_de2_1">④ 제3항의 해임 또는 위촉 해제로 인하여 새로 임명되거나 위촉된 위원의 임기는 전임 위원의 남은 임기로 한다. </p> 
+       <p class="pty1_de2_1">⑤ <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1026021903','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1026021905','JO','');" href="javascript:;">제25조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1026021907','JO','');" href="javascript:;">제3항</a>에 따라 분과위원회를 두는 경우 분과위원회 위원장은 법무부장관이 각 분과위원회의 위원 중에서 지명하고, 위원장의 직무에 관하여는 제1항을 준용한다. </p> 
+       <p class="pty1_de2_1">⑥ 제1항부터 제5항까지에서 규정한 사항 외에 위원회의 운영 및 분과위원회 구성ㆍ운영 등에 필요한 사항은 <a href="#AJAX" title="팝업으로 이동" class="delegatedAdmRul_link" onclick="javascript:joDelegatePop('266929','0012','00','010102','DEG','법무부장관이 정한다','5640');">법무부장관이 정한다</a>. </p> 
+       <div class="rule_area"> 
+        <div class="btn_rule"> 
+         <a href="javascript:viewDelegatedAdmRul('001200', '266929', '0012', '00', '010102')"><img id="delegatedAdmRul_img_001200" src="/LSW/assets/images/viewer/btn_adminRuleOpen.svg" title="위임행정규칙" alt="위임행정규칙" /></a> 
+        </div> 
+        <div id="delegated_001200" class="rule_box" style="display: none;"></div> 
+       </div> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J12:2" id="J12:2"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('266929', '0012', '02' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '011885', '266929', '91002435', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y001202" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="12:2:001202:91002435" /> <span class="bl"><label for="Y001202"> 제12조의2(위원의 제척과 회피) </label> </span> ① 위원회(분과위원회를 포함한다)의 위원(이하 “위원”이라 한다)은 다음 각 호의 어느 하나에 해당하는 경우에는 그 안건의 심의ㆍ의결에서 제척(除斥)된다. </p>
+       <p class="pty1_de2h">1. 위원 또는 위원이 속하거나 이의신청일 전 최근 5년 이내에 속하였던 법인ㆍ단체ㆍ법률사무소가 해당 안건에 관하여 이의신청인의 대리인 또는 법률상담이나 조언 등 조력을 제공하는 자(이하 “대리인등”이라 한다)이거나 대리인등이었던 경우 </p> 
+       <p class="pty1_de2h">2. 위원이 이의신청인 또는 그 대리인등과 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1026021821','ALLJO','');" href="javascript:;">「민법」</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1026021823','JO','');" href="javascript:;">제777조</a>에 따른 친족이거나 친족이었던 경우 </p> 
+       <p class="pty1_de2h">3. 위원이 해당 안건에 대하여 증언, 진술, 자문, 연구, 용역 또는 감정을 한 경우 </p> 
+       <p class="pty1_de2h">4. 위원 또는 위원이 속하거나 이의신청일 전 최근 5년 이내에 속하였던 법인ㆍ단체ㆍ법률사무소가 해당 안건의 대상이 된 처분에 관여하거나 관여하였던 경우 </p> 
+       <p class="pty1_de2_1">② 위원은 제1항 각 호의 사유에 해당하는 경우에는 스스로 해당 안건의 심의ㆍ의결에서 회피(回避)하여야 한다. </p> 
+       <p class="pty1_de2"> <span class="sfon">[본조신설 2023. 2. 27.]</span> </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J12:3" id="J12:3"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('266929', '0012', '03' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '011885', '266929', '91002437', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+       <li><a href="javascript:;" onclick="joDelegatePop('266929', '0012', '03', '010102');return false; " style="text-decoration: none;" title="위임행정규칙 팝업으로 이동"> <img src="/LSW/assets/images/viewer/btn-haeng.svg" alt="위임행정규칙버튼" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y001203" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="12:3:001203:91002437" /> <span class="bl"><label for="Y001203"> 제12조의3(자문위원) </label> </span> ① 위원장은 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1026021825','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1026021827','JO','');" href="javascript:;">제10조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1026021829','JO','');" href="javascript:;">제2항</a>에 따라 심의사항에 대한 의견을 듣기 위하여 심의사항과 관련하여 경험이나 지식이 풍부한 사람을 자문위원으로 위촉할 수 있다. </p>
+       <p class="pty1_de2_1">② 자문위원은 위원회의 요청에 따라 심의사항에 대하여 위원회의 회의에 출석하여 의견을 진술하거나 서면으로 의견을 제출할 수 있다. </p> 
+       <p class="pty1_de2_1">③ 제2항에 따라 의견을 진술하거나 제출한 자문위원에게는 예산의 범위에서 수당과 그 밖에 필요한 경비를 지급할 수 있다. </p> 
+       <p class="pty1_de2_1">④ 제1항부터 제3항까지에서 규정한 사항 외에 자문위원의 위촉 및 자문 절차 등에 필요한 사항은 <a href="#AJAX" title="팝업으로 이동" class="delegatedAdmRul_link" onclick="javascript:joDelegatePop('266929','0012','03','010102','DEG','법무부장관이 정한다','31453');">법무부장관이 정한다</a>. </p> 
+       <p class="pty1_de2"> <span class="sfon">[본조신설 2023. 2. 27.]</span> </p> 
+       <div class="rule_area"> 
+        <div class="btn_rule"> 
+         <a href="javascript:viewDelegatedAdmRul('001203', '266929', '0012', '03', '010102')"><img id="delegatedAdmRul_img_001203" src="/LSW/assets/images/viewer/btn_adminRuleOpen.svg" title="위임행정규칙" alt="위임행정규칙" /></a> 
+        </div> 
+        <div id="delegated_001203" class="rule_box" style="display: none;"></div> 
+       </div> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J12:4" id="J12:4"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('266929', '0012', '04' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '011885', '266929', '91002439', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+       <li><a href="javascript:;" onclick="joDelegatePop('266929', '0012', '04', '010102');return false; " style="text-decoration: none;" title="위임행정규칙 팝업으로 이동"> <img src="/LSW/assets/images/viewer/btn-haeng.svg" alt="위임행정규칙버튼" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y001204" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="12:4:001204:91002439" /> <span class="bl"><label for="Y001204"> 제12조의4(의견 청취) </label> </span> ① 법무부장관은 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1026021835','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1026021831','JO','');" href="javascript:;">제10조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1026021833','JO','');" href="javascript:;">제2항</a>에 따라 위원회가 이의신청인 또는 그 밖의 관계인을 회의에 출석시켜 진술하게 하려는 경우에는 위원회 회의 개최일 7일 전까지 출석 일시 및 장소를 이의신청인(그 대리인을 포함한다. 이하 이 조에서 같다) 또는 그 밖의 관계인에게 통지하여야 한다. </p>
+       <p class="pty1_de2_1">② 제1항의 통지를 받은 이의신청인 또는 그 밖의 관계인은 위원회의 회의에 출석할 수 없는 부득이한 사유가 있는 경우에는 미리 서면(전자문서를 포함한다)으로 의견을 진술할 수 있다. </p> 
+       <p class="pty1_de2_1">③ 제1항 및 제2항에서 규정한 사항 외에 이의신청인 또는 그 밖의 관계인의 의견 청취에 필요한 사항은 <a href="#AJAX" title="팝업으로 이동" class="delegatedAdmRul_link" onclick="javascript:joDelegatePop('266929','0012','04','010102','DEG','법무부장관이 정한다','31451');">법무부장관이 정한다</a>. </p> 
+       <p class="pty1_de2"> <span class="sfon">[본조신설 2023. 2. 27.]</span> </p> 
+       <div class="rule_area"> 
+        <div class="btn_rule"> 
+         <a href="javascript:viewDelegatedAdmRul('001204', '266929', '0012', '04', '010102')"><img id="delegatedAdmRul_img_001204" src="/LSW/assets/images/viewer/btn_adminRuleOpen.svg" title="위임행정규칙" alt="위임행정규칙" /></a> 
+        </div> 
+        <div id="delegated_001204" class="rule_box" style="display: none;"></div> 
+       </div> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J12:5" id="J12:5"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('266929', '0012', '05' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '011885', '266929', '91002441', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y001205" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="12:5:001205:91002441" /> <span class="bl"><label for="Y001205"> 제12조의5 </label> </span> <input type="hidden" id="delJo91002441" value="삭제" /> 삭제 <span class="sfon">&lt;2024. 12. 3.&gt;</span> </p> 
+      </div> 
+     </div> 
+     <a name="J13:0" id="J13:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('266929', '0013', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '011885', '266929', '91002443', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y001300" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="13:0:001300:91002443" /> <span class="bl"><label for="Y001300"> 제13조(교육비 지원 추천 절차) </label> </span> ① <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1026021699','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1026021701','JO','');" href="javascript:;">제13조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1026021703','JO','');" href="javascript:;">제2항</a>에 따른 교육비 지원 추천을 받으려는 난민인정자나 그 자녀는 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1026021705','BF','');" href="javascript:;">별지 제18호서식</a>의 교육비 지원 추천 신청서에 다음 각 호의 서류를 첨부하여 청장ㆍ사무소장이나 출장소장에게 제출하여야 한다. <span class="sfon">&lt;개정 2018. 5. 15.&gt;</span> </p>
+       <p class="pty1_de2h">1. 입학(재학) 증명서 1부 </p> 
+       <p class="pty1_de2h">2. 가족관계를 증명할 수 있는 서류 1부(추천을 받으려는 사람이 난민인정자의 자녀인 경우만 해당한다) </p> 
+       <p class="pty1_de2_1">② 제1항에 따라 신청서를 받은 청장ㆍ사무소장 또는 출장소장은 지원 필요 여부에 대한 의견을 붙여 해당 서류를 지체 없이 법무부장관에게 보내야 한다. <span class="sfon">&lt;개정 2018. 5. 15.&gt;</span> </p> 
+       <p class="pty1_de2_1">③ 제2항에 따라 교육비 지원 추천 신청을 받은 법무부장관은 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1026021707','ALLJO','');" href="javascript:;">「초ㆍ중등교육법」</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1026021709','JO','');" href="javascript:;">제60조의4</a>에 따른 교육비 지원이 필요하다고 인정되면 신청인에게 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1026021711','BF','');" href="javascript:;">별지 제19호서식</a>의 교육비 지원 추천서를 발급하고, 그 결과를 교육부장관에게 통보하여야 한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J14:0" id="J14:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('266929', '0014', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '011885', '266929', '91002445', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y001400" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="14:0:001400:91002445" /> <span class="bl"><label for="Y001400"> 제14조(직업훈련 추천 절차) </label> </span> ① <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1026021837','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1026021839','JO','');" href="javascript:;">제15조</a>에 따른 직업훈련 추천을 받으려는 난민인정자는 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1026021845','BF','');" href="javascript:;">별지 제20호서식</a>의 직업훈련 추천 신청서를 청장ㆍ사무소장이나 출장소장에게 제출하여야 한다. <span class="sfon">&lt;개정 2018. 5. 15.&gt;</span> </p>
+       <p class="pty1_de2_1">② 제1항에 따라 신청서를 받은 청장ㆍ사무소장 또는 출장소장은 지원 필요 여부에 대한 의견을 붙여 해당 서류를 지체 없이 법무부장관에게 보내야 한다. <span class="sfon">&lt;개정 2018. 5. 15.&gt;</span> </p> 
+       <p class="pty1_de2_1">③ 제2항에 따라 직업훈련 추천 신청을 받은 법무부장관은 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1026021841','ALLJO','');" href="javascript:;">「국민 평생 직업능력 개발법」</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1026021843','JO','');" href="javascript:;">제12조</a>에 따른 직업능력개발훈련이 필요하다고 인정되면 신청인에게 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1026021847','BF','');" href="javascript:;">별지 제21호서식</a>의 직업훈련 추천서를 발급하고, 그 결과를 고용노동부장관에게 통보하여야 한다. <span class="sfon">&lt;개정 2023. 2. 27.&gt;</span> </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J15:0" id="J15:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('266929', '0015', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '011885', '266929', '91002447', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y001500" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="15:0:001500:91002447" /> <span class="bl"><label for="Y001500"> 제15조(생계비 지원 절차 등) </label> </span> ① <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1026021713','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1026021715','JO','');" href="javascript:;">제40조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1026021717','JO','');" href="javascript:;">제1항</a>에 따른 생계비 등을 지원받으려는 난민신청자는 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1026021719','BF','');" href="javascript:;">별지 제22호서식</a>의 생계비 등 지원신청서를 청장ㆍ사무소장ㆍ출장소장 또는 출입국ㆍ외국인지원센터의 장에게 제출해야 한다. <span class="sfon">&lt;개정 2018. 5. 15., 2019. 12. 31.&gt;</span> </p>
+       <p class="pty1_de2_1">② 제1항에 따라 신청서를 받은 청장ㆍ사무소장ㆍ출장소장 또는 출입국ㆍ외국인지원센터의 장은 지원 필요 여부에 대한 의견을 붙여 해당 서류를 지체 없이 법무부장관에게 보내야 한다. <span class="sfon">&lt;개정 2018. 5. 15., 2019. 12. 31.&gt;</span> </p> 
+       <p class="pty1_de2_1">③ 제2항에 따라 생계비 등의 지원 신청을 받은 법무부장관은 지체 없이 생계비 등의 지원 여부를 심사하고, 그 결과를 난민신청자에게 알려 주어야 한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J16:0" id="J16:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('266929', '0016', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '011885', '266929', '91002449', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y001600" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="16:0:001600:91002449" /> <span class="bl"><label for="Y001600"> 제16조(주거시설 이용 절차) </label> </span> ① <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1026021731','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1026021725','JO','');" href="javascript:;">제19조</a>에 따라 주거시설을 이용하려는 사람은 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1026021729','BF','');" href="javascript:;">별지 제23호서식</a>의 주거시설 이용신청서에 가족관계를 입증할 수 있는 서류(신청인의 배우자나 미성년 자녀가 함께 이용하고자 하는 경우만 해당한다)를 첨부하여 청장, 사무소장, 출장소장 또는 주거시설의 장에게 제출하여야 한다. 다만, 난민지원시설에 설치된 주거시설을 이용하려는 경우에는 <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1026021727','JO','');" href="javascript:;">제17조</a>에 따른다. <span class="sfon">&lt;개정 2018. 5. 15.&gt;</span> </p>
+       <p class="pty1_de2_1">② 제1항에 따라 신청서를 받은 청장, 사무소장, 출장소장 또는 주거시설의 장은 주거시설 이용 필요 여부에 대한 의견을 붙여 해당 서류를 법무부장관에게 보내야 한다. <span class="sfon">&lt;개정 2018. 5. 15.&gt;</span> </p> 
+       <p class="pty1_de2_1">③ 제2항에 따라 주거시설의 이용 신청을 받은 법무부장관은 지체 없이 주거시설 이용 여부 및 이용기간을 결정하고, 그 결과를 신청인에게 알려 주어야 한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J16:2" id="J16:2"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('266929', '0016', '02' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y001602" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="16:2:001602:91002451" /> <span class="bl"><label for="Y001602"> 제16조의2(의료 지원 절차) </label> </span> ① <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1026021767','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1026021763','JO','');" href="javascript:;">제42조</a> 및 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1026021759','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1026021757','JO','');" href="javascript:;">제20조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1026021761','JO','');" href="javascript:;">제1항</a>에 따라 건강검진 등 의료 지원을 받으려는 난민신청자는 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1026021765','BF','');" href="javascript:;">별지 제23호의2서식</a>의 의료 지원 신청서에 다음 각 호의 서류를 첨부하여 청장ㆍ사무소장ㆍ출장소장 또는 외국인보호소장에게 제출해야 한다. </p>
+       <p class="pty1_de2h">1. 병원진단서 또는 의사소견서 1부 </p> 
+       <p class="pty1_de2h">2. 의료비내역서 </p> 
+       <p class="pty1_de2_1">② 청장ㆍ사무소장ㆍ출장소장 또는 외국인보호소장은 제1항에 따라 의료 지원 신청서를 제출받으면 지체 없이 의료 지원 여부를 심사하고, 그 결과를 난민신청자에게 알려 주어야 한다. </p> 
+       <p class="pty1_de2"> <span class="sfon">[본조신설 2019. 12. 31.]</span> </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J17:0" id="J17:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('266929', '0017', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '011885', '266929', '91002453', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y001700" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="17:0:001700:91002453" /> <span class="bl"><label for="Y001700"> 제17조(난민지원시설 이용 절차) </label> </span> ① <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1026021721','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1026021723','JO','');" href="javascript:;">제23조</a>에 따라 난민지원시설을 이용하려는 사람은 별지 제24호의 난민지원시설 이용신청서에 가족관계를 입증할 수 있는 서류(신청인의 배우자나 미성년 자녀가 함께 이용하고자 하는 경우만 해당한다)를 첨부하여 청장, 사무소장, 출장소장 또는 출입국ㆍ외국인지원센터의 장에게 제출하여야 한다. <span class="sfon">&lt;개정 2018. 5. 15., 2019. 12. 31.&gt;</span> </p>
+       <p class="pty1_de2_1">② 제1항에 따라 신청서를 제출받은 청장, 사무소장 또는 출장소장은 난민지원시설 이용 필요 여부에 대한 의견을 붙여 해당 서류를 출입국ㆍ외국인지원센터의 장에게 보내야 한다. <span class="sfon">&lt;개정 2018. 5. 15., 2019. 12. 31.&gt;</span> </p> 
+       <p class="pty1_de2_1">③ 제1항 및 제2항에 따라 난민지원시설의 이용 신청을 받은 출입국ㆍ외국인지원센터의 장은 지체 없이 난민지원시설의 이용 여부 및 이용기간을 결정하고, 그 결과를 신청인에게 알려 주어야 한다. <span class="sfon">&lt;개정 2019. 12. 31.&gt;</span> </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <!-- 조문정보 --> 
+     <!-- 부칙 영역 끝 --> 
+     <br /> 
+     <div id="arDivArea"> 
+      <a name="arArea"></a> 
+      <a name="J11231549" id="J11231549"></a> 
+      <div class="pgroup"> 
+       <p class="pty3" style="margin-bottom: -1px;"> <a class="nun" onclick="arView('ar11231549','<법무부령 제795호, 2013. 6. 28.>'); return false;" href="#AJAX"> <img id="ar11231549btn" style="vertical-align: middle;" alt="부칙 <법무부령 제795호, 2013. 6. 28.>조문목록 접기" src="/LSW/assets/images/viewer/brn-fold.svg" /> </a> <input name="arInf" id="chk11231549" style="vertical-align: middle;" type="checkbox" alt="부칙 <법무부령 제795호, 2013. 6. 28.>체크박스 " value="11231549" /> <a class="nun" onclick="arView('ar11231549','<법무부령 제795호, 2013. 6. 28.>'); return false;" href="#AJAX"> <label for="chk11231549"> <span class="bl"> 부      칙</span> </label> <span class="sfon">&lt;법무부령 제795호, 2013. 6. 28.&gt;</span> </a> <a class="nun" onclick="arView('ar11231549','<법무부령 제795호, 2013. 6. 28.>');return false;" href="#AJAX"> <img id="ar11231549MrBtn" style="vertical-align: middle;" alt="부칙 <법무부령 제795호, 2013. 6. 28.>보기" src="/LSW/images/button/btn_more_bu.gif" /> </a> </p> 
+       <p class="pty3_dep1"><span class="bl">제1조(시행일)</span> 이 규칙은 2013년 7월 1일부터 시행한다.</p>
+       <div id="ar11231549">
+        <p class="pty3_dep1"><span class="bl">제2조(다른 법령의 개정)</span> 출입국관리법 시행규칙 일부를 다음과 같이 개정한다. </p>
+        <p class="pty3_dep2"> 제6장의2 제목 “난민의 인정등”을 “난민여행증명서 발급 등”으로 한다. </p>
+        <p class="pty3_dep2"> 제6장의2제1절(제67조의2부터 제67조의6까지)을 삭제한다. </p>
+        <p class="pty3_dep2"> 제67조의9 앞의 “제2절 난민인정증명서 발급등”을 삭제한다. </p>
+        <p class="pty3_dep2"> 제67조의13을 삭제한다. </p>
+        <p class="pty3_dep2"> 제78조제3항 중 “법 제30조제1항, 제76조의8제3항, 제89조에 따른 권한”을 “법 제30조제1항 및 제89조에 따른 권한”으로 하고, 같은 조 제4항을 삭제하며, 같은 조 제5항 중 “제23조부터 제25조까지, 제30조, 제76조의2, 제76조의3 및 제76조의8제2항ㆍ제3항에 따른 허가 등을 하려는 경우에는 제1항부터 제4항까지의 규정에도 불구하고”를 “제23조부터 제25조까지 및 제30조에 따른 허가 등을 하려는 경우에는 제1항부터 제3항까지의 규정에도 불구하고”로 한다.</p>
+       </div> 
+      </div> 
+      <a name="J11231551" id="J11231551"></a> 
+      <div class="pgroup"> 
+       <p class="pty3" style="margin-bottom: -1px;"> <img id="ar11231551btn" style="vertical-align: middle;" alt="부칙<법무부령 제927호,  2018. 5. 15.>조문목록 없음" src="/LSW/assets/images/viewer/ico-dot.svg" /> <input name="arInf" id="chk11231551" style="vertical-align: middle;" type="checkbox" alt="부칙 <법무부령 제927호,  2018. 5. 15.>체크박스 " value="11231551" /> <a class="nun" onclick="arView('ar11231551','<법무부령 제927호,  2018. 5. 15.>'); return false;" href="#AJAX"> <label for="chk11231551"> <span class="bl"> 부      칙</span> </label> <span class="sfon">&lt;법무부령 제927호, 2018. 5. 15.&gt;</span> </a> <a class="nun" onclick="fncArLawPop('출입국ㆍ외국인청 등 설치에 따른 국적법 시행규칙 등 일부개정령', '20180515', '00927');" href="#AJAX"> <span class="sfon">(출입국ㆍ외국인청 등 설치에 따른 국적법 시행규칙 등 일부개정령) </span> </a> </p> 
+       <p class="pty3_dep1">이 규칙은 공포한 날부터 시행한다.</p> 
+      </div> 
+      <a name="J11231553" id="J11231553"></a> 
+      <div class="pgroup"> 
+       <p class="pty3" style="margin-bottom: -1px;"> <img id="ar11231553btn" style="vertical-align: middle;" alt="부칙<법무부령 제965호, 2019. 12. 31.>조문목록 없음" src="/LSW/assets/images/viewer/ico-dot.svg" /> <input name="arInf" id="chk11231553" style="vertical-align: middle;" type="checkbox" alt="부칙 <법무부령 제965호, 2019. 12. 31.>체크박스 " value="11231553" /> <a class="nun" onclick="arView('ar11231553','<법무부령 제965호, 2019. 12. 31.>'); return false;" href="#AJAX"> <label for="chk11231553"> <span class="bl"> 부      칙</span> </label> <span class="sfon">&lt;법무부령 제965호, 2019. 12. 31.&gt;</span> </a> </p> 
+       <p class="pty3_dep1">이 규칙은 공포한 날부터 시행한다.</p> 
+      </div> 
+      <a name="J11231555" id="J11231555"></a> 
+      <div class="pgroup"> 
+       <p class="pty3" style="margin-bottom: -1px;"> <img id="ar11231555btn" style="vertical-align: middle;" alt="부칙<법무부령 제1013호,  2021. 7. 29.>조문목록 없음" src="/LSW/assets/images/viewer/ico-dot.svg" /> <input name="arInf" id="chk11231555" style="vertical-align: middle;" type="checkbox" alt="부칙 <법무부령 제1013호,  2021. 7. 29.>체크박스 " value="11231555" /> <a class="nun" onclick="arView('ar11231555','<법무부령 제1013호,  2021. 7. 29.>'); return false;" href="#AJAX"> <label for="chk11231555"> <span class="bl"> 부      칙</span> </label> <span class="sfon">&lt;법무부령 제1013호, 2021. 7. 29.&gt;</span> </a> </p> 
+       <p class="pty3_dep1">이 규칙은 공포한 날부터 시행한다. 다만, 제10조제1항 및 별지 제14호서식의 개정규정은 2022년 1월 1일부터 시행한다.</p> 
+      </div> 
+      <a name="J11231557" id="J11231557"></a> 
+      <div class="pgroup"> 
+       <p class="pty3" style="margin-bottom: -1px;"> <a class="nun" onclick="arView('ar11231557','<법무부령 제1046호,  2023. 2. 27.>'); return false;" href="#AJAX"> <img id="ar11231557btn" style="vertical-align: middle;" alt="부칙 <법무부령 제1046호,  2023. 2. 27.>조문목록 접기" src="/LSW/assets/images/viewer/brn-fold.svg" /> </a> <input name="arInf" id="chk11231557" style="vertical-align: middle;" type="checkbox" alt="부칙 <법무부령 제1046호,  2023. 2. 27.>체크박스 " value="11231557" /> <a class="nun" onclick="arView('ar11231557','<법무부령 제1046호,  2023. 2. 27.>'); return false;" href="#AJAX"> <label for="chk11231557"> <span class="bl"> 부      칙</span> </label> <span class="sfon">&lt;법무부령 제1046호, 2023. 2. 27.&gt;</span> </a> <a class="nun" onclick="arView('ar11231557','<법무부령 제1046호,  2023. 2. 27.>');return false;" href="#AJAX"> <img id="ar11231557MrBtn" style="vertical-align: middle;" alt="부칙 <법무부령 제1046호,  2023. 2. 27.>보기" src="/LSW/images/button/btn_more_bu.gif" /> </a> </p> 
+       <p class="pty3_dep1"><span class="bl">제1조(시행일)</span> 이 규칙은 공포한 날부터 시행한다.</p>
+       <div id="ar11231557">
+        <p class="pty3_dep1"><span class="bl">제2조(위원의 해임ㆍ해촉 및 제척ㆍ회피에 관한 적용례)</span> 제12조제3항제4호 및 제12조의2의 개정규정은 이 규칙 시행 이후 소집되는 위원회의 회의부터 적용한다.</p>
+        <p class="pty3_dep1"><span class="bl">제3조(난민조사관 요건에 관한 경과조치)</span> ① 이 규칙 시행 당시 난민조사관의 직위에서 근무하는 사람은 제12조의5제2항의 개정규정에 따른 요건을 갖춘 난민조사관으로 본다.</p>
+        <p class="pty3_dep2"> ② 제1항에도 불구하고 이 규칙 시행 당시 난민조사관의 직위에서 근무하는 사람(난민조사관의 직위에서 근무한 경력이 6개월 미만인 사람으로 한정한다)이 난민조사관으로 임명될 당시 제12조의5제2항의 개정규정에 따른 요건을 갖추지 못한 경우에는 이 규칙 시행 후 1년 이내에 같은 항 제2호가목의 개정규정에 따른 교육을 이수하여야 한다.</p>
+       </div> 
+      </div> 
+      <a name="J11231559" id="J11231559"></a> 
+      <div class="pgroup"> 
+       <p class="pty3" style="margin-bottom: -1px;"> <img id="ar11231559btn" style="vertical-align: middle;" alt="부칙<법무부령 제1068호,  2023. 12. 27.>조문목록 없음" src="/LSW/assets/images/viewer/ico-dot.svg" /> <input name="arInf" id="chk11231559" style="vertical-align: middle;" type="checkbox" alt="부칙 <법무부령 제1068호,  2023. 12. 27.>체크박스 " value="11231559" /> <a class="nun" onclick="arView('ar11231559','<법무부령 제1068호,  2023. 12. 27.>'); return false;" href="#AJAX"> <label for="chk11231559"> <span class="bl"> 부      칙</span> </label> <span class="sfon">&lt;법무부령 제1068호, 2023. 12. 27.&gt;</span> </a> </p> 
+       <p class="pty3_dep1">이 규칙은 공포한 날부터 시행한다.</p> 
+      </div> 
+      <a name="J11231561" id="J11231561"></a> 
+      <div class="pgroup"> 
+       <p class="pty3" style="margin-bottom: -1px;"> <img id="ar11231561btn" style="vertical-align: middle;" alt="부칙<법무부령 제1084호,  2024. 12. 3.>조문목록 없음" src="/LSW/assets/images/viewer/ico-dot.svg" /> <input name="arInf" id="chk11231561" style="vertical-align: middle;" type="checkbox" alt="부칙 <법무부령 제1084호,  2024. 12. 3.>체크박스 " value="11231561" /> <a class="nun" onclick="arView('ar11231561','<법무부령 제1084호,  2024. 12. 3.>'); return false;" href="#AJAX"> <label for="chk11231561"> <span class="bl"> 부      칙</span> </label> <span class="sfon">&lt;법무부령 제1084호, 2024. 12. 3.&gt;</span> </a> </p> 
+       <p class="pty3_dep1">이 규칙은 공포한 날부터 시행한다.</p> 
+      </div> 
+     </div> 
+     <!-- 부칙 영역 끝 --> 
+     <!-- 별표 서식 시작 --> 
+     <input type="hidden" id="bylLnkDpYn" value="0" /> 
+     <br /> 
+     <a name="byl"></a> 
+     <ul class="pconfile pb30 pcf_sec01"> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J16785103" id="J16785103"></a> <a class="blu" onclick="bylInfoDiv('16785103');" href="#AJAX"> <img id="by16785103btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('16785103');" href="#AJAX"> [별지 제1호서식] 난민인정신청서 </a> <a href="flDownload.do?gubun=&amp;flSeq=146016517&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=146016519&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=16785103&amp;lsiSeq=266929&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos0" /> </a> </span> 
+       <div class="d_cont_bx" id="byl16785103" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl16785103" name="146016519" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J16785105" id="J16785105"></a> <a class="blu" onclick="bylInfoDiv('16785105');" href="#AJAX"> <img id="by16785105btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('16785105');" href="#AJAX"> [별지 제2호서식] 난민인정신청서(재신청자용) </a> <a href="flDownload.do?gubun=&amp;flSeq=146016565&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=146016567&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=16785105&amp;lsiSeq=266929&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos1" /> </a> </span> 
+       <div class="d_cont_bx" id="byl16785105" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl16785105" name="146016567" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J16785107" id="J16785107"></a> <a class="blu" onclick="bylInfoDiv('16785107');" href="#AJAX"> <img id="by16785107btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('16785107');" href="#AJAX"> [별지 제3호서식] 난민인정 신청 접수증 </a> <a href="flDownload.do?gubun=&amp;flSeq=146016587&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=146016589&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=16785107&amp;lsiSeq=266929&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos2" /> </a> </span> 
+       <div class="d_cont_bx" id="byl16785107" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl16785107" name="146016589" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J16785109" id="J16785109"></a> <a class="blu" onclick="bylInfoDiv('16785109');" href="#AJAX"> <img id="by16785109btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('16785109');" href="#AJAX"> [별지 제3호의2서식] 난민인정 심사 불회부결정통지서 </a> <a href="flDownload.do?gubun=&amp;flSeq=146016593&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=146016595&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=16785109&amp;lsiSeq=266929&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos3" /> </a> </span> 
+       <div class="d_cont_bx" id="byl16785109" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl16785109" name="146016595" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J16785111" id="J16785111"></a> <a class="blu" onclick="bylInfoDiv('16785111');" href="#AJAX"> <img id="by16785111btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('16785111');" href="#AJAX"> [별지 제4호서식] 출석요구서 </a> <a href="flDownload.do?gubun=&amp;flSeq=146016599&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=146016601&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=16785111&amp;lsiSeq=266929&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos4" /> </a> </span> 
+       <div class="d_cont_bx" id="byl16785111" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl16785111" name="146016601" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J16785113" id="J16785113"></a> <a class="blu" onclick="bylInfoDiv('16785113');" href="#AJAX"> <img id="by16785113btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('16785113');" href="#AJAX"> [별지 제5호서식] 출석요구 대장 </a> <a href="flDownload.do?gubun=&amp;flSeq=146016605&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=146016607&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=16785113&amp;lsiSeq=266929&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos5" /> </a> </span> 
+       <div class="d_cont_bx" id="byl16785113" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl16785113" name="146016607" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J16785115" id="J16785115"></a> <a class="blu" onclick="bylInfoDiv('16785115');" href="#AJAX"> <img id="by16785115btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('16785115');" href="#AJAX"> [별지 제6호서식] 난민면접조서 </a> <a href="flDownload.do?gubun=&amp;flSeq=146016611&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=146016613&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=16785115&amp;lsiSeq=266929&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos6" /> </a> </span> 
+       <div class="d_cont_bx" id="byl16785115" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl16785115" name="146016613" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J16785117" id="J16785117"></a> <a class="blu" onclick="bylInfoDiv('16785117');" href="#AJAX"> <img id="by16785117btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('16785117');" href="#AJAX"> [별지 제7호서식] 열람ㆍ복사 신청서 </a> <a href="flDownload.do?gubun=&amp;flSeq=146016621&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=146016623&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=16785117&amp;lsiSeq=266929&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos7" /> </a> </span> 
+       <div class="d_cont_bx" id="byl16785117" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl16785117" name="146016623" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J16785119" id="J16785119"></a> <a class="blu" onclick="bylInfoDiv('16785119');" href="#AJAX"> <img id="by16785119btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('16785119');" href="#AJAX"> [별지 제7호의2서식] 열람ㆍ복사 대장 </a> <a href="flDownload.do?gubun=&amp;flSeq=146016627&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=146016629&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=16785119&amp;lsiSeq=266929&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos8" /> </a> </span> 
+       <div class="d_cont_bx" id="byl16785119" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl16785119" name="146016629" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J16785121" id="J16785121"></a> <a class="blu" onclick="bylInfoDiv('16785121');" href="#AJAX"> <img id="by16785121btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('16785121');" href="#AJAX"> [별지 제8호서식] 난민인정증명서 </a> <a href="flDownload.do?gubun=&amp;flSeq=146016633&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=146016635&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=16785121&amp;lsiSeq=266929&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos9" /> </a> </span> 
+       <div class="d_cont_bx" id="byl16785121" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl16785121" name="146016635" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J16785123" id="J16785123"></a> <a class="blu" onclick="bylInfoDiv('16785123');" href="#AJAX"> <img id="by16785123btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('16785123');" href="#AJAX"> [별지 제9호서식] 난민인정증명서 발급대장 </a> <a href="flDownload.do?gubun=&amp;flSeq=146016639&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=146016641&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=16785123&amp;lsiSeq=266929&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos10" /> </a> </span> 
+       <div class="d_cont_bx" id="byl16785123" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl16785123" name="146016641" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J16785125" id="J16785125"></a> <a class="blu" onclick="bylInfoDiv('16785125');" href="#AJAX"> <img id="by16785125btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('16785125');" href="#AJAX"> [별지 제10호서식] 난민불인정결정통지서 </a> <a href="flDownload.do?gubun=&amp;flSeq=146016645&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=146016647&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=16785125&amp;lsiSeq=266929&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos11" /> </a> </span> 
+       <div class="d_cont_bx" id="byl16785125" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl16785125" name="146016647" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J16785127" id="J16785127"></a> <a class="blu" onclick="bylInfoDiv('16785127');" href="#AJAX"> <img id="by16785127btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('16785127');" href="#AJAX"> [별지 제11호서식] 난민인정증명서 재발급 신청서 </a> <a href="flDownload.do?gubun=&amp;flSeq=146016651&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=146016653&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=16785127&amp;lsiSeq=266929&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos12" /> </a> </span> 
+       <div class="d_cont_bx" id="byl16785127" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl16785127" name="146016653" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J16785129" id="J16785129"></a>  [별지 제12호서식] 삭제 <span style="color: #024fce;"> &lt;2019. 12. 31.&gt; </span> </span> 
+       <div class="d_cont_bx" id="byl16785129" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl16785129" name="146016659" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J16785131" id="J16785131"></a> <a class="blu" onclick="bylInfoDiv('16785131');" href="#AJAX"> <img id="by16785131btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('16785131');" href="#AJAX"> [별지 제13호서식] 난민인정 심사기간 연장 통지서 </a> <a href="flDownload.do?gubun=&amp;flSeq=146016663&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=146016665&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=16785131&amp;lsiSeq=266929&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos14" /> </a> </span> 
+       <div class="d_cont_bx" id="byl16785131" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl16785131" name="146016665" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J16785133" id="J16785133"></a> <a class="blu" onclick="bylInfoDiv('16785133');" href="#AJAX"> <img id="by16785133btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('16785133');" href="#AJAX"> [별지 제14호서식] 이의신청서 </a> <a href="flDownload.do?gubun=&amp;flSeq=146016669&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=146016671&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=16785133&amp;lsiSeq=266929&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos15" /> </a> </span> 
+       <div class="d_cont_bx" id="byl16785133" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl16785133" name="146016671" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J16785135" id="J16785135"></a> <a class="blu" onclick="bylInfoDiv('16785135');" href="#AJAX"> <img id="by16785135btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('16785135');" href="#AJAX"> [별지 제14호의2서식] 이의신청 접수증 </a> <a href="flDownload.do?gubun=&amp;flSeq=146016697&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=146016699&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=16785135&amp;lsiSeq=266929&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos16" /> </a> </span> 
+       <div class="d_cont_bx" id="byl16785135" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl16785135" name="146016699" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J16785137" id="J16785137"></a> <a class="blu" onclick="bylInfoDiv('16785137');" href="#AJAX"> <img id="by16785137btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('16785137');" href="#AJAX"> [별지 제15호서식] 이의신청 기각ㆍ각하결정통지서 </a> <a href="flDownload.do?gubun=&amp;flSeq=146016703&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=146016705&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=16785137&amp;lsiSeq=266929&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos17" /> </a> </span> 
+       <div class="d_cont_bx" id="byl16785137" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl16785137" name="146016705" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J16785139" id="J16785139"></a> <a class="blu" onclick="bylInfoDiv('16785139');" href="#AJAX"> <img id="by16785139btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('16785139');" href="#AJAX"> [별지 제16호서식] 이의신청 심사기간 연장 통지서 </a> <a href="flDownload.do?gubun=&amp;flSeq=146016709&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=146016711&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=16785139&amp;lsiSeq=266929&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos18" /> </a> </span> 
+       <div class="d_cont_bx" id="byl16785139" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl16785139" name="146016711" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J16785141" id="J16785141"></a> <a class="blu" onclick="bylInfoDiv('16785141');" href="#AJAX"> <img id="by16785141btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('16785141');" href="#AJAX"> [별지 제17호서식] 난민인정 취소ㆍ철회 통지서 </a> <a href="flDownload.do?gubun=&amp;flSeq=146016715&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=146016717&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=16785141&amp;lsiSeq=266929&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos19" /> </a> </span> 
+       <div class="d_cont_bx" id="byl16785141" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl16785141" name="146016717" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J16785143" id="J16785143"></a> <a class="blu" onclick="bylInfoDiv('16785143');" href="#AJAX"> <img id="by16785143btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('16785143');" href="#AJAX"> [별지 제18호서식] 교육비 지원 추천 신청서 </a> <a href="flDownload.do?gubun=&amp;flSeq=146016721&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=146016723&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=16785143&amp;lsiSeq=266929&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos20" /> </a> </span> 
+       <div class="d_cont_bx" id="byl16785143" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl16785143" name="146016723" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J16785145" id="J16785145"></a> <a class="blu" onclick="bylInfoDiv('16785145');" href="#AJAX"> <img id="by16785145btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('16785145');" href="#AJAX"> [별지 제19호서식] 교육비 지원 추천서 </a> <a href="flDownload.do?gubun=&amp;flSeq=146016727&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=146016729&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=16785145&amp;lsiSeq=266929&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos21" /> </a> </span> 
+       <div class="d_cont_bx" id="byl16785145" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl16785145" name="146016729" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J16785147" id="J16785147"></a> <a class="blu" onclick="bylInfoDiv('16785147');" href="#AJAX"> <img id="by16785147btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('16785147');" href="#AJAX"> [별지 제20호서식] 직업훈련 추천 신청서 </a> <a href="flDownload.do?gubun=&amp;flSeq=146016733&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=146016735&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=16785147&amp;lsiSeq=266929&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos22" /> </a> </span> 
+       <div class="d_cont_bx" id="byl16785147" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl16785147" name="146016735" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J16785149" id="J16785149"></a> <a class="blu" onclick="bylInfoDiv('16785149');" href="#AJAX"> <img id="by16785149btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('16785149');" href="#AJAX"> [별지 제21호서식] 직업훈련 추천서 </a> <a href="flDownload.do?gubun=&amp;flSeq=146016739&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=146016741&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=16785149&amp;lsiSeq=266929&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos23" /> </a> </span> 
+       <div class="d_cont_bx" id="byl16785149" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl16785149" name="146016741" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J16785151" id="J16785151"></a> <a class="blu" onclick="bylInfoDiv('16785151');" href="#AJAX"> <img id="by16785151btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('16785151');" href="#AJAX"> [별지 제22호서식] 생계비 등 지원신청서 </a> <a href="flDownload.do?gubun=&amp;flSeq=146016745&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=146016747&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=16785151&amp;lsiSeq=266929&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos24" /> </a> </span> 
+       <div class="d_cont_bx" id="byl16785151" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl16785151" name="146016747" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J16785153" id="J16785153"></a> <a class="blu" onclick="bylInfoDiv('16785153');" href="#AJAX"> <img id="by16785153btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('16785153');" href="#AJAX"> [별지 제23호서식] 주거시설 이용신청서 </a> <a href="flDownload.do?gubun=&amp;flSeq=146016751&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=146016753&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=16785153&amp;lsiSeq=266929&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos25" /> </a> </span> 
+       <div class="d_cont_bx" id="byl16785153" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl16785153" name="146016753" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J16785155" id="J16785155"></a> <a class="blu" onclick="bylInfoDiv('16785155');" href="#AJAX"> <img id="by16785155btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('16785155');" href="#AJAX"> [별지 제23호의2서식] 의료 지원 신청서 </a> <a href="flDownload.do?gubun=&amp;flSeq=146016757&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=146016759&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=16785155&amp;lsiSeq=266929&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos26" /> </a> </span> 
+       <div class="d_cont_bx" id="byl16785155" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl16785155" name="146016759" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J16785157" id="J16785157"></a> <a class="blu" onclick="bylInfoDiv('16785157');" href="#AJAX"> <img id="by16785157btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('16785157');" href="#AJAX"> [별지 제24호서식] 난민지원시설 이용신청서 </a> <a href="flDownload.do?gubun=&amp;flSeq=146016763&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=146016765&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=16785157&amp;lsiSeq=266929&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos27" /> </a> </span> 
+       <div class="d_cont_bx" id="byl16785157" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl16785157" name="146016765" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+     </ul> 
+     <br /> 
+     <!-- 별표 서식 끝 --> 
+    </div> 
+   </div> 
+  </div> 
+ </body>
+</html>

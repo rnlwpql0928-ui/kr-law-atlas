@@ -66,7 +66,7 @@ def mergerDocumentKeepingDutySatisfied (f : MergerDocumentFacts) : Bool :=
     f.keptThroughoutTwoWeeksBeforeBeneficiaryMeetingUntilSixMonthsAfterMerger &&
     f.keptAtHeadOfficeAndOfficesOfInvestmentTraderOrBroker &&
     f.keptFinalSettlementDocumentsOfEachMergingInvestmentTrust &&
-    f.keptWrittenAllocationDetailsAndReasonsOfSecuritiesIssuedToBeneficiariesOfExtinguishedTrustDueToMerger &&
+    f.keptWrittenAllocationDetailsAndReasonsOfBeneficiaryCertificatesIssuedToBeneficiariesOfExtinguishedTrustDueToMerger &&
     f.keptMergerPlan
   else
     true

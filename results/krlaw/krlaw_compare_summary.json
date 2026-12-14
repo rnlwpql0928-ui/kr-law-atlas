@@ -1,0 +1,78 @@
+{
+  "attribution": "KrLaw (https://github.com/CodeBBakGoSu/krlaw), CC BY 4.0",
+  "by_match": {
+    "both": 268,
+    "krlaw_only": 88,
+    "ours_unresolved": 17
+  },
+  "by_src_family_verdict": {
+    "final/excluded/ambiguous": {
+      "both": 1
+    },
+    "final/excluded/data_issue": {
+      "krlaw_only": 10
+    },
+    "final/excluded/not_yet": {
+      "both": 1,
+      "krlaw_only": 19
+    },
+    "final/outdated/stale_inert": {
+      "both": 20
+    },
+    "final/outdated/stale_saved": {
+      "both": 36,
+      "krlaw_only": 2
+    },
+    "final/reference/broken": {
+      "both": 60
+    },
+    "outdated/excluded/already_amended": {
+      "krlaw_only": 45
+    },
+    "outdated/excluded/intentional_old_version": {
+      "both": 10,
+      "ours_unresolved": 1
+    },
+    "outdated/excluded/not_an_act": {
+      "krlaw_only": 1,
+      "ours_unresolved": 16
+    },
+    "outdated/excluded/not_yet_in_force": {
+      "krlaw_only": 9
+    },
+    "outdated/outdated/renamed_deemed": {
+      "both": 106
+    },
+    "outdated/outdated/renamed_no_deeming": {
+      "both": 21
+    },
+    "outdated/outdated/repealed": {
+      "both": 4
+    },
+    "outdated/wording/typo_or_variant": {
+      "both": 9,
+      "krlaw_only": 2
+    }
+  },
+  "key": "citing law + citing article; target law + target article + paragraph (items and sub-items dropped; a KrLaw row without a paragraph matches any paragraph)",
+  "krlaw_rows": 373,
+  "negative_control": {
+    "by_match": {
+      "both": 12,
+      "krlaw_only": 84,
+      "ours_unresolved": 17
+    },
+    "rows": 113,
+    "rule": "grade empty or excluded"
+  },
+  "ours_considered": {
+    "family": "reference",
+    "kinds": [
+      "danglingRef",
+      "refToInactive"
+    ],
+    "law_kind": "법률",
+    "rows": 548
+  },
+  "ours_only": 421
+}

@@ -1,0 +1,11 @@
+CMP boardConvenerEligible inputs=2 diff=0 exhaustive=true
+CMP noticeByThreeDaysBeforeMeetingDate inputs=4 diff=0 exhaustive=false
+CMP conveningNoticeDutySatisfied inputs=64 diff=0 exhaustive=true
+CMP boardResolutionScopeSatisfied inputs=4 diff=2 exhaustive=true
+DIFF boardResolutionScopeSatisfied A=true B=false input=f={boardResolvesOnThatMatter=false, matterPrescribedByThisActAndArticlesOfIncorporation=true}
+DIFF boardResolutionScopeSatisfied A=true B=false input=f={boardResolvesOnThatMatter=false, matterPrescribedByThisActAndArticlesOfIncorporation=false}
+CMP vacancyMeetingDutySatisfied inputs=8 diff=0 exhaustive=true
+CMP directorMajorityAttendanceThreshold inputs=49 diff=0 exhaustive=false
+CMP attendingDirectorMajorityApprovalThreshold inputs=49 diff=0 exhaustive=false
+CMP boardResolutionAdopted inputs=4 diff=0 exhaustive=true
+CMP_TOTAL functions=8 compared=8 skipped=0 with_diff=1

@@ -1,0 +1,1654 @@
+<!DOCTYPE html>
+<html lang="ko">
+ <head>
+  <script type="text/javascript">
+    $(document).ready(function () {
+        fn_law();
+    });
+</script> 
+ </head>
+ <body>
+  <input type="hidden" id="lsNm" name="lsNm" value="대한민국헌법" /> 
+  <input type="hidden" id="lsId" name="lsId" value="001444" /> 
+  <input type="hidden" id="lsiSeq" name="lsiSeq" value="61603" /> 
+  <input type="hidden" id="ancYd" name="ancYd" value="19871029" /> 
+  <input type="hidden" id="efYd" name="efYd" value="19880225" /> 
+  <input type="hidden" id="ancNo" name="ancNo" value="00010" /> 
+  <input type="hidden" id="lsBdyChrCls" name="lsBdyChrCls" value="010202" /> 
+  <input type="hidden" id="lumIsConOrdin" value="" /> 
+  <input type="hidden" id="nwYnValue" value="Y" /> 
+  <input type="hidden" id="hstLnkDpYn" value="0" /> 
+  <script type="text/javascript">
+$(document).ready(function(){
+	fn_law(); // 구 이미지 치환
+
+	var isEtc = $("#viewWrap").hasClass("casePop");
+
+	// 조 트리 1depth 호출
+	//법령비교 아니고 본문 외 조회가 아닐때
+	if($("#asideLawNm").length > 0 && !isEtc){
+		if(isEng !== "Y"){
+			fSelectJoListAncInfoPTree('liBgcolorSpanJo','999','Y','61603','19880225','','','','');
+		}else{
+			fSelectJoList('liBgcolorSpanJo', '1', 'Y', '61603');
+		}
+	}
+
+});
+
+function fileLayer(temp){
+	var tempStr = $("#hwptext"+temp).attr("value");
+	if(tempStr.length > 32){
+ 		$("#hwptext"+temp).css("width", "80%").css("text-overflow", "ellipsis").css("overflow","hidden").css("white-space","nowrap");
+ 		$("#hwpxtext"+temp).css("width", "80%").css("text-overflow", "ellipsis").css("overflow","hidden").css("white-space","nowrap");
+ 		$("#pdftext"+temp).css("width", "80%").css("text-overflow", "ellipsis").css("overflow","hidden").css("white-space","nowrap");
+ 	}
+
+ 	$(".byl_pop").css("display","none");
+
+ 	//레이어높이값
+ 	var height = $("#fileSaveLayer"+temp).height();
+ 	//본문 제일 하단 위치값 
+	var pagePos = document.querySelector('#center');
+	pagePos = pagePos.getBoundingClientRect().bottom;
+	//레이어버튼위치값
+	var layPos =document.querySelector('#imgPos'+temp);
+	layPos = layPos.getBoundingClientRect().bottom;
+	var lay_pop = $('#fileSaveLayer'+temp);
+	var pos = $('#imgPos'+temp).position();
+	
+	if(pagePos > height+layPos){ //레이어가 잘리지 않을 때 
+		lay_pop.css('top', (pos.top)+25 + 'px');
+		lay_pop.css('left', '250px')
+	}else{ //레이어가 잘릴 때
+		lay_pop.css('top', ((pos.top)-height)+ 'px');
+		lay_pop.css('left', (pos.left)+25+'px');
+	}
+	document.getElementById("fileSaveLayer"+temp).style.display="block";
+}
+
+function copyToClipBoard(temp2){
+	var content = document.getElementById('textarea'+temp2);
+	content.select();
+	document.execCommand('copy');
+	alert("주소가 클립보드에 저장되었습니다.");
+	content.setSelectionRange(0,0);
+}
+
+function delLayer(temp){
+	document.getElementById("fileSaveLayer"+temp).style.display="none";
+}
+var isDark = document.body.classList.contains("dark");
+fn_darkImage(isDark);
+
+new MutationObserver(function(){
+	if (document.body.classList.contains('dark')) return;
+	$('iframe[src*="viewer/skin/"]').each(function (){
+		this.src = this.src.replace('viewer/skin/', 'viewer/skin_light/');
+	});
+}).observe(document.body, {childList:true, subtree:true, attributes:true, attributeFilter:['src']});
+</script> 
+  <div id="contentBody" class="scr_ctrl contentBody"> 
+   <div id="sideCenter" class="cont_area sideCenter" style="width: 1635px; opacity: 1;"> 
+    <!-- 연혁법령 안내문구 --> 
+    <!-- 법령명 --> 
+    <div id="conTop" class="cont_top conTop"> 
+     <a id="top"></a> 
+     <!-- 국민신문고 연결배너 출력 --> 
+     <h2> 대한민국헌법 </h2> 
+     <div class="ct_sub"> 
+      <span> [시행 1988. 2. 25.] [헌법 제10호, 1987. 10. 29., 전부개정] </span> 
+     </div> 
+    </div> 
+    <!-- 소관부처 --> 
+    <div id="conScroll" class="scr_area conScroll" style="overflow-y: auto; height: 561px; width: 1635px;"> 
+     <div class="cont_subtit"> 
+     </div> 
+     <!-- 조문정보 --> 
+     <a name="JP0:0" id="JP0:0"></a> 
+     <div class="pgroup" style="padding-bottom: 0px; margin-bottom: 5px;"> 
+      <ul class="lawico01"></ul> 
+      <div class="lawcon"> 
+       <p class="pty1" style="margin-bottom: 0px; padding-top: 5px; text-align: center; color: #151594; font-size: 1.25em; font-weight: bold;"> 전문 </p> 
+      </div> 
+     </div> 
+     <a name="JP0:0" id="JP0:0"></a> 
+     <div class="pgroup" style="padding-bottom: 0px; margin-bottom: 5px;"> 
+      <ul class="lawico01"></ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4" style="float:left; position:static; top:15px;"> <input name="joNoList" id="Y000000" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="0:0:000000:80384311" /> </p> 
+       <p class="pty1_de2_1" style="margin-bottom: 0px; padding-top: 5px;">        유구한 역사와 전통에 빛나는 우리 대한국민은 3ㆍ1운동으로 건립된 대한민국임시정부의 법통과 불의에 항거한 4ㆍ19민주이념을 계승하고, 조국의 민주개혁과 평화적 통일의 사명에 입각하여 정의ㆍ인도와 동포애로써 민족의 단결을 공고히 하고, 모든 사회적 폐습과 불의를 타파하며, 자율과 조화를 바탕으로 자유민주적 기본질서를 더욱 확고히 하여 정치ㆍ경제ㆍ사회ㆍ문화의 모든 영역에 있어서 각인의 기회를 균등히 하고, 능력을 최고도로 발휘하게 하며, 자유와 권리에 따르는 책임과 의무를 완수하게 하여, 안으로는 국민생활의 균등한 향상을 기하고 밖으로는 항구적인 세계평화와 인류공영에 이바지함으로써 우리들과 우리들의 자손의 안전과 자유와 행복을 영원히 확보할 것을 다짐하면서 1948년 7월 12일에 제정되고 8차에 걸쳐 개정된 헌법을 이제 국회의 의결을 거쳐 국민투표에 의하여 개정한다. </p> 
+      </div> 
+     </div> 
+     <a name="JP0:0" id="JP0:0"></a> 
+     <div class="pgroup" style="padding-bottom: 0px; margin-bottom: 5px;"> 
+      <ul class="lawico01"></ul> 
+      <div class="lawcon"> 
+       <p class="pty1_de2_1" style="margin-bottom: 0px; padding-top: 5px;">        1987년 10월 29일 </p> 
+      </div> 
+     </div> 
+     <a name="pjuk:80384315" id="pjuk:80384315"></a> 
+     <div class="pgroup" style="padding-bottom: 0px; margin-bottom: 5px;"> 
+      <p class="gtit" style="padding-top: 5px; margin-bottom: 0px;" data-joidfull="000100" data-joseq="80384315">         제1장 총강 </p> 
+     </div> 
+     <a name="J1:0" id="J1:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0001', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000100" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="1:0:000100:80384317" /> <span class="bl"><label for="Y000100"> 제1조 </label> </span> ①대한민국은 민주공화국이다. </p>
+       <p class="pty1_de2_1">②대한민국의 주권은 국민에게 있고, 모든 권력은 국민으로부터 나온다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J2:0" id="J2:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0002', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000200" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="2:0:000200:80384319" /> <span class="bl"><label for="Y000200"> 제2조 </label> </span> ①대한민국의 국민이 되는 요건은 법률로 정한다. </p>
+       <p class="pty1_de2_1">②국가는 법률이 정하는 바에 의하여 재외국민을 보호할 의무를 진다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J3:0" id="J3:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0003', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000300" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="3:0:000300:80384321" /> <span class="bl"><label for="Y000300"> 제3조 </label> </span> 대한민국의 영토는 한반도와 그 부속도서로 한다. </p> 
+      </div> 
+     </div> 
+     <a name="J4:0" id="J4:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0004', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000400" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="4:0:000400:80384323" /> <span class="bl"><label for="Y000400"> 제4조 </label> </span> 대한민국은 통일을 지향하며, 자유민주적 기본질서에 입각한 평화적 통일정책을 수립하고 이를 추진한다. </p> 
+      </div> 
+     </div> 
+     <a name="J5:0" id="J5:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0005', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000500" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="5:0:000500:80384325" /> <span class="bl"><label for="Y000500"> 제5조 </label> </span> ①대한민국은 국제평화의 유지에 노력하고 침략적 전쟁을 부인한다. </p>
+       <p class="pty1_de2_1">②국군은 국가의 안전보장과 국토방위의 신성한 의무를 수행함을 사명으로 하며, 그 정치적 중립성은 준수된다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J6:0" id="J6:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0006', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000600" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="6:0:000600:80384327" /> <span class="bl"><label for="Y000600"> 제6조 </label> </span> ①헌법에 의하여 체결ㆍ공포된 조약과 일반적으로 승인된 국제법규는 국내법과 같은 효력을 가진다. </p>
+       <p class="pty1_de2_1">②외국인은 국제법과 조약이 정하는 바에 의하여 그 지위가 보장된다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J7:0" id="J7:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0007', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000700" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="7:0:000700:80384329" /> <span class="bl"><label for="Y000700"> 제7조 </label> </span> ①공무원은 국민전체에 대한 봉사자이며, 국민에 대하여 책임을 진다. </p>
+       <p class="pty1_de2_1">②공무원의 신분과 정치적 중립성은 법률이 정하는 바에 의하여 보장된다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J8:0" id="J8:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0008', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000800" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="8:0:000800:80384331" /> <span class="bl"><label for="Y000800"> 제8조 </label> </span> ①정당의 설립은 자유이며, 복수정당제는 보장된다. </p>
+       <p class="pty1_de2_1">②정당은 그 목적ㆍ조직과 활동이 민주적이어야 하며, 국민의 정치적 의사형성에 참여하는데 필요한 조직을 가져야 한다. </p> 
+       <p class="pty1_de2_1">③정당은 법률이 정하는 바에 의하여 국가의 보호를 받으며, 국가는 법률이 정하는 바에 의하여 정당운영에 필요한 자금을 보조할 수 있다. </p> 
+       <p class="pty1_de2_1">④정당의 목적이나 활동이 민주적 기본질서에 위배될 때에는 정부는 헌법재판소에 그 해산을 제소할 수 있고, 정당은 헌법재판소의 심판에 의하여 해산된다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J9:0" id="J9:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0009', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000900" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="9:0:000900:80384333" /> <span class="bl"><label for="Y000900"> 제9조 </label> </span> 국가는 전통문화의 계승ㆍ발전과 민족문화의 창달에 노력하여야 한다. </p> 
+      </div> 
+     </div> 
+     <a name="pjuk:80384335" id="pjuk:80384335"></a> 
+     <div class="pgroup" style="padding-bottom: 0px; margin-bottom: 5px;"> 
+      <p class="gtit" style="padding-top: 5px; margin-bottom: 0px;" data-joidfull="001000" data-joseq="80384335">         제2장 국민의 권리와 의무 </p> 
+     </div> 
+     <a name="J10:0" id="J10:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0010', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y001000" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="10:0:001000:80384337" /> <span class="bl"><label for="Y001000"> 제10조 </label> </span> 모든 국민은 인간으로서의 존엄과 가치를 가지며, 행복을 추구할 권리를 가진다. 국가는 개인이 가지는 불가침의 기본적 인권을 확인하고 이를 보장할 의무를 진다. </p> 
+      </div> 
+     </div> 
+     <a name="J11:0" id="J11:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0011', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y001100" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="11:0:001100:80384339" /> <span class="bl"><label for="Y001100"> 제11조 </label> </span> ①모든 국민은 법 앞에 평등하다. 누구든지 성별ㆍ종교 또는 사회적 신분에 의하여 정치적ㆍ경제적ㆍ사회적ㆍ문화적 생활의 모든 영역에 있어서 차별을 받지 아니한다. </p>
+       <p class="pty1_de2_1">②사회적 특수계급의 제도는 인정되지 아니하며, 어떠한 형태로도 이를 창설할 수 없다. </p> 
+       <p class="pty1_de2_1">③훈장등의 영전은 이를 받은 자에게만 효력이 있고, 어떠한 특권도 이에 따르지 아니한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J12:0" id="J12:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0012', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y001200" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="12:0:001200:80384341" /> <span class="bl"><label for="Y001200"> 제12조 </label> </span> ①모든 국민은 신체의 자유를 가진다. 누구든지 법률에 의하지 아니하고는 체포ㆍ구속ㆍ압수ㆍ수색 또는 심문을 받지 아니하며, 법률과 적법한 절차에 의하지 아니하고는 처벌ㆍ보안처분 또는 강제노역을 받지 아니한다. </p>
+       <p class="pty1_de2_1">②모든 국민은 고문을 받지 아니하며, 형사상 자기에게 불리한 진술을 강요당하지 아니한다. </p> 
+       <p class="pty1_de2_1">③체포ㆍ구속ㆍ압수 또는 수색을 할 때에는 적법한 절차에 따라 검사의 신청에 의하여 법관이 발부한 영장을 제시하여야 한다. 다만, 현행범인인 경우와 장기 3년 이상의 형에 해당하는 죄를 범하고 도피 또는 증거인멸의 염려가 있을 때에는 사후에 영장을 청구할 수 있다. </p> 
+       <p class="pty1_de2_1">④누구든지 체포 또는 구속을 당한 때에는 즉시 변호인의 조력을 받을 권리를 가진다. 다만, 형사피고인이 스스로 변호인을 구할 수 없을 때에는 법률이 정하는 바에 의하여 국가가 변호인을 붙인다. </p> 
+       <p class="pty1_de2_1">⑤누구든지 체포 또는 구속의 이유와 변호인의 조력을 받을 권리가 있음을 고지받지 아니하고는 체포 또는 구속을 당하지 아니한다. 체포 또는 구속을 당한 자의 가족등 법률이 정하는 자에게는 그 이유와 일시ㆍ장소가 지체없이 통지되어야 한다. </p> 
+       <p class="pty1_de2_1">⑥누구든지 체포 또는 구속을 당한 때에는 적부의 심사를 법원에 청구할 권리를 가진다. </p> 
+       <p class="pty1_de2_1">⑦피고인의 자백이 고문ㆍ폭행ㆍ협박ㆍ구속의 부당한 장기화 또는 기망 기타의 방법에 의하여 자의로 진술된 것이 아니라고 인정될 때 또는 정식재판에 있어서 피고인의 자백이 그에게 불리한 유일한 증거일 때에는 이를 유죄의 증거로 삼거나 이를 이유로 처벌할 수 없다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J13:0" id="J13:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0013', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y001300" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="13:0:001300:80384343" /> <span class="bl"><label for="Y001300"> 제13조 </label> </span> ①모든 국민은 행위시의 법률에 의하여 범죄를 구성하지 아니하는 행위로 소추되지 아니하며, 동일한 범죄에 대하여 거듭 처벌받지 아니한다. </p>
+       <p class="pty1_de2_1">②모든 국민은 소급입법에 의하여 참정권의 제한을 받거나 재산권을 박탈당하지 아니한다. </p> 
+       <p class="pty1_de2_1">③모든 국민은 자기의 행위가 아닌 친족의 행위로 인하여 불이익한 처우를 받지 아니한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J14:0" id="J14:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0014', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y001400" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="14:0:001400:80384345" /> <span class="bl"><label for="Y001400"> 제14조 </label> </span> 모든 국민은 거주ㆍ이전의 자유를 가진다. </p> 
+      </div> 
+     </div> 
+     <a name="J15:0" id="J15:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0015', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y001500" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="15:0:001500:80384347" /> <span class="bl"><label for="Y001500"> 제15조 </label> </span> 모든 국민은 직업선택의 자유를 가진다. </p> 
+      </div> 
+     </div> 
+     <a name="J16:0" id="J16:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0016', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y001600" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="16:0:001600:80384349" /> <span class="bl"><label for="Y001600"> 제16조 </label> </span> 모든 국민은 주거의 자유를 침해받지 아니한다. 주거에 대한 압수나 수색을 할 때에는 검사의 신청에 의하여 법관이 발부한 영장을 제시하여야 한다. </p> 
+      </div> 
+     </div> 
+     <a name="J17:0" id="J17:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0017', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y001700" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="17:0:001700:80384351" /> <span class="bl"><label for="Y001700"> 제17조 </label> </span> 모든 국민은 사생활의 비밀과 자유를 침해받지 아니한다. </p> 
+      </div> 
+     </div> 
+     <a name="J18:0" id="J18:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0018', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y001800" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="18:0:001800:80384353" /> <span class="bl"><label for="Y001800"> 제18조 </label> </span> 모든 국민은 통신의 비밀을 침해받지 아니한다. </p> 
+      </div> 
+     </div> 
+     <a name="J19:0" id="J19:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0019', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y001900" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="19:0:001900:80384355" /> <span class="bl"><label for="Y001900"> 제19조 </label> </span> 모든 국민은 양심의 자유를 가진다. </p> 
+      </div> 
+     </div> 
+     <a name="J20:0" id="J20:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0020', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y002000" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="20:0:002000:80384357" /> <span class="bl"><label for="Y002000"> 제20조 </label> </span> ①모든 국민은 종교의 자유를 가진다. </p>
+       <p class="pty1_de2_1">②국교는 인정되지 아니하며, 종교와 정치는 분리된다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J21:0" id="J21:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0021', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y002100" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="21:0:002100:80384359" /> <span class="bl"><label for="Y002100"> 제21조 </label> </span> ①모든 국민은 언론ㆍ출판의 자유와 집회ㆍ결사의 자유를 가진다. </p>
+       <p class="pty1_de2_1">②언론ㆍ출판에 대한 허가나 검열과 집회ㆍ결사에 대한 허가는 인정되지 아니한다. </p> 
+       <p class="pty1_de2_1">③통신ㆍ방송의 시설기준과 신문의 기능을 보장하기 위하여 필요한 사항은 법률로 정한다. </p> 
+       <p class="pty1_de2_1">④언론ㆍ출판은 타인의 명예나 권리 또는 공중도덕이나 사회윤리를 침해하여서는 아니된다. 언론ㆍ출판이 타인의 명예나 권리를 침해한 때에는 피해자는 이에 대한 피해의 배상을 청구할 수 있다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J22:0" id="J22:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0022', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y002200" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="22:0:002200:80384361" /> <span class="bl"><label for="Y002200"> 제22조 </label> </span> ①모든 국민은 학문과 예술의 자유를 가진다. </p>
+       <p class="pty1_de2_1">②저작자ㆍ발명가ㆍ과학기술자와 예술가의 권리는 법률로써 보호한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J23:0" id="J23:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0023', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y002300" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="23:0:002300:80384363" /> <span class="bl"><label for="Y002300"> 제23조 </label> </span> ①모든 국민의 재산권은 보장된다. 그 내용과 한계는 법률로 정한다. </p>
+       <p class="pty1_de2_1">②재산권의 행사는 공공복리에 적합하도록 하여야 한다. </p> 
+       <p class="pty1_de2_1">③공공필요에 의한 재산권의 수용ㆍ사용 또는 제한 및 그에 대한 보상은 법률로써 하되, 정당한 보상을 지급하여야 한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J24:0" id="J24:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0024', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y002400" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="24:0:002400:80384365" /> <span class="bl"><label for="Y002400"> 제24조 </label> </span> 모든 국민은 법률이 정하는 바에 의하여 선거권을 가진다. </p> 
+      </div> 
+     </div> 
+     <a name="J25:0" id="J25:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0025', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y002500" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="25:0:002500:80384367" /> <span class="bl"><label for="Y002500"> 제25조 </label> </span> 모든 국민은 법률이 정하는 바에 의하여 공무담임권을 가진다. </p> 
+      </div> 
+     </div> 
+     <a name="J26:0" id="J26:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0026', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y002600" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="26:0:002600:80384369" /> <span class="bl"><label for="Y002600"> 제26조 </label> </span> ①모든 국민은 법률이 정하는 바에 의하여 국가기관에 문서로 청원할 권리를 가진다. </p>
+       <p class="pty1_de2_1">②국가는 청원에 대하여 심사할 의무를 진다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J27:0" id="J27:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0027', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y002700" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="27:0:002700:80384371" /> <span class="bl"><label for="Y002700"> 제27조 </label> </span> ①모든 국민은 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1007024433','ALLJO','');" href="javascript:;">헌법</a>과 법률이 정한 법관에 의하여 법률에 의한 재판을 받을 권리를 가진다. </p>
+       <p class="pty1_de2_1">②군인 또는 군무원이 아닌 국민은 대한민국의 영역 안에서는 중대한 군사상 기밀ㆍ초병ㆍ초소ㆍ유독음식물공급ㆍ포로ㆍ군용물에 관한 죄중 법률이 정한 경우와 비상계엄이 선포된 경우를 제외하고는 군사법원의 재판을 받지 아니한다. </p> 
+       <p class="pty1_de2_1">③모든 국민은 신속한 재판을 받을 권리를 가진다. 형사피고인은 상당한 이유가 없는 한 지체없이 공개재판을 받을 권리를 가진다. </p> 
+       <p class="pty1_de2_1">④형사피고인은 유죄의 판결이 확정될 때까지는 무죄로 추정된다. </p> 
+       <p class="pty1_de2_1">⑤형사피해자는 법률이 정하는 바에 의하여 당해 사건의 재판절차에서 진술할 수 있다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J28:0" id="J28:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0028', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y002800" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="28:0:002800:80384373" /> <span class="bl"><label for="Y002800"> 제28조 </label> </span> 형사피의자 또는 형사피고인으로서 구금되었던 자가 법률이 정하는 불기소처분을 받거나 무죄판결을 받은 때에는 법률이 정하는 바에 의하여 국가에 정당한 보상을 청구할 수 있다. </p> 
+      </div> 
+     </div> 
+     <a name="J29:0" id="J29:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0029', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y002900" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="29:0:002900:80384375" /> <span class="bl"><label for="Y002900"> 제29조 </label> </span> ①공무원의 직무상 불법행위로 손해를 받은 국민은 법률이 정하는 바에 의하여 국가 또는 공공단체에 정당한 배상을 청구할 수 있다. 이 경우 공무원 자신의 책임은 면제되지 아니한다. </p>
+       <p class="pty1_de2_1">②군인ㆍ군무원ㆍ경찰공무원 기타 법률이 정하는 자가 전투ㆍ훈련등 직무집행과 관련하여 받은 손해에 대하여는 법률이 정하는 보상 외에 국가 또는 공공단체에 공무원의 직무상 불법행위로 인한 배상은 청구할 수 없다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J30:0" id="J30:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0030', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y003000" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="30:0:003000:80384377" /> <span class="bl"><label for="Y003000"> 제30조 </label> </span> 타인의 범죄행위로 인하여 생명ㆍ신체에 대한 피해를 받은 국민은 법률이 정하는 바에 의하여 국가로부터 구조를 받을 수 있다. </p> 
+      </div> 
+     </div> 
+     <a name="J31:0" id="J31:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0031', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y003100" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="31:0:003100:80384379" /> <span class="bl"><label for="Y003100"> 제31조 </label> </span> ①모든 국민은 능력에 따라 균등하게 교육을 받을 권리를 가진다. </p>
+       <p class="pty1_de2_1">②모든 국민은 그 보호하는 자녀에게 적어도 초등교육과 법률이 정하는 교육을 받게 할 의무를 진다. </p> 
+       <p class="pty1_de2_1">③의무교육은 무상으로 한다. </p> 
+       <p class="pty1_de2_1">④교육의 자주성ㆍ전문성ㆍ정치적 중립성 및 대학의 자율성은 법률이 정하는 바에 의하여 보장된다. </p> 
+       <p class="pty1_de2_1">⑤국가는 평생교육을 진흥하여야 한다. </p> 
+       <p class="pty1_de2_1">⑥학교교육 및 평생교육을 포함한 교육제도와 그 운영, 교육재정 및 교원의 지위에 관한 기본적인 사항은 법률로 정한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J32:0" id="J32:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0032', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y003200" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="32:0:003200:80384381" /> <span class="bl"><label for="Y003200"> 제32조 </label> </span> ①모든 국민은 근로의 권리를 가진다. 국가는 사회적ㆍ경제적 방법으로 근로자의 고용의 증진과 적정임금의 보장에 노력하여야 하며, 법률이 정하는 바에 의하여 최저임금제를 시행하여야 한다. </p>
+       <p class="pty1_de2_1">②모든 국민은 근로의 의무를 진다. 국가는 근로의 의무의 내용과 조건을 민주주의원칙에 따라 법률로 정한다. </p> 
+       <p class="pty1_de2_1">③근로조건의 기준은 인간의 존엄성을 보장하도록 법률로 정한다. </p> 
+       <p class="pty1_de2_1">④여자의 근로는 특별한 보호를 받으며, 고용ㆍ임금 및 근로조건에 있어서 부당한 차별을 받지 아니한다. </p> 
+       <p class="pty1_de2_1">⑤연소자의 근로는 특별한 보호를 받는다. </p> 
+       <p class="pty1_de2_1">⑥국가유공자ㆍ상이군경 및 전몰군경의 유가족은 법률이 정하는 바에 의하여 우선적으로 근로의 기회를 부여받는다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J33:0" id="J33:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0033', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y003300" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="33:0:003300:80384383" /> <span class="bl"><label for="Y003300"> 제33조 </label> </span> ①근로자는 근로조건의 향상을 위하여 자주적인 단결권ㆍ단체교섭권 및 단체행동권을 가진다. </p>
+       <p class="pty1_de2_1">②공무원인 근로자는 법률이 정하는 자에 한하여 단결권ㆍ단체교섭권 및 단체행동권을 가진다. </p> 
+       <p class="pty1_de2_1">③법률이 정하는 주요방위산업체에 종사하는 근로자의 단체행동권은 법률이 정하는 바에 의하여 이를 제한하거나 인정하지 아니할 수 있다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J34:0" id="J34:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0034', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y003400" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="34:0:003400:80384385" /> <span class="bl"><label for="Y003400"> 제34조 </label> </span> ①모든 국민은 인간다운 생활을 할 권리를 가진다. </p>
+       <p class="pty1_de2_1">②국가는 사회보장ㆍ사회복지의 증진에 노력할 의무를 진다. </p> 
+       <p class="pty1_de2_1">③국가는 여자의 복지와 권익의 향상을 위하여 노력하여야 한다. </p> 
+       <p class="pty1_de2_1">④국가는 노인과 청소년의 복지향상을 위한 정책을 실시할 의무를 진다. </p> 
+       <p class="pty1_de2_1">⑤신체장애자 및 질병ㆍ노령 기타의 사유로 생활능력이 없는 국민은 법률이 정하는 바에 의하여 국가의 보호를 받는다. </p> 
+       <p class="pty1_de2_1">⑥국가는 재해를 예방하고 그 위험으로부터 국민을 보호하기 위하여 노력하여야 한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J35:0" id="J35:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0035', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y003500" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="35:0:003500:80384387" /> <span class="bl"><label for="Y003500"> 제35조 </label> </span> ①모든 국민은 건강하고 쾌적한 환경에서 생활할 권리를 가지며, 국가와 국민은 환경보전을 위하여 노력하여야 한다. </p>
+       <p class="pty1_de2_1">②환경권의 내용과 행사에 관하여는 법률로 정한다. </p> 
+       <p class="pty1_de2_1">③국가는 주택개발정책등을 통하여 모든 국민이 쾌적한 주거생활을 할 수 있도록 노력하여야 한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J36:0" id="J36:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0036', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y003600" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="36:0:003600:80384389" /> <span class="bl"><label for="Y003600"> 제36조 </label> </span> ①혼인과 가족생활은 개인의 존엄과 양성의 평등을 기초로 성립되고 유지되어야 하며, 국가는 이를 보장한다. </p>
+       <p class="pty1_de2_1">②국가는 모성의 보호를 위하여 노력하여야 한다. </p> 
+       <p class="pty1_de2_1">③모든 국민은 보건에 관하여 국가의 보호를 받는다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J37:0" id="J37:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0037', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y003700" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="37:0:003700:80384391" /> <span class="bl"><label for="Y003700"> 제37조 </label> </span> ①국민의 자유와 권리는 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1007024435','ALLJO','');" href="javascript:;">헌법</a>에 열거되지 아니한 이유로 경시되지 아니한다. </p>
+       <p class="pty1_de2_1">②국민의 모든 자유와 권리는 국가안전보장ㆍ질서유지 또는 공공복리를 위하여 필요한 경우에 한하여 법률로써 제한할 수 있으며, 제한하는 경우에도 자유와 권리의 본질적인 내용을 침해할 수 없다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J38:0" id="J38:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0038', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y003800" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="38:0:003800:80384393" /> <span class="bl"><label for="Y003800"> 제38조 </label> </span> 모든 국민은 법률이 정하는 바에 의하여 납세의 의무를 진다. </p> 
+      </div> 
+     </div> 
+     <a name="J39:0" id="J39:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0039', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y003900" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="39:0:003900:80384395" /> <span class="bl"><label for="Y003900"> 제39조 </label> </span> ①모든 국민은 법률이 정하는 바에 의하여 국방의 의무를 진다. </p>
+       <p class="pty1_de2_1">②누구든지 병역의무의 이행으로 인하여 불이익한 처우를 받지 아니한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="pjuk:80384397" id="pjuk:80384397"></a> 
+     <div class="pgroup" style="padding-bottom: 0px; margin-bottom: 5px;"> 
+      <p class="gtit" style="padding-top: 5px; margin-bottom: 0px;" data-joidfull="004000" data-joseq="80384397">         제3장 국회 </p> 
+     </div> 
+     <a name="J40:0" id="J40:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0040', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y004000" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="40:0:004000:80384399" /> <span class="bl"><label for="Y004000"> 제40조 </label> </span> 입법권은 국회에 속한다. </p> 
+      </div> 
+     </div> 
+     <a name="J41:0" id="J41:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0041', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y004100" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="41:0:004100:80384401" /> <span class="bl"><label for="Y004100"> 제41조 </label> </span> ①국회는 국민의 보통ㆍ평등ㆍ직접ㆍ비밀선거에 의하여 선출된 국회의원으로 구성한다. </p>
+       <p class="pty1_de2_1">②국회의원의 수는 법률로 정하되, 200인 이상으로 한다. </p> 
+       <p class="pty1_de2_1">③국회의원의 선거구와 비례대표제 기타 선거에 관한 사항은 법률로 정한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J42:0" id="J42:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0042', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y004200" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="42:0:004200:80384403" /> <span class="bl"><label for="Y004200"> 제42조 </label> </span> 국회의원의 임기는 4년으로 한다. </p> 
+      </div> 
+     </div> 
+     <a name="J43:0" id="J43:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0043', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y004300" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="43:0:004300:80384405" /> <span class="bl"><label for="Y004300"> 제43조 </label> </span> 국회의원은 법률이 정하는 직을 겸할 수 없다. </p> 
+      </div> 
+     </div> 
+     <a name="J44:0" id="J44:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0044', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y004400" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="44:0:004400:80384407" /> <span class="bl"><label for="Y004400"> 제44조 </label> </span> ①국회의원은 현행범인인 경우를 제외하고는 회기 중 국회의 동의없이 체포 또는 구금되지 아니한다. </p>
+       <p class="pty1_de2_1">②국회의원이 회기 전에 체포 또는 구금된 때에는 현행범인이 아닌 한 국회의 요구가 있으면 회기 중 석방된다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J45:0" id="J45:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0045', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y004500" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="45:0:004500:80384409" /> <span class="bl"><label for="Y004500"> 제45조 </label> </span> 국회의원은 국회에서 직무상 행한 발언과 표결에 관하여 국회 외에서 책임을 지지 아니한다. </p> 
+      </div> 
+     </div> 
+     <a name="J46:0" id="J46:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0046', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y004600" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="46:0:004600:80384411" /> <span class="bl"><label for="Y004600"> 제46조 </label> </span> ①국회의원은 청렴의 의무가 있다. </p>
+       <p class="pty1_de2_1">②국회의원은 국가이익을 우선하여 양심에 따라 직무를 행한다. </p> 
+       <p class="pty1_de2_1">③국회의원은 그 지위를 남용하여 국가ㆍ공공단체 또는 기업체와의 계약이나 그 처분에 의하여 재산상의 권리ㆍ이익 또는 직위를 취득하거나 타인을 위하여 그 취득을 알선할 수 없다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J47:0" id="J47:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0047', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y004700" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="47:0:004700:80384413" /> <span class="bl"><label for="Y004700"> 제47조 </label> </span> ①국회의 정기회는 법률이 정하는 바에 의하여 매년 1회 집회되며, 국회의 임시회는 대통령 또는 국회재적의원 4분의 1 이상의 요구에 의하여 집회된다. </p>
+       <p class="pty1_de2_1">②정기회의 회기는 100일을, 임시회의 회기는 30일을 초과할 수 없다. </p> 
+       <p class="pty1_de2_1">③대통령이 임시회의 집회를 요구할 때에는 기간과 집회요구의 이유를 명시하여야 한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J48:0" id="J48:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0048', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y004800" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="48:0:004800:80384415" /> <span class="bl"><label for="Y004800"> 제48조 </label> </span> 국회는 의장 1인과 부의장 2인을 선출한다. </p> 
+      </div> 
+     </div> 
+     <a name="J49:0" id="J49:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0049', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y004900" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="49:0:004900:80384417" /> <span class="bl"><label for="Y004900"> 제49조 </label> </span> 국회는 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1007024437','ALLJO','');" href="javascript:;">헌법</a> 또는 법률에 특별한 규정이 없는 한 재적의원 과반수의 출석과 출석의원 과반수의 찬성으로 의결한다. 가부동수인 때에는 부결된 것으로 본다. </p> 
+      </div> 
+     </div> 
+     <a name="J50:0" id="J50:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0050', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y005000" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="50:0:005000:80384419" /> <span class="bl"><label for="Y005000"> 제50조 </label> </span> ①국회의 회의는 공개한다. 다만, 출석의원 과반수의 찬성이 있거나 의장이 국가의 안전보장을 위하여 필요하다고 인정할 때에는 공개하지 아니할 수 있다. </p>
+       <p class="pty1_de2_1">②공개하지 아니한 회의내용의 공표에 관하여는 법률이 정하는 바에 의한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J51:0" id="J51:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0051', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y005100" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="51:0:005100:80384421" /> <span class="bl"><label for="Y005100"> 제51조 </label> </span> 국회에 제출된 법률안 기타의 의안은 회기 중에 의결되지 못한 이유로 폐기되지 아니한다. 다만, 국회의원의 임기가 만료된 때에는 그러하지 아니하다. </p> 
+      </div> 
+     </div> 
+     <a name="J52:0" id="J52:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0052', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y005200" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="52:0:005200:80384423" /> <span class="bl"><label for="Y005200"> 제52조 </label> </span> 국회의원과 정부는 법률안을 제출할 수 있다. </p> 
+      </div> 
+     </div> 
+     <a name="J53:0" id="J53:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0053', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y005300" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="53:0:005300:80384425" /> <span class="bl"><label for="Y005300"> 제53조 </label> </span> ①국회에서 의결된 법률안은 정부에 이송되어 15일 이내에 대통령이 공포한다. </p>
+       <p class="pty1_de2_1">②법률안에 이의가 있을 때에는 대통령은 제1항의 기간내에 이의서를 붙여 국회로 환부하고, 그 재의를 요구할 수 있다. 국회의 폐회 중에도 또한 같다. </p> 
+       <p class="pty1_de2_1">③대통령은 법률안의 일부에 대하여 또는 법률안을 수정하여 재의를 요구할 수 없다. </p> 
+       <p class="pty1_de2_1">④재의의 요구가 있을 때에는 국회는 재의에 붙이고, 재적의원 과반수의 출석과 출석의원 3분의 2 이상의 찬성으로 전과 같은 의결을 하면 그 법률안은 법률로서 확정된다. </p> 
+       <p class="pty1_de2_1">⑤대통령이 제1항의 기간 내에 공포나 재의의 요구를 하지 아니한 때에도 그 법률안은 법률로서 확정된다. </p> 
+       <p class="pty1_de2_1">⑥대통령은 제4항과 제5항의 규정에 의하여 확정된 법률을 지체없이 공포하여야 한다. 제5항에 의하여 법률이 확정된 후 또는 제4항에 의한 확정법률이 정부에 이송된 후 5일 이내에 대통령이 공포하지 아니할 때에는 국회의장이 이를 공포한다. </p> 
+       <p class="pty1_de2_1">⑦법률은 특별한 규정이 없는 한 공포한 날로부터 20일을 경과함으로써 효력을 발생한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J54:0" id="J54:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0054', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y005400" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="54:0:005400:80384427" /> <span class="bl"><label for="Y005400"> 제54조 </label> </span> ①국회는 국가의 예산안을 심의ㆍ확정한다. </p>
+       <p class="pty1_de2_1">②정부는 회계연도마다 예산안을 편성하여 회계연도 개시 90일 전까지 국회에 제출하고, 국회는 회계연도 개시 30일 전까지 이를 의결하여야 한다. </p> 
+       <p class="pty1_de2_1">③새로운 회계연도가 개시될 때까지 예산안이 의결되지 못한 때에는 정부는 국회에서 예산안이 의결될 때까지 다음의 목적을 위한 경비는 전년도 예산에 준하여 집행할 수 있다. </p> 
+       <p class="pty1_de2h">1. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1007024439','ALLJO','');" href="javascript:;">헌법</a>이나 법률에 의하여 설치된 기관 또는 시설의 유지ㆍ운영 </p> 
+       <p class="pty1_de2h">2. 법률상 지출의무의 이행 </p> 
+       <p class="pty1_de2h">3. 이미 예산으로 승인된 사업의 계속 </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J55:0" id="J55:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0055', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y005500" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="55:0:005500:80384429" /> <span class="bl"><label for="Y005500"> 제55조 </label> </span> ①한 회계연도를 넘어 계속하여 지출할 필요가 있을 때에는 정부는 연한을 정하여 계속비로서 국회의 의결을 얻어야 한다. </p>
+       <p class="pty1_de2_1">②예비비는 총액으로 국회의 의결을 얻어야 한다. 예비비의 지출은 차기국회의 승인을 얻어야 한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J56:0" id="J56:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0056', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y005600" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="56:0:005600:80384431" /> <span class="bl"><label for="Y005600"> 제56조 </label> </span> 정부는 예산에 변경을 가할 필요가 있을 때에는 추가경정예산안을 편성하여 국회에 제출할 수 있다. </p> 
+      </div> 
+     </div> 
+     <a name="J57:0" id="J57:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0057', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y005700" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="57:0:005700:80384433" /> <span class="bl"><label for="Y005700"> 제57조 </label> </span> 국회는 정부의 동의 없이 정부가 제출한 지출예산 각항의 금액을 증가하거나 새 비목을 설치할 수 없다. </p> 
+      </div> 
+     </div> 
+     <a name="J58:0" id="J58:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0058', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y005800" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="58:0:005800:80384435" /> <span class="bl"><label for="Y005800"> 제58조 </label> </span> 국채를 모집하거나 예산 외에 국가의 부담이 될 계약을 체결하려 할 때에는 정부는 미리 국회의 의결을 얻어야 한다. </p> 
+      </div> 
+     </div> 
+     <a name="J59:0" id="J59:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0059', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y005900" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="59:0:005900:80384437" /> <span class="bl"><label for="Y005900"> 제59조 </label> </span> 조세의 종목과 세율은 법률로 정한다. </p> 
+      </div> 
+     </div> 
+     <a name="J60:0" id="J60:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0060', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y006000" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="60:0:006000:80384439" /> <span class="bl"><label for="Y006000"> 제60조 </label> </span> ①국회는 상호원조 또는 안전보장에 관한 조약, 중요한 국제조직에 관한 조약, 우호통상항해조약, 주권의 제약에 관한 조약, 강화조약, 국가나 국민에게 중대한 재정적 부담을 지우는 조약 또는 입법사항에 관한 조약의 체결ㆍ비준에 대한 동의권을 가진다. </p>
+       <p class="pty1_de2_1">②국회는 선전포고, 국군의 외국에의 파견 또는 외국군대의 대한민국 영역 안에서의 주류에 대한 동의권을 가진다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J61:0" id="J61:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0061', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y006100" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="61:0:006100:80384441" /> <span class="bl"><label for="Y006100"> 제61조 </label> </span> ①국회는 국정을 감사하거나 특정한 국정사안에 대하여 조사할 수 있으며, 이에 필요한 서류의 제출 또는 증인의 출석과 증언이나 의견의 진술을 요구할 수 있다. </p>
+       <p class="pty1_de2_1">②국정감사 및 조사에 관한 절차 기타 필요한 사항은 법률로 정한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J62:0" id="J62:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0062', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y006200" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="62:0:006200:80384443" /> <span class="bl"><label for="Y006200"> 제62조 </label> </span> ①국무총리ㆍ국무위원 또는 정부위원은 국회나 그 위원회에 출석하여 국정처리상황을 보고하거나 의견을 진술하고 질문에 응답할 수 있다. </p>
+       <p class="pty1_de2_1">②국회나 그 위원회의 요구가 있을 때에는 국무총리ㆍ국무위원 또는 정부위원은 출석ㆍ답변하여야 하며, 국무총리 또는 국무위원이 출석요구를 받은 때에는 국무위원 또는 정부위원으로 하여금 출석ㆍ답변하게 할 수 있다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J63:0" id="J63:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0063', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y006300" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="63:0:006300:80384445" /> <span class="bl"><label for="Y006300"> 제63조 </label> </span> ①국회는 국무총리 또는 국무위원의 해임을 대통령에게 건의할 수 있다. </p>
+       <p class="pty1_de2_1">②제1항의 해임건의는 국회재적의원 3분의 1 이상의 발의에 의하여 국회재적의원 과반수의 찬성이 있어야 한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J64:0" id="J64:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0064', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y006400" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="64:0:006400:80384447" /> <span class="bl"><label for="Y006400"> 제64조 </label> </span> ①국회는 법률에 저촉되지 아니하는 범위 안에서 의사와 내부규율에 관한 규칙을 제정할 수 있다. </p>
+       <p class="pty1_de2_1">②국회는 의원의 자격을 심사하며, 의원을 징계할 수 있다. </p> 
+       <p class="pty1_de2_1">③의원을 제명하려면 국회재적의원 3분의 2 이상의 찬성이 있어야 한다. </p> 
+       <p class="pty1_de2_1">④제2항과 제3항의 처분에 대하여는 법원에 제소할 수 없다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J65:0" id="J65:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0065', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y006500" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="65:0:006500:80384449" /> <span class="bl"><label for="Y006500"> 제65조 </label> </span> ①대통령ㆍ국무총리ㆍ국무위원ㆍ행정각부의 장ㆍ<a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1007024441','ALLJO','');" href="javascript:;">헌법</a>재판소 재판관ㆍ법관ㆍ중앙선거관리위원회 위원ㆍ감사원장ㆍ감사위원 기타 법률이 정한 공무원이 그 직무집행에 있어서 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1007024441','ALLJO','');" href="javascript:;">헌법</a>이나 법률을 위배한 때에는 국회는 탄핵의 소추를 의결할 수 있다. </p>
+       <p class="pty1_de2_1">②제1항의 탄핵소추는 국회재적의원 3분의 1 이상의 발의가 있어야 하며, 그 의결은 국회재적의원 과반수의 찬성이 있어야 한다. 다만, 대통령에 대한 탄핵소추는 국회재적의원 과반수의 발의와 국회재적의원 3분의 2 이상의 찬성이 있어야 한다. </p> 
+       <p class="pty1_de2_1">③탄핵소추의 의결을 받은 자는 탄핵심판이 있을 때까지 그 권한행사가 정지된다. </p> 
+       <p class="pty1_de2_1">④탄핵결정은 공직으로부터 파면함에 그친다. 그러나, 이에 의하여 민사상이나 형사상의 책임이 면제되지는 아니한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="pjuk:80384451" id="pjuk:80384451"></a> 
+     <div class="pgroup" style="padding-bottom: 0px; margin-bottom: 5px;"> 
+      <p class="gtit" style="padding-top: 5px; margin-bottom: 0px;" data-joidfull="006600" data-joseq="80384451">         제4장 정부 </p> 
+     </div> 
+     <a name="pjuk:80384453" id="pjuk:80384453"></a> 
+     <div class="pgroup" style="padding-bottom: 0px; margin-bottom: 5px;"> 
+      <p class="gtit" style="padding-top: 5px; margin-bottom: 0px;" data-joidfull="006600" data-joseq="80384453">         제1절 대통령 </p> 
+     </div> 
+     <a name="J66:0" id="J66:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0066', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y006600" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="66:0:006600:80384455" /> <span class="bl"><label for="Y006600"> 제66조 </label> </span> ①대통령은 국가의 원수이며, 외국에 대하여 국가를 대표한다. </p>
+       <p class="pty1_de2_1">②대통령은 국가의 독립ㆍ영토의 보전ㆍ국가의 계속성과 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1007024443','ALLJO','');" href="javascript:;">헌법</a>을 수호할 책무를 진다. </p> 
+       <p class="pty1_de2_1">③대통령은 조국의 평화적 통일을 위한 성실한 의무를 진다. </p> 
+       <p class="pty1_de2_1">④행정권은 대통령을 수반으로 하는 정부에 속한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J67:0" id="J67:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0067', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y006700" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="67:0:006700:80384457" /> <span class="bl"><label for="Y006700"> 제67조 </label> </span> ①대통령은 국민의 보통ㆍ평등ㆍ직접ㆍ비밀선거에 의하여 선출한다. </p>
+       <p class="pty1_de2_1">②제1항의 선거에 있어서 최고득표자가 2인 이상인 때에는 국회의 재적의원 과반수가 출석한 공개회의에서 다수표를 얻은 자를 당선자로 한다. </p> 
+       <p class="pty1_de2_1">③대통령후보자가 1인일 때에는 그 득표수가 선거권자 총수의 3분의 1 이상이 아니면 대통령으로 당선될 수 없다. </p> 
+       <p class="pty1_de2_1">④대통령으로 선거될 수 있는 자는 국회의원의 피선거권이 있고 선거일 현재 40세에 달하여야 한다. </p> 
+       <p class="pty1_de2_1">⑤대통령의 선거에 관한 사항은 법률로 정한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J68:0" id="J68:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0068', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y006800" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="68:0:006800:80384459" /> <span class="bl"><label for="Y006800"> 제68조 </label> </span> ①대통령의 임기가 만료되는 때에는 임기만료 70일 내지 40일 전에 후임자를 선거한다. </p>
+       <p class="pty1_de2_1">②대통령이 궐위된 때 또는 대통령 당선자가 사망하거나 판결 기타의 사유로 그 자격을 상실한 때에는 60일 이내에 후임자를 선거한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J69:0" id="J69:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0069', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y006900" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="69:0:006900:80384461" /> <span class="bl"><label for="Y006900"> 제69조 </label> </span> 대통령은 취임에 즈음하여 다음의 선서를 한다.<br /> “나는 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1010044761','ALLJO','');" href="javascript:;">헌법</a>을 준수하고 국가를 보위하며 조국의 평화적 통일과 국민의 자유와 복리의 증진 및 민족문화의 창달에 노력하여 대통령으로서의 직책을 성실히 수행할 것을 국민 앞에 엄숙히 선서합니다.” </p> 
+      </div> 
+     </div> 
+     <a name="J70:0" id="J70:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0070', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y007000" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="70:0:007000:80384463" /> <span class="bl"><label for="Y007000"> 제70조 </label> </span> 대통령의 임기는 5년으로 하며, 중임할 수 없다. </p> 
+      </div> 
+     </div> 
+     <a name="J71:0" id="J71:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0071', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y007100" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="71:0:007100:80384465" /> <span class="bl"><label for="Y007100"> 제71조 </label> </span> 대통령이 궐위되거나 사고로 인하여 직무를 수행할 수 없을 때에는 국무총리, 법률이 정한 국무위원의 순서로 그 권한을 대행한다. </p> 
+      </div> 
+     </div> 
+     <a name="J72:0" id="J72:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0072', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y007200" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="72:0:007200:80384467" /> <span class="bl"><label for="Y007200"> 제72조 </label> </span> 대통령은 필요하다고 인정할 때에는 외교ㆍ국방ㆍ통일 기타 국가안위에 관한 중요정책을 국민투표에 붙일 수 있다. </p> 
+      </div> 
+     </div> 
+     <a name="J73:0" id="J73:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0073', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y007300" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="73:0:007300:80384469" /> <span class="bl"><label for="Y007300"> 제73조 </label> </span> 대통령은 조약을 체결ㆍ비준하고, 외교사절을 신임ㆍ접수 또는 파견하며, 선전포고와 강화를 한다. </p> 
+      </div> 
+     </div> 
+     <a name="J74:0" id="J74:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0074', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y007400" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="74:0:007400:80384471" /> <span class="bl"><label for="Y007400"> 제74조 </label> </span> ①대통령은 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1007024445','ALLJO','');" href="javascript:;">헌법</a>과 법률이 정하는 바에 의하여 국군을 통수한다. </p>
+       <p class="pty1_de2_1">②국군의 조직과 편성은 법률로 정한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J75:0" id="J75:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0075', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y007500" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="75:0:007500:80384473" /> <span class="bl"><label for="Y007500"> 제75조 </label> </span> 대통령은 법률에서 구체적으로 범위를 정하여 위임받은 사항과 법률을 집행하기 위하여 필요한 사항에 관하여 대통령령을 발할 수 있다. </p> 
+      </div> 
+     </div> 
+     <a name="J76:0" id="J76:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0076', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y007600" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="76:0:007600:80384475" /> <span class="bl"><label for="Y007600"> 제76조 </label> </span> ①대통령은 내우ㆍ외환ㆍ천재ㆍ지변 또는 중대한 재정ㆍ경제상의 위기에 있어서 국가의 안전보장 또는 공공의 안녕질서를 유지하기 위하여 긴급한 조치가 필요하고 국회의 집회를 기다릴 여유가 없을 때에 한하여 최소한으로 필요한 재정ㆍ경제상의 처분을 하거나 이에 관하여 법률의 효력을 가지는 명령을 발할 수 있다. </p>
+       <p class="pty1_de2_1">②대통령은 국가의 안위에 관계되는 중대한 교전상태에 있어서 국가를 보위하기 위하여 긴급한 조치가 필요하고 국회의 집회가 불가능한 때에 한하여 법률의 효력을 가지는 명령을 발할 수 있다. </p> 
+       <p class="pty1_de2_1">③대통령은 제1항과 제2항의 처분 또는 명령을 한 때에는 지체없이 국회에 보고하여 그 승인을 얻어야 한다. </p> 
+       <p class="pty1_de2_1">④제3항의 승인을 얻지 못한 때에는 그 처분 또는 명령은 그때부터 효력을 상실한다. 이 경우 그 명령에 의하여 개정 또는 폐지되었던 법률은 그 명령이 승인을 얻지 못한 때부터 당연히 효력을 회복한다. </p> 
+       <p class="pty1_de2_1">⑤대통령은 제3항과 제4항의 사유를 지체없이 공포하여야 한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J77:0" id="J77:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0077', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y007700" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="77:0:007700:80384477" /> <span class="bl"><label for="Y007700"> 제77조 </label> </span> ①대통령은 전시ㆍ사변 또는 이에 준하는 국가비상사태에 있어서 병력으로써 군사상의 필요에 응하거나 공공의 안녕질서를 유지할 필요가 있을 때에는 법률이 정하는 바에 의하여 계엄을 선포할 수 있다. </p>
+       <p class="pty1_de2_1">②계엄은 비상계엄과 경비계엄으로 한다. </p> 
+       <p class="pty1_de2_1">③비상계엄이 선포된 때에는 법률이 정하는 바에 의하여 영장제도, 언론ㆍ출판ㆍ집회ㆍ결사의 자유, 정부나 법원의 권한에 관하여 특별한 조치를 할 수 있다. </p> 
+       <p class="pty1_de2_1">④계엄을 선포한 때에는 대통령은 지체없이 국회에 통고하여야 한다. </p> 
+       <p class="pty1_de2_1">⑤국회가 재적의원 과반수의 찬성으로 계엄의 해제를 요구한 때에는 대통령은 이를 해제하여야 한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J78:0" id="J78:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0078', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y007800" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="78:0:007800:80384479" /> <span class="bl"><label for="Y007800"> 제78조 </label> </span> 대통령은 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1007024447','ALLJO','');" href="javascript:;">헌법</a>과 법률이 정하는 바에 의하여 공무원을 임면한다. </p> 
+      </div> 
+     </div> 
+     <a name="J79:0" id="J79:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0079', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y007900" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="79:0:007900:80384481" /> <span class="bl"><label for="Y007900"> 제79조 </label> </span> ①대통령은 법률이 정하는 바에 의하여 사면ㆍ감형 또는 복권을 명할 수 있다. </p>
+       <p class="pty1_de2_1">②일반사면을 명하려면 국회의 동의를 얻어야 한다. </p> 
+       <p class="pty1_de2_1">③사면ㆍ감형 및 복권에 관한 사항은 법률로 정한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J80:0" id="J80:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0080', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y008000" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="80:0:008000:80384483" /> <span class="bl"><label for="Y008000"> 제80조 </label> </span> 대통령은 법률이 정하는 바에 의하여 훈장 기타의 영전을 수여한다. </p> 
+      </div> 
+     </div> 
+     <a name="J81:0" id="J81:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0081', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y008100" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="81:0:008100:80384485" /> <span class="bl"><label for="Y008100"> 제81조 </label> </span> 대통령은 국회에 출석하여 발언하거나 서한으로 의견을 표시할 수 있다. </p> 
+      </div> 
+     </div> 
+     <a name="J82:0" id="J82:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0082', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y008200" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="82:0:008200:80384487" /> <span class="bl"><label for="Y008200"> 제82조 </label> </span> 대통령의 국법상 행위는 문서로써 하며, 이 문서에는 국무총리와 관계 국무위원이 부서한다. 군사에 관한 것도 또한 같다. </p> 
+      </div> 
+     </div> 
+     <a name="J83:0" id="J83:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0083', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y008300" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="83:0:008300:80384489" /> <span class="bl"><label for="Y008300"> 제83조 </label> </span> 대통령은 국무총리ㆍ국무위원ㆍ행정각부의 장 기타 법률이 정하는 공사의 직을 겸할 수 없다. </p> 
+      </div> 
+     </div> 
+     <a name="J84:0" id="J84:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0084', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y008400" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="84:0:008400:80384491" /> <span class="bl"><label for="Y008400"> 제84조 </label> </span> 대통령은 내란 또는 외환의 죄를 범한 경우를 제외하고는 재직 중 형사상의 소추를 받지 아니한다. </p> 
+      </div> 
+     </div> 
+     <a name="J85:0" id="J85:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0085', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y008500" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="85:0:008500:80384493" /> <span class="bl"><label for="Y008500"> 제85조 </label> </span> 전직대통령의 신분과 예우에 관하여는 법률로 정한다. </p> 
+      </div> 
+     </div> 
+     <a name="pjuk:80384495" id="pjuk:80384495"></a> 
+     <div class="pgroup" style="padding-bottom: 0px; margin-bottom: 5px;"> 
+      <p class="gtit" style="padding-top: 5px; margin-bottom: 0px;" data-joidfull="008600" data-joseq="80384495">         제2절 행정부 </p> 
+     </div> 
+     <a name="pjuk:80384497" id="pjuk:80384497"></a> 
+     <div class="pgroup" style="padding-bottom: 0px; margin-bottom: 5px;"> 
+      <p class="gtit" style="padding-top: 5px; margin-bottom: 0px;" data-joidfull="008600" data-joseq="80384497">         제1관 국무총리와 국무위원 </p> 
+     </div> 
+     <a name="J86:0" id="J86:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0086', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y008600" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="86:0:008600:80384499" /> <span class="bl"><label for="Y008600"> 제86조 </label> </span> ①국무총리는 국회의 동의를 얻어 대통령이 임명한다. </p>
+       <p class="pty1_de2_1">②국무총리는 대통령을 보좌하며, 행정에 관하여 대통령의 명을 받아 행정각부를 통할한다. </p> 
+       <p class="pty1_de2_1">③군인은 현역을 면한 후가 아니면 국무총리로 임명될 수 없다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J87:0" id="J87:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0087', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y008700" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="87:0:008700:80384501" /> <span class="bl"><label for="Y008700"> 제87조 </label> </span> ①국무위원은 국무총리의 제청으로 대통령이 임명한다. </p>
+       <p class="pty1_de2_1">②국무위원은 국정에 관하여 대통령을 보좌하며, 국무회의의 구성원으로서 국정을 심의한다. </p> 
+       <p class="pty1_de2_1">③국무총리는 국무위원의 해임을 대통령에게 건의할 수 있다. </p> 
+       <p class="pty1_de2_1">④군인은 현역을 면한 후가 아니면 국무위원으로 임명될 수 없다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="pjuk:80384503" id="pjuk:80384503"></a> 
+     <div class="pgroup" style="padding-bottom: 0px; margin-bottom: 5px;"> 
+      <p class="gtit" style="padding-top: 5px; margin-bottom: 0px;" data-joidfull="008800" data-joseq="80384503">         제2관 국무회의 </p> 
+     </div> 
+     <a name="J88:0" id="J88:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0088', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y008800" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="88:0:008800:80384505" /> <span class="bl"><label for="Y008800"> 제88조 </label> </span> ①국무회의는 정부의 권한에 속하는 중요한 정책을 심의한다. </p>
+       <p class="pty1_de2_1">②국무회의는 대통령ㆍ국무총리와 15인 이상 30인 이하의 국무위원으로 구성한다. </p> 
+       <p class="pty1_de2_1">③대통령은 국무회의의 의장이 되고, 국무총리는 부의장이 된다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J89:0" id="J89:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0089', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y008900" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="89:0:008900:80384507" /> <span class="bl"><label for="Y008900"> 제89조 </label> </span> 다음 사항은 국무회의의 심의를 거쳐야 한다. </p>
+       <p class="pty1_de2_1"> </p> 
+       <p class="pty1_de2h">1. 국정의 기본계획과 정부의 일반정책 </p> 
+       <p class="pty1_de2h">2. 선전ㆍ강화 기타 중요한 대외정책 </p> 
+       <p class="pty1_de2h">3. 헌법개정안ㆍ국민투표안ㆍ조약안ㆍ법률안 및 대통령령안 </p> 
+       <p class="pty1_de2h">4. 예산안ㆍ결산ㆍ국유재산처분의 기본계획ㆍ국가의 부담이 될 계약 기타 재정에 관한 중요사항 </p> 
+       <p class="pty1_de2h">5. 대통령의 긴급명령ㆍ긴급재정경제처분 및 명령 또는 계엄과 그 해제 </p> 
+       <p class="pty1_de2h">6. 군사에 관한 중요사항 </p> 
+       <p class="pty1_de2h">7. 국회의 임시회 집회의 요구 </p> 
+       <p class="pty1_de2h">8. 영전수여 </p> 
+       <p class="pty1_de2h">9. 사면ㆍ감형과 복권 </p> 
+       <p class="pty1_de2h">10. 행정각부간의 권한의 획정 </p> 
+       <p class="pty1_de2h">11. 정부 안의 권한의 위임 또는 배정에 관한 기본계획 </p> 
+       <p class="pty1_de2h">12. 국정처리상황의 평가ㆍ분석 </p> 
+       <p class="pty1_de2h">13. 행정각부의 중요한 정책의 수립과 조정 </p> 
+       <p class="pty1_de2h">14. 정당해산의 제소 </p> 
+       <p class="pty1_de2h">15. 정부에 제출 또는 회부된 정부의 정책에 관계되는 청원의 심사 </p> 
+       <p class="pty1_de2h">16. 검찰총장ㆍ합동참모의장ㆍ각군참모총장ㆍ국립대학교총장ㆍ대사 기타 법률이 정한 공무원과 국영기업체관리자의 임명 </p> 
+       <p class="pty1_de2h">17. 기타 대통령ㆍ국무총리 또는 국무위원이 제출한 사항 </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J90:0" id="J90:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0090', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y009000" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="90:0:009000:80384509" /> <span class="bl"><label for="Y009000"> 제90조 </label> </span> ①국정의 중요한 사항에 관한 대통령의 자문에 응하기 위하여 국가원로로 구성되는 국가원로자문회의를 둘 수 있다. </p>
+       <p class="pty1_de2_1">②국가원로자문회의의 의장은 직전대통령이 된다. 다만, 직전대통령이 없을 때에는 대통령이 지명한다. </p> 
+       <p class="pty1_de2_1">③국가원로자문회의의 조직ㆍ직무범위 기타 필요한 사항은 법률로 정한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J91:0" id="J91:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0091', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y009100" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="91:0:009100:80384511" /> <span class="bl"><label for="Y009100"> 제91조 </label> </span> ①국가안전보장에 관련되는 대외정책ㆍ군사정책과 국내정책의 수립에 관하여 국무회의의 심의에 앞서 대통령의 자문에 응하기 위하여 국가안전보장회의를 둔다. </p>
+       <p class="pty1_de2_1">②국가안전보장회의는 대통령이 주재한다. </p> 
+       <p class="pty1_de2_1">③국가안전보장회의의 조직ㆍ직무범위 기타 필요한 사항은 법률로 정한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J92:0" id="J92:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0092', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y009200" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="92:0:009200:80384513" /> <span class="bl"><label for="Y009200"> 제92조 </label> </span> ①평화통일정책의 수립에 관한 대통령의 자문에 응하기 위하여 민주평화통일자문회의를 둘 수 있다. </p>
+       <p class="pty1_de2_1">②민주평화통일자문회의의 조직ㆍ직무범위 기타 필요한 사항은 법률로 정한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J93:0" id="J93:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0093', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y009300" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="93:0:009300:80384515" /> <span class="bl"><label for="Y009300"> 제93조 </label> </span> ①국민경제의 발전을 위한 중요정책의 수립에 관하여 대통령의 자문에 응하기 위하여 국민경제자문회의를 둘 수 있다. </p>
+       <p class="pty1_de2_1">②국민경제자문회의의 조직ㆍ직무범위 기타 필요한 사항은 법률로 정한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="pjuk:80384517" id="pjuk:80384517"></a> 
+     <div class="pgroup" style="padding-bottom: 0px; margin-bottom: 5px;"> 
+      <p class="gtit" style="padding-top: 5px; margin-bottom: 0px;" data-joidfull="009400" data-joseq="80384517">         제3관 행정각부 </p> 
+     </div> 
+     <a name="J94:0" id="J94:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0094', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y009400" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="94:0:009400:80384519" /> <span class="bl"><label for="Y009400"> 제94조 </label> </span> 행정각부의 장은 국무위원 중에서 국무총리의 제청으로 대통령이 임명한다. </p> 
+      </div> 
+     </div> 
+     <a name="J95:0" id="J95:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0095', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y009500" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="95:0:009500:80384521" /> <span class="bl"><label for="Y009500"> 제95조 </label> </span> 국무총리 또는 행정각부의 장은 소관사무에 관하여 법률이나 대통령령의 위임 또는 직권으로 총리령 또는 부령을 발할 수 있다. </p> 
+      </div> 
+     </div> 
+     <a name="J96:0" id="J96:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0096', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y009600" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="96:0:009600:80384523" /> <span class="bl"><label for="Y009600"> 제96조 </label> </span> 행정각부의 설치ㆍ조직과 직무범위는 법률로 정한다. </p> 
+      </div> 
+     </div> 
+     <a name="pjuk:80384525" id="pjuk:80384525"></a> 
+     <div class="pgroup" style="padding-bottom: 0px; margin-bottom: 5px;"> 
+      <p class="gtit" style="padding-top: 5px; margin-bottom: 0px;" data-joidfull="009700" data-joseq="80384525">         제4관 감사원 </p> 
+     </div> 
+     <a name="J97:0" id="J97:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0097', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y009700" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="97:0:009700:80384527" /> <span class="bl"><label for="Y009700"> 제97조 </label> </span> 국가의 세입ㆍ세출의 결산, 국가 및 법률이 정한 단체의 회계검사와 행정기관 및 공무원의 직무에 관한 감찰을 하기 위하여 대통령 소속하에 감사원을 둔다. </p> 
+      </div> 
+     </div> 
+     <a name="J98:0" id="J98:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0098', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y009800" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="98:0:009800:80384529" /> <span class="bl"><label for="Y009800"> 제98조 </label> </span> ①감사원은 원장을 포함한 5인 이상 11인 이하의 감사위원으로 구성한다. </p>
+       <p class="pty1_de2_1">②원장은 국회의 동의를 얻어 대통령이 임명하고, 그 임기는 4년으로 하며, 1차에 한하여 중임할 수 있다. </p> 
+       <p class="pty1_de2_1">③감사위원은 원장의 제청으로 대통령이 임명하고, 그 임기는 4년으로 하며, 1차에 한하여 중임할 수 있다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J99:0" id="J99:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0099', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y009900" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="99:0:009900:80384531" /> <span class="bl"><label for="Y009900"> 제99조 </label> </span> 감사원은 세입ㆍ세출의 결산을 매년 검사하여 대통령과 차년도국회에 그 결과를 보고하여야 한다. </p> 
+      </div> 
+     </div> 
+     <a name="J100:0" id="J100:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0100', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y010000" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="100:0:010000:80384533" /> <span class="bl"><label for="Y010000"> 제100조 </label> </span> 감사원의 조직ㆍ직무범위ㆍ감사위원의 자격ㆍ감사대상공무원의 범위 기타 필요한 사항은 법률로 정한다. </p> 
+      </div> 
+     </div> 
+     <a name="pjuk:80384535" id="pjuk:80384535"></a> 
+     <div class="pgroup" style="padding-bottom: 0px; margin-bottom: 5px;"> 
+      <p class="gtit" style="padding-top: 5px; margin-bottom: 0px;" data-joidfull="010100" data-joseq="80384535">         제5장 법원 </p> 
+     </div> 
+     <a name="J101:0" id="J101:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0101', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y010100" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="101:0:010100:80384537" /> <span class="bl"><label for="Y010100"> 제101조 </label> </span> ①사법권은 법관으로 구성된 법원에 속한다. </p>
+       <p class="pty1_de2_1">②법원은 최고법원인 대법원과 각급법원으로 조직된다. </p> 
+       <p class="pty1_de2_1">③법관의 자격은 법률로 정한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J102:0" id="J102:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0102', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y010200" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="102:0:010200:80384539" /> <span class="bl"><label for="Y010200"> 제102조 </label> </span> ①대법원에 부를 둘 수 있다. </p>
+       <p class="pty1_de2_1">②대법원에 대법관을 둔다. 다만, 법률이 정하는 바에 의하여 대법관이 아닌 법관을 둘 수 있다. </p> 
+       <p class="pty1_de2_1">③대법원과 각급법원의 조직은 법률로 정한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J103:0" id="J103:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0103', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y010300" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="103:0:010300:80384541" /> <span class="bl"><label for="Y010300"> 제103조 </label> </span> 법관은 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1007024449','ALLJO','');" href="javascript:;">헌법</a>과 법률에 의하여 그 양심에 따라 독립하여 심판한다. </p> 
+      </div> 
+     </div> 
+     <a name="J104:0" id="J104:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0104', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y010400" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="104:0:010400:80384543" /> <span class="bl"><label for="Y010400"> 제104조 </label> </span> ①대법원장은 국회의 동의를 얻어 대통령이 임명한다. </p>
+       <p class="pty1_de2_1">②대법관은 대법원장의 제청으로 국회의 동의를 얻어 대통령이 임명한다. </p> 
+       <p class="pty1_de2_1">③대법원장과 대법관이 아닌 법관은 대법관회의의 동의를 얻어 대법원장이 임명한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J105:0" id="J105:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0105', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y010500" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="105:0:010500:80384545" /> <span class="bl"><label for="Y010500"> 제105조 </label> </span> ①대법원장의 임기는 6년으로 하며, 중임할 수 없다. </p>
+       <p class="pty1_de2_1">②대법관의 임기는 6년으로 하며, 법률이 정하는 바에 의하여 연임할 수 있다. </p> 
+       <p class="pty1_de2_1">③대법원장과 대법관이 아닌 법관의 임기는 10년으로 하며, 법률이 정하는 바에 의하여 연임할 수 있다. </p> 
+       <p class="pty1_de2_1">④법관의 정년은 법률로 정한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J106:0" id="J106:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0106', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y010600" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="106:0:010600:80384547" /> <span class="bl"><label for="Y010600"> 제106조 </label> </span> ①법관은 탄핵 또는 금고 이상의 형의 선고에 의하지 아니하고는 파면되지 아니하며, 징계처분에 의하지 아니하고는 정직ㆍ감봉 기타 불리한 처분을 받지 아니한다. </p>
+       <p class="pty1_de2_1">②법관이 중대한 심신상의 장해로 직무를 수행할 수 없을 때에는 법률이 정하는 바에 의하여 퇴직하게 할 수 있다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J107:0" id="J107:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0107', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y010700" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="107:0:010700:80384549" /> <span class="bl"><label for="Y010700"> 제107조 </label> </span> ①법률이 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1007024453','ALLJO','');" href="javascript:;">헌법</a>에 위반되는 여부가 재판의 전제가 된 경우에는 법원은 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1007024453','ALLJO','');" href="javascript:;">헌법</a>재판소에 제청하여 그 심판에 의하여 재판한다. </p>
+       <p class="pty1_de2_1">②명령ㆍ규칙 또는 처분이 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1007024451','ALLJO','');" href="javascript:;">헌법</a>이나 법률에 위반되는 여부가 재판의 전제가 된 경우에는 대법원은 이를 최종적으로 심사할 권한을 가진다. </p> 
+       <p class="pty1_de2_1">③재판의 전심절차로서 행정심판을 할 수 있다. 행정심판의 절차는 법률로 정하되, 사법절차가 준용되어야 한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J108:0" id="J108:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0108', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y010800" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="108:0:010800:80384551" /> <span class="bl"><label for="Y010800"> 제108조 </label> </span> 대법원은 법률에 저촉되지 아니하는 범위 안에서 소송에 관한 절차, 법원의 내부규율과 사무처리에 관한 규칙을 제정할 수 있다. </p> 
+      </div> 
+     </div> 
+     <a name="J109:0" id="J109:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0109', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y010900" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="109:0:010900:80384553" /> <span class="bl"><label for="Y010900"> 제109조 </label> </span> 재판의 심리와 판결은 공개한다. 다만, 심리는 국가의 안전보장 또는 안녕질서를 방해하거나 선량한 풍속을 해할 염려가 있을 때에는 법원의 결정으로 공개하지 아니할 수 있다. </p> 
+      </div> 
+     </div> 
+     <a name="J110:0" id="J110:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0110', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y011000" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="110:0:011000:80384555" /> <span class="bl"><label for="Y011000"> 제110조 </label> </span> ①군사재판을 관할하기 위하여 특별법원으로서 군사법원을 둘 수 있다. </p>
+       <p class="pty1_de2_1">②군사법원의 상고심은 대법원에서 관할한다. </p> 
+       <p class="pty1_de2_1">③군사법원의 조직ㆍ권한 및 재판관의 자격은 법률로 정한다. </p> 
+       <p class="pty1_de2_1">④비상계엄하의 군사재판은 군인ㆍ군무원의 범죄나 군사에 관한 간첩죄의 경우와 초병ㆍ초소ㆍ유독음식물공급ㆍ포로에 관한 죄 중 법률이 정한 경우에 한하여 단심으로 할 수 있다. 다만, 사형을 선고한 경우에는 그러하지 아니하다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="pjuk:80384557" id="pjuk:80384557"></a> 
+     <div class="pgroup" style="padding-bottom: 0px; margin-bottom: 5px;"> 
+      <p class="gtit" style="padding-top: 5px; margin-bottom: 0px;" data-joidfull="011100" data-joseq="80384557">         제6장 헌법재판소 </p> 
+     </div> 
+     <a name="J111:0" id="J111:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0111', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y011100" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="111:0:011100:80384559" /> <span class="bl"><label for="Y011100"> 제111조 </label> </span> ①헌법재판소는 다음 사항을 관장한다. </p>
+       <p class="pty1_de2h">1. 법원의 제청에 의한 법률의 위헌여부 심판 </p> 
+       <p class="pty1_de2h">2. 탄핵의 심판 </p> 
+       <p class="pty1_de2h">3. 정당의 해산 심판 </p> 
+       <p class="pty1_de2h">4. 국가기관 상호간, 국가기관과 지방자치단체간 및 지방자치단체 상호간의 권한쟁의에 관한 심판 </p> 
+       <p class="pty1_de2h">5. 법률이 정하는 헌법소원에 관한 심판 </p> 
+       <p class="pty1_de2_1">②헌법재판소는 법관의 자격을 가진 9인의 재판관으로 구성하며, 재판관은 대통령이 임명한다. </p> 
+       <p class="pty1_de2_1">③제2항의 재판관중 3인은 국회에서 선출하는 자를, 3인은 대법원장이 지명하는 자를 임명한다. </p> 
+       <p class="pty1_de2_1">④헌법재판소의 장은 국회의 동의를 얻어 재판관 중에서 대통령이 임명한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J112:0" id="J112:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0112', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y011200" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="112:0:011200:80384561" /> <span class="bl"><label for="Y011200"> 제112조 </label> </span> ①헌법재판소 재판관의 임기는 6년으로 하며, 법률이 정하는 바에 의하여 연임할 수 있다. </p>
+       <p class="pty1_de2_1">②헌법재판소 재판관은 정당에 가입하거나 정치에 관여할 수 없다. </p> 
+       <p class="pty1_de2_1">③헌법재판소 재판관은 탄핵 또는 금고 이상의 형의 선고에 의하지 아니하고는 파면되지 아니한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J113:0" id="J113:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0113', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y011300" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="113:0:011300:80384563" /> <span class="bl"><label for="Y011300"> 제113조 </label> </span> ①헌법재판소에서 법률의 위헌결정, 탄핵의 결정, 정당해산의 결정 또는 헌법소원에 관한 인용결정을 할 때에는 재판관 6인 이상의 찬성이 있어야 한다. </p>
+       <p class="pty1_de2_1">②헌법재판소는 법률에 저촉되지 아니하는 범위 안에서 심판에 관한 절차, 내부규율과 사무처리에 관한 규칙을 제정할 수 있다. </p> 
+       <p class="pty1_de2_1">③헌법재판소의 조직과 운영 기타 필요한 사항은 법률로 정한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="pjuk:80384565" id="pjuk:80384565"></a> 
+     <div class="pgroup" style="padding-bottom: 0px; margin-bottom: 5px;"> 
+      <p class="gtit" style="padding-top: 5px; margin-bottom: 0px;" data-joidfull="011400" data-joseq="80384565">         제7장 선거관리 </p> 
+     </div> 
+     <a name="J114:0" id="J114:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0114', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y011400" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="114:0:011400:80384567" /> <span class="bl"><label for="Y011400"> 제114조 </label> </span> ①선거와 국민투표의 공정한 관리 및 정당에 관한 사무를 처리하기 위하여 선거관리위원회를 둔다. </p>
+       <p class="pty1_de2_1">②중앙선거관리위원회는 대통령이 임명하는 3인, 국회에서 선출하는 3인과 대법원장이 지명하는 3인의 위원으로 구성한다. 위원장은 위원 중에서 호선한다. </p> 
+       <p class="pty1_de2_1">③위원의 임기는 6년으로 한다. </p> 
+       <p class="pty1_de2_1">④위원은 정당에 가입하거나 정치에 관여할 수 없다. </p> 
+       <p class="pty1_de2_1">⑤위원은 탄핵 또는 금고 이상의 형의 선고에 의하지 아니하고는 파면되지 아니한다. </p> 
+       <p class="pty1_de2_1">⑥중앙선거관리위원회는 법령의 범위 안에서 선거관리ㆍ국민투표관리 또는 정당사무에 관한 규칙을 제정할 수 있으며, 법률에 저촉되지 아니하는 범위 안에서 내부규율에 관한 규칙을 제정할 수 있다. </p> 
+       <p class="pty1_de2_1">⑦각급 선거관리위원회의 조직ㆍ직무범위 기타 필요한 사항은 법률로 정한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J115:0" id="J115:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0115', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y011500" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="115:0:011500:80384569" /> <span class="bl"><label for="Y011500"> 제115조 </label> </span> ①각급 선거관리위원회는 선거인명부의 작성 등 선거사무와 국민투표사무에 관하여 관계 행정기관에 필요한 지시를 할 수 있다. </p>
+       <p class="pty1_de2_1">②제1항의 지시를 받은 당해 행정기관은 이에 응하여야 한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J116:0" id="J116:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0116', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y011600" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="116:0:011600:80384571" /> <span class="bl"><label for="Y011600"> 제116조 </label> </span> ①선거운동은 각급 선거관리위원회의 관리하에 법률이 정하는 범위 안에서 하되, 균등한 기회가 보장되어야 한다. </p>
+       <p class="pty1_de2_1">②선거에 관한 경비는 법률이 정하는 경우를 제외하고는 정당 또는 후보자에게 부담시킬 수 없다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="pjuk:80384573" id="pjuk:80384573"></a> 
+     <div class="pgroup" style="padding-bottom: 0px; margin-bottom: 5px;"> 
+      <p class="gtit" style="padding-top: 5px; margin-bottom: 0px;" data-joidfull="011700" data-joseq="80384573">         제8장 지방자치 </p> 
+     </div> 
+     <a name="J117:0" id="J117:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0117', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y011700" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="117:0:011700:80384575" /> <span class="bl"><label for="Y011700"> 제117조 </label> </span> ①지방자치단체는 주민의 복리에 관한 사무를 처리하고 재산을 관리하며, 법령의 범위 안에서 자치에 관한 규정을 제정할 수 있다. </p>
+       <p class="pty1_de2_1">②지방자치단체의 종류는 법률로 정한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J118:0" id="J118:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0118', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y011800" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="118:0:011800:80384577" /> <span class="bl"><label for="Y011800"> 제118조 </label> </span> ①지방자치단체에 의회를 둔다. </p>
+       <p class="pty1_de2_1">②지방의회의 조직ㆍ권한ㆍ의원선거와 지방자치단체의 장의 선임방법 기타 지방자치단체의 조직과 운영에 관한 사항은 법률로 정한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="pjuk:80384579" id="pjuk:80384579"></a> 
+     <div class="pgroup" style="padding-bottom: 0px; margin-bottom: 5px;"> 
+      <p class="gtit" style="padding-top: 5px; margin-bottom: 0px;" data-joidfull="011900" data-joseq="80384579">         제9장 경제 </p> 
+     </div> 
+     <a name="J119:0" id="J119:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0119', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y011900" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="119:0:011900:80384581" /> <span class="bl"><label for="Y011900"> 제119조 </label> </span> ①대한민국의 경제질서는 개인과 기업의 경제상의 자유와 창의를 존중함을 기본으로 한다. </p>
+       <p class="pty1_de2_1">②국가는 균형있는 국민경제의 성장 및 안정과 적정한 소득의 분배를 유지하고, 시장의 지배와 경제력의 남용을 방지하며, 경제주체간의 조화를 통한 경제의 민주화를 위하여 경제에 관한 규제와 조정을 할 수 있다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J120:0" id="J120:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0120', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y012000" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="120:0:012000:80384583" /> <span class="bl"><label for="Y012000"> 제120조 </label> </span> ①광물 기타 중요한 지하자원ㆍ수산자원ㆍ수력과 경제상 이용할 수 있는 자연력은 법률이 정하는 바에 의하여 일정한 기간 그 채취ㆍ개발 또는 이용을 특허할 수 있다. </p>
+       <p class="pty1_de2_1">②국토와 자원은 국가의 보호를 받으며, 국가는 그 균형있는 개발과 이용을 위하여 필요한 계획을 수립한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J121:0" id="J121:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0121', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y012100" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="121:0:012100:80384585" /> <span class="bl"><label for="Y012100"> 제121조 </label> </span> ①국가는 농지에 관하여 경자유전의 원칙이 달성될 수 있도록 노력하여야 하며, 농지의 소작제도는 금지된다. </p>
+       <p class="pty1_de2_1">②농업생산성의 제고와 농지의 합리적인 이용을 위하거나 불가피한 사정으로 발생하는 농지의 임대차와 위탁경영은 법률이 정하는 바에 의하여 인정된다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J122:0" id="J122:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0122', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y012200" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="122:0:012200:80384587" /> <span class="bl"><label for="Y012200"> 제122조 </label> </span> 국가는 국민 모두의 생산 및 생활의 기반이 되는 국토의 효율적이고 균형있는 이용ㆍ개발과 보전을 위하여 법률이 정하는 바에 의하여 그에 관한 필요한 제한과 의무를 과할 수 있다. </p> 
+      </div> 
+     </div> 
+     <a name="J123:0" id="J123:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0123', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y012300" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="123:0:012300:80384589" /> <span class="bl"><label for="Y012300"> 제123조 </label> </span> ①국가는 농업 및 어업을 보호ㆍ육성하기 위하여 농ㆍ어촌종합개발과 그 지원등 필요한 계획을 수립ㆍ시행하여야 한다. </p>
+       <p class="pty1_de2_1">②국가는 지역간의 균형있는 발전을 위하여 지역경제를 육성할 의무를 진다. </p> 
+       <p class="pty1_de2_1">③국가는 중소기업을 보호ㆍ육성하여야 한다. </p> 
+       <p class="pty1_de2_1">④국가는 농수산물의 수급균형과 유통구조의 개선에 노력하여 가격안정을 도모함으로써 농ㆍ어민의 이익을 보호한다. </p> 
+       <p class="pty1_de2_1">⑤국가는 농ㆍ어민과 중소기업의 자조조직을 육성하여야 하며, 그 자율적 활동과 발전을 보장한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J124:0" id="J124:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0124', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y012400" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="124:0:012400:80384591" /> <span class="bl"><label for="Y012400"> 제124조 </label> </span> 국가는 건전한 소비행위를 계도하고 생산품의 품질향상을 촉구하기 위한 소비자보호운동을 법률이 정하는 바에 의하여 보장한다. </p> 
+      </div> 
+     </div> 
+     <a name="J125:0" id="J125:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0125', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y012500" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="125:0:012500:80384593" /> <span class="bl"><label for="Y012500"> 제125조 </label> </span> 국가는 대외무역을 육성하며, 이를 규제ㆍ조정할 수 있다. </p> 
+      </div> 
+     </div> 
+     <a name="J126:0" id="J126:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0126', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y012600" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="126:0:012600:80384595" /> <span class="bl"><label for="Y012600"> 제126조 </label> </span> 국방상 또는 국민경제상 긴절한 필요로 인하여 법률이 정하는 경우를 제외하고는, 사영기업을 국유 또는 공유로 이전하거나 그 경영을 통제 또는 관리할 수 없다. </p> 
+      </div> 
+     </div> 
+     <a name="J127:0" id="J127:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0127', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y012700" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="127:0:012700:80384597" /> <span class="bl"><label for="Y012700"> 제127조 </label> </span> ①국가는 과학기술의 혁신과 정보 및 인력의 개발을 통하여 국민경제의 발전에 노력하여야 한다. </p>
+       <p class="pty1_de2_1">②국가는 국가표준제도를 확립한다. </p> 
+       <p class="pty1_de2_1">③대통령은 제1항의 목적을 달성하기 위하여 필요한 자문기구를 둘 수 있다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="pjuk:80384599" id="pjuk:80384599"></a> 
+     <div class="pgroup" style="padding-bottom: 0px; margin-bottom: 5px;"> 
+      <p class="gtit" style="padding-top: 5px; margin-bottom: 0px;" data-joidfull="012800" data-joseq="80384599">         제10장 헌법개정 </p> 
+     </div> 
+     <a name="J128:0" id="J128:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0128', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y012800" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="128:0:012800:80384601" /> <span class="bl"><label for="Y012800"> 제128조 </label> </span> ①헌법개정은 국회재적의원 과반수 또는 대통령의 발의로 제안된다. </p>
+       <p class="pty1_de2_1">②대통령의 임기연장 또는 중임변경을 위한 헌법개정은 그 헌법개정 제안 당시의 대통령에 대하여는 효력이 없다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J129:0" id="J129:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0129', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y012900" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="129:0:012900:80384603" /> <span class="bl"><label for="Y012900"> 제129조 </label> </span> 제안된 헌법개정안은 대통령이 20일 이상의 기간 이를 공고하여야 한다. </p> 
+      </div> 
+     </div> 
+     <a name="J130:0" id="J130:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('61603', '0130', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y013000" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="130:0:013000:80384605" /> <span class="bl"><label for="Y013000"> 제130조 </label> </span> ①국회는 헌법개정안이 공고된 날로부터 60일 이내에 의결하여야 하며, 국회의 의결은 재적의원 3분의 2 이상의 찬성을 얻어야 한다. </p>
+       <p class="pty1_de2_1">②헌법개정안은 국회가 의결한 후 30일 이내에 국민투표에 붙여 국회의원선거권자 과반수의 투표와 투표자 과반수의 찬성을 얻어야 한다. </p> 
+       <p class="pty1_de2_1">③헌법개정안이 제2항의 찬성을 얻은 때에는 헌법개정은 확정되며, 대통령은 즉시 이를 공포하여야 한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <!-- 조문정보 --> 
+     <!-- 부칙 영역 끝 --> 
+     <br /> 
+     <div id="arDivArea"> 
+      <a name="arArea"></a> 
+      <a name="J9380245" id="J9380245"></a> 
+      <div class="pgroup"> 
+       <p class="pty3" style="margin-bottom: -1px;"> <a class="nun" onclick="arView('ar9380245','<헌법 제10호, 1987. 10. 29.>'); return false;" href="#AJAX"> <img id="ar9380245btn" style="vertical-align: middle;" alt="부칙 <헌법 제10호, 1987. 10. 29.>조문목록 접기" src="/LSW/assets/images/viewer/brn-fold.svg" /> </a> <input name="arInf" id="chk9380245" style="vertical-align: middle;" type="checkbox" alt="부칙 <헌법 제10호, 1987. 10. 29.>체크박스 " value="9380245" /> <a class="nun" onclick="arView('ar9380245','<헌법 제10호, 1987. 10. 29.>'); return false;" href="#AJAX"> <label for="chk9380245"> <span class="bl"> 부      칙</span> </label> <span class="sfon">&lt;헌법 제10호, 1987. 10. 29.&gt;</span> </a> <a class="nun" onclick="arView('ar9380245','<헌법 제10호, 1987. 10. 29.>');return false;" href="#AJAX"> <img id="ar9380245MrBtn" style="vertical-align: middle;" alt="부칙 <헌법 제10호, 1987. 10. 29.>보기" src="/LSW/images/button/btn_more_bu.gif" /> </a> </p> 
+       <p class="pty3_dep1"><span class="bl">제1조</span> 이 헌법은 1988년 2월 25일부터 시행한다. 다만, 이 헌법을 시행하기 위하여 필요한 법률의 제정ㆍ개정과 이 헌법에 의한 대통령 및 국회의원의 선거 기타 이 헌법시행에 관한 준비는 이 헌법시행 전에 할 수 있다.</p>
+       <div id="ar9380245">
+        <p class="pty3_dep1"><span class="bl">제2조</span> ①이 헌법에 의한 최초의 대통령선거는 이 헌법시행일 40일 전까지 실시한다.</p>
+        <p class="pty3_dep2"> ②이 헌법에 의한 최초의 대통령의 임기는 이 헌법시행일로부터 개시한다.</p>
+        <p class="pty3_dep1"><span class="bl">제3조</span> ①이 헌법에 의한 최초의 국회의원선거는 이 헌법공포일로부터 6월 이내에 실시하며, 이 헌법에 의하여 선출된 최초의 국회의원의 임기는 국회의원선거후 이 헌법에 의한 국회의 최초의 집회일로부터 개시한다.</p>
+        <p class="pty3_dep2"> ②이 헌법공포 당시의 국회의원의 임기는 제1항에 의한 국회의 최초의 집회일 전일까지로 한다.</p>
+        <p class="pty3_dep1"><span class="bl">제4조</span> ①이 헌법시행 당시의 공무원과 정부가 임명한 기업체의 임원은 이 헌법에 의하여 임명된 것으로 본다. 다만, 이 헌법에 의하여 선임방법이나 임명권자가 변경된 공무원과 대법원장 및 감사원장은 이 헌법에 의하여 후임자가 선임될 때까지 그 직무를 행하며, 이 경우 전임자인 공무원의 임기는 후임자가 선임되는 전일까지로 한다.</p>
+        <p class="pty3_dep2"> ②이 헌법시행 당시의 대법원장과 대법원판사가 아닌 법관은 제1항 단서의 규정에 불구하고 이 헌법에 의하여 임명된 것으로 본다.</p>
+        <p class="pty3_dep2"> ③이 헌법 중 공무원의 임기 또는 중임제한에 관한 규정은 이 헌법에 의하여 그 공무원이 최초로 선출 또는 임명된 때로부터 적용한다.</p>
+        <p class="pty3_dep1"><span class="bl">제5조</span> 이 헌법시행 당시의 법령과 조약은 이 헌법에 위배되지 아니하는 한 그 효력을 지속한다.</p>
+        <p class="pty3_dep1"><span class="bl">제6조</span> 이 헌법시행 당시에 이 헌법에 의하여 새로 설치될 기관의 권한에 속하는 직무를 행하고 있는 기관은 이 헌법에 의하여 새로운 기관이 설치될 때까지 존속하며 그 직무를 행한다.</p>
+       </div> 
+      </div> 
+     </div> 
+     <!-- 부칙 영역 끝 --> 
+     <!-- 별표 서식 시작 --> 
+     <!-- 별표 서식 끝 --> 
+    </div> 
+   </div> 
+  </div> 
+ </body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "schema": "law-atlas.case.v1",
+  "prec_id": "123",
+  "case_no": "2022다123",
+  "court": "대법원",
+  "decided": "20230831",
+  "case_name": "판례 <script>&\"",
+  "ref_articles_text": "「시험에 관한 법률」 제2조제1항, 같은 법 시행령 제1조, 제99조",
+  "source_url": "https://www.law.go.kr",
+  "fetched_on": "2026-12-11",
+  "fetched_via": "법제처 MCP get_precedent"
+}

@@ -1,0 +1,443 @@
+{
+  "schema": 2,
+  "lean_file": "LawSlice/KR/Act_010513/Art_208.lean",
+  "namespace": "KR.Act_010513.Art_208",
+  "sources": [
+    {
+      "law_id": "010513",
+      "mst": "289411",
+      "ef_yd": "20261209",
+      "article": "208",
+      "block_sha256": "8bf6c9d5d26d01e615817bdada99c89ec5700f68e38a77a99ded187fa3a26bb6"
+    },
+    {
+      "law_id": "010817",
+      "mst": "292487",
+      "ef_yd": "20261209",
+      "article": "235",
+      "block_sha256": "cfdea15fdcfe67b3387adb323fc05ee078fa1dc03ca2c544b623c3dcf8f88d94"
+    }
+  ],
+  "slots": [
+    {
+      "node": "KR:act:010513:20261209#208-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_208.MemberRightsFacts",
+        "KR.Act_010513.Art_208.memberEqualRightsSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#208-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_208.EquitySecurityStatementFacts",
+        "KR.Act_010513.Art_208.equitySecurityStatementAndSignatureSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#208-2-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_208.EquitySecurityStatementFacts",
+        "KR.Act_010513.Art_208.equitySecurityStatementAndSignatureSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#208-2-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_208.EquitySecurityStatementFacts",
+        "KR.Act_010513.Art_208.equitySecurityStatementAndSignatureSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#208-2-3",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_208.EquitySecurityStatementFacts",
+        "KR.Act_010513.Art_208.equitySecurityStatementAndSignatureSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#208-2-4",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_208.EquitySecurityStatementFacts",
+        "KR.Act_010513.Art_208.memberNameItemStated"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#208-2-5",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_208.equitySecurityStatementAndSignatureSatisfied",
+        "KR.Act_010513.Art_208.decree235MattersStated"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#208-3",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_208.IncorporatedArticle196Facts",
+        "KR.Act_010513.Art_208.incorporatedArticle196Satisfied"
+      ],
+      "reason": "준용되는 제196조(제2항 제외)의 충족 여부를 용어를 바꿔 읽은 뒤 입력으로 받음. 제196조의 Lean 파일은 불러오지 않음."
+    },
+    {
+      "node": "KR:decree:010817:20261209#235-0",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_208.Decree235EquitySecurityStatementFacts",
+        "KR.Act_010513.Art_208.decree235MattersStated"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#235-0-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_208.Decree235EquitySecurityStatementFacts",
+        "KR.Act_010513.Art_208.decree235MattersStated"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#235-0-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_208.Decree235EquitySecurityStatementFacts",
+        "KR.Act_010513.Art_208.decree235MattersStated"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#235-0-3",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_208.Decree235EquitySecurityStatementFacts",
+        "KR.Act_010513.Art_208.decree235RedemptionConditionStated"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#235-0-4",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_208.Decree235EquitySecurityStatementFacts",
+        "KR.Act_010513.Art_208.decree235DurationStated"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#235-0-5",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_208.Decree235EquitySecurityStatementFacts",
+        "KR.Act_010513.Art_208.decree235MattersStated"
+      ],
+      "reason": ""
+    }
+  ],
+  "definitions": [
+    {
+      "lean_name": "KR.Act_010513.Art_208.MemberRightsFacts",
+      "nodes": [
+        "KR:act:010513:20261209#208-1"
+      ],
+      "quote": "① 투자유한회사의 사원은 출자금액의 반환 및 이익의 분배 등에 관하여 지분증권의 수에 따라 균등한 권리를 가진다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_208.memberEqualRightsSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#208-1"
+      ],
+      "quote": "① 투자유한회사의 사원은 출자금액의 반환 및 이익의 분배 등에 관하여 지분증권의 수에 따라 균등한 권리를 가진다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_208.Decree235EquitySecurityStatementFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#235-0",
+        "KR:decree:010817:20261209#235-0-1",
+        "KR:decree:010817:20261209#235-0-2",
+        "KR:decree:010817:20261209#235-0-3",
+        "KR:decree:010817:20261209#235-0-4",
+        "KR:decree:010817:20261209#235-0-5"
+      ],
+      "quote": "법 제208조제2항제5호에서 \"대통령령으로 정하는 사항\"이란 다음 각 호의 사항을 말한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_208.decree235RedemptionConditionStated",
+      "nodes": [
+        "KR:decree:010817:20261209#235-0-3"
+      ],
+      "quote": "3. 지분증권의 환매조건(환매를 청구할 수 없는 지분증권인 경우에는 환매를 청구할 수 없다는 뜻)"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_208.decree235DurationStated",
+      "nodes": [
+        "KR:decree:010817:20261209#235-0-4"
+      ],
+      "quote": "4. 존속기간을 정하는 경우에는 그 기간"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_208.decree235MattersStated",
+      "nodes": [
+        "KR:decree:010817:20261209#235-0",
+        "KR:decree:010817:20261209#235-0-1",
+        "KR:decree:010817:20261209#235-0-2",
+        "KR:decree:010817:20261209#235-0-3",
+        "KR:decree:010817:20261209#235-0-4",
+        "KR:decree:010817:20261209#235-0-5"
+      ],
+      "quote": "법 제208조제2항제5호에서 \"대통령령으로 정하는 사항\"이란 다음 각 호의 사항을 말한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_208.EquitySecurityStatementFacts",
+      "nodes": [
+        "KR:act:010513:20261209#208-2",
+        "KR:act:010513:20261209#208-2-1",
+        "KR:act:010513:20261209#208-2-2",
+        "KR:act:010513:20261209#208-2-3",
+        "KR:act:010513:20261209#208-2-4"
+      ],
+      "quote": "② 투자유한회사의 지분증권에는 다음 각 호의 사항을 기재하고, 제209조제1항에 따른 법인이사가 기명날인 또는 서명하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_208.memberNameItemStated",
+      "nodes": [
+        "KR:act:010513:20261209#208-2-4"
+      ],
+      "quote": "4. 사원의 성명(법인인 경우에는 상호)"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_208.equitySecurityStatementAndSignatureSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#208-2",
+        "KR:act:010513:20261209#208-2-1",
+        "KR:act:010513:20261209#208-2-2",
+        "KR:act:010513:20261209#208-2-3",
+        "KR:act:010513:20261209#208-2-4",
+        "KR:act:010513:20261209#208-2-5"
+      ],
+      "quote": "② 투자유한회사의 지분증권에는 다음 각 호의 사항을 기재하고, 제209조제1항에 따른 법인이사가 기명날인 또는 서명하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_208.IncorporatedArticle196Facts",
+      "nodes": [
+        "KR:act:010513:20261209#208-3"
+      ],
+      "quote": "③ 제196조(제2항은 제외한다)는 투자유한회사의 지분증권에 관하여 준용한다. 이 경우 \"투자회사\"는 각각 \"투자유한회사\"로, \"주식\"은 각각 \"지분증권\"으로, \"신주\"는 각각 \"새 지분증권\"으로, \"이사회\"는 각각 \"법인이사\"로, \"주주\"는 각각 \"사원\"으로, \"주금\"은 각각 \"지분증권 대금\"으로 본다. <개정 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_208.incorporatedArticle196Satisfied",
+      "nodes": [
+        "KR:act:010513:20261209#208-3"
+      ],
+      "quote": "③ 제196조(제2항은 제외한다)는 투자유한회사의 지분증권에 관하여 준용한다. 이 경우 \"투자회사\"는 각각 \"투자유한회사\"로, \"주식\"은 각각 \"지분증권\"으로, \"신주\"는 각각 \"새 지분증권\"으로, \"이사회\"는 각각 \"법인이사\"로, \"주주\"는 각각 \"사원\"으로, \"주금\"은 각각 \"지분증권 대금\"으로 본다. <개정 2013.5.28>"
+    }
+  ],
+  "assumptions": [
+    {
+      "lean_name": "KR.Act_010513.Art_208.memberEqualRightsSatisfied",
+      "node": "KR:act:010513:20261209#208-1",
+      "what": "「균등한 권리를 가진다」를 사원인 것을 계기로 둔 꼴로 옮기고, 지분증권의 수에 따른 균등 여부는 입력으로 받음."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_208.memberNameItemStated",
+      "node": "KR:act:010513:20261209#208-2-4",
+      "what": "「(법인인 경우에는 상호)」를 사원이 법인이면 성명 대신 상호를 기재하는 것으로 읽음."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_208.decree235RedemptionConditionStated",
+      "node": "KR:decree:010817:20261209#235-0-3",
+      "what": "괄호 구절을 환매를 청구할 수 없는 지분증권이면 환매조건 자리에 환매를 청구할 수 없다는 뜻을 기재하는 것으로 읽음."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_208.decree235MattersStated",
+      "node": "KR:decree:010817:20261209#235-0",
+      "what": "기재사항이 모두 기재됐는지 보는 요건 함수라 각 호를 &&로 묶음. 법 제208조제2항제5호를 통해 equitySecurityStatementAndSignatureSatisfied가 부름."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_208.equitySecurityStatementAndSignatureSatisfied",
+      "node": "KR:act:010513:20261209#208-2",
+      "what": "투자유한회사의 지분증권인 것을 계기로 두고 제1호부터 제5호까지의 기재와 법인이사의 기명날인 또는 서명을 의무로 봄."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_208.incorporatedArticle196Satisfied",
+      "node": "KR:act:010513:20261209#208-3",
+      "what": "준용되는 각 항이 걸리지 않는 경우 충족 칸은 참으로 넣음."
+    }
+  ],
+  "numbers_not_from_text": [],
+  "review_queue": [],
+  "field_spans": [
+    {
+      "field": "MemberRightsFacts.memberOfInvestmentLlc",
+      "node": "KR:act:010513:20261209#208-1",
+      "span": "투자유한회사의 사원"
+    },
+    {
+      "field": "MemberRightsFacts.rightsEqualAccordingToNumberOfEquitySecuritiesForReturnOfContributionAmountAndProfitDistributionEtc",
+      "node": "KR:act:010513:20261209#208-1",
+      "span": "출자금액의 반환 및 이익의 분배 등에 관하여 지분증권의 수에 따라 균등한 권리를 가진다"
+    },
+    {
+      "field": "Decree235EquitySecurityStatementFacts.symbolAndNumberStated",
+      "node": "KR:decree:010817:20261209#235-0-1",
+      "span": "기호 및 번호"
+    },
+    {
+      "field": "Decree235EquitySecurityStatementFacts.symbolAndNumberStated",
+      "node": "KR:decree:010817:20261209#235-0",
+      "span": "법 제208조제2항제5호에서 \"대통령령으로 정하는 사항\"이란 다음 각 호의 사항을 말한다"
+    },
+    {
+      "field": "Decree235EquitySecurityStatementFacts.timeOfDistributionOfProfitsEtcStated",
+      "node": "KR:decree:010817:20261209#235-0-2",
+      "span": "이익 등의 분배의 시기"
+    },
+    {
+      "field": "Decree235EquitySecurityStatementFacts.timeOfDistributionOfProfitsEtcStated",
+      "node": "KR:decree:010817:20261209#235-0",
+      "span": "법 제208조제2항제5호에서 \"대통령령으로 정하는 사항\"이란 다음 각 호의 사항을 말한다"
+    },
+    {
+      "field": "Decree235EquitySecurityStatementFacts.nonRedeemableEquitySecurity",
+      "node": "KR:decree:010817:20261209#235-0-3",
+      "span": "환매를 청구할 수 없는 지분증권인 경우"
+    },
+    {
+      "field": "Decree235EquitySecurityStatementFacts.redemptionConditionsOfEquitySecurityStated",
+      "node": "KR:decree:010817:20261209#235-0-3",
+      "span": "지분증권의 환매조건"
+    },
+    {
+      "field": "Decree235EquitySecurityStatementFacts.redemptionConditionsOfEquitySecurityStated",
+      "node": "KR:decree:010817:20261209#235-0",
+      "span": "법 제208조제2항제5호에서 \"대통령령으로 정하는 사항\"이란 다음 각 호의 사항을 말한다"
+    },
+    {
+      "field": "Decree235EquitySecurityStatementFacts.statementThatRedemptionCannotBeRequestedStated",
+      "node": "KR:decree:010817:20261209#235-0-3",
+      "span": "환매를 청구할 수 없다는 뜻"
+    },
+    {
+      "field": "Decree235EquitySecurityStatementFacts.statementThatRedemptionCannotBeRequestedStated",
+      "node": "KR:decree:010817:20261209#235-0",
+      "span": "법 제208조제2항제5호에서 \"대통령령으로 정하는 사항\"이란 다음 각 호의 사항을 말한다"
+    },
+    {
+      "field": "Decree235EquitySecurityStatementFacts.durationOfExistenceFixed",
+      "node": "KR:decree:010817:20261209#235-0-4",
+      "span": "존속기간을 정하는 경우"
+    },
+    {
+      "field": "Decree235EquitySecurityStatementFacts.thatDurationOfExistenceStated",
+      "node": "KR:decree:010817:20261209#235-0-4",
+      "span": "존속기간을 정하는 경우에는 그 기간"
+    },
+    {
+      "field": "Decree235EquitySecurityStatementFacts.thatDurationOfExistenceStated",
+      "node": "KR:decree:010817:20261209#235-0",
+      "span": "법 제208조제2항제5호에서 \"대통령령으로 정하는 사항\"이란 다음 각 호의 사항을 말한다"
+    },
+    {
+      "field": "Decree235EquitySecurityStatementFacts.nameOfInvestmentDealerOrInvestmentBrokerThatSoldThatEquitySecurityStated",
+      "node": "KR:decree:010817:20261209#235-0-5",
+      "span": "그 지분증권을 판매한 투자매매업자 또는 투자중개업자의 명칭"
+    },
+    {
+      "field": "Decree235EquitySecurityStatementFacts.nameOfInvestmentDealerOrInvestmentBrokerThatSoldThatEquitySecurityStated",
+      "node": "KR:decree:010817:20261209#235-0",
+      "span": "법 제208조제2항제5호에서 \"대통령령으로 정하는 사항\"이란 다음 각 호의 사항을 말한다"
+    },
+    {
+      "field": "EquitySecurityStatementFacts.equitySecurityOfInvestmentLlc",
+      "node": "KR:act:010513:20261209#208-2",
+      "span": "투자유한회사의 지분증권"
+    },
+    {
+      "field": "EquitySecurityStatementFacts.tradeNameOfCompanyStated",
+      "node": "KR:act:010513:20261209#208-2-1",
+      "span": "회사의 상호"
+    },
+    {
+      "field": "EquitySecurityStatementFacts.tradeNameOfCompanyStated",
+      "node": "KR:act:010513:20261209#208-2",
+      "span": "투자유한회사의 지분증권에는 다음 각 호의 사항을 기재하고"
+    },
+    {
+      "field": "EquitySecurityStatementFacts.dateOfEstablishmentOfCompanyStated",
+      "node": "KR:act:010513:20261209#208-2-2",
+      "span": "회사의 성립연월일"
+    },
+    {
+      "field": "EquitySecurityStatementFacts.dateOfEstablishmentOfCompanyStated",
+      "node": "KR:act:010513:20261209#208-2",
+      "span": "투자유한회사의 지분증권에는 다음 각 호의 사항을 기재하고"
+    },
+    {
+      "field": "EquitySecurityStatementFacts.issueDateOfEquitySecurityStated",
+      "node": "KR:act:010513:20261209#208-2-3",
+      "span": "지분증권의 발행일"
+    },
+    {
+      "field": "EquitySecurityStatementFacts.issueDateOfEquitySecurityStated",
+      "node": "KR:act:010513:20261209#208-2",
+      "span": "투자유한회사의 지분증권에는 다음 각 호의 사항을 기재하고"
+    },
+    {
+      "field": "EquitySecurityStatementFacts.memberIsCorporation",
+      "node": "KR:act:010513:20261209#208-2-4",
+      "span": "법인인 경우"
+    },
+    {
+      "field": "EquitySecurityStatementFacts.nameOfInvestmentLlcMemberStated",
+      "node": "KR:act:010513:20261209#208-2-4",
+      "span": "사원의 성명"
+    },
+    {
+      "field": "EquitySecurityStatementFacts.nameOfInvestmentLlcMemberStated",
+      "node": "KR:act:010513:20261209#208-2",
+      "span": "투자유한회사의 지분증권에는 다음 각 호의 사항을 기재하고"
+    },
+    {
+      "field": "EquitySecurityStatementFacts.tradeNameOfCorporateInvestmentLlcMemberStated",
+      "node": "KR:act:010513:20261209#208-2-4",
+      "span": "법인인 경우에는 상호"
+    },
+    {
+      "field": "EquitySecurityStatementFacts.tradeNameOfCorporateInvestmentLlcMemberStated",
+      "node": "KR:act:010513:20261209#208-2",
+      "span": "투자유한회사의 지분증권에는 다음 각 호의 사항을 기재하고"
+    },
+    {
+      "field": "EquitySecurityStatementFacts.corporateDirectorUnderArticle209Para1AffixedNameAndSealOrSigned",
+      "node": "KR:act:010513:20261209#208-2",
+      "span": "제209조제1항에 따른 법인이사가 기명날인 또는 서명하여야 한다"
+    },
+    {
+      "field": "IncorporatedArticle196Facts.equitySecurityOfInvestmentLlc",
+      "node": "KR:act:010513:20261209#208-3",
+      "span": "투자유한회사의 지분증권"
+    },
+    {
+      "field": "IncorporatedArticle196Facts.article196ExceptPara2SatisfiedForEquitySecuritiesOfInvestmentLlcWithSubstitutedTerms",
+      "node": "KR:act:010513:20261209#208-3",
+      "span": "제196조(제2항은 제외한다)는 투자유한회사의 지분증권에 관하여 준용한다"
+    },
+    {
+      "field": "IncorporatedArticle196Facts.article196ExceptPara2SatisfiedForEquitySecuritiesOfInvestmentLlcWithSubstitutedTerms",
+      "node": "KR:act:010513:20261209#208-3",
+      "span": "이 경우 \"투자회사\"는 각각 \"투자유한회사\"로, \"주식\"은 각각 \"지분증권\"으로, \"신주\"는 각각 \"새 지분증권\"으로, \"이사회\"는 각각 \"법인이사\"로, \"주주\"는 각각 \"사원\"으로, \"주금\"은 각각 \"지분증권 대금\"으로 본다"
+    }
+  ]
+}

@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ko">
+ <head>
+  <script type="text/javascript">
+    $(document).ready(function () {
+        fn_law();
+    });
+</script> 
+ </head>
+ <body>
+  <input type="hidden" id="lsNm" name="lsNm" value="대한민국국기법" /> 
+  <input type="hidden" id="lsId" name="lsId" value="010381" /> 
+  <input type="hidden" id="lsiSeq" name="lsiSeq" value="150692" /> 
+  <input type="hidden" id="ancYd" name="ancYd" value="20140128" /> 
+  <input type="hidden" id="efYd" name="efYd" value="20140128" /> 
+  <input type="hidden" id="ancNo" name="ancNo" value="12342" /> 
+  <input type="hidden" id="lsBdyChrCls" name="lsBdyChrCls" value="010202" /> 
+  <input type="hidden" id="lumIsConOrdin" value="Y" /> 
+  <input type="hidden" id="nwYnValue" value="Y" /> 
+  <input type="hidden" id="hstLnkDpYn" value="0" /> 
+  <script type="text/javascript">
+$(document).ready(function(){
+	fn_law(); // 구 이미지 치환
+
+	var isEtc = $("#viewWrap").hasClass("casePop");
+
+	// 조 트리 1depth 호출
+	//법령비교 아니고 본문 외 조회가 아닐때
+	if($("#asideLawNm").length > 0 && !isEtc){
+		if(isEng !== "Y"){
+			fSelectJoListAncInfoPTree('liBgcolorSpanJo','999','Y','150692','20140128','','','','');
+		}else{
+			fSelectJoList('liBgcolorSpanJo', '1', 'Y', '150692');
+		}
+	}
+
+});
+
+function fileLayer(temp){
+	var tempStr = $("#hwptext"+temp).attr("value");
+	if(tempStr.length > 32){
+ 		$("#hwptext"+temp).css("width", "80%").css("text-overflow", "ellipsis").css("overflow","hidden").css("white-space","nowrap");
+ 		$("#hwpxtext"+temp).css("width", "80%").css("text-overflow", "ellipsis").css("overflow","hidden").css("white-space","nowrap");
+ 		$("#pdftext"+temp).css("width", "80%").css("text-overflow", "ellipsis").css("overflow","hidden").css("white-space","nowrap");
+ 	}
+
+ 	$(".byl_pop").css("display","none");
+
+ 	//레이어높이값
+ 	var height = $("#fileSaveLayer"+temp).height();
+ 	//본문 제일 하단 위치값 
+	var pagePos = document.querySelector('#center');
+	pagePos = pagePos.getBoundingClientRect().bottom;
+	//레이어버튼위치값
+	var layPos =document.querySelector('#imgPos'+temp);
+	layPos = layPos.getBoundingClientRect().bottom;
+	var lay_pop = $('#fileSaveLayer'+temp);
+	var pos = $('#imgPos'+temp).position();
+	
+	if(pagePos > height+layPos){ //레이어가 잘리지 않을 때 
+		lay_pop.css('top', (pos.top)+25 + 'px');
+		lay_pop.css('left', '250px')
+	}else{ //레이어가 잘릴 때
+		lay_pop.css('top', ((pos.top)-height)+ 'px');
+		lay_pop.css('left', (pos.left)+25+'px');
+	}
+	document.getElementById("fileSaveLayer"+temp).style.display="block";
+}
+
+function copyToClipBoard(temp2){
+	var content = document.getElementById('textarea'+temp2);
+	content.select();
+	document.execCommand('copy');
+	alert("주소가 클립보드에 저장되었습니다.");
+	content.setSelectionRange(0,0);
+}
+
+function delLayer(temp){
+	document.getElementById("fileSaveLayer"+temp).style.display="none";
+}
+var isDark = document.body.classList.contains("dark");
+fn_darkImage(isDark);
+
+new MutationObserver(function(){
+	if (document.body.classList.contains('dark')) return;
+	$('iframe[src*="viewer/skin/"]').each(function (){
+		this.src = this.src.replace('viewer/skin/', 'viewer/skin_light/');
+	});
+}).observe(document.body, {childList:true, subtree:true, attributes:true, attributeFilter:['src']});
+</script> 
+  <div id="contentBody" class="scr_ctrl contentBody"> 
+   <div id="sideCenter" class="cont_area sideCenter" style="width: 1635px; opacity: 1;"> 
+    <!-- 연혁법령 안내문구 --> 
+    <!-- 법령명 --> 
+    <div id="conTop" class="cont_top conTop"> 
+     <a id="top"></a> 
+     <!-- 국민신문고 연결배너 출력 --> 
+     <h2> 대한민국국기법 </h2> 
+     <div class="ct_sub"> 
+      <span> [시행 2014. 1. 28.] [법률 제12342호, 2014. 1. 28., 일부개정] </span> 
+     </div> 
+    </div> 
+    <!-- 소관부처 --> 
+    <div id="conScroll" class="scr_area conScroll" style="overflow-y: auto; height: 561px; width: 1635px;"> 
+     <div class="cont_subtit"> 
+      <p> <a title="팝업으로 이동" onclick="cptOfiPop('https://www.mois.go.kr/'); return false;" href="#AJAX" target="_blank"> <span title="https://www.mois.go.kr/" style="cursor: pointer;"> 행정안전부 </span> (<span title="" style="cursor: pointer;">의정담당관</span>), 02-2100-4076 </a> </p> 
+     </div> 
+     <!-- 조문정보 --> 
+     <a name="J1:0" id="J1:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('150692', '0001', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000100" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="1:0:000100:33475218" /> <span class="bl"><label for="Y000100"> 제1조(목적) </label> </span> 이 법은 대한민국을 상징하는 국기의 제작ㆍ게양 및 관리 등에 관한 기본적인 사항을 규정함으로써 국기에 대한 인식의 제고 및 존엄성의 수호를 통하여 애국정신을 고양함을 목적으로 한다. </p> 
+      </div> 
+     </div> 
+     <a name="J2:0" id="J2:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('150692', '0002', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '010381', '150692', '33475219', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000200" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="2:0:000200:33475219" /> <span class="bl"><label for="Y000200"> 제2조(정의) </label> </span> 이 법에서 “공공기관”이라 함은 다음 각 호의 어느 하나에 해당하는 기관ㆍ법인 또는 단체를 말한다. <span class="sfon">&lt;개정 2014. 1. 28.&gt;</span> </p>
+       <p class="pty1_de2_1"> </p> 
+       <p class="pty1_de2h">1. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('900257736','ALLJO','');" href="javascript:;">「공공기관의 운영에 관한 법률」</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('900257739','JO','');" href="javascript:;">제4조</a>에 따른 기관 </p> 
+       <p class="pty1_de2h">2. 그 밖에 <a title="팝업으로 이동" class="link" onclick="javascript:fncLsPttnLinkPop('72954');" href="javascript:;">대통령령</a>이 정하는 기관ㆍ법인 또는 단체 </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J3:0" id="J3:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('150692', '0003', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000300" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="3:0:000300:33475220" /> <span class="bl"><label for="Y000300"> 제3조(다른 법률과의 관계) </label> </span> 국기에 관한 사항은 다른 법률에 특별한 규정이 있는 경우를 제외하고는 이 법이 정하는 바에 따른다. </p> 
+      </div> 
+     </div> 
+     <a name="J4:0" id="J4:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('150692', '0004', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000400" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="4:0:000400:33475221" /> <span class="bl"><label for="Y000400"> 제4조(대한민국의 국기) </label> </span> 대한민국의 국기(이하 “국기”라 한다)는 태극기(太極旗)로 한다. </p> 
+      </div> 
+     </div> 
+     <a name="J5:0" id="J5:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('150692', '0005', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000500" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="5:0:000500:33475222" /> <span class="bl"><label for="Y000500"> 제5조(국기의 존엄성 등) </label> </span> ①모든 국민은 국기를 존중하고 애호하여야 한다. </p>
+       <p class="pty1_de2_1">②국가 및 지방자치단체는 국기의 제작ㆍ게양 및 관리 등에 있어서 국기의 존엄성이 유지될 수 있도록 필요한 조치를 강구하여야 한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J6:0" id="J6:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('150692', '0006', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000600" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="6:0:000600:33475223" /> <span class="bl"><label for="Y000600"> 제6조(국기에 대한 경례) </label> </span> 국기에 대한 경례를 하는 때에는 선 채로 국기를 향하여 오른손을 펴서 왼편가슴에 대고 국기를 주목하거나 거수경례를 한다. 그 밖에 국기에 대한 경례방법 및 절차 등에 관하여 필요한 사항은 <a title="팝업으로 이동" class="link" onclick="javascript:fncLsPttnLinkPop('72955');" href="javascript:;">대통령령</a>으로 정한다. </p> 
+      </div> 
+     </div> 
+     <a name="J7:0" id="J7:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('150692', '0007', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '010381', '150692', '33475224', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000700" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="7:0:000700:33475224" /> <span class="bl"><label for="Y000700"> 제7조(국기의 깃면, 깃봉, 깃대 등) </label> </span> ①국기는 가운데의 태극(太極)과 네 모서리의 건곤감리<img alt="img11371789" src="/LSW/flDownload.do?flSeq=11371789" /> 4괘(卦)로 구성한다. </p>
+       <p class="pty1_de2_1">②국기의 깃면은 그 바탕을 흰색으로 하고, 태극의 윗부분과 아랫부분은 각각 빨간색과 파란색으로 하며, 괘는 검은색으로 한다. </p> 
+       <p class="pty1_de2_1">③국기의 깃면의 길이와 너비는 3대 2의 비례로 한다. 다만, 경축행사 등 <a title="팝업으로 이동" class="link" onclick="javascript:fncLsPttnLinkPop('72956');" href="javascript:;">대통령령</a>이 정하는 경우에는 그러하지 아니하다. </p> 
+       <p class="pty1_de2_1">④국기의 깃봉은 아랫부분에 꽃받침 다섯 편이 있는 둥근 무궁화봉오리 모양으로 하며, 그 색은 황금색으로 한다. </p> 
+       <p class="pty1_de2_1">⑤국기의 깃대는 견고한 재질로 만들고, 그 색은 흰색ㆍ은백색ㆍ연두색 또는 이와 유사한 색으로 한다. </p> 
+       <p class="pty1_de2_1">⑥국기 깃면의 그리는 방법과 규격, 국기의 표준색도, 깃봉의 제작 및 깃대의 설치방법 등 그 밖의 필요한 사항은 <a title="팝업으로 이동" class="link" onclick="javascript:fncLsPttnLinkPop('72957');" href="javascript:;">대통령령</a>으로 정한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J8:0" id="J8:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('150692', '0008', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '010381', '150692', '33475225', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000800" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="8:0:000800:33475225" /> <span class="bl"><label for="Y000800"> 제8조(국기의 게양일 등) </label> </span> ①국기를 게양하여야 하는 날은 다음 각호와 같다. <span class="sfon">&lt;개정 2011. 5. 30.&gt;</span> </p>
+       <p class="pty1_de2h">1. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('900257791','ALLJO','');" href="javascript:;">「국경일에 관한 법률」</a><a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('900257794','JO','');" href="javascript:;">제2조</a>의 규정에 따른 국경일 </p> 
+       <p class="pty1_de2h">2. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('900257764','ALLJO','');" href="javascript:;">「각종 기념일 등에 관한 규정」</a><a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('900257767','JO','');" href="javascript:;">제2조</a>의 규정에 따른 기념일 중 현충일 및 국군의 날 </p> 
+       <p class="pty1_de2h">3. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('900257776','ALLJO','');" href="javascript:;">「국가장법」</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('900257779','JO','');" href="javascript:;">제6조</a>에 따른 국가장기간 </p> 
+       <p class="pty1_de2h">4. 정부가 따로 지정한 날 </p> 
+       <p class="pty1_de2h">5. 지방자치단체가 <a href="#AJAX" title="팝업으로 이동" class="delegatedOrdin_link" onclick="javascript:joDelegateOrdinPop('150692','010381','0008','00','010103','','조례');">조례</a> 또는 지방의회의 의결로 정하는 날 </p> 
+       <p class="pty1_de2_1">②제1항의 규정에 불구하고 국기는 매일ㆍ24시간 게양할 수 있다. </p> 
+       <p class="pty1_de2_1">③국가, 지방자치단체 및 공공기관의 청사 등에는 국기를 연중 게양하여야 하며, 다음 각 호의 장소에는 가능한 한 연중 국기를 게양하여야 한다. 이 경우 야간에는 적절한 조명을 하여야 한다. </p> 
+       <p class="pty1_de2h">1. 공항ㆍ호텔 등 국제적인 교류장소 </p> 
+       <p class="pty1_de2h">2. 대형건물ㆍ공원ㆍ경기장 등 많은 사람이 출입하는 장소 </p> 
+       <p class="pty1_de2h">3. 주요 정부청사의 울타리 </p> 
+       <p class="pty1_de2h">4. 많은 깃대가 함께 설치된 장소 </p> 
+       <p class="pty1_de2h">5. 그 밖에 <a title="팝업으로 이동" class="link" onclick="javascript:fncLsPttnLinkPop('72958');" href="javascript:;">대통령령</a>이 정하는 장소 </p> 
+       <p class="pty1_de2_1">④각급 학교 및 군부대의 주된 게양대에는 국기를 매일 낮에만 게양한다. </p> 
+       <p class="pty1_de2_1">⑤국기가 심한 눈ㆍ비와 바람 등으로 그 훼손이 우려되는 경우에는 이를 게양하지 아니한다. </p> 
+       <p class="pty1_de2_1">⑥국기의 게양 및 강하 시각, 시각의 변경 등에 관하여 필요한 사항은 <a title="팝업으로 이동" class="link" onclick="javascript:fncLsPttnLinkPop('72959');" href="javascript:;">대통령령</a>으로 정한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J9:0" id="J9:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('150692', '0009', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '010381', '150692', '33475226', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000900" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="9:0:000900:33475226" /> <span class="bl"><label for="Y000900"> 제9조(국기의 게양방법 등) </label> </span> ①국기는 다음 각 호의 방법으로 게양하여야 한다. <span class="sfon">&lt;개정 2011. 5. 30.&gt;</span> </p>
+       <p class="pty1_de2h">1. 경축일 또는 평일 : 깃봉과 깃면의 사이를 떼지 아니하고 게양함 </p> 
+       <p class="pty1_de2h">2. 현충일ㆍ국가장기간 등 조의를 표하는 날 : 깃봉과 깃면의 사이를 깃면의 너비만큼 떼어 조기(弔旗)를 게양함 </p> 
+       <p class="pty1_de2_1">②국기의 게양 및 강하 방법, 국기와 다른 기의 게양 및 강하 방법, 국기의 게양위치, 게양식ㆍ강하식 등 그 밖에 필요한 사항은 <a title="팝업으로 이동" class="link" onclick="javascript:fncLsPttnLinkPop('72960');" href="javascript:;">대통령령</a>으로 정한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J10:0" id="J10:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('150692', '0010', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y001000" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="10:0:001000:33475227" /> <span class="bl"><label for="Y001000"> 제10조(국기의 관리 등) </label> </span> ①국기를 게양하는 기관 또는 단체의 장 등은 국기의 존엄성이 훼손되지 아니하도록 국기ㆍ깃봉 및 깃대 등을 관리하여야 한다. </p>
+       <p class="pty1_de2_1">②여러 사람이 모이는 집회 등 각종 행사에서 수기(手旗)를 사용하는 경우 행사를 주최하는 자는 국기가 함부로 버려지지 아니하도록 관리하여야 한다. </p> 
+       <p class="pty1_de2_1">③국기가 훼손된 때에는 이를 지체 없이 소각 등 적절한 방법으로 폐기하여야 한다. </p> 
+       <p class="pty1_de2_1">④국기를 영구(靈柩)에 덮을 때에는 국기가 땅에 닿지 않도록 하고 영구와 함께 매장하여서는 아니 된다. 이 경우 국기를 영구에 덮는 방법 등에 관하여 필요한 사항은 <a title="팝업으로 이동" class="link" onclick="javascript:fncLsPttnLinkPop('72961');" href="javascript:;">대통령령</a>으로 정한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J11:0" id="J11:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('150692', '0011', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y001100" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="11:0:001100:33475228" /> <span class="bl"><label for="Y001100"> 제11조(국기 또는 국기문양의 활용 및 제한) </label> </span> ①국기 또는 국기문양(태극과 4괘)은 각종 물품과 의식(儀式) 등에 활용할 수 있다. 다만, 다음 각 호에 해당하는 경우에는 그러하지 아니하다. </p>
+       <p class="pty1_de2h">1. 깃면에 구멍을 내거나 절단하는 등 훼손하여 사용하는 경우 </p> 
+       <p class="pty1_de2h">2. 국민에게 혐오감을 주는 방법으로 활용하는 경우 </p> 
+       <p class="pty1_de2_1">②제1항의 국기문양 중 태극과 괘는 이를 함께 또는 따로 분리하여 각종 물품과 의식 등에 활용할 수 있다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J12:0" id="J12:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('150692', '0012', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y001200" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="12:0:001200:33475229" /> <span class="bl"><label for="Y001200"> 제12조(국기선양을 위한 사업의 지원) </label> </span> 국가는 국기선양을 위하여 <a title="팝업으로 이동" class="link" onclick="javascript:fncLsPttnLinkPop('72962');" href="javascript:;">대통령령</a>이 정하는 사업을 추진하는 법인ㆍ단체 등에 대하여 예산의 범위 안에서 필요한 지원을 할 수 있다. </p> 
+      </div> 
+     </div> 
+     <!-- 조문정보 --> 
+     <!-- 부칙 영역 끝 --> 
+     <br /> 
+     <div id="arDivArea"> 
+      <a name="arArea"></a> 
+      <a name="J3423865" id="J3423865"></a> 
+      <div class="pgroup"> 
+       <p class="pty3" style="margin-bottom: -1px;"> <img id="ar3423865btn" style="vertical-align: middle;" alt="부칙<법률 제8272호,  2007. 1. 26.>조문목록 없음" src="/LSW/assets/images/viewer/ico-dot.svg" /> <input name="arInf" id="chk3423865" style="vertical-align: middle;" type="checkbox" alt="부칙 <법률 제8272호,  2007. 1. 26.>체크박스 " value="3423865" /> <a class="nun" onclick="arView('ar3423865','<법률 제8272호,  2007. 1. 26.>'); return false;" href="#AJAX"> <label for="chk3423865"> <span class="bl"> 부      칙</span> </label> <span class="sfon">&lt;법률 제8272호, 2007. 1. 26.&gt;</span> </a> </p> 
+       <p class="pty3_dep1">이 법은 공포 후 6개월이 경과한 날부터 시행한다.</p> 
+      </div> 
+      <a name="J3423866" id="J3423866"></a> 
+      <div class="pgroup"> 
+       <p class="pty3" style="margin-bottom: -1px;"> <a class="nun" onclick="arView('ar3423866','<법률 제10741호,  2011. 5. 30.>'); return false;" href="#AJAX"> <img id="ar3423866btn" style="vertical-align: middle;" alt="부칙 <법률 제10741호,  2011. 5. 30.>조문목록 접기" src="/LSW/assets/images/viewer/brn-fold.svg" /> </a> <input name="arInf" id="chk3423866" style="vertical-align: middle;" type="checkbox" alt="부칙 <법률 제10741호,  2011. 5. 30.>체크박스 " value="3423866" /> <a class="nun" onclick="arView('ar3423866','<법률 제10741호,  2011. 5. 30.>'); return false;" href="#AJAX"> <label for="chk3423866"> <span class="bl"> 부      칙</span> </label> <span class="sfon">&lt;법률 제10741호, 2011. 5. 30.&gt;</span> </a> <a class="nun" onclick="fncArLawPop('국가장법', '20110530', '10741');" href="#AJAX"> <span class="sfon">(국가장법) </span> </a> <a class="nun" onclick="arView('ar3423866','<법률 제10741호,  2011. 5. 30.>');return false;" href="#AJAX"> <img id="ar3423866MrBtn" style="vertical-align: middle;" alt="부칙 <법률 제10741호,  2011. 5. 30.>보기" src="/LSW/images/button/btn_more_bu.gif" /> </a> </p> 
+       <p class="pty3_dep1"><span class="bl">제1조(시행일)</span> 이 법은 공포 후 3개월이 경과한 날부터 시행한다.</p>
+       <div id="ar3423866">
+        <p class="pty3_dep1"><span class="bl">제2조(다른 법률의 개정)</span> ① 생략</p>
+        <p class="pty3_dep2"> ② 대한민국국기법 일부를 다음과 같이 개정한다.</p>
+        <p class="pty3_dep2"> 제8조제1항제3호를 다음과 같이 하고, 제9조제1항제2호 중 “국장기간ㆍ국민장일”을 “국가장기간”으로 한다.</p>
+        <p class="pty3_dep2"> 3. 「국가장법」 제6조에 따른 국가장기간</p>
+        <p class="pty3_dep2"> ③ 생략</p>
+        <p class="pty3_dep1"><span class="bl">제3조</span> 생략</p>
+       </div> 
+      </div> 
+      <a name="J3423867" id="J3423867"></a> 
+      <div class="pgroup"> 
+       <p class="pty3" style="margin-bottom: -1px;"> <img id="ar3423867btn" style="vertical-align: middle;" alt="부칙<법률 제12342호, 2014. 1. 28.>조문목록 없음" src="/LSW/assets/images/viewer/ico-dot.svg" /> <input name="arInf" id="chk3423867" style="vertical-align: middle;" type="checkbox" alt="부칙 <법률 제12342호, 2014. 1. 28.>체크박스 " value="3423867" /> <a class="nun" onclick="arView('ar3423867','<법률 제12342호, 2014. 1. 28.>'); return false;" href="#AJAX"> <label for="chk3423867"> <span class="bl"> 부      칙</span> </label> <span class="sfon">&lt;법률 제12342호, 2014. 1. 28.&gt;</span> </a> </p> 
+       <p class="pty3_dep1">이 법은 공포한 날부터 시행한다.</p> 
+      </div> 
+     </div> 
+     <!-- 부칙 영역 끝 --> 
+     <!-- 별표 서식 시작 --> 
+     <!-- 별표 서식 끝 --> 
+    </div> 
+   </div> 
+  </div> 
+ </body>
+</html>

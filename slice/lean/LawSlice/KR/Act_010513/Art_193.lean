@@ -67,22 +67,25 @@ structure SmallMergerFacts where
   obtainedFscConfirmationBeforeMergerOnOtherFscNotifiedMatters : Bool
 
 def decreeSmallMergerExemptionGround (f : SmallMergerFacts) : Bool :=
-  f.managerEstablishedInvestmentTrust && f.atLeastOneMergingInvestmentTrustMeets223Item3Or4 && f.sameFundTypeUnderAct229BetweenMergingInvestmentTrusts && f.similarInvestmentTargetAssetsEtcUnderFundRulesBetweenMergingInvestmentTrusts
+  f.atLeastOneMergingInvestmentTrustMeets223Item3Or4 && f.sameFundTypeUnderAct229BetweenMergingInvestmentTrusts && f.similarInvestmentTargetAssetsEtcUnderFundRulesBetweenMergingInvestmentTrusts
 
-example : decreeSmallMergerExemptionGround ⟨true, true, true, true, true, false, false⟩ = true := by decide
+example : decreeSmallMergerExemptionGround ⟨false, true, true, true, true, false, false⟩ = true := by decide
 example : decreeSmallMergerExemptionGround ⟨true, true, true, false, false, true, true⟩ = false := by decide
 
 def decreeSmallMergerConfirmationSatisfied (f : SmallMergerFacts) : Bool :=
-  !f.atLeastOneMergingInvestmentTrustMeetsNeither223Item3Nor4 || (f.obtainedFscConfirmationBeforeMergerOnMergerRatioAdequacy && f.obtainedFscConfirmationBeforeMergerOnOtherFscNotifiedMatters)
+  !(f.managerEstablishedInvestmentTrust && decreeSmallMergerExemptionGround f && f.atLeastOneMergingInvestmentTrustMeetsNeither223Item3Nor4) || (f.obtainedFscConfirmationBeforeMergerOnMergerRatioAdequacy && f.obtainedFscConfirmationBeforeMergerOnOtherFscNotifiedMatters)
 
 example : decreeSmallMergerConfirmationSatisfied ⟨true, true, true, true, true, true, true⟩ = true := by decide
 example : decreeSmallMergerConfirmationSatisfied ⟨true, true, true, true, true, true, false⟩ = false := by decide
+example : decreeSmallMergerConfirmationSatisfied ⟨true, false, true, true, true, false, false⟩ = true := by decide
+example : decreeSmallMergerConfirmationSatisfied ⟨false, true, true, true, true, false, false⟩ = true := by decide
 
 def smallMergerExemptionRequirements (f : SmallMergerFacts) : Bool :=
-  decreeSmallMergerExemptionGround f && decreeSmallMergerConfirmationSatisfied f
+  f.managerEstablishedInvestmentTrust && decreeSmallMergerExemptionGround f && decreeSmallMergerConfirmationSatisfied f
 
 example : smallMergerExemptionRequirements ⟨true, true, true, true, true, true, true⟩ = true := by decide
 example : smallMergerExemptionRequirements ⟨true, true, true, true, true, true, false⟩ = false := by decide
+example : smallMergerExemptionRequirements ⟨false, true, true, true, false, false, false⟩ = false := by decide
 
 structure MergerPlanProcedureFacts where
   managerEstablishedInvestmentTrust : Bool
@@ -107,11 +110,11 @@ structure MergerDocumentFacts where
   keptThroughoutTwoWeeksBeforeBeneficiaryMeetingUntilSixMonthsAfterMerger : Bool
   keptAtHeadOfficeAndOfficesOfInvestmentTraderOrBroker : Bool
   keptFinalSettlementDocumentsOfEachMergingInvestmentTrust : Bool
-  keptWrittenAllocationDetailsAndReasonsOfSecuritiesIssuedToBeneficiariesOfExtinguishedTrustDueToMerger : Bool
+  keptWrittenAllocationDetailsAndReasonsOfBeneficiaryCertificatesIssuedToBeneficiariesOfExtinguishedTrustDueToMerger : Bool
   keptMergerPlan : Bool
 
 def mergerDocumentKeepingDutySatisfied (f : MergerDocumentFacts) : Bool :=
-  !f.managerEstablishedInvestmentTrust || (f.keptThroughoutTwoWeeksBeforeBeneficiaryMeetingUntilSixMonthsAfterMerger && f.keptAtHeadOfficeAndOfficesOfInvestmentTraderOrBroker && f.keptFinalSettlementDocumentsOfEachMergingInvestmentTrust && f.keptWrittenAllocationDetailsAndReasonsOfSecuritiesIssuedToBeneficiariesOfExtinguishedTrustDueToMerger && f.keptMergerPlan)
+  !f.managerEstablishedInvestmentTrust || (f.keptThroughoutTwoWeeksBeforeBeneficiaryMeetingUntilSixMonthsAfterMerger && f.keptAtHeadOfficeAndOfficesOfInvestmentTraderOrBroker && f.keptFinalSettlementDocumentsOfEachMergingInvestmentTrust && f.keptWrittenAllocationDetailsAndReasonsOfBeneficiaryCertificatesIssuedToBeneficiariesOfExtinguishedTrustDueToMerger && f.keptMergerPlan)
 
 example : mergerDocumentKeepingDutySatisfied ⟨true, true, true, true, true, true⟩ = true := by decide
 example : mergerDocumentKeepingDutySatisfied ⟨true, true, true, true, false, true⟩ = false := by decide
@@ -130,9 +133,10 @@ example : mergerDocumentInspectionPermitted ⟨false, true, true, true, false⟩
 example : mergerDocumentInspectionPermitted ⟨false, true, false, true, false⟩ = false := by decide
 
 def mergerDocumentCopyOrExtractRequestPermitted (f : MergerDocumentAccessFacts) : Bool :=
-  (f.beneficiaryOfThatInvestmentTrust || f.creditorOfThatInvestmentTrust) && f.requestsCopyOrExtractOfThoseDocuments
+  (f.beneficiaryOfThatInvestmentTrust || f.creditorOfThatInvestmentTrust) && f.duringBusinessHours && f.requestsCopyOrExtractOfThoseDocuments
 
-example : mergerDocumentCopyOrExtractRequestPermitted ⟨true, false, false, false, true⟩ = true := by decide
+example : mergerDocumentCopyOrExtractRequestPermitted ⟨true, false, true, false, true⟩ = true := by decide
+example : mergerDocumentCopyOrExtractRequestPermitted ⟨true, false, false, false, true⟩ = false := by decide
 example : mergerDocumentCopyOrExtractRequestPermitted ⟨false, false, true, false, true⟩ = false := by decide
 
 structure MergerReportFacts where

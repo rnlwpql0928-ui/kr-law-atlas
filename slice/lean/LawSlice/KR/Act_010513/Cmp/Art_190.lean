@@ -202,7 +202,7 @@ def showDeemedVotingFacts (argName : String) (x : DeemedVotingFacts) : String :=
   String.intercalate ", " [argName ++ ".votingRightsExerciseNoticeGivenToBeneficiary=" ++ toString x.votingRightsExerciseNoticeGivenToBeneficiary,
     argName ++ ".beneficiaryDidNotExerciseVotingRights=" ++ toString x.beneficiaryDidNotExerciseVotingRights,
     argName ++ ".deemedVotingMethodRecordedInCollectiveInvestmentAgreement=" ++ toString x.deemedVotingMethodRecordedInCollectiveInvestmentAgreement,
-    argName ++ ".beneficiaryCertificateUnitsForWhichVotingRightsExercisedAtMeetingAtLeastTenthOfTotalIssuedBeneficiaryCertificateUnits=" ++ toString x.beneficiaryCertificateUnitsForWhichVotingRightsExercisedAtMeetingAtLeastTenthOfTotalIssuedBeneficiaryCertificateUnits,
+    argName ++ ".beneficiaryCertificateUnitsForWhichVotingRightsExercisedAtBeneficiaryMeetingAtLeastTenthOfTotalIssuedBeneficiaryCertificateUnits=" ++ toString x.beneficiaryCertificateUnitsForWhichVotingRightsExercisedAtBeneficiaryMeetingAtLeastTenthOfTotalIssuedBeneficiaryCertificateUnits,
     argName ++ ".deemedVotingResultsUnderAct190Para6ProvisoProvidedToBeneficiariesAsNotifiedByFsc=" ++ toString x.deemedVotingResultsUnderAct190Para6ProvisoProvidedToBeneficiariesAsNotifiedByFsc]
 
 def inputs_beneficiaryMeetingCompositionSatisfied : List (Bool × Bool) :=
@@ -399,7 +399,7 @@ def result_ordinaryMeetingResolutionSatisfied : Comparison :=
   runComparison "ordinaryMeetingResolutionSatisfied" inputs_ordinaryMeetingResolutionSatisfied
     (fun (x0, x1, x2) => KR.Act_010513.Art_190.ordinaryMeetingResolutionSatisfied x0 x1 x2)
     (fun (x0, x1, x2) => KR.Act_010513.Art_190.Alt.ordinaryMeetingResolutionSatisfied x0 x1 x2)
-    (fun (x0, x1, x2) => String.intercalate ", " [showMeetingResolutionFacts "f" x0, "affirmativeUnitsAtLeastQuarterOfTotalIssuedUnits=" ++ toString x1, "affirmativeUnitsAtLeastFifthOfTotalIssuedUnits=" ++ toString x2]) true
+    (fun (x0, x1, x2) => String.intercalate ", " [showMeetingResolutionFacts "f" x0, "affirmativeUnitsAtLeastQuarterOfTotalIssuedBeneficiaryCertificateUnits=" ++ toString x1, "affirmativeUnitsAtLeastFifthOfTotalIssuedBeneficiaryCertificateUnits=" ++ toString x2]) true
 
 #eval printComparison result_ordinaryMeetingResolutionSatisfied
 
@@ -412,7 +412,7 @@ def result_adjournedMeetingResolutionSatisfied : Comparison :=
   runComparison "adjournedMeetingResolutionSatisfied" inputs_adjournedMeetingResolutionSatisfied
     (fun (x0, x1, x2) => KR.Act_010513.Art_190.adjournedMeetingResolutionSatisfied x0 x1 x2)
     (fun (x0, x1, x2) => KR.Act_010513.Art_190.Alt.adjournedMeetingResolutionSatisfied x0 x1 x2)
-    (fun (x0, x1, x2) => String.intercalate ", " [showMeetingResolutionFacts "f" x0, "affirmativeUnitsAtLeastEighthOfTotalIssuedUnits=" ++ toString x1, "affirmativeUnitsAtLeastTenthOfTotalIssuedUnits=" ++ toString x2]) true
+    (fun (x0, x1, x2) => String.intercalate ", " [showMeetingResolutionFacts "f" x0, "affirmativeUnitsAtLeastEighthOfTotalIssuedBeneficiaryCertificateUnits=" ++ toString x1, "affirmativeUnitsAtLeastTenthOfTotalIssuedBeneficiaryCertificateUnits=" ++ toString x2]) true
 
 #eval printComparison result_adjournedMeetingResolutionSatisfied
 
@@ -450,7 +450,7 @@ def result_rule20DepositoryAndSettlementInstitutionDispatchSatisfied : Compariso
   runComparison "rule20DepositoryAndSettlementInstitutionDispatchSatisfied" inputs_rule20DepositoryAndSettlementInstitutionDispatchSatisfied
     (fun (x0, x1, x2, x3) => KR.Act_010513.Art_190.rule20DepositoryAndSettlementInstitutionDispatchSatisfied x0 x1 x2 x3)
     (fun (x0, x1, x2, x3) => KR.Act_010513.Art_190.Alt.rule20DepositoryAndSettlementInstitutionDispatchSatisfied x0 x1 x2 x3)
-    (fun (x0, x1, x2, x3) => String.intercalate ", " ["depositoryAndSettlementInstitution=" ++ toString x0, showRule20ReferenceMaterialsFacts "f" x1, showRule20PublishedContentFacts "changePublication" x2, showRule20PublishedContentFacts "mergerPublication" x3]) true
+    (fun (x0, x1, x2, x3) => String.intercalate ", " ["depositorySendsVotingFormsUnderDecree220Para3=" ++ toString x0, showRule20ReferenceMaterialsFacts "f" x1, showRule20PublishedContentFacts "changePublication" x2, showRule20PublishedContentFacts "mergerPublication" x3]) true
 
 #eval printComparison result_rule20DepositoryAndSettlementInstitutionDispatchSatisfied
 
@@ -462,7 +462,7 @@ def result_decree220MeetingNoticeEntrustmentSatisfied : Comparison :=
   runComparison "decree220MeetingNoticeEntrustmentSatisfied" inputs_decree220MeetingNoticeEntrustmentSatisfied
     (fun (x0, x1) => KR.Act_010513.Art_190.decree220MeetingNoticeEntrustmentSatisfied x0 x1)
     (fun (x0, x1) => KR.Act_010513.Art_190.Alt.decree220MeetingNoticeEntrustmentSatisfied x0 x1)
-    (fun (x0, x1) => String.intercalate ", " ["managerOrTrusteeOrFivePercentBeneficiaryConveningUnderAct190Para3Latter=" ++ toString x0, "meetingConveningNoticeEntrustedToElectronicRegistrationInstitution=" ++ toString x1]) true
+    (fun (x0, x1) => String.intercalate ", " ["managerOrTrusteeOrFivePercentBeneficiaryConveningUnderAct190Para3Latter=" ++ toString x0, "beneficiaryMeetingConveningNoticeEntrustedToElectronicRegistrationInstitution=" ++ toString x1]) true
 
 #eval printComparison result_decree220MeetingNoticeEntrustmentSatisfied
 
@@ -474,7 +474,7 @@ def result_meetingNoticeEntrustmentUnderPara9Satisfied : Comparison :=
   runComparison "meetingNoticeEntrustmentUnderPara9Satisfied" inputs_meetingNoticeEntrustmentUnderPara9Satisfied
     (fun (x0, x1) => KR.Act_010513.Art_190.meetingNoticeEntrustmentUnderPara9Satisfied x0 x1)
     (fun (x0, x1) => KR.Act_010513.Art_190.Alt.meetingNoticeEntrustmentUnderPara9Satisfied x0 x1)
-    (fun (x0, x1) => String.intercalate ", " ["eligibleConvener=" ++ toString x0, "meetingConveningNoticeEntrustedToElectronicRegistrationInstitution=" ++ toString x1]) true
+    (fun (x0, x1) => String.intercalate ", " ["managerOrTrusteeOrFivePercentBeneficiaryConveningUnderAct190Para3Latter=" ++ toString x0, "beneficiaryMeetingConveningNoticeEntrustedToElectronicRegistrationInstitution=" ++ toString x1]) true
 
 #eval printComparison result_meetingNoticeEntrustmentUnderPara9Satisfied
 
@@ -585,7 +585,7 @@ def result_decree221WrittenVoteCountAggregationSatisfied : Comparison :=
   runComparison "decree221WrittenVoteCountAggregationSatisfied" inputs_decree221WrittenVoteCountAggregationSatisfied
     (fun (x0, x1, x2) => KR.Act_010513.Art_190.decree221WrittenVoteCountAggregationSatisfied x0 x1 x2)
     (fun (x0, x1, x2) => KR.Act_010513.Art_190.Alt.decree221WrittenVoteCountAggregationSatisfied x0 x1 x2)
-    (fun (x0, x1, x2) => String.intercalate ", " ["writtenVotingRightsExercisedCount=" ++ toString x0, "attendingMeetingVotingRightsExercisedCount=" ++ toString x1, "combinedVotingRightsExercisedCount=" ++ toString x2]) false
+    (fun (x0, x1, x2) => String.intercalate ", " ["votingRightsExercisedInWritingUnderAct190Para6MainCount=" ++ toString x0, "votingRightsExercisedAttendingBeneficiaryMeetingCount=" ++ toString x1, "combinedBeneficiaryMeetingVotingRightsCount=" ++ toString x2]) false
 
 #eval printComparison result_decree221WrittenVoteCountAggregationSatisfied
 
@@ -601,7 +601,7 @@ def result_writtenVoteCountAggregationUnderPara9Satisfied : Comparison :=
   runComparison "writtenVoteCountAggregationUnderPara9Satisfied" inputs_writtenVoteCountAggregationUnderPara9Satisfied
     (fun (x0, x1, x2) => KR.Act_010513.Art_190.writtenVoteCountAggregationUnderPara9Satisfied x0 x1 x2)
     (fun (x0, x1, x2) => KR.Act_010513.Art_190.Alt.writtenVoteCountAggregationUnderPara9Satisfied x0 x1 x2)
-    (fun (x0, x1, x2) => String.intercalate ", " ["writtenVotingRightsExercisedCount=" ++ toString x0, "attendingMeetingVotingRightsExercisedCount=" ++ toString x1, "combinedVotingRightsExercisedCount=" ++ toString x2]) false
+    (fun (x0, x1, x2) => String.intercalate ", " ["votingRightsExercisedInWritingUnderAct190Para6MainCount=" ++ toString x0, "votingRightsExercisedAttendingBeneficiaryMeetingCount=" ++ toString x1, "combinedBeneficiaryMeetingVotingRightsCount=" ++ toString x2]) false
 
 #eval printComparison result_writtenVoteCountAggregationUnderPara9Satisfied
 
@@ -712,7 +712,7 @@ def result_deemedVotingParticipationThreshold : Comparison :=
   runComparison "deemedVotingParticipationThreshold" inputs_deemedVotingParticipationThreshold
     (fun (x0, x1) => KR.Act_010513.Art_190.deemedVotingParticipationThreshold x0 x1)
     (fun (x0, x1) => KR.Act_010513.Art_190.Alt.deemedVotingParticipationThreshold x0 x1)
-    (fun (x0, x1) => String.intercalate ", " ["beneficiaryCertificateUnitsForWhichVotingRightsExercisedAtMeeting=" ++ toString x0, "totalIssuedBeneficiaryCertificateUnits=" ++ toString x1]) false
+    (fun (x0, x1) => String.intercalate ", " ["beneficiaryCertificateUnitsForWhichVotingRightsExercisedAtBeneficiaryMeeting=" ++ toString x0, "totalIssuedBeneficiaryCertificateUnits=" ++ toString x1]) false
 
 #eval printComparison result_deemedVotingParticipationThreshold
 

@@ -1,0 +1,56 @@
+{
+  "schema": "law-atlas.jurisdiction.v1",
+  "columns": [
+    {
+      "key": "constitution",
+      "label": "헌법",
+      "tiers": [
+        "const"
+      ]
+    },
+    {
+      "key": "act",
+      "label": "법률",
+      "tiers": [
+        "act"
+      ]
+    },
+    {
+      "key": "decree",
+      "label": "대통령령",
+      "tiers": [
+        "decree"
+      ]
+    },
+    {
+      "key": "rule",
+      "label": "총리령·부령",
+      "tiers": [
+        "rule"
+      ]
+    },
+    {
+      "key": "admin_rule",
+      "label": "행정규칙",
+      "tiers": [
+        "admin_rule"
+      ]
+    },
+    {
+      "key": "ordinance",
+      "label": "자치법규",
+      "tiers": [
+        "ordinance"
+      ]
+    }
+  ],
+  "outside_column": {
+    "key": "outside",
+    "label": "아직 싣지 않은 법령"
+  },
+  "notice_column": "admin_rule",
+  "subitem_letters": [
+    "가",
+    "나"
+  ]
+}

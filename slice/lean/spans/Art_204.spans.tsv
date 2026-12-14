@@ -1,0 +1,17 @@
+field	node	span
+MergerMethodFacts.mergingEntityIsInvestmentCompany	KR:act:010513:20261209#204-1	투자회사
+MergerMethodFacts.mergesByAbsorbingAnotherInvestmentCompanyWithSameCorporateDirectorAsThatInvestmentCompany	KR:act:010513:20261209#204-1	그 투자회사와 법인이사가 같은 다른 투자회사를 흡수하는 방법으로 합병하는 경우
+MergingInvestmentCompanyFacts.nonPrivateInvestmentCompany	KR:decree:010817:20261209#233_2-1-1-1	사모집합투자기구가 아닌 투자회사
+MergingInvestmentCompanyFacts.nonPrivateInvestmentCompany	KR:decree:010817:20261209#233_2-1-1-2	사모집합투자기구가 아닌 투자회사
+MergingInvestmentCompanyFacts.canAdditionallyRaiseInvestmentWhileExisting	KR:decree:010817:20261209#233_2-1-1-1	존속하는 동안 투자금을 추가로 모집할 수 있는 투자회사로 한정한다
+MergingInvestmentCompanyFacts.shareCapitalBalanceBelowFiftyEokOnDayOneYearAfterIncorporation	KR:decree:010817:20261209#233_2-1-1-1	설립한 후 1년이 되는 날에 주금(株金)의 잔액이 50억원 미만인 경우
+MergingInvestmentCompanyFacts.shareCapitalBalanceContinuouslyBelowFiftyEokForOneMonthAfterOneYearFromIncorporation	KR:decree:010817:20261209#233_2-1-1-2	투자회사를 설립하고 1년이 지난 후 1개월간 계속하여 투자회사의 주금의 잔액이 50억원 미만인 경우
+SmallMergerExemptionFacts.investmentCompanyIntendsToMergeUnderAct204Paragraph1	KR:decree:010817:20261209#233_2-1	법 제204조제1항에 따른 합병을 하려는 투자회사
+SmallMergerExemptionFacts.sameCollectiveInvestmentVehicleTypeUnderAct229AmongThoseInvestmentCompanies	KR:decree:010817:20261209#233_2-1-2	그 투자회사 간에 법 제229조에 따른 집합투자기구의 종류가 동일할 것
+SmallMergerExemptionFacts.similarInvestmentTargetAssetsEtcUnderCollectiveInvestmentRulesAmongThoseInvestmentCompanies	KR:decree:010817:20261209#233_2-1-3	그 투자회사 간에 집합투자규약에 따른 투자대상자산 등이 유사할 것
+SmallMergerExemptionFacts.obtainedFscConfirmationBeforeMergerOnMergerRatioAppropriateness	KR:decree:010817:20261209#233_2-1	합병비율의 적정성
+SmallMergerExemptionFacts.obtainedFscConfirmationBeforeMergerOnMergerRatioAppropriateness	KR:decree:010817:20261209#233_2-1	합병 전까지 금융위원회의 확인을 받아야
+SmallMergerExemptionFacts.obtainedFscConfirmationBeforeMergerOnOtherFscNotifiedMatters	KR:decree:010817:20261209#233_2-1	그 밖에 투자자 보호와 건전한 거래질서의 유지를 위하여 필요한 사항으로서 금융위원회가 정하여 고시하는 사항
+SmallMergerExemptionFacts.obtainedFscConfirmationBeforeMergerOnOtherFscNotifiedMatters	KR:decree:010817:20261209#233_2-1	합병 전까지 금융위원회의 확인을 받아야
+MergerResolutionFacts.investmentCompanyIntendsToMergeUnderParagraph1	KR:act:010513:20261209#204-2	투자회사는 제1항에 따라 합병하고자 하는 경우
+MergerResolutionFacts.obtainedShareholdersMeetingResolutionUnderArticle201Paragraph2Proviso	KR:act:010513:20261209#204-2	제201조제2항 단서에 따른 주주총회의 결의

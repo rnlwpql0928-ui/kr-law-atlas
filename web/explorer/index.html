@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>법령 지도 — 검토 대기 건(기계·증명)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <h1>법령 지도 — 검토 대기 건(기계·증명)</h1>
+  <p id="sample-note" class="sample-note" hidden>시험용 표본 자료로 그린 화면이다. 실제 법령이 아니다.</p>
+  <dl class="facts">
+    <div><dt>기준일</dt><dd id="f-as-of">—</dd></div>
+    <div><dt>원문 받은 날</dt><dd id="f-fetched-on">—</dd></div>
+    <div><dt>법령 수</dt><dd id="f-laws">—</dd></div>
+    <div><dt>조 수</dt><dd id="f-articles">—</dd></div>
+    <div><dt>자리 수</dt><dd id="f-places">—</dd></div>
+    <div><dt>참조 수</dt><dd id="f-refs-total">—</dd></div>
+    <div><dt>건전 참조 수</dt><dd id="f-refs-ok">—</dd></div>
+    <div><dt>검토 대기 건</dt><dd id="f-total">—</dd></div>
+  </dl>
+  <p id="f-unresolved" class="small"></p>
+  <p class="small">원문: 법제처 국가법령정보센터 · <span id="f-generated"></span></p>
+  <p class="notice">학습·참고용. 법적 효력 없음. 각 건은 원문 인용으로 확인할 수 있다.</p>
+</header>
+
+<main>
+  <section class="panel" aria-labelledby="h-family">
+    <h2 id="h-family">갈래별 건수</h2>
+    <p class="small">갈래 줄을 누르거나 Enter·Space를 누르면 아래 종류별 막대와 목록이 그 갈래로 걸러진다. 다시 누르면 풀린다.</p>
+    <div id="legend" class="legend"></div>
+    <div id="chart-family" class="chart"></div>
+  </section>
+
+  <section class="panel" aria-labelledby="h-kind">
+    <h2 id="h-kind">종류별 건수 <span id="kind-scope" class="small"></span></h2>
+    <div id="chart-kind" class="chart"></div>
+  </section>
+
+  <section class="panel" aria-labelledby="h-filter">
+    <h2 id="h-filter">거르개</h2>
+    <form id="filters" class="filters" autocomplete="off">
+      <label>갈래 <select id="sel-family"></select></label>
+      <label>종류 <select id="sel-kind"></select></label>
+      <label>방법 <select id="sel-method"></select></label>
+      <label>법령 위계 <select id="sel-level"></select></label>
+      <label class="grow">법령 이름 <input id="inp-name" type="search" placeholder="이름 일부"></label>
+      <button type="button" id="btn-reset">거르개 풀기</button>
+    </form>
+    <form id="jump" class="filters" autocomplete="off">
+      <label class="grow">건 id로 바로 가기 <input id="inp-id" type="text" placeholder="예: F1a2b3c4d"></label>
+      <button type="submit">가기</button>
+    </form>
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+  </section>
+
+  <section class="panel" aria-labelledby="h-list">
+    <h2 id="h-list">법령별 검토 대기 건</h2>
+    <p id="list-count" class="small"></p>
+    <div id="law-pager-top" class="pager"></div>
+    <ul id="law-list" class="law-list"></ul>
+    <div id="law-pager-bottom" class="pager"></div>
+  </section>
+</main>
+
+<script src="data/summary.js"></script>
+<script src="data/faults.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>견본 화면 · 법령 지도</title>
+<meta name="description" content="법령 지도 화면이 쓰는 디자인 토큰과 구성 요소 견본입니다. 여기 나오는 법령 이름과 숫자는 꼴을 보이려고 지어낸 견본입니다.">
+<meta name="robots" content="index, follow, max-snippet:-1">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/components.css">
+<style>
+  /* 견본 화면 전용 배치(토큰 변수만 씀) */
+  .sg-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(calc(var(--sp-7) * 3.5), 1fr)); gap: var(--sp-3); }
+  .sg-swatch { display: flex; flex-direction: column; gap: var(--sp-1); font-size: var(--fs-1); }
+  .sg-swatch span:first-child { height: var(--sp-7); border-radius: var(--r-2); border: var(--st-1) solid var(--c-line); }
+  .sg-row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-3); }
+  .sg-box { padding: var(--sp-4); background: var(--c-surface); border: var(--st-1) solid var(--c-line); border-radius: var(--r-2); }
+  .sg-label { color: var(--c-ink-3); font-size: var(--fs-1); font-weight: var(--fw-bold); letter-spacing: 0.04em; }
+  .sg-space { display: flex; align-items: flex-end; gap: var(--sp-3); }
+  .sg-space span { display: block; background: var(--c-accent-soft); border: var(--st-1) solid var(--c-accent); }
+</style>
+</head>
+<body data-page="styleguide">
+<a class="skip-link" href="#main">본문으로 건너뛰기</a>
+<header class="site-header">
+  <a class="site-title" href="index.html">법령 지도</a>
+  <nav class="site-nav" aria-label="주 메뉴">
+    <a href="index.html">지도</a>
+    <a href="find.html">연결 찾기</a>
+    <a href="review.html">검토 대기 건</a>
+  </nav>
+</header>
+<p class="notice">실험이며 법률 자문이 아님 · 효력은 관보와 국가법령정보센터 원문 · 출처 국가법령정보센터</p>
+
+<main id="main" class="page">
+  <h1>견본 화면</h1>
+  <p class="lead">모든 화면이 쓰는 토큰과 구성 요소입니다. 값은 <code>assets/tokens.css</code> 한 곳에만 있고, 구성 요소는 <code>assets/components.css</code> 한 곳에 있습니다. 이 쪽의 법령 이름과 숫자는 꼴을 보이려고 지어낸 견본입니다.</p>
+
+  <section class="sec">
+    <h2>색</h2>
+    <p class="sg-label">바탕·글·선·강조</p>
+    <div class="sg-grid">
+      <div class="sg-swatch"><span style="background: var(--c-bg)"></span><code>--c-bg</code></div>
+      <div class="sg-swatch"><span style="background: var(--c-surface)"></span><code>--c-surface</code></div>
+      <div class="sg-swatch"><span style="background: var(--c-surface-2)"></span><code>--c-surface-2</code></div>
+      <div class="sg-swatch"><span style="background: var(--c-surface-sunk)"></span><code>--c-surface-sunk</code></div>
+      <div class="sg-swatch"><span style="background: var(--c-ink)"></span><code>--c-ink</code></div>
+      <div class="sg-swatch"><span style="background: var(--c-ink-2)"></span><code>--c-ink-2</code></div>
+      <div class="sg-swatch"><span style="background: var(--c-ink-3)"></span><code>--c-ink-3</code></div>
+      <div class="sg-swatch"><span style="background: var(--c-line)"></span><code>--c-line</code></div>
+      <div class="sg-swatch"><span style="background: var(--c-line-strong)"></span><code>--c-line-strong</code></div>
+      <div class="sg-swatch"><span style="background: var(--c-accent)"></span><code>--c-accent</code></div>
+      <div class="sg-swatch"><span style="background: var(--c-accent-soft)"></span><code>--c-accent-soft</code></div>
+    </div>
+    <p class="sg-label">선 종류·상태·막대</p>
+    <div class="sg-grid">
+      <div class="sg-swatch"><span style="background: var(--c-k-deleg)"></span><code>--c-k-deleg</code> 위임</div>
+      <div class="sg-swatch"><span style="background: var(--c-k-ref)"></span><code>--c-k-ref</code> 참조</div>
+      <div class="sg-swatch"><span style="background: var(--c-k-notice)"></span><code>--c-k-notice</code> 고시 위임</div>
+      <div class="sg-swatch"><span style="background: var(--c-k-ext)"></span><code>--c-k-ext</code> 바깥 법령 참조</div>
+      <div class="sg-swatch"><span style="background: var(--c-k-case)"></span><code>--c-k-case</code> 판례 참조조문</div>
+      <div class="sg-swatch"><span style="background: var(--c-review)"></span><code>--c-review</code> 검토 대기 건</div>
+      <div class="sg-swatch"><span style="background: var(--c-struct)"></span><code>--c-struct</code> 구조만</div>
+      <div class="sg-swatch"><span style="background: var(--c-tick)"></span><code>--c-tick</code></div>
+      <div class="sg-swatch"><span style="background: var(--c-tick-lean)"></span><code>--c-tick-lean</code></div>
+      <div class="sg-swatch"><span style="background: var(--c-tick-hit)"></span><code>--c-tick-hit</code></div>
+      <div class="sg-swatch"><span style="background: var(--c-tick-sel)"></span><code>--c-tick-sel</code></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>글꼴·크기·간격</h2>
+    <div class="sg-box">
+      <p style="font-size: var(--fs-6); font-weight: var(--fw-bold); line-height: var(--lh-tight)">--fs-6 제172조 내부자의 단기매매차익 반환</p>
+      <p style="font-size: var(--fs-5); font-weight: var(--fw-bold); line-height: var(--lh-tight)">--fs-5 이어진 곳</p>
+      <p style="font-size: var(--fs-4)">--fs-4 법령을 누르면 이어진 법령만 남고 나머지는 흐려집니다.</p>
+      <p style="font-size: var(--fs-3)">--fs-3 본문 글. ① 주권상장법인의 임원·직원 또는 주요주주가 … 반환할 것을 청구할 수 있다.</p>
+      <p style="font-size: var(--fs-2)">--fs-2 보조 글, 목록, 표</p>
+      <p style="font-size: var(--fs-1)">--fs-1 이름표, 막대 줄 머리, 범례</p>
+      <pre class="code">def subjectEligible (listedIssuer : Bool) (subject : Subject) : Bool := …  -- --font-mono</pre>
+    </div>
+    <div class="sg-space" aria-label="간격 눈금">
+      <span style="width: var(--sp-1); height: var(--sp-1)"></span>
+      <span style="width: var(--sp-2); height: var(--sp-2)"></span>
+      <span style="width: var(--sp-3); height: var(--sp-3)"></span>
+      <span style="width: var(--sp-4); height: var(--sp-4)"></span>
+      <span style="width: var(--sp-5); height: var(--sp-5)"></span>
+      <span style="width: var(--sp-6); height: var(--sp-6)"></span>
+      <span style="width: var(--sp-7); height: var(--sp-7)"></span>
+      <code>--sp-1 … --sp-7</code>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>작은 부품</h2>
+    <div class="sg-row">
+      <span class="badge badge--tier">법률</span>
+      <span class="badge badge--lean">Lean 옮김 8/11 자리</span>
+      <span class="badge badge--struct">구조만</span>
+      <span class="badge badge--review">검토 대기 1건</span>
+      <span class="badge badge--stub">자료 없음</span>
+      <span class="badge badge--deleted">삭제</span>
+      <span class="badge">직접 옮김</span>
+      <span class="badge">사실 입력</span>
+      <span class="badge">열린 술어</span>
+    </div>
+    <div class="sg-row">
+      <button class="btn" type="button">찾기</button>
+      <button class="btn btn--ghost" type="button">선택 풀기</button>
+      <button class="btn btn--ghost btn--sm" type="button">닫기</button>
+      <a href="#main">글 링크</a>
+    </div>
+    <form class="finder" action="#">
+      <div class="finder-box">
+        <label class="field-label" for="sg-q">법령·조문 또는 사건번호</label>
+        <input class="input" id="sg-q" name="q" placeholder="예: 자본시장법 제172조 · 2022다253724">
+      </div>
+      <button class="btn" type="submit">찾기</button>
+    </form>
+    <div class="summary-band">
+      <section class="summary-group" aria-labelledby="sg-sum-1"><h2 class="summary-title" id="sg-sum-1">규모</h2><dl class="summary">
+        <div><dt>법령 수</dt><dd>3</dd></div>
+        <div><dt>조 수</dt><dd>1,214</dd></div>
+        <div><dt>자리 수</dt><dd>11,586</dd></div>
+      </dl></section>
+      <section class="summary-group" aria-labelledby="sg-sum-2"><h2 class="summary-title" id="sg-sum-2">연결</h2><dl class="summary">
+        <div><dt>선 수</dt><dd>12,435</dd></div>
+        <div><dt>참조</dt><dd>9,906</dd></div>
+        <div><dt>위임</dt><dd>835</dd></div>
+        <div><dt>고시 위임</dt><dd>853</dd></div>
+        <div><dt>바깥 법령 참조</dt><dd>841</dd></div>
+      </dl></section>
+      <section class="summary-group" aria-labelledby="sg-sum-3"><h2 class="summary-title" id="sg-sum-3">Lean·검토</h2><dl class="summary">
+        <div><dt>Lean 옮긴 자리 수</dt><dd>925</dd></div>
+        <div><dt>검토 대기 건 수</dt><dd>28</dd></div>
+        <div><dt>판례 경로 예 수</dt><dd>5</dd></div>
+      </dl></section>
+    </div>
+    <ul class="legend">
+      <li><svg class="legend-swatch" viewBox="0 0 32 12" aria-hidden="true"><path class="ln ln--deleg" d="M2 6H30"/></svg>위임</li>
+      <li><svg class="legend-swatch" viewBox="0 0 32 12" aria-hidden="true"><path class="ln ln--ref" d="M2 6H30"/></svg>참조</li>
+      <li><svg class="legend-swatch" viewBox="0 0 32 12" aria-hidden="true"><path class="ln ln--notice" d="M2 6H30"/></svg>고시 위임</li>
+      <li><svg class="legend-swatch" viewBox="0 0 32 12" aria-hidden="true"><path class="ln ln--ext" d="M2 6H30"/></svg>바깥 법령 참조</li>
+      <li><svg class="legend-swatch" viewBox="0 0 32 12" aria-hidden="true"><path class="ln ln--case" d="M2 6H30"/></svg>판례 참조조문</li>
+      <li><span class="legend-tick legend-tick--lean" aria-hidden="true"></span>Lean으로 옮긴 조</li>
+      <li><span class="legend-tick legend-tick--hit" aria-hidden="true"></span>이어진 조</li>
+      <li><span class="review-mark"><span aria-hidden="true">▲</span>검토 대기 건 있는 조</span></li>
+    </ul>
+    <p class="note">현행 조문 기준: 판례는 선고 당시 조문을 가리키므로 지금 조문과 다를 수 있어요.</p>
+    <nav class="crumbs" aria-label="위치"><a href="index.html">지도</a><span aria-hidden="true">›</span><a href="#main">법률</a><span aria-hidden="true">›</span><span>견본 법률</span></nav>
+  </section>
+
+  <section class="sec">
+    <h2>지도 — 열·카드·막대</h2>
+    <div class="map">
+      <svg class="map-lines" aria-hidden="true"></svg>
+      <section class="col col--empty" data-col="constitution">
+        <h2 class="col-head">헌법</h2>
+        <p class="col-empty-note">자료 없음</p>
+      </section>
+      <section class="col is-wide" data-col="act">
+        <h2 class="col-head">법률</h2>
+        <section class="field">
+          <h3 class="field-head">견본 분야</h3>
+          <details class="card is-sel" id="law-sample-act" data-law="0" open>
+            <summary class="card-sum">
+              <span class="card-name">견본 법률</span>
+              <span class="badge badge--tier">법률</span>
+              <dl class="card-facts">
+                <div><dt>조</dt><dd>120</dd></div>
+                <div><dt>자리</dt><dd>860</dd></div>
+                <div><dt>Lean</dt><dd>42</dd></div>
+                <div><dt>검토 대기</dt><dd>3</dd></div>
+              </dl>
+            </summary>
+            <div class="minimap is-dim" role="group" aria-label="조 막대 120개">
+              <div class="mm-row"><span class="mm-label">제1조</span><span class="mm-ticks"><a class="tick" href="#main" style="--h:0.98" aria-label="견본 법률 제1조 견본 · 1,964자" title="견본 법률 제1조 견본 · 1,964자" tabindex="0"></a><a class="tick" href="#main" style="--h:0.06" aria-label="견본 법률 제2조 견본 · 308자" title="견본 법률 제2조 견본 · 308자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.65" aria-label="견본 법률 제3조 견본 · 1,370자" title="견본 법률 제3조 견본 · 1,370자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.41" aria-label="견본 법률 제4조 견본 · 938자" title="견본 법률 제4조 견본 · 938자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.58" aria-label="견본 법률 제5조 견본 · 1,244자" title="견본 법률 제5조 견본 · 1,244자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.68" aria-label="견본 법률 제6조 견본 · 1,424자" title="견본 법률 제6조 견본 · 1,424자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.66" aria-label="견본 법률 제7조 견본 · 1,388자" title="견본 법률 제7조 견본 · 1,388자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.49" aria-label="견본 법률 제8조 견본 · 1,082자" title="견본 법률 제8조 견본 · 1,082자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.12" aria-label="견본 법률 제9조 견본 · 416자" title="견본 법률 제9조 견본 · 416자" tabindex="-1"></a><a class="tick is-hit" href="#main" style="--h:0.94" aria-label="견본 법률 제10조 견본 · 1,892자" title="견본 법률 제10조 견본 · 1,892자" tabindex="-1"></a><a class="tick is-hit" href="#main" style="--h:0.24" aria-label="견본 법률 제11조 견본 · 632자" title="견본 법률 제11조 견본 · 632자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.75" aria-label="견본 법률 제12조 견본 · 1,550자" title="견본 법률 제12조 견본 · 1,550자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.07" aria-label="견본 법률 제13조 견본 · 326자" title="견본 법률 제13조 견본 · 326자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.69" aria-label="견본 법률 제14조 견본 · 1,442자" title="견본 법률 제14조 견본 · 1,442자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.44" aria-label="견본 법률 제15조 견본 · 992자" title="견본 법률 제15조 견본 · 992자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.89" aria-label="견본 법률 제16조 견본 · 1,802자" title="견본 법률 제16조 견본 · 1,802자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.27" aria-label="견본 법률 제17조 견본 · 686자" title="견본 법률 제17조 견본 · 686자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.4" aria-label="견본 법률 제18조 견본 · 920자" title="견본 법률 제18조 견본 · 920자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.77" aria-label="견본 법률 제19조 견본 · 1,586자" title="견본 법률 제19조 견본 · 1,586자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.51" aria-label="견본 법률 제20조 견본 · 1,118자" title="견본 법률 제20조 견본 · 1,118자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.71" aria-label="견본 법률 제21조 견본 · 1,478자" title="견본 법률 제21조 견본 · 1,478자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.29" aria-label="견본 법률 제22조 견본 · 722자" title="견본 법률 제22조 견본 · 722자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.67" aria-label="견본 법률 제23조 견본 · 1,406자" title="견본 법률 제23조 견본 · 1,406자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.14" aria-label="견본 법률 제24조 견본 · 452자" title="견본 법률 제24조 견본 · 452자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.99" aria-label="견본 법률 제25조 견본 · 1,982자" title="견본 법률 제25조 견본 · 1,982자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.02" aria-label="견본 법률 제26조 견본 · 236자" title="견본 법률 제26조 견본 · 236자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.58" aria-label="견본 법률 제27조 견본 · 1,244자" title="견본 법률 제27조 견본 · 1,244자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.49" aria-label="견본 법률 제28조 견본 · 1,082자" title="견본 법률 제28조 견본 · 1,082자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.71" aria-label="견본 법률 제29조 견본 · 1,478자" title="견본 법률 제29조 견본 · 1,478자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.56" aria-label="견본 법률 제30조 견본 · 1,208자" title="견본 법률 제30조 견본 · 1,208자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.61" aria-label="견본 법률 제31조 견본 · 1,298자" title="견본 법률 제31조 견본 · 1,298자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.52" aria-label="견본 법률 제32조 견본 · 1,136자" title="견본 법률 제32조 견본 · 1,136자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.16" data-deleted aria-label="견본 법률 제33조 견본 · 488자 · 삭제" title="견본 법률 제33조 견본 · 488자 · 삭제" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.96" aria-label="견본 법률 제34조 견본 · 1,928자" title="견본 법률 제34조 견본 · 1,928자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.34" aria-label="견본 법률 제35조 견본 · 812자" title="견본 법률 제35조 견본 · 812자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.65" aria-label="견본 법률 제36조 견본 · 1,370자" title="견본 법률 제36조 견본 · 1,370자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.14" aria-label="견본 법률 제37조 견본 · 452자" title="견본 법률 제37조 견본 · 452자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.8" aria-label="견본 법률 제38조 견본 · 1,640자" title="견본 법률 제38조 견본 · 1,640자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.31" aria-label="견본 법률 제39조 견본 · 758자" title="견본 법률 제39조 견본 · 758자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.84" data-lean aria-label="견본 법률 제40조 견본 · 1,712자 · Lean 옮김" title="견본 법률 제40조 견본 · 1,712자 · Lean 옮김" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.27" data-lean aria-label="견본 법률 제41조 견본 · 686자 · Lean 옮김" title="견본 법률 제41조 견본 · 686자 · Lean 옮김" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.41" data-lean aria-label="견본 법률 제42조 견본 · 938자 · Lean 옮김" title="견본 법률 제42조 견본 · 938자 · Lean 옮김" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.79" data-lean aria-label="견본 법률 제43조 견본 · 1,622자 · Lean 옮김" title="견본 법률 제43조 견본 · 1,622자 · Lean 옮김" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.62" data-lean aria-label="견본 법률 제44조 견본 · 1,316자 · Lean 옮김" title="견본 법률 제44조 견본 · 1,316자 · Lean 옮김" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.6" data-lean aria-label="견본 법률 제45조 견본 · 1,280자 · Lean 옮김" title="견본 법률 제45조 견본 · 1,280자 · Lean 옮김" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.22" data-lean aria-label="견본 법률 제46조 견본 · 596자 · Lean 옮김" title="견본 법률 제46조 견본 · 596자 · Lean 옮김" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.76" data-lean aria-label="견본 법률 제47조 견본 · 1,568자 · Lean 옮김" title="견본 법률 제47조 견본 · 1,568자 · Lean 옮김" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.03" data-lean aria-label="견본 법률 제48조 견본 · 254자 · Lean 옮김" title="견본 법률 제48조 견본 · 254자 · Lean 옮김" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.95" data-lean aria-label="견본 법률 제49조 견본 · 1,910자 · Lean 옮김" title="견본 법률 제49조 견본 · 1,910자 · Lean 옮김" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.05" data-lean aria-label="견본 법률 제50조 견본 · 290자 · Lean 옮김" title="견본 법률 제50조 견본 · 290자 · Lean 옮김" tabindex="-1"></a></span></div>
+              <div class="mm-row"><span class="mm-label">제51조</span><span class="mm-ticks"><a class="tick" href="#main" style="--h:0.56" data-lean aria-label="견본 법률 제51조 견본 · 1,208자 · Lean 옮김" title="견본 법률 제51조 견본 · 1,208자 · Lean 옮김" tabindex="-1"></a><a class="tick is-sel" href="#main" style="--h:0.52" data-lean data-review aria-label="견본 법률 제52조 견본 · 1,136자 · Lean 옮김 · 검토 대기 1건" title="견본 법률 제52조 견본 · 1,136자 · Lean 옮김 · 검토 대기 1건" tabindex="-1"></a><a class="tick is-hit" href="#main" style="--h:0.82" data-lean aria-label="견본 법률 제53조 견본 · 1,676자 · Lean 옮김" title="견본 법률 제53조 견본 · 1,676자 · Lean 옮김" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.43" data-lean aria-label="견본 법률 제54조 견본 · 974자 · Lean 옮김" title="견본 법률 제54조 견본 · 974자 · Lean 옮김" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.53" data-lean data-review aria-label="견본 법률 제55조 견본 · 1,154자 · Lean 옮김 · 검토 대기 1건" title="견본 법률 제55조 견본 · 1,154자 · Lean 옮김 · 검토 대기 1건" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.59" data-lean aria-label="견본 법률 제56조 견본 · 1,262자 · Lean 옮김" title="견본 법률 제56조 견본 · 1,262자 · Lean 옮김" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.25" data-lean aria-label="견본 법률 제57조 견본 · 650자 · Lean 옮김" title="견본 법률 제57조 견본 · 650자 · Lean 옮김" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.92" data-lean aria-label="견본 법률 제58조 견본 · 1,856자 · Lean 옮김" title="견본 법률 제58조 견본 · 1,856자 · Lean 옮김" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.38" data-lean aria-label="견본 법률 제59조 견본 · 884자 · Lean 옮김" title="견본 법률 제59조 견본 · 884자 · Lean 옮김" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.6" data-lean aria-label="견본 법률 제60조 견본 · 1,280자 · Lean 옮김" title="견본 법률 제60조 견본 · 1,280자 · Lean 옮김" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.19" aria-label="견본 법률 제61조 견본 · 542자" title="견본 법률 제61조 견본 · 542자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.91" aria-label="견본 법률 제62조 견본 · 1,838자" title="견본 법률 제62조 견본 · 1,838자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.18" aria-label="견본 법률 제63조 견본 · 524자" title="견본 법률 제63조 견본 · 524자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.76" aria-label="견본 법률 제64조 견본 · 1,568자" title="견본 법률 제64조 견본 · 1,568자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.32" aria-label="견본 법률 제65조 견본 · 776자" title="견본 법률 제65조 견본 · 776자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.47" aria-label="견본 법률 제66조 견본 · 1,046자" title="견본 법률 제66조 견본 · 1,046자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.76" aria-label="견본 법률 제67조 견본 · 1,568자" title="견본 법률 제67조 견본 · 1,568자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.68" aria-label="견본 법률 제68조 견본 · 1,424자" title="견본 법률 제68조 견본 · 1,424자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.51" aria-label="견본 법률 제69조 견본 · 1,118자" title="견본 법률 제69조 견본 · 1,118자" tabindex="-1"></a><a class="tick is-hit" href="#main" style="--h:0.15" aria-label="견본 법률 제70조 견본 · 470자" title="견본 법률 제70조 견본 · 470자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.86" aria-label="견본 법률 제71조 견본 · 1,748자" title="견본 법률 제71조 견본 · 1,748자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.11" aria-label="견본 법률 제72조 견본 · 398자" title="견본 법률 제72조 견본 · 398자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.86" aria-label="견본 법률 제73조 견본 · 1,748자" title="견본 법률 제73조 견본 · 1,748자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.02" aria-label="견본 법률 제74조 견본 · 236자" title="견본 법률 제74조 견본 · 236자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.6" aria-label="견본 법률 제75조 견본 · 1,280자" title="견본 법률 제75조 견본 · 1,280자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.51" aria-label="견본 법률 제76조 견본 · 1,118자" title="견본 법률 제76조 견본 · 1,118자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.89" aria-label="견본 법률 제77조 견본 · 1,802자" title="견본 법률 제77조 견본 · 1,802자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.32" aria-label="견본 법률 제78조 견본 · 776자" title="견본 법률 제78조 견본 · 776자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.45" aria-label="견본 법률 제79조 견본 · 1,010자" title="견본 법률 제79조 견본 · 1,010자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.68" aria-label="견본 법률 제80조 견본 · 1,424자" title="견본 법률 제80조 견본 · 1,424자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.38" aria-label="견본 법률 제81조 견본 · 884자" title="견본 법률 제81조 견본 · 884자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.83" aria-label="견본 법률 제82조 견본 · 1,694자" title="견본 법률 제82조 견본 · 1,694자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.37" aria-label="견본 법률 제83조 견본 · 866자" title="견본 법률 제83조 견본 · 866자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.6" aria-label="견본 법률 제84조 견본 · 1,280자" title="견본 법률 제84조 견본 · 1,280자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.19" aria-label="견본 법률 제85조 견본 · 542자" title="견본 법률 제85조 견본 · 542자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.98" aria-label="견본 법률 제86조 견본 · 1,964자" title="견본 법률 제86조 견본 · 1,964자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.05" aria-label="견본 법률 제87조 견본 · 290자" title="견본 법률 제87조 견본 · 290자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.66" aria-label="견본 법률 제88조 견본 · 1,388자" title="견본 법률 제88조 견본 · 1,388자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.4" aria-label="견본 법률 제89조 견본 · 920자" title="견본 법률 제89조 견본 · 920자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.58" data-review aria-label="견본 법률 제90조 견본 · 1,244자 · 검토 대기 1건" title="견본 법률 제90조 견본 · 1,244자 · 검토 대기 1건" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.68" aria-label="견본 법률 제91조 견본 · 1,424자" title="견본 법률 제91조 견본 · 1,424자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.68" aria-label="견본 법률 제92조 견본 · 1,424자" title="견본 법률 제92조 견본 · 1,424자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.48" aria-label="견본 법률 제93조 견본 · 1,064자" title="견본 법률 제93조 견본 · 1,064자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.13" aria-label="견본 법률 제94조 견본 · 434자" title="견본 법률 제94조 견본 · 434자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.93" aria-label="견본 법률 제95조 견본 · 1,874자" title="견본 법률 제95조 견본 · 1,874자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.24" aria-label="견본 법률 제96조 견본 · 632자" title="견본 법률 제96조 견본 · 632자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.75" aria-label="견본 법률 제97조 견본 · 1,550자" title="견본 법률 제97조 견본 · 1,550자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.05" aria-label="견본 법률 제98조 견본 · 290자" title="견본 법률 제98조 견본 · 290자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.68" aria-label="견본 법률 제99조 견본 · 1,424자" title="견본 법률 제99조 견본 · 1,424자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.43" aria-label="견본 법률 제100조 견본 · 974자" title="견본 법률 제100조 견본 · 974자" tabindex="-1"></a></span></div>
+              <div class="mm-row"><span class="mm-label">제101조</span><span class="mm-ticks"><a class="tick" href="#main" style="--h:0.9" aria-label="견본 법률 제101조 견본 · 1,820자" title="견본 법률 제101조 견본 · 1,820자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.26" aria-label="견본 법률 제102조 견본 · 668자" title="견본 법률 제102조 견본 · 668자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.41" aria-label="견본 법률 제103조 견본 · 938자" title="견본 법률 제103조 견본 · 938자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.75" aria-label="견본 법률 제104조 견본 · 1,550자" title="견본 법률 제104조 견본 · 1,550자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.51" aria-label="견본 법률 제105조 견본 · 1,118자" title="견본 법률 제105조 견본 · 1,118자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.71" aria-label="견본 법률 제106조 견본 · 1,478자" title="견본 법률 제106조 견본 · 1,478자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.31" aria-label="견본 법률 제107조 견본 · 758자" title="견본 법률 제107조 견본 · 758자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.66" aria-label="견본 법률 제108조 견본 · 1,388자" title="견본 법률 제108조 견본 · 1,388자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.13" aria-label="견본 법률 제109조 견본 · 434자" title="견본 법률 제109조 견본 · 434자" tabindex="-1"></a><a class="tick" href="#main" style="--h:1.0" aria-label="견본 법률 제110조 견본 · 2,000자" title="견본 법률 제110조 견본 · 2,000자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.03" aria-label="견본 법률 제111조 견본 · 254자" title="견본 법률 제111조 견본 · 254자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.59" aria-label="견본 법률 제112조 견본 · 1,262자" title="견본 법률 제112조 견본 · 1,262자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.47" aria-label="견본 법률 제113조 견본 · 1,046자" title="견본 법률 제113조 견본 · 1,046자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.71" aria-label="견본 법률 제114조 견본 · 1,478자" title="견본 법률 제114조 견본 · 1,478자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.56" aria-label="견본 법률 제115조 견본 · 1,208자" title="견본 법률 제115조 견본 · 1,208자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.63" aria-label="견본 법률 제116조 견본 · 1,334자" title="견본 법률 제116조 견본 · 1,334자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.51" aria-label="견본 법률 제117조 견본 · 1,118자" title="견본 법률 제117조 견본 · 1,118자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.17" aria-label="견본 법률 제118조 견본 · 506자" title="견본 법률 제118조 견본 · 506자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.96" aria-label="견본 법률 제119조 견본 · 1,928자" title="견본 법률 제119조 견본 · 1,928자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.34" aria-label="견본 법률 제120조 견본 · 812자" title="견본 법률 제120조 견본 · 812자" tabindex="-1"></a></span></div>
+            </div>
+            <p class="mm-status" aria-live="polite">제52조 견본 조문 · 1,207자 · Lean 옮김 · 검토 대기 1건</p>
+            <div class="panel">
+              <div class="panel-head"><strong>제52조 견본 조문</strong><button class="btn btn--ghost btn--sm" type="button">닫기</button></div>
+              <div class="panel-body has-tabs">
+                <div class="tabs" role="tablist" aria-label="조 보기">
+                  <button class="tab" role="tab" aria-selected="true" type="button">원문</button>
+                  <button class="tab" role="tab" aria-selected="false" type="button">Lean 보기</button>
+                  <button class="tab" role="tab" aria-selected="false" type="button">검토 대기 건</button>
+                  <button class="tab" role="tab" aria-selected="false" type="button">이어진 곳</button>
+                </div>
+                <article class="art" data-law="sample-act" data-art="52">
+                  <section class="sec" data-sec="text">
+                    <h2>원문</h2>
+                    <ol class="nodes">
+                      <li class="node node--para" id="n-1"><span class="node-text">① 견본 조문의 첫째 항 글입니다. 다음 각 호의 어느 하나에 해당하는 경우에는 대통령령으로 정하는 바에 따라 …</span><span class="badge">직접 옮김</span></li>
+                      <li class="node node--item" id="n-1-1"><span class="node-text">1. 첫째 호 글</span><span class="badge">사실 입력</span></li>
+                      <li class="node node--item is-sel" id="n-1-2"><span class="node-text">2. 둘째 호 글</span><span class="badge">열린 술어</span></li>
+                      <li class="node node--sub" id="n-1-2-1"><span class="node-text">가. 둘째 호의 목 글</span><span class="badge">옮기지 않음</span></li>
+                      <li class="node node--para is-deleted" id="n-2"><span class="node-text">② 삭제 &lt;2020. 1. 1.&gt;</span><span class="badge badge--deleted">삭제</span></li>
+                    </ol>
+                  </section>
+                </article>
+              </div>
+            </div>
+            <p class="card-more"><a href="#main">조 목록 보기</a></p>
+          </details>
+          <details class="card is-hit" id="law-sample-act-2" data-law="1">
+            <summary class="card-sum">
+              <span class="card-name">다른 견본 법률(접힘·이어짐)</span>
+              <span class="badge badge--tier">법률</span>
+              <dl class="card-facts"><div><dt>조</dt><dd>48</dd></div><div><dt>자리</dt><dd>310</dd></div><div><dt>Lean</dt><dd>0</dd></div><div><dt>검토 대기</dt><dd>0</dd></div></dl>
+            </summary>
+          </details>
+          <details class="card is-dim" id="law-sample-act-3" data-law="2">
+            <summary class="card-sum">
+              <span class="card-name">흐려진 견본 법률</span>
+              <span class="badge badge--tier">법률</span>
+              <dl class="card-facts"><div><dt>조</dt><dd>30</dd></div></dl>
+            </summary>
+          </details>
+        </section>
+      </section>
+      <section class="col" data-col="decree">
+        <h2 class="col-head">대통령령</h2>
+        <section class="field">
+          <h3 class="field-head">견본 분야</h3>
+          <details class="card is-hit" id="law-sample-decree" data-law="3" open>
+            <summary class="card-sum">
+              <span class="card-name">견본 법률 시행령</span>
+              <span class="badge badge--tier">대통령령</span>
+              <dl class="card-facts"><div><dt>조</dt><dd>95</dd></div><div><dt>자리</dt><dd>720</dd></div><div><dt>Lean</dt><dd>12</dd></div><div><dt>검토 대기</dt><dd>2</dd></div></dl>
+            </summary>
+            <div class="minimap is-dim" role="group" aria-label="조 막대 95개">
+              <div class="mm-row"><span class="mm-label">제1조</span><span class="mm-ticks"><a class="tick" href="#main" style="--h:0.98" aria-label="견본 법률 시행령 제1조 견본 · 1,964자" title="견본 법률 시행령 제1조 견본 · 1,964자" tabindex="0"></a><a class="tick" href="#main" style="--h:0.06" aria-label="견본 법률 시행령 제2조 견본 · 308자" title="견본 법률 시행령 제2조 견본 · 308자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.65" aria-label="견본 법률 시행령 제3조 견본 · 1,370자" title="견본 법률 시행령 제3조 견본 · 1,370자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.41" aria-label="견본 법률 시행령 제4조 견본 · 938자" title="견본 법률 시행령 제4조 견본 · 938자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.58" aria-label="견본 법률 시행령 제5조 견본 · 1,244자" title="견본 법률 시행령 제5조 견본 · 1,244자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.68" aria-label="견본 법률 시행령 제6조 견본 · 1,424자" title="견본 법률 시행령 제6조 견본 · 1,424자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.66" aria-label="견본 법률 시행령 제7조 견본 · 1,388자" title="견본 법률 시행령 제7조 견본 · 1,388자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.49" aria-label="견본 법률 시행령 제8조 견본 · 1,082자" title="견본 법률 시행령 제8조 견본 · 1,082자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.12" aria-label="견본 법률 시행령 제9조 견본 · 416자" title="견본 법률 시행령 제9조 견본 · 416자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.94" aria-label="견본 법률 시행령 제10조 견본 · 1,892자" title="견본 법률 시행령 제10조 견본 · 1,892자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.24" aria-label="견본 법률 시행령 제11조 견본 · 632자" title="견본 법률 시행령 제11조 견본 · 632자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.75" aria-label="견본 법률 시행령 제12조 견본 · 1,550자" title="견본 법률 시행령 제12조 견본 · 1,550자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.07" aria-label="견본 법률 시행령 제13조 견본 · 326자" title="견본 법률 시행령 제13조 견본 · 326자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.69" aria-label="견본 법률 시행령 제14조 견본 · 1,442자" title="견본 법률 시행령 제14조 견본 · 1,442자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.44" aria-label="견본 법률 시행령 제15조 견본 · 992자" title="견본 법률 시행령 제15조 견본 · 992자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.89" aria-label="견본 법률 시행령 제16조 견본 · 1,802자" title="견본 법률 시행령 제16조 견본 · 1,802자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.27" aria-label="견본 법률 시행령 제17조 견본 · 686자" title="견본 법률 시행령 제17조 견본 · 686자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.4" aria-label="견본 법률 시행령 제18조 견본 · 920자" title="견본 법률 시행령 제18조 견본 · 920자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.77" aria-label="견본 법률 시행령 제19조 견본 · 1,586자" title="견본 법률 시행령 제19조 견본 · 1,586자" tabindex="-1"></a><a class="tick is-hit" href="#main" style="--h:0.51" data-lean aria-label="견본 법률 시행령 제20조 견본 · 1,118자 · Lean 옮김" title="견본 법률 시행령 제20조 견본 · 1,118자 · Lean 옮김" tabindex="-1"></a><a class="tick is-hit" href="#main" style="--h:0.71" data-lean aria-label="견본 법률 시행령 제21조 견본 · 1,478자 · Lean 옮김" title="견본 법률 시행령 제21조 견본 · 1,478자 · Lean 옮김" tabindex="-1"></a><a class="tick is-hit" href="#main" style="--h:0.29" data-lean data-review aria-label="견본 법률 시행령 제22조 견본 · 722자 · Lean 옮김 · 검토 대기 1건" title="견본 법률 시행령 제22조 견본 · 722자 · Lean 옮김 · 검토 대기 1건" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.67" data-lean aria-label="견본 법률 시행령 제23조 견본 · 1,406자 · Lean 옮김" title="견본 법률 시행령 제23조 견본 · 1,406자 · Lean 옮김" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.14" data-lean aria-label="견본 법률 시행령 제24조 견본 · 452자 · Lean 옮김" title="견본 법률 시행령 제24조 견본 · 452자 · Lean 옮김" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.99" data-lean aria-label="견본 법률 시행령 제25조 견본 · 1,982자 · Lean 옮김" title="견본 법률 시행령 제25조 견본 · 1,982자 · Lean 옮김" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.02" data-lean aria-label="견본 법률 시행령 제26조 견본 · 236자 · Lean 옮김" title="견본 법률 시행령 제26조 견본 · 236자 · Lean 옮김" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.58" aria-label="견본 법률 시행령 제27조 견본 · 1,244자" title="견본 법률 시행령 제27조 견본 · 1,244자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.49" aria-label="견본 법률 시행령 제28조 견본 · 1,082자" title="견본 법률 시행령 제28조 견본 · 1,082자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.71" aria-label="견본 법률 시행령 제29조 견본 · 1,478자" title="견본 법률 시행령 제29조 견본 · 1,478자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.56" aria-label="견본 법률 시행령 제30조 견본 · 1,208자" title="견본 법률 시행령 제30조 견본 · 1,208자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.61" aria-label="견본 법률 시행령 제31조 견본 · 1,298자" title="견본 법률 시행령 제31조 견본 · 1,298자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.52" aria-label="견본 법률 시행령 제32조 견본 · 1,136자" title="견본 법률 시행령 제32조 견본 · 1,136자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.16" aria-label="견본 법률 시행령 제33조 견본 · 488자" title="견본 법률 시행령 제33조 견본 · 488자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.96" aria-label="견본 법률 시행령 제34조 견본 · 1,928자" title="견본 법률 시행령 제34조 견본 · 1,928자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.34" aria-label="견본 법률 시행령 제35조 견본 · 812자" title="견본 법률 시행령 제35조 견본 · 812자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.65" aria-label="견본 법률 시행령 제36조 견본 · 1,370자" title="견본 법률 시행령 제36조 견본 · 1,370자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.14" aria-label="견본 법률 시행령 제37조 견본 · 452자" title="견본 법률 시행령 제37조 견본 · 452자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.8" aria-label="견본 법률 시행령 제38조 견본 · 1,640자" title="견본 법률 시행령 제38조 견본 · 1,640자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.31" aria-label="견본 법률 시행령 제39조 견본 · 758자" title="견본 법률 시행령 제39조 견본 · 758자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.84" aria-label="견본 법률 시행령 제40조 견본 · 1,712자" title="견본 법률 시행령 제40조 견본 · 1,712자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.27" aria-label="견본 법률 시행령 제41조 견본 · 686자" title="견본 법률 시행령 제41조 견본 · 686자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.41" aria-label="견본 법률 시행령 제42조 견본 · 938자" title="견본 법률 시행령 제42조 견본 · 938자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.79" aria-label="견본 법률 시행령 제43조 견본 · 1,622자" title="견본 법률 시행령 제43조 견본 · 1,622자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.62" aria-label="견본 법률 시행령 제44조 견본 · 1,316자" title="견본 법률 시행령 제44조 견본 · 1,316자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.6" aria-label="견본 법률 시행령 제45조 견본 · 1,280자" title="견본 법률 시행령 제45조 견본 · 1,280자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.22" aria-label="견본 법률 시행령 제46조 견본 · 596자" title="견본 법률 시행령 제46조 견본 · 596자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.76" aria-label="견본 법률 시행령 제47조 견본 · 1,568자" title="견본 법률 시행령 제47조 견본 · 1,568자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.03" aria-label="견본 법률 시행령 제48조 견본 · 254자" title="견본 법률 시행령 제48조 견본 · 254자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.95" aria-label="견본 법률 시행령 제49조 견본 · 1,910자" title="견본 법률 시행령 제49조 견본 · 1,910자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.05" aria-label="견본 법률 시행령 제50조 견본 · 290자" title="견본 법률 시행령 제50조 견본 · 290자" tabindex="-1"></a></span></div>
+              <div class="mm-row"><span class="mm-label">제51조</span><span class="mm-ticks"><a class="tick" href="#main" style="--h:0.56" aria-label="견본 법률 시행령 제51조 견본 · 1,208자" title="견본 법률 시행령 제51조 견본 · 1,208자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.52" aria-label="견본 법률 시행령 제52조 견본 · 1,136자" title="견본 법률 시행령 제52조 견본 · 1,136자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.82" aria-label="견본 법률 시행령 제53조 견본 · 1,676자" title="견본 법률 시행령 제53조 견본 · 1,676자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.43" aria-label="견본 법률 시행령 제54조 견본 · 974자" title="견본 법률 시행령 제54조 견본 · 974자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.53" aria-label="견본 법률 시행령 제55조 견본 · 1,154자" title="견본 법률 시행령 제55조 견본 · 1,154자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.59" aria-label="견본 법률 시행령 제56조 견본 · 1,262자" title="견본 법률 시행령 제56조 견본 · 1,262자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.25" aria-label="견본 법률 시행령 제57조 견본 · 650자" title="견본 법률 시행령 제57조 견본 · 650자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.92" aria-label="견본 법률 시행령 제58조 견본 · 1,856자" title="견본 법률 시행령 제58조 견본 · 1,856자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.38" aria-label="견본 법률 시행령 제59조 견본 · 884자" title="견본 법률 시행령 제59조 견본 · 884자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.6" data-review aria-label="견본 법률 시행령 제60조 견본 · 1,280자 · 검토 대기 1건" title="견본 법률 시행령 제60조 견본 · 1,280자 · 검토 대기 1건" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.19" aria-label="견본 법률 시행령 제61조 견본 · 542자" title="견본 법률 시행령 제61조 견본 · 542자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.91" aria-label="견본 법률 시행령 제62조 견본 · 1,838자" title="견본 법률 시행령 제62조 견본 · 1,838자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.18" aria-label="견본 법률 시행령 제63조 견본 · 524자" title="견본 법률 시행령 제63조 견본 · 524자" tabindex="-1"></a><a class="tick is-hit" href="#main" style="--h:0.76" aria-label="견본 법률 시행령 제64조 견본 · 1,568자" title="견본 법률 시행령 제64조 견본 · 1,568자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.32" aria-label="견본 법률 시행령 제65조 견본 · 776자" title="견본 법률 시행령 제65조 견본 · 776자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.47" aria-label="견본 법률 시행령 제66조 견본 · 1,046자" title="견본 법률 시행령 제66조 견본 · 1,046자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.76" aria-label="견본 법률 시행령 제67조 견본 · 1,568자" title="견본 법률 시행령 제67조 견본 · 1,568자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.68" aria-label="견본 법률 시행령 제68조 견본 · 1,424자" title="견본 법률 시행령 제68조 견본 · 1,424자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.51" aria-label="견본 법률 시행령 제69조 견본 · 1,118자" title="견본 법률 시행령 제69조 견본 · 1,118자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.15" aria-label="견본 법률 시행령 제70조 견본 · 470자" title="견본 법률 시행령 제70조 견본 · 470자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.86" aria-label="견본 법률 시행령 제71조 견본 · 1,748자" title="견본 법률 시행령 제71조 견본 · 1,748자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.11" aria-label="견본 법률 시행령 제72조 견본 · 398자" title="견본 법률 시행령 제72조 견본 · 398자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.86" aria-label="견본 법률 시행령 제73조 견본 · 1,748자" title="견본 법률 시행령 제73조 견본 · 1,748자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.02" aria-label="견본 법률 시행령 제74조 견본 · 236자" title="견본 법률 시행령 제74조 견본 · 236자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.6" aria-label="견본 법률 시행령 제75조 견본 · 1,280자" title="견본 법률 시행령 제75조 견본 · 1,280자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.51" aria-label="견본 법률 시행령 제76조 견본 · 1,118자" title="견본 법률 시행령 제76조 견본 · 1,118자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.89" aria-label="견본 법률 시행령 제77조 견본 · 1,802자" title="견본 법률 시행령 제77조 견본 · 1,802자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.32" aria-label="견본 법률 시행령 제78조 견본 · 776자" title="견본 법률 시행령 제78조 견본 · 776자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.45" aria-label="견본 법률 시행령 제79조 견본 · 1,010자" title="견본 법률 시행령 제79조 견본 · 1,010자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.68" aria-label="견본 법률 시행령 제80조 견본 · 1,424자" title="견본 법률 시행령 제80조 견본 · 1,424자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.38" aria-label="견본 법률 시행령 제81조 견본 · 884자" title="견본 법률 시행령 제81조 견본 · 884자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.83" aria-label="견본 법률 시행령 제82조 견본 · 1,694자" title="견본 법률 시행령 제82조 견본 · 1,694자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.37" aria-label="견본 법률 시행령 제83조 견본 · 866자" title="견본 법률 시행령 제83조 견본 · 866자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.6" aria-label="견본 법률 시행령 제84조 견본 · 1,280자" title="견본 법률 시행령 제84조 견본 · 1,280자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.19" aria-label="견본 법률 시행령 제85조 견본 · 542자" title="견본 법률 시행령 제85조 견본 · 542자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.98" aria-label="견본 법률 시행령 제86조 견본 · 1,964자" title="견본 법률 시행령 제86조 견본 · 1,964자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.05" aria-label="견본 법률 시행령 제87조 견본 · 290자" title="견본 법률 시행령 제87조 견본 · 290자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.66" aria-label="견본 법률 시행령 제88조 견본 · 1,388자" title="견본 법률 시행령 제88조 견본 · 1,388자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.4" aria-label="견본 법률 시행령 제89조 견본 · 920자" title="견본 법률 시행령 제89조 견본 · 920자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.58" aria-label="견본 법률 시행령 제90조 견본 · 1,244자" title="견본 법률 시행령 제90조 견본 · 1,244자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.68" aria-label="견본 법률 시행령 제91조 견본 · 1,424자" title="견본 법률 시행령 제91조 견본 · 1,424자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.68" aria-label="견본 법률 시행령 제92조 견본 · 1,424자" title="견본 법률 시행령 제92조 견본 · 1,424자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.48" aria-label="견본 법률 시행령 제93조 견본 · 1,064자" title="견본 법률 시행령 제93조 견본 · 1,064자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.13" aria-label="견본 법률 시행령 제94조 견본 · 434자" title="견본 법률 시행령 제94조 견본 · 434자" tabindex="-1"></a><a class="tick" href="#main" style="--h:0.93" aria-label="견본 법률 시행령 제95조 견본 · 1,874자" title="견본 법률 시행령 제95조 견본 · 1,874자" tabindex="-1"></a></span></div>
+            </div>
+            <ul class="links-list">
+              <li><strong>견본 법률</strong><span class="badge">위임 12</span><span class="badge">참조 31</span></li>
+              <li><strong>○○위원회 고시</strong><span class="badge badge--stub">고시 위임 6 · 자료 없음</span></li>
+            </ul>
+            <p class="card-more"><a href="#main">조 목록 보기</a></p>
+          </details>
+        </section>
+      </section>
+      <section class="col col--stubs" data-col="admin_rule">
+        <h2 class="col-head">행정규칙</h2>
+        <section class="field">
+          <h3 class="field-head">고시 위임 받는 곳</h3>
+          <div class="card card--stub" data-law="4">
+            <p class="card-name">○○위원회 고시</p>
+            <p class="card-facts"><span class="badge badge--stub">자료 없음</span> 고시 위임 18곳</p>
+          </div>
+        </section>
+      </section>
+      <section class="col col--grouped" data-col="ordinance" aria-labelledby="sg-col-ordinance" data-group-by="municipality">
+        <h2 class="col-head" id="sg-col-ordinance">자치법규</h2>
+        <div class="region-filter" data-region-filter>
+          <label class="field-label" for="region-select-ordinance">지역 고르기</label>
+          <select class="input region-select" id="region-select-ordinance" data-col-filter="ordinance">
+            <option value="">전체 지역 (2건)</option>
+            <option value="6110000">서울특별시 (1건)</option>
+            <option value="6260000">부산광역시 (1건)</option>
+          </select>
+        </div>
+        <details class="muni-group" data-region="6110000" data-lg="3040000">
+          <summary class="muni-sum"><span class="muni-name">서울특별시 광진구</span><span class="badge">자치법규 1건</span></summary>
+          <div class="muni-cards">
+            <details class="card" id="law-sample-ordin-1" data-law="5">
+              <summary class="card-sum"><span class="card-name">견본 광진구 조례</span><span class="badge badge--tier">조례</span><dl class="card-facts"><div><dt>조</dt><dd>1</dd></div><div><dt>자리</dt><dd>1</dd></div><div><dt>Lean 옮긴 자리</dt><dd>0</dd></div><div><dt>검토 대기 건</dt><dd>0</dd></div></dl></summary>
+              <div class="minimap" role="group" aria-label="견본 광진구 조례 조문 미니맵"><div class="mm-row"><span class="mm-label">제1조</span><span class="mm-ticks"><a class="tick" href="#main" style="--h:1.00" aria-label="견본 광진구 조례 제1조 · 30자" title="견본 광진구 조례 제1조 · 30자"></a></span></div></div>
+              <p class="card-more"><a href="#main">조 목록 보기</a></p>
+            </details>
+          </div>
+        </details>
+        <details class="muni-group" data-region="6260000" data-lg="6260000" open>
+          <summary class="muni-sum"><span class="muni-name">부산광역시</span><span class="badge">자치법규 1건</span></summary>
+          <div class="muni-cards">
+            <details class="card" id="law-sample-ordin-2" data-law="6">
+              <summary class="card-sum"><span class="card-name">견본 부산광역시 규칙</span><span class="badge badge--tier">규칙</span><dl class="card-facts"><div><dt>조</dt><dd>1</dd></div><div><dt>자리</dt><dd>1</dd></div><div><dt>Lean 옮긴 자리</dt><dd>0</dd></div><div><dt>검토 대기 건</dt><dd>0</dd></div></dl></summary>
+              <div class="minimap" role="group" aria-label="견본 부산광역시 규칙 조문 미니맵"><div class="mm-row"><span class="mm-label">제1조</span><span class="mm-ticks"><a class="tick" href="#main" style="--h:1.00" aria-label="견본 부산광역시 규칙 제1조 · 30자" title="견본 부산광역시 규칙 제1조 · 30자"></a></span></div></div>
+              <p class="card-more"><a href="#main">조 목록 보기</a></p>
+            </details>
+          </div>
+        </details>
+      </section>
+      <section class="col col--outside" data-col="outside">
+        <h2 class="col-head">아직 싣지 않은 법령</h2>
+        <div class="card card--stub" data-law="7">
+          <p class="card-name">다른 견본 법</p>
+          <p class="card-facts"><span class="badge badge--stub">자료 없음</span> 받은 참조 23곳</p>
+          <ul class="chips"><li>제5조</li><li>제12조의2</li><li>제30조</li><li>외 4</li></ul>
+        </div>
+        <details class="more"><summary>외 12개 법령</summary><ul><li>견본 법 가 · 3곳</li><li>견본 법 나 · 1곳</li></ul></details>
+      </section>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Lean 보기</h2>
+    <details class="lean-def" open>
+      <summary><code>subjectEligible</code><span class="badge">직접 옮김</span><span class="muted">만족 예시 3 · 불만족 예시 2</span></summary>
+      <pre class="code">def subjectEligible (listedIssuer : Bool) (subject : Subject) : Bool :=
+  listedIssuer &amp;&amp; (match subject with
+  | .officer =&gt; true
+  | .employee f =&gt; employeeEligible f
+  | .other =&gt; false)</pre>
+      <ul class="examples">
+        <li><span class="ex-tag ex-tag--true">만족</span><code>subjectEligible true .officer = true</code></li>
+        <li><span class="ex-tag ex-tag--false">불만족</span><code>subjectEligible false .officer = false</code></li>
+        <li><span class="ex-tag ex-tag--value">값</span><code>unitPrices (.supplied 100 150) = (100, 150)</code></li>
+      </ul>
+      <blockquote class="quote">① 견본 조문의 첫째 항 글입니다.<cite>원문 인용 · 제52조제1항</cite></blockquote>
+    </details>
+    <div class="table-wrap">
+      <table class="table">
+        <thead><tr><th>입력 칸</th><th>자리</th><th>원문 발췌</th></tr></thead>
+        <tbody>
+          <tr><td><code>EmployeeFacts.recognizedBySfc</code></td><td>제52조제1항</td><td>견본 위원회가 인정하는 자</td></tr>
+          <tr><td><code>EmployeeFacts.engagedInFinanceWork</code></td><td>제52조제1항제2호</td><td>재무·회계에 관련된 업무에 종사하고 있는 직원</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>검토 대기 건</h2>
+    <div class="review-list">
+      <article class="review-item">
+        <header><span class="badge badge--review">기한 어긋남</span><span class="badge">검토 대기</span></header>
+        <blockquote class="quote">⑧ 견본 조문 제8항 글 … 그 변동이 있었던 달의 다음 달 10일까지 …<cite><a href="#main">견본 법률 시행령 제20조제8항</a></cite></blockquote>
+        <blockquote class="quote">1. 단순투자 목적인 경우: 그 변동이 있었던 분기의 마지막 달의 다음 달 10일<cite><a href="#main">견본 법률 시행령 제20조제9항제1호</a></cite></blockquote>
+        <p class="src">출처 파일 <code>slice/lean/sources/Art_000.sources.json</code></p>
+      </article>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>노선도</h2>
+    <figure class="route">
+      <div class="route-scroll">
+        <svg class="route-svg" viewBox="0 0 1252 108" width="100%" role="img" aria-label="견본 노선도">
+          <text class="col-label" x="16" y="16">판례</text>
+          <text class="col-label" x="276" y="16">법률</text>
+          <text class="col-label" x="536" y="16">대통령령</text>
+          <text class="col-label" x="796" y="16">행정규칙</text>
+          <text class="col-label" x="1056" y="16">아직 싣지 않은 법령</text>
+          <path class="ln ln--case" d="M196 51H276"/>
+          <path class="ln ln--deleg" d="M456 51H536"/>
+          <path class="ln ln--deleg" d="M456 51H494Q500 51 500 57V75Q500 81 506 81H536"/>
+          <path class="ln ln--ref" d="M456 51H462Q468 51 468 57V75Q468 81 462 81H456"/>
+          <path class="ln ln--notice" d="M716 81H796"/>
+          <path class="ln ln--ext" d="M716 51H762Q768 51 768 45V36Q768 30 774 30H1022Q1028 30 1028 36V45Q1028 51 1034 51H1056"/>
+          <a href="#main"><g class="st st--origin"><rect x="16" y="40" width="180" height="22" rx="6"/><text x="24" y="51">2000다00000</text><title>견본 사건 2000다00000</title></g></a>
+          <a href="#main"><g class="st st--start"><rect x="276" y="40" width="180" height="22" rx="6"/><text x="284" y="51">제10조 견본 조문</text><title>견본 법률 제10조 견본 조문</title></g></a>
+          <a href="#main"><g class="st"><rect x="276" y="70" width="180" height="22" rx="6"/><text x="284" y="81">제12조 다른 조문</text><title>견본 법률 제12조 다른 조문</title></g></a>
+          <a href="#main"><g class="st"><rect x="536" y="40" width="180" height="22" rx="6"/><text x="544" y="51">제20조 위임받은 조</text><title>견본 법률 시행령 제20조</title></g></a>
+          <a href="#main"><g class="st"><rect x="536" y="70" width="180" height="22" rx="6"/><text x="544" y="81">제21조 위임받은 조</text><title>견본 법률 시행령 제21조</title></g></a>
+          <g class="st st--stub"><rect x="796" y="70" width="180" height="22" rx="6"/><text x="804" y="81">○○위원회 고시 · 자료 없음</text><title>○○위원회 고시 · 자료 없음</title></g>
+          <g class="st st--stub"><rect x="1056" y="40" width="180" height="22" rx="6"/><text x="1064" y="51">「다른 법」 제5조 · 자료…</text><title>「다른 견본 법」 제5조 · 자료 없음</title></g>
+          <g class="st st--more"><rect x="1056" y="70" width="180" height="22" rx="6"/><text x="1064" y="81">외 3곳 · 목록에서 보기</text></g>
+        </svg>
+      </div>
+      <figcaption>
+        <ul class="legend">
+          <li><svg class="legend-swatch" viewBox="0 0 32 12" aria-hidden="true"><path class="ln ln--deleg" d="M2 6H30"/></svg>위임</li>
+          <li><svg class="legend-swatch" viewBox="0 0 32 12" aria-hidden="true"><path class="ln ln--ref" d="M2 6H30"/></svg>참조</li>
+          <li><svg class="legend-swatch" viewBox="0 0 32 12" aria-hidden="true"><path class="ln ln--notice" d="M2 6H30"/></svg>고시 위임</li>
+          <li><svg class="legend-swatch" viewBox="0 0 32 12" aria-hidden="true"><path class="ln ln--ext" d="M2 6H30"/></svg>바깥 법령 참조</li>
+          <li><svg class="legend-swatch" viewBox="0 0 32 12" aria-hidden="true"><path class="ln ln--case" d="M2 6H30"/></svg>판례 참조조문</li>
+        </ul>
+        <p>현행 조문 기준: 판례는 선고 당시 조문을 가리키므로 지금 조문과 다를 수 있어요.</p>
+        <details class="route-rule"><summary>경로 규칙</summary><ol><li>아래로 위임: 위임 선을 따라 3단까지 내려가고, 고시 위임은 「자료 없음」에서 멈춥니다.</li><li>위에서 위임: 들어오는 위임 선을 3단까지 거슬러 올라갑니다.</li><li>참조: 나가는 참조와 들어오는 참조를 한 번씩, 따로 보입니다.</li></ol></details>
+      </figcaption>
+    </figure>
+    <div class="route-lists">
+      <section class="route-group"><h3>아래로 위임<span class="count">2</span></h3><ul><li><a href="#main">견본 법률 시행령 제20조</a><span class="ev">제10조제1항 「대통령령으로 정하는」</span></li><li><a href="#main">견본 법률 시행령 제21조</a><span class="ev">제10조제2항</span></li></ul></section>
+      <section class="route-group"><h3>이 조가 가리키는 곳<span class="count">1</span></h3><ul><li><a href="#main">견본 법률 제12조</a><span class="ev">제12조제1항</span></li></ul></section>
+      <section class="route-group"><h3>바깥 법령 · 자료 없음<span class="count">1</span></h3><ul><li>「다른 견본 법」 제5조<span class="ev">「다른 견본 법」 제5조</span></li></ul></section>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>표</h2>
+    <div class="table-wrap">
+      <table class="table">
+        <thead><tr><th>조</th><th>제목</th><th class="num">글자 수</th><th>Lean</th><th class="num">검토 대기</th></tr></thead>
+        <tbody>
+          <tr><td><a href="#main">제1조</a></td><td>목적</td><td class="num">109</td><td><span class="badge badge--struct">구조만</span></td><td class="num">0</td></tr>
+          <tr><td><a href="#main">제52조</a></td><td>견본 조문</td><td class="num">1,207</td><td><span class="badge badge--lean">Lean 옮김 8/11 자리</span></td><td class="num">1</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <ul>
+    <li>출처 <a href="https://www.law.go.kr">국가법령정보센터</a></li>
+    <li>자료 <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></li>
+    <li><a href="styleguide.html">견본 화면</a></li>
+  </ul>
+</footer>
+</body>
+</html>

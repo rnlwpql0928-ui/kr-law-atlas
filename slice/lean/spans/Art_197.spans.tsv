@@ -1,0 +1,6 @@
+field	node	span
+DirectorClassificationFacts.isDirectorOfInvestmentCompany	KR:act:010513:20261209#197-1	투자회사의 이사
+DirectorClassificationFacts.directorIsCollectiveInvestmentBusinessEntity	KR:act:010513:20261209#197-1	집합투자업자인 이사
+DirectorAppointmentFacts.isInvestmentCompany	KR:act:010513:20261209#197-2	투자회사
+DirectorAppointmentFacts.appointedOneCorporateDirector	KR:act:010513:20261209#197-2	법인이사 1인
+DirectorAppointmentFacts.appointedTwoOrMoreSupervisoryDirectors	KR:act:010513:20261209#197-2	감독이사 2인 이상

@@ -1,0 +1,6 @@
+{"from":"KR:act:000001:20260101#2-1","to":"KR:act:000001:20260101#2-2","kind":"reference","evidence":"같은 조","resolved":true,"target_label":"제2항"}
+{"from":"KR:act:000001:20260101#2-1","to":"KR:act:000001:20260101#3","kind":"reference","evidence":"제3조","resolved":true,"target_label":"제3조"}
+{"from":"KR:act:000001:20260101#2-1","to":"KR:decree:000002:20260101#1","kind":"delegation","evidence":"대통령령","resolved":true,"target_label":"제1조"}
+{"from":"KR:act:000001:20260101#2-1","to":"KR:?:바깥법#3","kind":"external_reference","evidence":"바깥법 제3조","resolved":false,"target_label":"바깥법 제3조"}
+{"from":"KR:act:000001:20260101#2-1","to":null,"kind":"notice_delegation","evidence":"위원회 고시","resolved":false,"target_label":"위원회"}
+{"from":"KR:act:000001:20260101#2-1","to":"KR:act:000001:20260101#99","kind":"reference","evidence":"없는 조","resolved":false,"target_label":"제99조"}

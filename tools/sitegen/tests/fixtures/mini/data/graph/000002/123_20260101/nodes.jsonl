@@ -1,0 +1,5 @@
+{"id":"KR:decree:000002:20260101","kind":"law","parent":null,"label":"시험에 관한 법률 시행령","text":"","title":"","chars":0,"deleted":false}
+{"id":"KR:decree:000002:20260101#1","kind":"article","parent":"KR:decree:000002:20260101","label":"제1조","text":"","title":"제목 1","chars":0,"deleted":false}
+{"id":"KR:decree:000002:20260101#1-1","kind":"paragraph","parent":"KR:decree:000002:20260101#1","label":"①","text":"첫 항","title":"","chars":3,"deleted":false}
+{"id":"KR:decree:000002:20260101#5","kind":"article","parent":"KR:decree:000002:20260101","label":"제5조","text":"","title":"제목 5","chars":0,"deleted":false}
+{"id":"KR:decree:000002:20260101#5-1","kind":"paragraph","parent":"KR:decree:000002:20260101#5","label":"①","text":"첫 항","title":"","chars":3,"deleted":false}

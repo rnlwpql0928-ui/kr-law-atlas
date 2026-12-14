@@ -1,0 +1,33 @@
+field	node	span
+MemberRightsFacts.memberOfInvestmentLlc	KR:act:010513:20261209#208-1	투자유한회사의 사원
+MemberRightsFacts.rightsEqualAccordingToNumberOfEquitySecuritiesForReturnOfContributionAmountAndProfitDistributionEtc	KR:act:010513:20261209#208-1	출자금액의 반환 및 이익의 분배 등에 관하여 지분증권의 수에 따라 균등한 권리를 가진다
+Decree235EquitySecurityStatementFacts.symbolAndNumberStated	KR:decree:010817:20261209#235-0-1	기호 및 번호
+Decree235EquitySecurityStatementFacts.symbolAndNumberStated	KR:decree:010817:20261209#235-0	법 제208조제2항제5호에서 "대통령령으로 정하는 사항"이란 다음 각 호의 사항을 말한다
+Decree235EquitySecurityStatementFacts.timeOfDistributionOfProfitsEtcStated	KR:decree:010817:20261209#235-0-2	이익 등의 분배의 시기
+Decree235EquitySecurityStatementFacts.timeOfDistributionOfProfitsEtcStated	KR:decree:010817:20261209#235-0	법 제208조제2항제5호에서 "대통령령으로 정하는 사항"이란 다음 각 호의 사항을 말한다
+Decree235EquitySecurityStatementFacts.nonRedeemableEquitySecurity	KR:decree:010817:20261209#235-0-3	환매를 청구할 수 없는 지분증권인 경우
+Decree235EquitySecurityStatementFacts.redemptionConditionsOfEquitySecurityStated	KR:decree:010817:20261209#235-0-3	지분증권의 환매조건
+Decree235EquitySecurityStatementFacts.redemptionConditionsOfEquitySecurityStated	KR:decree:010817:20261209#235-0	법 제208조제2항제5호에서 "대통령령으로 정하는 사항"이란 다음 각 호의 사항을 말한다
+Decree235EquitySecurityStatementFacts.statementThatRedemptionCannotBeRequestedStated	KR:decree:010817:20261209#235-0-3	환매를 청구할 수 없다는 뜻
+Decree235EquitySecurityStatementFacts.statementThatRedemptionCannotBeRequestedStated	KR:decree:010817:20261209#235-0	법 제208조제2항제5호에서 "대통령령으로 정하는 사항"이란 다음 각 호의 사항을 말한다
+Decree235EquitySecurityStatementFacts.durationOfExistenceFixed	KR:decree:010817:20261209#235-0-4	존속기간을 정하는 경우
+Decree235EquitySecurityStatementFacts.thatDurationOfExistenceStated	KR:decree:010817:20261209#235-0-4	존속기간을 정하는 경우에는 그 기간
+Decree235EquitySecurityStatementFacts.thatDurationOfExistenceStated	KR:decree:010817:20261209#235-0	법 제208조제2항제5호에서 "대통령령으로 정하는 사항"이란 다음 각 호의 사항을 말한다
+Decree235EquitySecurityStatementFacts.nameOfInvestmentDealerOrInvestmentBrokerThatSoldThatEquitySecurityStated	KR:decree:010817:20261209#235-0-5	그 지분증권을 판매한 투자매매업자 또는 투자중개업자의 명칭
+Decree235EquitySecurityStatementFacts.nameOfInvestmentDealerOrInvestmentBrokerThatSoldThatEquitySecurityStated	KR:decree:010817:20261209#235-0	법 제208조제2항제5호에서 "대통령령으로 정하는 사항"이란 다음 각 호의 사항을 말한다
+EquitySecurityStatementFacts.equitySecurityOfInvestmentLlc	KR:act:010513:20261209#208-2	투자유한회사의 지분증권
+EquitySecurityStatementFacts.tradeNameOfCompanyStated	KR:act:010513:20261209#208-2-1	회사의 상호
+EquitySecurityStatementFacts.tradeNameOfCompanyStated	KR:act:010513:20261209#208-2	투자유한회사의 지분증권에는 다음 각 호의 사항을 기재하고
+EquitySecurityStatementFacts.dateOfEstablishmentOfCompanyStated	KR:act:010513:20261209#208-2-2	회사의 성립연월일
+EquitySecurityStatementFacts.dateOfEstablishmentOfCompanyStated	KR:act:010513:20261209#208-2	투자유한회사의 지분증권에는 다음 각 호의 사항을 기재하고
+EquitySecurityStatementFacts.issueDateOfEquitySecurityStated	KR:act:010513:20261209#208-2-3	지분증권의 발행일
+EquitySecurityStatementFacts.issueDateOfEquitySecurityStated	KR:act:010513:20261209#208-2	투자유한회사의 지분증권에는 다음 각 호의 사항을 기재하고
+EquitySecurityStatementFacts.memberIsCorporation	KR:act:010513:20261209#208-2-4	법인인 경우
+EquitySecurityStatementFacts.nameOfInvestmentLlcMemberStated	KR:act:010513:20261209#208-2-4	사원의 성명
+EquitySecurityStatementFacts.nameOfInvestmentLlcMemberStated	KR:act:010513:20261209#208-2	투자유한회사의 지분증권에는 다음 각 호의 사항을 기재하고
+EquitySecurityStatementFacts.tradeNameOfCorporateInvestmentLlcMemberStated	KR:act:010513:20261209#208-2-4	법인인 경우에는 상호
+EquitySecurityStatementFacts.tradeNameOfCorporateInvestmentLlcMemberStated	KR:act:010513:20261209#208-2	투자유한회사의 지분증권에는 다음 각 호의 사항을 기재하고
+EquitySecurityStatementFacts.corporateDirectorUnderArticle209Para1AffixedNameAndSealOrSigned	KR:act:010513:20261209#208-2	제209조제1항에 따른 법인이사가 기명날인 또는 서명하여야 한다
+IncorporatedArticle196Facts.equitySecurityOfInvestmentLlc	KR:act:010513:20261209#208-3	투자유한회사의 지분증권
+IncorporatedArticle196Facts.article196ExceptPara2SatisfiedForEquitySecuritiesOfInvestmentLlcWithSubstitutedTerms	KR:act:010513:20261209#208-3	제196조(제2항은 제외한다)는 투자유한회사의 지분증권에 관하여 준용한다
+IncorporatedArticle196Facts.article196ExceptPara2SatisfiedForEquitySecuritiesOfInvestmentLlcWithSubstitutedTerms	KR:act:010513:20261209#208-3	이 경우 "투자회사"는 각각 "투자유한회사"로, "주식"은 각각 "지분증권"으로, "신주"는 각각 "새 지분증권"으로, "이사회"는 각각 "법인이사"로, "주주"는 각각 "사원"으로, "주금"은 각각 "지분증권 대금"으로 본다

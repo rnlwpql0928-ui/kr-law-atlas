@@ -127,7 +127,7 @@ def renderMergerDocumentFacts (x : MergerDocumentFacts) : String :=
     s!"keptThroughoutTwoWeeksBeforeBeneficiaryMeetingUntilSixMonthsAfterMerger={x.keptThroughoutTwoWeeksBeforeBeneficiaryMeetingUntilSixMonthsAfterMerger}",
     s!"keptAtHeadOfficeAndOfficesOfInvestmentTraderOrBroker={x.keptAtHeadOfficeAndOfficesOfInvestmentTraderOrBroker}",
     s!"keptFinalSettlementDocumentsOfEachMergingInvestmentTrust={x.keptFinalSettlementDocumentsOfEachMergingInvestmentTrust}",
-    s!"keptWrittenAllocationDetailsAndReasonsOfSecuritiesIssuedToBeneficiariesOfExtinguishedTrustDueToMerger={x.keptWrittenAllocationDetailsAndReasonsOfSecuritiesIssuedToBeneficiariesOfExtinguishedTrustDueToMerger}",
+    s!"keptWrittenAllocationDetailsAndReasonsOfBeneficiaryCertificatesIssuedToBeneficiariesOfExtinguishedTrustDueToMerger={x.keptWrittenAllocationDetailsAndReasonsOfBeneficiaryCertificatesIssuedToBeneficiariesOfExtinguishedTrustDueToMerger}",
     s!"keptMergerPlan={x.keptMergerPlan}"]
 
 def fromBitsMergerDocumentAccessFacts (row : List Bool) : MergerDocumentAccessFacts :=

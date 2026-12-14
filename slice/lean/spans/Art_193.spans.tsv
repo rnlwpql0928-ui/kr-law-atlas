@@ -35,7 +35,7 @@ MergerDocumentFacts.managerEstablishedInvestmentTrust	KR:act:010513:20261209#193
 MergerDocumentFacts.keptThroughoutTwoWeeksBeforeBeneficiaryMeetingUntilSixMonthsAfterMerger	KR:act:010513:20261209#193-4	수익자총회일의 2주 전부터 합병 후 6개월이 경과하는 날까지
 MergerDocumentFacts.keptAtHeadOfficeAndOfficesOfInvestmentTraderOrBroker	KR:act:010513:20261209#193-4	본점 및 투자매매업자 또는 투자중개업자의 영업소에 비치
 MergerDocumentFacts.keptFinalSettlementDocumentsOfEachMergingInvestmentTrust	KR:act:010513:20261209#193-4-1	합병하는 각 투자신탁의 최종의 결산서류
-MergerDocumentFacts.keptWrittenAllocationDetailsAndReasonsOfSecuritiesIssuedToBeneficiariesOfExtinguishedTrustDueToMerger	KR:act:010513:20261209#193-4-2	합병으로 인하여 소멸하는 투자신탁의 수익자에게 발행하는 수익증권의 배정에 관한 사항 및 그 이유를 기재한 서면
+MergerDocumentFacts.keptWrittenAllocationDetailsAndReasonsOfBeneficiaryCertificatesIssuedToBeneficiariesOfExtinguishedTrustDueToMerger	KR:act:010513:20261209#193-4-2	합병으로 인하여 소멸하는 투자신탁의 수익자에게 발행하는 수익증권의 배정에 관한 사항 및 그 이유를 기재한 서면
 MergerDocumentFacts.keptMergerPlan	KR:act:010513:20261209#193-4-3	합병계획서
 MergerDocumentAccessFacts.beneficiaryOfThatInvestmentTrust	KR:act:010513:20261209#193-4	그 투자신탁의 수익자 및 채권자
 MergerDocumentAccessFacts.creditorOfThatInvestmentTrust	KR:act:010513:20261209#193-4	그 투자신탁의 수익자 및 채권자

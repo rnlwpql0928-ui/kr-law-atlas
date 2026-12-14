@@ -396,12 +396,12 @@
       "span": "「주식ㆍ사채 등의 전자등록에 관한 법률」에 따라 전자등록 또는 기록되도록 하여야 한다"
     },
     {
-      "field": "Decree218RepresentativeConfirmationFacts.establishingManagerRepresentativeDirectorOrRepresentativeExecutiveOfficerIfExecutiveOfficerCompanyVerifiedWhetherRegisteredOrRecordedItemsMatchActualIssuanceDetails",
+      "field": "Decree218RepresentativeConfirmationFacts.establishingManagerRepresentativeDirectorOrRepresentativeExecutiveOfficerIfExecutiveOfficerCompanyVerifiedWhetherItemsRegisteredOrRecordedAtElectronicRegistrationInstitutionMatchActualBeneficiaryCertificateIssuanceDetails",
       "node": "KR:decree:010817:20261209#218-0",
       "span": "투자신탁을 설정한 집합투자업자 및 그 투자신탁재산을 보관ㆍ관리하는 신탁업자의 대표이사(집행임원 설치회사의 경우 대표집행임원을 말한다)는 전자등록기관에 전자등록 또는 기록된 같은 항 각 호의 사항이 실제 수익증권 발행 내역과 일치하는지 여부를 확인한 후"
     },
     {
-      "field": "Decree218RepresentativeConfirmationFacts.trusteeKeepingAndManagingThatInvestmentTrustPropertyRepresentativeDirectorOrRepresentativeExecutiveOfficerIfExecutiveOfficerCompanyVerifiedWhetherRegisteredOrRecordedItemsMatchActualIssuanceDetails",
+      "field": "Decree218RepresentativeConfirmationFacts.trusteeKeepingAndManagingThatInvestmentTrustPropertyRepresentativeDirectorOrRepresentativeExecutiveOfficerIfExecutiveOfficerCompanyVerifiedWhetherItemsRegisteredOrRecordedAtElectronicRegistrationInstitutionMatchActualBeneficiaryCertificateIssuanceDetails",
       "node": "KR:decree:010817:20261209#218-0",
       "span": "투자신탁을 설정한 집합투자업자 및 그 투자신탁재산을 보관ㆍ관리하는 신탁업자의 대표이사(집행임원 설치회사의 경우 대표집행임원을 말한다)는 전자등록기관에 전자등록 또는 기록된 같은 항 각 호의 사항이 실제 수익증권 발행 내역과 일치하는지 여부를 확인한 후"
     },

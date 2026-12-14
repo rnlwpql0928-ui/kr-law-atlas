@@ -1,0 +1,93 @@
+/* 법령 지도 — 검토 대기 건 화면. 시스템 글꼴, 밝은 바탕, 표 꼴. 외부 자원 없음. */
+:root {
+  --bg: #fbfbfa;
+  --panel: #ffffff;
+  --ink: #1f2328;
+  --muted: #5b6168;
+  --line: #d9dcdf;
+  --proof: #3b5b8c;
+  --machine: #9a6b2f;
+  --sel: #eef3fa;
+  --mark: #fff0a8;
+  --focus: #1a5fd0;
+}
+* { box-sizing: border-box; }
+html { font-size: 15px; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, "Segoe UI", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+  line-height: 1.5;
+}
+h1 { font-size: 1.35rem; margin: 0 0 .5rem; }
+h2 { font-size: 1.05rem; margin: 0 0 .5rem; }
+.top, main { max-width: 1080px; margin: 0 auto; padding: 1rem 1.25rem; }
+.top { border-bottom: 1px solid var(--line); }
+.small { color: var(--muted); font-size: .87rem; margin: .25rem 0; }
+.notice { margin: .25rem 0 0; font-size: .9rem; }
+.sample-note { margin: .25rem 0 .5rem; padding: .35rem .6rem; border: 1px dashed var(--muted); font-size: .9rem; }
+.facts { display: flex; flex-wrap: wrap; gap: 0; margin: .5rem 0; border: 1px solid var(--line); background: var(--panel); }
+.facts > div { padding: .4rem .75rem; border-right: 1px solid var(--line); min-width: 7.5rem; }
+.facts > div:last-child { border-right: 0; }
+.facts dt { font-size: .8rem; color: var(--muted); }
+.facts dd { margin: 0; font-variant-numeric: tabular-nums; font-weight: 600; }
+.panel { background: var(--panel); border: 1px solid var(--line); padding: .9rem 1rem; margin-bottom: 1rem; }
+.chart svg { display: block; width: 100%; height: auto; }
+.chart .row { cursor: pointer; }
+.chart .row.static { cursor: default; }
+.chart .row .hit { fill: transparent; }
+.chart .row:hover .hit, .chart .row.on .hit { fill: var(--sel); }
+.chart .row:focus { outline: none; }
+.chart .row:focus .hit { stroke: var(--focus); stroke-width: 2; }
+.chart text { font-family: inherit; font-size: 13px; fill: var(--ink); }
+.chart text.num { font-variant-numeric: tabular-nums; }
+.chart text.dim { fill: var(--muted); }
+.legend svg { display: block; height: 22px; }
+.legend text { font-size: 12px; fill: var(--ink); }
+.filters { display: flex; flex-wrap: wrap; gap: .5rem .9rem; align-items: flex-end; margin-bottom: .5rem; }
+.filters label { display: flex; flex-direction: column; font-size: .85rem; color: var(--muted); }
+.filters label.grow { flex: 1 1 14rem; }
+select, input, button { font: inherit; color: var(--ink); }
+select, input { padding: .25rem .4rem; border: 1px solid var(--line); background: #fff; min-width: 8rem; }
+button { padding: .25rem .7rem; border: 1px solid var(--line); background: #f3f4f5; cursor: pointer; }
+button:hover { background: #e9ebed; }
+button:disabled { color: var(--muted); cursor: default; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
+.status { min-height: 1.3em; font-size: .9rem; margin: 0; }
+.pager { display: flex; gap: .5rem; align-items: center; margin: .5rem 0; font-size: .9rem; }
+.pager:empty { display: none; }
+.law-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.law-list > li { border-bottom: 1px solid var(--line); }
+.law-row {
+  display: grid; grid-template-columns: 1.2rem 1fr 7rem 6rem; gap: .5rem; align-items: center;
+  width: 100%; text-align: left; border: 0; background: transparent; padding: .45rem .4rem;
+}
+.law-row:hover { background: var(--sel); }
+.law-row .tw::before { content: "▸"; color: var(--muted); }
+.law-row[aria-expanded="true"] .tw::before { content: "▾"; }
+.law-row .lv { color: var(--muted); font-size: .88rem; }
+.law-row .ct { text-align: right; font-variant-numeric: tabular-nums; }
+.law-body { padding: .25rem .4rem .75rem 2rem; }
+table.items { width: 100%; border-collapse: collapse; font-size: .9rem; }
+table.items th, table.items td { text-align: left; padding: .3rem .4rem; border-bottom: 1px solid #eceef0; vertical-align: top; }
+table.items th { font-weight: 600; color: var(--muted); font-size: .82rem; }
+table.items tr.hit-row > td { background: #fff8d6; }
+.badge { display: inline-block; padding: 0 .4rem; border: 1px solid; font-size: .8rem; white-space: nowrap; }
+.badge.proof { color: #fff; background: var(--proof); border-color: var(--proof); }
+.badge.machine {
+  color: var(--ink); border-color: var(--machine);
+  background: repeating-linear-gradient(45deg, #fff 0 3px, #f1e3cf 3px 6px);
+}
+.quote { margin: .3rem 0 .2rem; padding: .45rem .6rem; border-left: 3px solid var(--line); background: #f7f7f5; white-space: pre-wrap; }
+.quote mark { background: var(--mark); color: inherit; padding: 0 1px; }
+.quote-meta { font-size: .82rem; color: var(--muted); }
+.quote-meta a { color: var(--focus); }
+.idlink { color: var(--muted); font-size: .8rem; text-decoration: none; margin-left: .3rem; }
+.idlink:hover { text-decoration: underline; }
+.empty { color: var(--muted); padding: .6rem .2rem; }
+@media (max-width: 640px) {
+  .law-row { grid-template-columns: 1.2rem 1fr 4.5rem; }
+  .law-row .lv { display: none; }
+  .law-body { padding-left: .5rem; }
+}

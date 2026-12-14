@@ -1,0 +1,47 @@
+name: site
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - "site/**"
+      - "tools/sitegen/**"
+      - "data/graph/**"
+      - "slice/lean/**"
+      - "data/progress.csv"
+      - "gen/**"
+      - "results/**"
+      - "docs/07_사이트.md"
+  pull_request:
+    paths:
+      - "site/**"
+      - "tools/sitegen/**"
+      - "data/graph/**"
+      - "slice/lean/**"
+      - "data/progress.csv"
+      - "gen/**"
+      - "results/**"
+      - "docs/07_사이트.md"
+
+permissions:
+  contents: read
+
+jobs:
+  sitegen:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: tools/sitegen
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+      - name: rustfmt check
+        run: cargo fmt --check
+      - name: clippy check
+        run: cargo clippy --all-targets -- -D warnings
+      - name: unit and integration tests
+        run: cargo test
+      - name: verify deterministic site output matches sources
+        run: cargo run --release -- check --root ../.. --base-url https://rnlwpql0928-ui.github.io/kr-law-atlas

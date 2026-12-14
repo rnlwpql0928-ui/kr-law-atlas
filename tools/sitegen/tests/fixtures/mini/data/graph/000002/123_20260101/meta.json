@@ -1,0 +1,14 @@
+{
+  "law": {
+    "id": "KR:decree:000002:20260101",
+    "law_id": "000002",
+    "tier": "decree",
+    "name": "시험에 관한 법률 시행령",
+    "kind_name": "대통령령",
+    "mst": "123",
+    "effective": "20260101",
+    "source_url": "https://www.law.go.kr",
+    "promulgated": "20251201",
+    "promulgation_no": "123"
+  }
+}

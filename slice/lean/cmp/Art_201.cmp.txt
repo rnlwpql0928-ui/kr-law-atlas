@@ -1,0 +1,19 @@
+CMP shareholdersMeetingConvenerSatisfied inputs=4 diff=0 exhaustive=true
+CMP majorityOfAttendingShareholdersVotingRightsThreshold inputs=169 diff=0 exhaustive=false
+CMP quarterOfTotalIssuedSharesThreshold inputs=169 diff=13 exhaustive=false
+DIFF quarterOfTotalIssuedSharesThreshold A=false B=true input=affirmativeShares=0, totalIssuedShares=0
+DIFF quarterOfTotalIssuedSharesThreshold A=false B=true input=affirmativeShares=1, totalIssuedShares=0
+DIFF quarterOfTotalIssuedSharesThreshold A=false B=true input=affirmativeShares=2, totalIssuedShares=0
+DIFF quarterOfTotalIssuedSharesThreshold A=false B=true input=affirmativeShares=3, totalIssuedShares=0
+DIFF quarterOfTotalIssuedSharesThreshold A=false B=true input=affirmativeShares=4, totalIssuedShares=0
+CMP fifthOfTotalIssuedSharesThreshold inputs=169 diff=13 exhaustive=false
+DIFF fifthOfTotalIssuedSharesThreshold A=false B=true input=affirmativeShares=0, totalIssuedShares=0
+DIFF fifthOfTotalIssuedSharesThreshold A=false B=true input=affirmativeShares=1, totalIssuedShares=0
+DIFF fifthOfTotalIssuedSharesThreshold A=false B=true input=affirmativeShares=2, totalIssuedShares=0
+DIFF fifthOfTotalIssuedSharesThreshold A=false B=true input=affirmativeShares=3, totalIssuedShares=0
+DIFF fifthOfTotalIssuedSharesThreshold A=false B=true input=affirmativeShares=4, totalIssuedShares=0
+CMP shareholdersMeetingResolutionAdopted inputs=32 diff=1 exhaustive=true
+DIFF shareholdersMeetingResolutionAdopted A=true B=false input=f={resolutionMatterPrescribedInThisAct=false, resolutionMatterPrescribedInCollectiveInvestmentRules=true, affirmativeVotesMajorityOfAttendingShareholdersVotingRights=true, affirmativeSharesAtLeastQuarterOfTotalIssuedShares=true, affirmativeSharesAtLeastFifthOfTotalIssuedShares=false}
+CMP incorporatedArticle190Satisfied inputs=16 diff=0 exhaustive=true
+CMP incorporatedArticle191Satisfied inputs=4 diff=0 exhaustive=true
+CMP_TOTAL functions=7 compared=7 skipped=0 with_diff=3

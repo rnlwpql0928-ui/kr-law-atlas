@@ -1,0 +1,48 @@
+{
+  "files": {
+    "by_family/numbering.jsonl": {
+      "rows": 24,
+      "sha256": "b463a715180f87cbaaec38ecd1700ecaddd9098d32f54d481c0ee62967684551"
+    },
+    "by_family/outdated.jsonl": {
+      "rows": 426,
+      "sha256": "a19bb42fe3c8d38358e3055ed1e2d83d7d1e5b2672496667150a80a6aaa97f1f"
+    },
+    "by_family/reference.jsonl": {
+      "rows": 4571,
+      "sha256": "5f80da567197cf0a14ae20e887cfe99620686eb6309970cd975a98f447c44dc2"
+    },
+    "by_family/wording.jsonl": {
+      "rows": 2,
+      "sha256": "afd2dd990ad0ace14fcb896f42e3fb06a7fc1c21894f32779bac1c3541999cd3"
+    },
+    "faults.csv": {
+      "rows": 5023,
+      "sha256": "bf09e6bcc99b24075a91d3ae44ad78c65071f11ef816ce440d25b76adbf722bf"
+    },
+    "faults.jsonl": {
+      "rows": 5023,
+      "sha256": "faccfb4ba36723417862c7586a46a374fb034f133494770f2aa9a0297e776329"
+    },
+    "laws.jsonl": {
+      "rows": 5254,
+      "sha256": "f17d6face02ba2bb7eec5d5e874144fbde12b66304474f61a63adabe2fa14437"
+    },
+    "refs_summary.jsonl": {
+      "rows": 5254,
+      "sha256": "cf471024a8232a75ded2482841b5709499dda96c1fe148f37a0ad9584fa333e1"
+    }
+  },
+  "sqlite": {
+    "faults": 5023,
+    "file": "faults.sqlite",
+    "laws": 5254,
+    "refs_summary": 5254,
+    "tables": [
+      "faults",
+      "laws",
+      "refs_summary"
+    ]
+  },
+  "summary": "summary.json"
+}

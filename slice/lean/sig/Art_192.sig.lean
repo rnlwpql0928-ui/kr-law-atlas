@@ -25,8 +25,8 @@ def singleBeneficiaryCount (beneficiaryCount : Nat) : Bool :=
 structure SmallTrustFacts where
   nonPrivateInvestmentTrust : Bool
   canAdditionallyRaiseInvestmentWhileExisting : Bool
-  principalBelowFiftyEokOnApplicableFirstOrSecondAnniversary : Bool
-  principalContinuouslyBelowFiftyEokForOneMonthAfterApplicableFirstOrSecondAnniversary : Bool
+  principalBelowFiftyEokOnFirstAnniversaryOrSecondAnniversaryForDecree81Para3Item1Scheme : Bool
+  principalContinuouslyBelowFiftyEokForOneMonthAfterFirstAnniversaryOrSecondAnniversaryForDecree81Para3Item1Scheme : Bool
 
 -- nodes: KR:decree:010817:20261209#223-0-3
 def smallTrustAtAnniversary (f : SmallTrustFacts) : Bool :=

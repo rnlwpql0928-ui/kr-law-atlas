@@ -1116,7 +1116,7 @@
       "span": "간주의결권행사의 방법이 집합투자규약에 기재되어 있을 것"
     },
     {
-      "field": "DeemedVotingFacts.beneficiaryCertificateUnitsForWhichVotingRightsExercisedAtMeetingAtLeastTenthOfTotalIssuedBeneficiaryCertificateUnits",
+      "field": "DeemedVotingFacts.beneficiaryCertificateUnitsForWhichVotingRightsExercisedAtBeneficiaryMeetingAtLeastTenthOfTotalIssuedBeneficiaryCertificateUnits",
       "node": "KR:act:010513:20261209#190-6-3",
       "span": "수익자총회에서 의결권을 행사한 수익증권의 총좌수가 발행된 수익증권의 총좌수의 10분의 1 이상일 것"
     },

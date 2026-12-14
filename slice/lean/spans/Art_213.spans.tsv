@@ -1,0 +1,42 @@
+field	node	span
+EstablishmentTrigger.actorIsCollectiveInvestmentManager	KR:act:010513:20261209#213-1	집합투자업자
+EstablishmentTrigger.actorEstablishesInvestmentLimitedPartnership	KR:act:010513:20261209#213-1	투자합자회사를 설립하는 경우
+Decree236ArticlesFacts.investmentLimitedPartnershipKindUnderArt229ClassificationRecorded	KR:decree:010817:20261209#236-1-1	투자합자회사의 종류(법 제229조의 구분에 따른 종류를 말한다)
+Decree236ArticlesFacts.investmentTargetAssetsRecorded	KR:decree:010817:20261209#236-1-2	투자대상자산
+Decree236ArticlesFacts.mixedAssetCollectiveInvestmentSchemeUnderArt229Item4	KR:decree:010817:20261209#236-1-2	법 제229조제4호에 따른 혼합자산집합투자기구인 경우
+Decree236ArticlesFacts.principalInvestmentTargetAssetsSeparatelyRecorded	KR:decree:010817:20261209#236-1-2	주된 투자대상자산을 따로 기재하여야 한다
+Decree236ArticlesFacts.equitySecuritiesIssuanceAndCancellationMattersRecorded	KR:decree:010817:20261209#236-1-3	지분증권의 발행과 소각에 관한 사항
+Decree236ArticlesFacts.durationOrDissolutionGroundsFixed	KR:decree:010817:20261209#236-1-4	존속기간이나 해산사유를 정한 경우
+Decree236ArticlesFacts.fixedDurationOrDissolutionGroundsContentRecorded	KR:decree:010817:20261209#236-1-4	그 내용
+Decree236ArticlesFacts.investmentLimitedPartnershipPropertyValuationAndBasePriceCalculationMattersRecorded	KR:decree:010817:20261209#236-1-5	투자합자회사재산의 평가와 기준가격의 계산에 관한 사항
+Decree236ArticlesFacts.distributionOfAssetsEtcOtherThanProfitMattersRecorded	KR:decree:010817:20261209#236-1-6	이익 외의 자산등의 분배에 관한 사항
+Decree236ArticlesFacts.outlineOfBusinessEntrustmentContractsToBeConcludedWithManagerTrusteeAndGeneralAdministrationCompanyIncludingRemunerationAndOtherFeesCalculationMethodPaymentMethodAndTimingRecorded	KR:decree:010817:20261209#236-1-7	집합투자업자ㆍ신탁업자 및 일반사무관리회사와 체결할 업무위탁계약의 개요(보수, 그 밖의 수수료의 계산방법, 지급방법 및 시기에 관한 사항을 포함한다)
+Decree236ArticlesFacts.managerAndTrusteeChangeMattersIncludingChangeCausesChangeProceduresLossCompensationAndDamagesEtcRecorded	KR:decree:010817:20261209#236-1-8	집합투자업자 및 신탁업자의 변경에 관한 사항(변경사유, 변경절차, 손실보상, 손해배상 등에 관한 사항을 포함한다)
+Decree236ArticlesFacts.articlesOfIncorporationChangeMattersRecorded	KR:decree:010817:20261209#236-1-9	정관의 변경에 관한 사항
+Decree236ArticlesFacts.investmentLimitedPartnershipAccountingPeriodRecorded	KR:decree:010817:20261209#236-1-10	투자합자회사의 회계기간
+Decree236ArticlesFacts.articlesOfIncorporationPreparationDateRecorded	KR:decree:010817:20261209#236-1-11	정관 작성연월일
+Decree236ArticlesFacts.fscNotifiedMemberProtectionMattersRecorded	KR:decree:010817:20261209#236-1-12	그 밖에 사원을 보호하기 위하여 필요한 사항으로서 금융위원회가 정하여 고시하는 사항
+ArticlesOfIncorporationMatters.purposeRecorded	KR:act:010513:20261209#213-1-1	목적
+ArticlesOfIncorporationMatters.tradeNameRecorded	KR:act:010513:20261209#213-1-2	상호
+ArticlesOfIncorporationMatters.managingPartnerTradeNameAndBusinessRegistrationNumberRecorded	KR:act:010513:20261209#213-1-3	업무집행사원의 상호ㆍ사업자등록번호
+ArticlesOfIncorporationMatters.companyLocationRecorded	KR:act:010513:20261209#213-1-4	회사의 소재지
+ArticlesOfIncorporationMatters.investmentLimitedPartnershipPropertyOperationAndManagementMattersRecorded	KR:act:010513:20261209#213-1-5	투자합자회사재산의 운용 및 관리에 관한 사항
+ArticlesOfIncorporationMatters.profitDistributionAndRedemptionMattersRecorded	KR:act:010513:20261209#213-1-6	이익분배 및 환매에 관한 사항
+ArticlesOfIncorporationMatters.disclosureAndReportsMattersRecorded	KR:act:010513:20261209#213-1-7	공시 및 보고서에 관한 사항
+Para1ArticlesFacts.managerPreparedArticlesOfIncorporation	KR:act:010513:20261209#213-1	정관을 작성하여
+Para1ArticlesFacts.oneGeneralPartnerAffixedNameAndSealOrSignedArticles	KR:act:010513:20261209#213-1	무한책임사원 1인
+Para1ArticlesFacts.oneLimitedPartnerAffixedNameAndSealOrSignedArticles	KR:act:010513:20261209#213-1	유한책임사원 1인이 기명날인 또는 서명하여야 한다
+Para2ContributionFacts.managerPaidContributionAtInvestmentLimitedPartnershipEstablishmentAfterPreparingArticles	KR:act:010513:20261209#213-2	정관을 작성한 후 투자합자회사 설립시에 출자금을
+Para2ContributionFacts.contributionPaidInMoney	KR:act:010513:20261209#213-2	금전으로 납입하여야 한다
+Para3RegisteredMatters.para1Items1To4PurposeTradeNameManagingPartnerTradeNameAndBusinessRegistrationNumberAndCompanyLocationRegistered	KR:act:010513:20261209#213-3-1	제1항제1호부터 제4호까지의 사항
+Para3RegisteredMatters.durationOrDissolutionGroundsFixedInArticles	KR:act:010513:20261209#213-3-2	정관으로 투자합자회사의 존속기간 또는 해산사유를 정한 경우
+Para3RegisteredMatters.fixedDurationOrDissolutionGroundsContentRegistered	KR:act:010513:20261209#213-3-2	그 내용
+Decree236RegistrationDocuments.articlesOfIncorporationAttached	KR:decree:010817:20261209#236-2-1	정관
+Decree236RegistrationDocuments.certificateOfPaymentAndCustodyOfContributionFromBankOrFinancialInstitutionEntrustedWithPaymentAttached	KR:decree:010817:20261209#236-2-2	출자금의 납부를 맡은 은행, 그 밖의 금융기관의 출자금의 납부ㆍ보관에 관한 증명서
+Para3RegistrationFacts.establishmentRegistrationMade	KR:act:010513:20261209#213-3	설립등기를 하여야 한다
+Para3RegistrationFacts.registrationMadeWithinTwoWeeksFromDateContributionAmountPaid	KR:act:010513:20261209#213-3	출자금액이 납입된 날부터 2주 이내에
+Para4ContributionObjectFacts.contributionMadeByInvestmentLimitedPartnershipMember	KR:act:010513:20261209#213-4	투자합자회사 사원의 출자
+Para4ContributionObjectFacts.contributionObjectIsMoney	KR:act:010513:20261209#213-4	출자의 목적은 금전에 한한다
+Para5MemberJoiningFacts.actorIsInvestmentLimitedPartnership	KR:act:010513:20261209#213-5	투자합자회사
+Para5MemberJoiningFacts.beforeRegistrationUnderActArt182	KR:act:010513:20261209#213-5	제182조에 따라 등록하기 전
+Para5MemberJoiningFacts.personOtherThanMemberUnderPara1JoinedAsMember	KR:act:010513:20261209#213-5	제1항에 따른 사원 외의 자를 사원으로 가입시켜서는 아니 된다

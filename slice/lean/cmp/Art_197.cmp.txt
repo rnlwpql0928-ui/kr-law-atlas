@@ -1,0 +1,5 @@
+CMP isCorporateDirector inputs=4 diff=0 exhaustive=true
+CMP corporateDirectorCountRequirement inputs=4 diff=0 exhaustive=false
+CMP supervisoryDirectorCountRequirement inputs=4 diff=0 exhaustive=false
+CMP directorAppointmentDutySatisfied inputs=8 diff=0 exhaustive=true
+CMP_TOTAL functions=4 compared=4 skipped=0 with_diff=0

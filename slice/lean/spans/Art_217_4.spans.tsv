@@ -1,0 +1,6 @@
+field	node	span
+ExecutiveOfficerFacts.investmentLimitedLiabilityCompany	KR:act:010513:20261209#217_4-1	투자유한책임회사
+ExecutiveOfficerFacts.oneExecutiveOfficerPlacedFromMemberOrNonMember	KR:act:010513:20261209#217_4-1	사원 또는 사원이 아닌 자로 업무집행자(이하 이 관에서 "업무집행자"라 한다) 1인을 두어야 한다
+ExecutiveOfficerFacts.executiveOfficerIsCollectiveInvestmentBusinessEntity	KR:act:010513:20261209#217_4-1	업무집행자는 집합투자업자이어야 한다
+IncorporatedArticle198Facts.executiveOfficerOfInvestmentLimitedLiabilityCompany	KR:act:010513:20261209#217_4-2	투자유한책임회사의 업무집행자
+IncorporatedArticle198Facts.article198Paras1And4And5SatisfiedForExecutiveOfficerOfInvestmentLimitedLiabilityCompanyWithSubstitutedTerms	KR:act:010513:20261209#217_4-2	제198조제1항ㆍ제4항 및 제5항은 투자유한책임회사의 업무집행자에게 준용한다

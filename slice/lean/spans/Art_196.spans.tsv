@@ -1,0 +1,32 @@
+field	node	span
+ShareFormFacts.isShareOfInvestmentCompany	KR:act:010513:20261209#196-1	투자회사의 주식
+ShareFormFacts.shareIsNoParValue	KR:act:010513:20261209#196-1	무액면
+ShareFormFacts.shareIsRegistered	KR:act:010513:20261209#196-1	기명식
+ShareIssuanceFacts.isInvestmentCompany	KR:act:010513:20261209#196-2	투자회사
+ShareIssuanceFacts.companyIncorporationDateOrNewSharePaymentDateArrived	KR:act:010513:20261209#196-2	회사 성립일 또는 신주(新株)의 납입기일
+ShareIssuanceFacts.issuedSharesWithoutDelayOnIncorporationDateOrNewSharePaymentDate	KR:act:010513:20261209#196-2	회사 성립일 또는 신주(新株)의 납입기일에 지체 없이
+ShareIssuanceFacts.issuedSharesByElectronicRegistrationMethodUnderElectronicRegistrationOfSharesBondsEtcAct	KR:act:010513:20261209#196-2	「주식ㆍ사채 등의 전자등록에 관한 법률」에 따른 전자등록의 방법으로 주식을 발행
+NewShareTermsFacts.isInvestmentCompany	KR:act:010513:20261209#196-3	투자회사
+NewShareTermsFacts.issuesNewSharesAfterIncorporation	KR:act:010513:20261209#196-3	그 성립 후에 신주를 발행하는 경우
+NewShareTermsFacts.boardDecidedNumberIssuePriceAndPaymentDateOfNewShares	KR:act:010513:20261209#196-3	신주의 수, 발행가액 및 납입기일은 이사회가 결정한다
+NewShareTermsFacts.articlesProvideOtherwiseOnThoseMatters	KR:act:010513:20261209#196-3	정관에서 달리 정하고 있는 경우
+NewShareTermsFacts.followedThatArticlesProvision	KR:act:010513:20261209#196-3	그에 따른다
+OpenEndCompanyFacts.isInvestmentCompany	KR:act:010513:20261209#196-4	투자회사
+OpenEndCompanyFacts.canPurchaseThatShareholdersSharesUponShareholderClaim	KR:act:010513:20261209#196-4	주주의 청구가 있는 경우 그 주주의 주식을 매수할 수 있는
+BoardDecisionMatterFacts.matterIsNewShareIssuePeriod	KR:act:010513:20261209#196-4-1	신주의 발행기간
+BoardDecisionMatterFacts.matterIsUpperLimitOfNewSharesIssuedWithinThatIssuePeriod	KR:act:010513:20261209#196-4-2	제1호의 발행기간 이내에 발행하는 신주수의 상한
+BoardDecisionMatterFacts.matterIsMethodToFixDailyIssuePriceAndSharePaymentDateDuringThatIssuePeriod	KR:act:010513:20261209#196-4-3	제1호의 발행기간 동안 매일의 발행가액 및 주금납입기일을 정하는 방법
+OpenEndIssueFacts.issuesNewSharesAfterIncorporation	KR:act:010513:20261209#196-4	그 성립 후에 신주를 발행하는 경우
+OpenEndIssueFacts.boardDecidedMattersOfEachItemUnderPara4	KR:act:010513:20261209#196-4	이사회는 다음 각 호의 사항을 결정
+OpenEndIssueFacts.postedDailyIssuePriceFixedByItem3MethodAtBranchesOrOtherOfficesOfDealerOrBrokerSellingThatCompanysShares	KR:act:010513:20261209#196-4	제3호의 방법에 따라 확정된 매일의 발행가액을 그 투자회사의 주식을 판매하는 투자매매업자 또는 투자중개업자의 지점, 그 밖의 영업소에 게시
+OpenEndIssueFacts.disclosedThatDailyIssuePriceUsingWebsiteEtc	KR:act:010513:20261209#196-4	인터넷 홈페이지 등을 이용하여 공시
+DecreeIssuePriceMethodFacts.issuePriceComputedByStandardPriceCalculationMethodUnderAct238_6	KR:decree:010817:20261209#230-0	법 제238조제6항에 따른 기준가격(이하 "기준가격"이라 한다)의 계산방법
+DecreeIssuePriceMethodFacts.isNoRedemptionInvestmentCompany	KR:decree:010817:20261209#230-0	환매금지형투자회사
+DecreeIssuePriceMethodFacts.newShareIssuePriceSetConsideringAmountByStandardPriceMethodAndPriceTradedOnSecuritiesMarket	KR:decree:010817:20261209#230-0	기준가격의 계산방법에 따라 산정된 금액과 증권시장에서 거래되는 가격을 고려하여 신주의 발행가액을 정할
+NewShareUniformTermsFacts.isInvestmentCompany	KR:act:010513:20261209#196-5	투자회사
+NewShareUniformTermsFacts.issuesNewSharesAfterIncorporation	KR:act:010513:20261209#196-5	그 성립 후에 신주를 발행하는 경우
+NewShareUniformTermsFacts.setIssuePriceAndOtherIssueTermsOfNewSharesIssuedOnSameDayUniformly	KR:act:010513:20261209#196-5	같은 날에 발행하는 신주의 발행가액, 그 밖의 발행조건은 균등하게 정하여야
+NewShareUniformTermsFacts.newShareIssuePriceComputedBasedOnNetAssetValueOfAssetsOwnedByThatCompany	KR:act:010513:20261209#196-5	신주의 발행가액은 그 투자회사가 소유하는 자산의 순자산액에 기초하여
+SubscriberRightsFacts.isShareSubscriber	KR:act:010513:20261209#196-7	주식인수인
+SubscriberRightsFacts.investmentCompanyIssuesNewSharesAfterIncorporation	KR:act:010513:20261209#196-7	투자회사가 그 성립 후에 신주를 발행하는 경우
+SubscriberRightsFacts.paidSharePaymentMoney	KR:act:010513:20261209#196-7	주금의 납입

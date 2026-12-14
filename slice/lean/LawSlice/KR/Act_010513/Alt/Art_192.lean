@@ -21,12 +21,12 @@ def singleBeneficiaryCount (beneficiaryCount : Nat) : Bool :=
 def smallTrustAtAnniversary (f : SmallTrustFacts) : Bool :=
   f.nonPrivateInvestmentTrust &&
   f.canAdditionallyRaiseInvestmentWhileExisting &&
-  f.principalBelowFiftyEokOnApplicableFirstOrSecondAnniversary
+  f.principalBelowFiftyEokOnFirstAnniversaryOrSecondAnniversaryForDecree81Para3Item1Scheme
 
 def smallTrustForContinuousMonth (f : SmallTrustFacts) : Bool :=
   f.nonPrivateInvestmentTrust &&
   f.canAdditionallyRaiseInvestmentWhileExisting &&
-  f.principalContinuouslyBelowFiftyEokForOneMonthAfterApplicableFirstOrSecondAnniversary
+  f.principalContinuouslyBelowFiftyEokForOneMonthAfterFirstAnniversaryOrSecondAnniversaryForDecree81Para3Item1Scheme
 
 def decreeApprovalExemption (f : ApprovalExemptionFacts) (s : SmallTrustFacts) : Bool :=
   (f.allBeneficiariesConsented ||

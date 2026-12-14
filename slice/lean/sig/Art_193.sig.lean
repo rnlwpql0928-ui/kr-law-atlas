@@ -83,7 +83,7 @@ structure MergerDocumentFacts where
   keptThroughoutTwoWeeksBeforeBeneficiaryMeetingUntilSixMonthsAfterMerger : Bool
   keptAtHeadOfficeAndOfficesOfInvestmentTraderOrBroker : Bool
   keptFinalSettlementDocumentsOfEachMergingInvestmentTrust : Bool
-  keptWrittenAllocationDetailsAndReasonsOfSecuritiesIssuedToBeneficiariesOfExtinguishedTrustDueToMerger : Bool
+  keptWrittenAllocationDetailsAndReasonsOfBeneficiaryCertificatesIssuedToBeneficiariesOfExtinguishedTrustDueToMerger : Bool
   keptMergerPlan : Bool
 
 -- nodes: KR:act:010513:20261209#193-4 KR:act:010513:20261209#193-4-1 KR:act:010513:20261209#193-4-2 KR:act:010513:20261209#193-4-3

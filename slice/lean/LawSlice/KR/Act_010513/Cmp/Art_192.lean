@@ -55,8 +55,8 @@ def allSmallTrustFacts : List SmallTrustFacts :=
 def renderSmallTrustFacts (x : SmallTrustFacts) : String :=
   String.intercalate ", " [s!"nonPrivateInvestmentTrust={x.nonPrivateInvestmentTrust}",
     s!"canAdditionallyRaiseInvestmentWhileExisting={x.canAdditionallyRaiseInvestmentWhileExisting}",
-    s!"principalBelowFiftyEokOnApplicableFirstOrSecondAnniversary={x.principalBelowFiftyEokOnApplicableFirstOrSecondAnniversary}",
-    s!"principalContinuouslyBelowFiftyEokForOneMonthAfterApplicableFirstOrSecondAnniversary={x.principalContinuouslyBelowFiftyEokForOneMonthAfterApplicableFirstOrSecondAnniversary}"]
+    s!"principalBelowFiftyEokOnFirstAnniversaryOrSecondAnniversaryForDecree81Para3Item1Scheme={x.principalBelowFiftyEokOnFirstAnniversaryOrSecondAnniversaryForDecree81Para3Item1Scheme}",
+    s!"principalContinuouslyBelowFiftyEokForOneMonthAfterFirstAnniversaryOrSecondAnniversaryForDecree81Para3Item1Scheme={x.principalContinuouslyBelowFiftyEokForOneMonthAfterFirstAnniversaryOrSecondAnniversaryForDecree81Para3Item1Scheme}"]
 
 def fromBitsApprovalExemptionFacts (row : List Bool) : ApprovalExemptionFacts :=
   ⟨row[0]!, row[1]!, row[2]!⟩

@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="ko">
+ <head>
+  <script type="text/javascript">
+    $(document).ready(function () {
+        fn_law();
+    });
+</script> 
+ </head>
+ <body>
+  <input type="hidden" id="lsNm" name="lsNm" value="국가배상법 시행규칙" /> 
+  <input type="hidden" id="lsId" name="lsId" value="006594" /> 
+  <input type="hidden" id="lsiSeq" name="lsiSeq" value="240259" /> 
+  <input type="hidden" id="ancYd" name="ancYd" value="20220207" /> 
+  <input type="hidden" id="efYd" name="efYd" value="20220207" /> 
+  <input type="hidden" id="ancNo" name="ancNo" value="01022" /> 
+  <input type="hidden" id="lsBdyChrCls" name="lsBdyChrCls" value="010202" /> 
+  <input type="hidden" id="lumIsConOrdin" value="" /> 
+  <input type="hidden" id="nwYnValue" value="Y" /> 
+  <input type="hidden" id="hstLnkDpYn" value="0" /> 
+  <script type="text/javascript">
+$(document).ready(function(){
+	fn_law(); // 구 이미지 치환
+
+	var isEtc = $("#viewWrap").hasClass("casePop");
+
+	// 조 트리 1depth 호출
+	//법령비교 아니고 본문 외 조회가 아닐때
+	if($("#asideLawNm").length > 0 && !isEtc){
+		if(isEng !== "Y"){
+			fSelectJoListAncInfoPTree('liBgcolorSpanJo','999','Y','240259','20220207','','','','');
+		}else{
+			fSelectJoList('liBgcolorSpanJo', '1', 'Y', '240259');
+		}
+	}
+
+});
+
+function fileLayer(temp){
+	var tempStr = $("#hwptext"+temp).attr("value");
+	if(tempStr.length > 32){
+ 		$("#hwptext"+temp).css("width", "80%").css("text-overflow", "ellipsis").css("overflow","hidden").css("white-space","nowrap");
+ 		$("#hwpxtext"+temp).css("width", "80%").css("text-overflow", "ellipsis").css("overflow","hidden").css("white-space","nowrap");
+ 		$("#pdftext"+temp).css("width", "80%").css("text-overflow", "ellipsis").css("overflow","hidden").css("white-space","nowrap");
+ 	}
+
+ 	$(".byl_pop").css("display","none");
+
+ 	//레이어높이값
+ 	var height = $("#fileSaveLayer"+temp).height();
+ 	//본문 제일 하단 위치값 
+	var pagePos = document.querySelector('#center');
+	pagePos = pagePos.getBoundingClientRect().bottom;
+	//레이어버튼위치값
+	var layPos =document.querySelector('#imgPos'+temp);
+	layPos = layPos.getBoundingClientRect().bottom;
+	var lay_pop = $('#fileSaveLayer'+temp);
+	var pos = $('#imgPos'+temp).position();
+	
+	if(pagePos > height+layPos){ //레이어가 잘리지 않을 때 
+		lay_pop.css('top', (pos.top)+25 + 'px');
+		lay_pop.css('left', '250px')
+	}else{ //레이어가 잘릴 때
+		lay_pop.css('top', ((pos.top)-height)+ 'px');
+		lay_pop.css('left', (pos.left)+25+'px');
+	}
+	document.getElementById("fileSaveLayer"+temp).style.display="block";
+}
+
+function copyToClipBoard(temp2){
+	var content = document.getElementById('textarea'+temp2);
+	content.select();
+	document.execCommand('copy');
+	alert("주소가 클립보드에 저장되었습니다.");
+	content.setSelectionRange(0,0);
+}
+
+function delLayer(temp){
+	document.getElementById("fileSaveLayer"+temp).style.display="none";
+}
+var isDark = document.body.classList.contains("dark");
+fn_darkImage(isDark);
+
+new MutationObserver(function(){
+	if (document.body.classList.contains('dark')) return;
+	$('iframe[src*="viewer/skin/"]').each(function (){
+		this.src = this.src.replace('viewer/skin/', 'viewer/skin_light/');
+	});
+}).observe(document.body, {childList:true, subtree:true, attributes:true, attributeFilter:['src']});
+</script> 
+  <div id="contentBody" class="scr_ctrl contentBody"> 
+   <div id="sideCenter" class="cont_area sideCenter" style="width: 1635px; opacity: 1;"> 
+    <!-- 연혁법령 안내문구 --> 
+    <!-- 법령명 --> 
+    <div id="conTop" class="cont_top conTop"> 
+     <a id="top"></a> 
+     <!-- 국민신문고 연결배너 출력 --> 
+     <h2> 국가배상법 시행규칙 </h2> 
+     <div class="ct_sub"> 
+      <span> [시행 2022. 2. 7.] [법무부령 제1022호, 2022. 2. 7., 타법개정] </span> 
+     </div> 
+    </div> 
+    <!-- 소관부처 --> 
+    <div id="conScroll" class="scr_area conScroll" style="overflow-y: auto; height: 561px; width: 1635px;"> 
+     <div class="cont_subtit"> 
+      <p> <a title="팝업으로 이동" onclick="cptOfiPop('http://www.moj.go.kr'); return false;" href="#AJAX" target="_blank"> <span title="http://www.moj.go.kr" style="cursor: pointer;"> 법무부 </span> (<span title="" style="cursor: pointer;">국가소송과</span>), 02-2110-3202 </a> </p> 
+     </div> 
+     <!-- 조문정보 --> 
+     <a name="J1:0" id="J1:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('240259', '0001', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000100" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="1:0:000100:76523363" /> <span class="bl"><label for="Y000100"> 제1조 (목적) </label> </span> 이 규칙은 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1014336093','ALLJO','');" href="javascript:;">국가배상법</a>(이하 “법”이라 한다) 및 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1014336091','ALLJO','');" href="javascript:;">국가배상법시행령</a>(이하 “영”이라 한다)의 시행에 관하여 필요한 사항을 규정함을 목적으로 한다. </p> 
+      </div> 
+     </div> 
+     <a name="J2:0" id="J2:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('240259', '0002', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '006594', '240259', '76523365', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000200" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="2:0:000200:76523365" /> <span class="bl"><label for="Y000200"> 제2조 (관할의 지정) </label> </span> ①<a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1014336105','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1014336107','JO','');" href="javascript:;">제10조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1014336109','JO','');" href="javascript:;">제2항</a>의 규정에 의하여 관할이 불명확한 사건에 대하여 관할의 지정을 받고자 하는 신청인이나 배상심의회(이하 “심의회”라 한다)는 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1014336103','BF','');" href="javascript:;">별지 제1호서식</a>에 의한 관할지정 청구서를 법무부장관 또는 국방부장관에게 제출하여야 한다. </p>
+       <p class="pty1_de2_1">②<a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1014336097','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1014336099','JO','');" href="javascript:;">제10조</a>의 규정에 의하여 배상사건의 관할이송결정을 한 심의회는 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1014336101','BF','');" href="javascript:;">별지 제2호서식</a>에 의한 이송 결정서를 작성하여야 하며, 신청인에게는 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1014336095','BF','');" href="javascript:;">별지 제3호서식</a>에 의한 이송결정통지서를 송달하여야 한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J3:0" id="J3:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('240259', '0003', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '006594', '240259', '76523367', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000300" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="3:0:000300:76523367" /> <span class="bl"><label for="Y000300"> 제3조 (보고) </label> </span> ①<a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1014336127','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1014336129','JO','');" href="javascript:;">제16조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1014336131','JO','');" href="javascript:;">제1항</a>의 규정에 의한 사전보고서에는 사건의 개요를 기재하고 의견을 붙여야 한다. </p>
+       <p class="pty1_de2_1">②<a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1014336117','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1014336119','JO','');" href="javascript:;">제16조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1014336121','JO','');" href="javascript:;">제2항</a>의 규정에 의한 월례보고서는 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1014336123','BF','');" href="javascript:;">별지 제4호서식</a>에 의하며, 그 보고서에는 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1014336125','BF','');" href="javascript:;">별지 제5호서식</a>에 의한 피해자색인카드와 배상결정서 등본 각 1통을 첨부하여야 한다. <span class="sfon">&lt;개정 1988. 11. 29., 1998. 2. 28.&gt;</span> </p> 
+       <p class="pty1_de2_1">③<a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1014336111','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1014336113','JO','');" href="javascript:;">제16조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1014336115','JO','');" href="javascript:;">제3항</a>의 규정에 의한 배상금지급 또는 미지급통보서는 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1014336133','BF','');" href="javascript:;">별지 제7호서식</a>에 의한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J4:0" id="J4:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('240259', '0004', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '006594', '240259', '76523369', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000400" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="4:0:000400:76523369" /> <span class="bl"><label for="Y000400"> 제4조 (신청서) </label> </span> ①<a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1014336137','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1014336139','JO','');" href="javascript:;">제17조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1014336141','JO','');" href="javascript:;">제1항</a>의 규정에 의한 배상신청서는 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1014336143','BF','');" href="javascript:;">별지 제8호서식</a>에 의하고, 신청인이 2인이상일 때에는 당해신청서에 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1014336147','BF','');" href="javascript:;">별지 제8호의2서식</a>에 의한 신청인 표시표를 첨부하여야 한다. <span class="sfon">&lt;개정 1998. 2. 28.&gt;</span> </p>
+       <p class="pty1_de2_1">②제1항의 배상신청서에는 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1014336135','BF','');" href="javascript:;">별지 제9호서식</a>에 의한 재산피해내역서, <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1014336145','BF','');" href="javascript:;">별지 제10호서식</a>에 의한 급여액증명서 또는 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1014336149','BF','');" href="javascript:;">별지 제11호서식</a>에 의한 소득금액증명서를 첨부할 수 있다. <span class="sfon">&lt;개정 1998. 2. 28.&gt;</span> </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J4:2" id="J4:2"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('240259', '0004', '02' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000402" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="4:2:000402:76523371" /> <span class="bl"><label for="Y000402"> 제4조의2 (보정요구) </label> </span> <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1014336153','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1014336155','JO','');" href="javascript:;">제17조의2</a>의 규정에 의한 보정요구는 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1014336151','BF','');" href="javascript:;">별지 제8호의3서식</a>에 의한다. </p>
+       <p class="pty1_de2"> <span class="sfon">[본조신설 2001. 2. 20.]</span> </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J5:0" id="J5:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('240259', '0005', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '006594', '240259', '76523373', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000500" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="5:0:000500:76523373" /> <span class="bl"><label for="Y000500"> 제5조 (조사보고) </label> </span> ①심의회로부터 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1014336161','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1014336163','JO','');" href="javascript:;">제18조</a>의 규정에 의하여 배상신청사건에 관한 필요한 사항의 조사 또는 협조요청을 받은 공무원은 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1014336157','BF','');" href="javascript:;">별지 제12호서식</a>에 의한 진술서 또는 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1014336165','BF','');" href="javascript:;">별지 제13호서식</a>에 의한 사실조사보고서를 작성하여야 한다. <span class="sfon">&lt;개정 1998. 2. 28.&gt;</span> </p>
+       <p class="pty1_de2_1">②심의회의 간사가 심의회의 위원장에게 작성ㆍ보고하는 조사결과 보고서는 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1014336167','BF','');" href="javascript:;">별지 제14호서식</a> 또는 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1014336159','BF','');" href="javascript:;">별지 제14호의2서식</a>에 의한다. <span class="sfon">&lt;개정 1998. 2. 28.&gt;</span> </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J6:0" id="J6:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('240259', '0006', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '006594', '240259', '76523375', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000600" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="6:0:000600:76523375" /> <span class="bl"><label for="Y000600"> 제6조 (요양비등의 사전지급) </label> </span> ①<a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1014336199','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1014336201','JO','');" href="javascript:;">제19조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1014336203','JO','');" href="javascript:;">제1항</a>의 규정에 의한 요양비ㆍ장례비 또는 수리비(이하 “요양비등”이라 한다)의 사전지급신청서는 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1014336185','BF','');" href="javascript:;">별지 제15호서식</a>에 의한다. <span class="sfon">&lt;개정 2001. 2. 20.&gt;</span> </p>
+       <p class="pty1_de2_1">②<a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1014336179','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1014336181','JO','');" href="javascript:;">제13조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1014336183','JO','');" href="javascript:;">제3항</a>의 규정에 의하여 요양비등의 사전지급조사에 관하여 심의회의 위원장의 명을 받은 심의회의 간사가 작성ㆍ보고하는 조사결과보고서는 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1014336171','BF','');" href="javascript:;">별지 제15호의2서식</a>에 의한다. <span class="sfon">&lt;신설 2001. 2. 20.&gt;</span> </p> 
+       <p class="pty1_de2_1">③<a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1014336173','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1014336175','JO','');" href="javascript:;">제19조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1014336177','JO','');" href="javascript:;">제2항</a>의 규정에 의하여 심의회 및 심의회의 위원장이 행하는 요양비등의 사전지급결정서는 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1014336193','BF','');" href="javascript:;">별지 제15호의3서식</a> 및 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1014336189','BF','');" href="javascript:;">별지 제15호의4서식</a>에 의한다. <span class="sfon">&lt;신설 2001. 2. 20.&gt;</span> </p> 
+       <p class="pty1_de2_1">④특별회계 또는 지방자치단체의 배상금지급 해당기관의 장에게 통보하는 사전지급결정통보서는 인용결정의 경우에는 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1014336169','BF','');" href="javascript:;">별지 제16호서식</a>, 기각결정의 경우에는 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1014336187','BF','');" href="javascript:;">별지 제16호의2서식</a>에 의하고, 신청인에게 통지하는 사전지급결정통지서는 인용결정의 경우에는 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1014336197','BF','');" href="javascript:;">별지 제17호서식</a>, 기각결정의 경우에는 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1014336191','BF','');" href="javascript:;">별지 제17호의2서식</a>에 의한다. <span class="sfon">&lt;개정 2001. 2. 20.&gt;</span> </p> 
+       <p class="pty1_de2_1">⑤제4항의 규정에 의하여 사전지급통지서를 송달받은 신청인이 그 지급을 받고자 할 때의 요양비등의 사전지급청구서는 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1014336195','BF','');" href="javascript:;">별지 제18호서식</a>에 의한다. <span class="sfon">&lt;개정 2001. 2. 20.&gt;</span> </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J7:0" id="J7:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('240259', '0007', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '006594', '240259', '76523377', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000700" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="7:0:000700:76523377" /> <span class="bl"><label for="Y000700"> 제7조 (심의결과보고) </label> </span> <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1014336205','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1014336207','JO','');" href="javascript:;">제13조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1014336209','JO','');" href="javascript:;">제6항</a>의 규정에 의하여 지구심의회가 본부심의회 또는 특별심의회에 송부하는 심의결과 보고서는 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1014336211','BF','');" href="javascript:;">별지 제19호서식</a>에 의한다. <span class="sfon">&lt;개정 2001. 2. 20.&gt;</span> </p> 
+      </div> 
+     </div> 
+     <a name="J8:0" id="J8:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('240259', '0008', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '006594', '240259', '76523379', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000800" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="8:0:000800:76523379" /> <span class="bl"><label for="Y000800"> 제8조 (결정 및 통지) </label> </span> ①<a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1014336235','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1014336223','JO','');" href="javascript:;">제21조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1014336225','JO','');" href="javascript:;">제2항</a>의 규정에 의한 배상결정서는 본부심의회 및 특별심의회의 경우에는 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1014336215','BF','');" href="javascript:;">별지 제20호서식</a>, 지구심의회의 경우에는 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1014336229','BF','');" href="javascript:;">별지 제20호의2서식</a>에 의한다. <span class="sfon">&lt;개정 2001. 2. 20.&gt;</span> </p>
+       <p class="pty1_de2_1">②<a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1014336219','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1014336221','JO','');" href="javascript:;">제21조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1014336233','JO','');" href="javascript:;">제3항</a>의 규정에 의하여 신청인에게 통지하는 배상결정통지서는 심의회가 배상금 지급결정을 한 때에는 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1014336227','BF','');" href="javascript:;">별지 제21호서식</a>, 기각결정 또는 각하결정을 한 때에는 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1014336213','BF','');" href="javascript:;">별지 제21호의2서식</a>에 의하고, 특별회계 또는 지방자치단체의 배상금지급 해당기관의 장에게 통보하는 배상결정통보서는 심의회가 배상금 지급결정을 한 때에는 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1014336231','BF','');" href="javascript:;">별지 제22호서식</a>, 기각결정 또는 각하결정을 한 때에는 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1014336217','BF','');" href="javascript:;">별지 제22호의2서식</a>에 의한다. <span class="sfon">&lt;개정 2001. 2. 20.&gt;</span> </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J9:0" id="J9:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('240259', '0009', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '006594', '240259', '76523381', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000900" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="9:0:000900:76523381" /> <span class="bl"><label for="Y000900"> 제9조 (동의 또는 부동의) </label> </span> <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1014336241','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1014336243','JO','');" href="javascript:;">제23조</a>의 규정에 의한 동의 및 청구서는 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1014336239','BF','');" href="javascript:;">별지 제23호서식</a>에 의하고, 배상결정에 대한 부동의는 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1014336237','BF','');" href="javascript:;">별지 제24호서식</a>에 의한다. </p> 
+      </div> 
+     </div> 
+     <a name="J10:0" id="J10:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('240259', '0010', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '006594', '240259', '76523383', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y001000" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="10:0:001000:76523383" /> <span class="bl"><label for="Y001000"> 제10조 (재심신청) </label> </span> <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1014336247','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1014336249','JO','');" href="javascript:;">제15조의2</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1014336251','JO','');" href="javascript:;">제1항</a>의 규정에 의한 재심신청은 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1014336245','BF','');" href="javascript:;">별지 제25호서식</a>에 의한다. </p> 
+      </div> 
+     </div> 
+     <a name="J10:2" id="J10:2"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('240259', '0010', '02' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y001002" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="10:2:001002:76523385" /> <span class="bl"><label for="Y001002"> 제10조의2 (환송결정) </label> </span> <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1014336253','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1014336255','JO','');" href="javascript:;">제15조의2</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1014336257','JO','');" href="javascript:;">제4항</a> 및 <a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1014336259','JO','');" href="javascript:;">제5항</a>의 규정에 의한 환송결정서는 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1014336263','BF','');" href="javascript:;">별지 제25호의2서식</a>에 의하고, 신청인에게 통지하는 환송결정통지서는 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1014336261','BF','');" href="javascript:;">별지 제25호의3서식</a>에 의한다. </p>
+       <p class="pty1_de2"> <span class="sfon">[본조신설 2001. 2. 20.]</span> </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J11:0" id="J11:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('240259', '0011', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '006594', '240259', '76523387', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y001100" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="11:0:001100:76523387" /> <span class="bl"><label for="Y001100"> 제11조 (집행문부여) </label> </span> ①<a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1014336271','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1014336273','JO','');" href="javascript:;">제26조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1014336275','JO','');" href="javascript:;">제2항</a>의 규정에 의한 배상결정서등본 송부촉탁서는 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1014336279','BF','');" href="javascript:;">별지 제26호서식</a>에 의한다. </p>
+       <p class="pty1_de2_1">②<a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1014336265','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1014336267','JO','');" href="javascript:;">제26조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1014336269','JO','');" href="javascript:;">제5항</a>의 규정에 의한 집행문부여 통지서는 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1014336277','BF','');" href="javascript:;">별지 제27호서식</a>에 의한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J12:0" id="J12:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('240259', '0012', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '006594', '240259', '76523389', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y001200" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="12:0:001200:76523389" /> <span class="bl"><label for="Y001200"> 제12조 (비치 서류) </label> </span> ①심의회는 다음의 장부를 비치하여야 한다. <span class="sfon">&lt;개정 1998. 2. 28., 2001. 2. 20.&gt;</span> </p>
+       <p class="pty1_de2h">1. 배상신청사건처리대장(<a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1014336287','BF','');" href="javascript:;">별지 제28호서식</a>) </p> 
+       <p class="pty1_de2h">2. 배상심의회회의록(본부심의회 및 특별심의회는 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1014336285','BF','');" href="javascript:;">별지 제29호서식</a>, 지구심의회는 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1014336283','BF','');" href="javascript:;">별지 제29호의2서식</a>에 의한다) </p> 
+       <p class="pty1_de2h">3. 피해자색인카드철(<a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1014336281','BF','');" href="javascript:;">별지 제5호서식</a>) </p> 
+       <p class="pty1_de2_1">②본부심의회 및 특별심의회는 제1항의 장부에 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1014336289','BF','');" href="javascript:;">별지 제30호서식</a>에 의한 배상결정사건부와 <a title="팝업으로 이동" class="link sfon6" onclick="javascript:fncLsLawPop('1014336291','BF','');" href="javascript:;">별지 제31호서식</a>에 의한 재심신청사건처리대장을 비치하여야 한다. <span class="sfon">&lt;개정 1998. 2. 28.&gt;</span> </p> 
+       <p class="pty1_de2_1">③ 제1항의 장부와 제2항의 배상결정사건부 및 재심신청사건처리대장은 전자적으로 처리할 수 없는 특별한 사유가 있는 경우를 제외하고는 전자적 방법으로 작성ㆍ관리하여야 한다. <span class="sfon">&lt;신설 2007. 10. 19.&gt;</span> </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <!-- 조문정보 --> 
+     <!-- 부칙 영역 끝 --> 
+     <br /> 
+     <div id="arDivArea"> 
+      <a name="arArea"></a> 
+      <a name="J8807729" id="J8807729"></a> 
+      <div class="pgroup"> 
+       <p class="pty3" style="margin-bottom: -1px;"> <img id="ar8807729btn" style="vertical-align: middle;" alt="부칙<법무부령 제242호, 1982. 4. 24.>조문목록 없음" src="/LSW/assets/images/viewer/ico-dot.svg" /> <input name="arInf" id="chk8807729" style="vertical-align: middle;" type="checkbox" alt="부칙 <법무부령 제242호, 1982. 4. 24.>체크박스 " value="8807729" /> <a class="nun" onclick="arView('ar8807729','<법무부령 제242호, 1982. 4. 24.>'); return false;" href="#AJAX"> <label for="chk8807729"> <span class="bl"> 부      칙</span> </label> <span class="sfon">&lt;법무부령 제242호, 1982. 4. 24.&gt;</span> </a> </p> 
+       <p class="pty3_dep1">이 규칙은 공포한 날로부터 시행한다.</p> 
+      </div> 
+      <a name="J8807731" id="J8807731"></a> 
+      <div class="pgroup"> 
+       <p class="pty3" style="margin-bottom: -1px;"> <img id="ar8807731btn" style="vertical-align: middle;" alt="부칙<법무부령 제314호, 1988. 11. 29.>조문목록 없음" src="/LSW/assets/images/viewer/ico-dot.svg" /> <input name="arInf" id="chk8807731" style="vertical-align: middle;" type="checkbox" alt="부칙 <법무부령 제314호, 1988. 11. 29.>체크박스 " value="8807731" /> <a class="nun" onclick="arView('ar8807731','<법무부령 제314호, 1988. 11. 29.>'); return false;" href="#AJAX"> <label for="chk8807731"> <span class="bl"> 부      칙</span> </label> <span class="sfon">&lt;법무부령 제314호, 1988. 11. 29.&gt;</span> </a> </p> 
+       <p class="pty3_dep1">이 규칙은 공포한 날로부터 시행한다.</p> 
+      </div> 
+      <a name="J8807733" id="J8807733"></a> 
+      <div class="pgroup"> 
+       <p class="pty3" style="margin-bottom: -1px;"> <img id="ar8807733btn" style="vertical-align: middle;" alt="부칙<법무부령 제453호, 1998. 2. 28.>조문목록 없음" src="/LSW/assets/images/viewer/ico-dot.svg" /> <input name="arInf" id="chk8807733" style="vertical-align: middle;" type="checkbox" alt="부칙 <법무부령 제453호, 1998. 2. 28.>체크박스 " value="8807733" /> <a class="nun" onclick="arView('ar8807733','<법무부령 제453호, 1998. 2. 28.>'); return false;" href="#AJAX"> <label for="chk8807733"> <span class="bl"> 부      칙</span> </label> <span class="sfon">&lt;법무부령 제453호, 1998. 2. 28.&gt;</span> </a> </p> 
+       <p class="pty3_dep1">이 규칙은 1998년 3월 1일부터 시행한다.</p> 
+      </div> 
+      <a name="J8807735" id="J8807735"></a> 
+      <div class="pgroup"> 
+       <p class="pty3" style="margin-bottom: -1px;"> <img id="ar8807735btn" style="vertical-align: middle;" alt="부칙<법무부령 제503호, 2001. 2. 20.>조문목록 없음" src="/LSW/assets/images/viewer/ico-dot.svg" /> <input name="arInf" id="chk8807735" style="vertical-align: middle;" type="checkbox" alt="부칙 <법무부령 제503호, 2001. 2. 20.>체크박스 " value="8807735" /> <a class="nun" onclick="arView('ar8807735','<법무부령 제503호, 2001. 2. 20.>'); return false;" href="#AJAX"> <label for="chk8807735"> <span class="bl"> 부      칙</span> </label> <span class="sfon">&lt;법무부령 제503호, 2001. 2. 20.&gt;</span> </a> </p> 
+       <p class="pty3_dep1">이 규칙은 공포한 날부터 시행한다.</p> 
+      </div> 
+      <a name="J8807737" id="J8807737"></a> 
+      <div class="pgroup"> 
+       <p class="pty3" style="margin-bottom: -1px;"> <img id="ar8807737btn" style="vertical-align: middle;" alt="부칙<법무부령 제592호, 2006. 7. 27.>조문목록 없음" src="/LSW/assets/images/viewer/ico-dot.svg" /> <input name="arInf" id="chk8807737" style="vertical-align: middle;" type="checkbox" alt="부칙 <법무부령 제592호, 2006. 7. 27.>체크박스 " value="8807737" /> <a class="nun" onclick="arView('ar8807737','<법무부령 제592호, 2006. 7. 27.>'); return false;" href="#AJAX"> <label for="chk8807737"> <span class="bl"> 부      칙</span> </label> <span class="sfon">&lt;법무부령 제592호, 2006. 7. 27.&gt;</span> </a> <a class="nun" onclick="fncArLawPop('행정정보의 공동이용 및 문서감축을 위한 국적법시행규칙 등 일부개정령', '20060727', '00592');" href="#AJAX"> <span class="sfon">(행정정보의 공동이용 및 문서감축을 위한 국적법시행규칙 등 일부개정령) </span> </a> </p> 
+       <p class="pty3_dep1">이 규칙은 공포한 날부터 시행한다.</p> 
+      </div> 
+      <a name="J8807739" id="J8807739"></a> 
+      <div class="pgroup"> 
+       <p class="pty3" style="margin-bottom: -1px;"> <img id="ar8807739btn" style="vertical-align: middle;" alt="부칙<법무부령 제619호, 2007. 10. 19.>조문목록 없음" src="/LSW/assets/images/viewer/ico-dot.svg" /> <input name="arInf" id="chk8807739" style="vertical-align: middle;" type="checkbox" alt="부칙 <법무부령 제619호, 2007. 10. 19.>체크박스 " value="8807739" /> <a class="nun" onclick="arView('ar8807739','<법무부령 제619호, 2007. 10. 19.>'); return false;" href="#AJAX"> <label for="chk8807739"> <span class="bl"> 부      칙</span> </label> <span class="sfon">&lt;법무부령 제619호, 2007. 10. 19.&gt;</span> </a> </p> 
+       <p class="pty3_dep1">이 규칙은 공포한 날부터 시행한다.</p> 
+      </div> 
+      <a name="J8807741" id="J8807741"></a> 
+      <div class="pgroup"> 
+       <p class="pty3" style="margin-bottom: -1px;"> <img id="ar8807741btn" style="vertical-align: middle;" alt="부칙<법무부령 제696호, 2010. 2. 25.>조문목록 없음" src="/LSW/assets/images/viewer/ico-dot.svg" /> <input name="arInf" id="chk8807741" style="vertical-align: middle;" type="checkbox" alt="부칙 <법무부령 제696호, 2010. 2. 25.>체크박스 " value="8807741" /> <a class="nun" onclick="arView('ar8807741','<법무부령 제696호, 2010. 2. 25.>'); return false;" href="#AJAX"> <label for="chk8807741"> <span class="bl"> 부      칙</span> </label> <span class="sfon">&lt;법무부령 제696호, 2010. 2. 25.&gt;</span> </a> </p> 
+       <p class="pty3_dep1">이 규칙은 공포한 날부터 시행한다.</p> 
+      </div> 
+      <a name="J8807743" id="J8807743"></a> 
+      <div class="pgroup"> 
+       <p class="pty3" style="margin-bottom: -1px;"> <img id="ar8807743btn" style="vertical-align: middle;" alt="부칙<법무부령 제698호, 2010. 5. 20.>조문목록 없음" src="/LSW/assets/images/viewer/ico-dot.svg" /> <input name="arInf" id="chk8807743" style="vertical-align: middle;" type="checkbox" alt="부칙 <법무부령 제698호, 2010. 5. 20.>체크박스 " value="8807743" /> <a class="nun" onclick="arView('ar8807743','<법무부령 제698호, 2010. 5. 20.>'); return false;" href="#AJAX"> <label for="chk8807743"> <span class="bl"> 부      칙</span> </label> <span class="sfon">&lt;법무부령 제698호, 2010. 5. 20.&gt;</span> </a> </p> 
+       <p class="pty3_dep1">이 규칙은 공포한 날부터 시행한다.</p> 
+      </div> 
+      <a name="J8807745" id="J8807745"></a> 
+      <div class="pgroup"> 
+       <p class="pty3" style="margin-bottom: -1px;"> <img id="ar8807745btn" style="vertical-align: middle;" alt="부칙<법무부령 제897호, 2017. 3. 30.>조문목록 없음" src="/LSW/assets/images/viewer/ico-dot.svg" /> <input name="arInf" id="chk8807745" style="vertical-align: middle;" type="checkbox" alt="부칙 <법무부령 제897호, 2017. 3. 30.>체크박스 " value="8807745" /> <a class="nun" onclick="arView('ar8807745','<법무부령 제897호, 2017. 3. 30.>'); return false;" href="#AJAX"> <label for="chk8807745"> <span class="bl"> 부      칙</span> </label> <span class="sfon">&lt;법무부령 제897호, 2017. 3. 30.&gt;</span> </a> <a class="nun" onclick="fncArLawPop('개인정보보호 등을 위한 국가배상법 시행규칙 등 일부개정령', '20170330', '00897');" href="#AJAX"> <span class="sfon">(개인정보보호 등을 위한 국가배상법 시행규칙 등 일부개정령) </span> </a> </p> 
+       <p class="pty3_dep1">이 규칙은 2017년 3월 30일부터 시행한다.</p> 
+      </div> 
+      <a name="J8807747" id="J8807747"></a> 
+      <div class="pgroup"> 
+       <p class="pty3" style="margin-bottom: -1px;"> <img id="ar8807747btn" style="vertical-align: middle;" alt="부칙<법무부령 제1022호,  2022. 2. 7.>조문목록 없음" src="/LSW/assets/images/viewer/ico-dot.svg" /> <input name="arInf" id="chk8807747" style="vertical-align: middle;" type="checkbox" alt="부칙 <법무부령 제1022호,  2022. 2. 7.>체크박스 " value="8807747" /> <a class="nun" onclick="arView('ar8807747','<법무부령 제1022호,  2022. 2. 7.>'); return false;" href="#AJAX"> <label for="chk8807747"> <span class="bl"> 부      칙</span> </label> <span class="sfon">&lt;법무부령 제1022호, 2022. 2. 7.&gt;</span> </a> <a class="nun" onclick="fncArLawPop('어려운 법령용어 정비를 위한 32개 법령의 일부개정에 관한 법무부령', '20220207', '01022');" href="#AJAX"> <span class="sfon">(어려운 법령용어 정비를 위한 32개 법령의 일부개정에 관한 법무부령) </span> </a> </p> 
+       <p class="pty3_dep1">이 규칙은 공포한 날부터 시행한다.</p> 
+      </div> 
+     </div> 
+     <!-- 부칙 영역 끝 --> 
+     <!-- 별표 서식 시작 --> 
+     <input type="hidden" id="bylLnkDpYn" value="0" /> 
+     <br /> 
+     <a name="byl"></a> 
+     <ul class="pconfile pb30 pcf_sec01"> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J14240649" id="J14240649"></a> <a class="blu" onclick="bylInfoDiv('14240649');" href="#AJAX"> <img id="by14240649btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('14240649');" href="#AJAX"> [별지 제1호서식] 관할지정청구서 </a> <a href="flDownload.do?gubun=&amp;flSeq=112774677&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=112774679&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=14240649&amp;lsiSeq=240259&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos0" /> </a> </span> 
+       <div class="d_cont_bx" id="byl14240649" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl14240649" name="112774679" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J14240651" id="J14240651"></a> <a class="blu" onclick="bylInfoDiv('14240651');" href="#AJAX"> <img id="by14240651btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('14240651');" href="#AJAX"> [별지 제2호서식] 이송결정서 </a> <a href="flDownload.do?gubun=&amp;flSeq=112774683&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=112774685&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=14240651&amp;lsiSeq=240259&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos1" /> </a> </span> 
+       <div class="d_cont_bx" id="byl14240651" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl14240651" name="112774685" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J14240653" id="J14240653"></a> <a class="blu" onclick="bylInfoDiv('14240653');" href="#AJAX"> <img id="by14240653btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('14240653');" href="#AJAX"> [별지 제3호서식] 이송결정통지서 </a> <a href="flDownload.do?gubun=&amp;flSeq=112774689&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=112774691&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=14240653&amp;lsiSeq=240259&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos2" /> </a> </span> 
+       <div class="d_cont_bx" id="byl14240653" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl14240653" name="112774691" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J14240655" id="J14240655"></a> <a class="blu" onclick="bylInfoDiv('14240655');" href="#AJAX"> <img id="by14240655btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('14240655');" href="#AJAX"> [별지 제4호서식] 국가배상금지급 월례보고서 </a> <a href="flDownload.do?gubun=&amp;flSeq=112774695&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=112774697&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=14240655&amp;lsiSeq=240259&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos3" /> </a> </span> 
+       <div class="d_cont_bx" id="byl14240655" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl14240655" name="112774697" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J14240657" id="J14240657"></a> <a class="blu" onclick="bylInfoDiv('14240657');" href="#AJAX"> <img id="by14240657btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('14240657');" href="#AJAX"> [별지 제5호서식] 피해자색인카드 </a> <a href="flDownload.do?gubun=&amp;flSeq=112774701&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=112774703&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=14240657&amp;lsiSeq=240259&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos4" /> </a> </span> 
+       <div class="d_cont_bx" id="byl14240657" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl14240657" name="112774703" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J14240659" id="J14240659"></a> <a class="blu" onclick="bylInfoDiv('14240659');" href="#AJAX"> <img id="by14240659btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('14240659');" href="#AJAX"> [별지 제6호서식] 삭제(88.11.29) </a> <a href="flDownload.do?gubun=&amp;flSeq=112774707&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=112774709&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=14240659&amp;lsiSeq=240259&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos5" /> </a> </span> 
+       <div class="d_cont_bx" id="byl14240659" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl14240659" name="112774709" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J14240661" id="J14240661"></a> <a class="blu" onclick="bylInfoDiv('14240661');" href="#AJAX"> <img id="by14240661btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('14240661');" href="#AJAX"> [별지 제7호서식] 배상금 (지급, 미지급) 통보 </a> <a href="flDownload.do?gubun=&amp;flSeq=112774713&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=112774715&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=14240661&amp;lsiSeq=240259&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos6" /> </a> </span> 
+       <div class="d_cont_bx" id="byl14240661" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl14240661" name="112774715" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J14240663" id="J14240663"></a> <a class="blu" onclick="bylInfoDiv('14240663');" href="#AJAX"> <img id="by14240663btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('14240663');" href="#AJAX"> [별지 제8호서식] 배상신청서 </a> <a href="flDownload.do?gubun=&amp;flSeq=112774719&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=112774721&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=14240663&amp;lsiSeq=240259&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos7" /> </a> </span> 
+       <div class="d_cont_bx" id="byl14240663" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl14240663" name="112774721" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J14240665" id="J14240665"></a> <a class="blu" onclick="bylInfoDiv('14240665');" href="#AJAX"> <img id="by14240665btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('14240665');" href="#AJAX"> [별지 제8호의2서식] 신청인표시표 </a> <a href="flDownload.do?gubun=&amp;flSeq=112774727&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=112774729&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=14240665&amp;lsiSeq=240259&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos8" /> </a> </span> 
+       <div class="d_cont_bx" id="byl14240665" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl14240665" name="112774729" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J14240667" id="J14240667"></a> <a class="blu" onclick="bylInfoDiv('14240667');" href="#AJAX"> <img id="by14240667btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('14240667');" href="#AJAX"> [별지 제8호의3서식] 보정요구 </a> <a href="flDownload.do?gubun=&amp;flSeq=112774733&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=112774735&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=14240667&amp;lsiSeq=240259&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos9" /> </a> </span> 
+       <div class="d_cont_bx" id="byl14240667" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl14240667" name="112774735" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J14240669" id="J14240669"></a> <a class="blu" onclick="bylInfoDiv('14240669');" href="#AJAX"> <img id="by14240669btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('14240669');" href="#AJAX"> [별지 제9호서식] 재산피해내역서 </a> <a href="flDownload.do?gubun=&amp;flSeq=112774739&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=112774741&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=14240669&amp;lsiSeq=240259&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos10" /> </a> </span> 
+       <div class="d_cont_bx" id="byl14240669" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl14240669" name="112774741" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J14240671" id="J14240671"></a> <a class="blu" onclick="bylInfoDiv('14240671');" href="#AJAX"> <img id="by14240671btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('14240671');" href="#AJAX"> [별지 제10호서식] 급여액증명서(근로소득용) </a> <a href="flDownload.do?gubun=&amp;flSeq=112774745&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=112774747&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=14240671&amp;lsiSeq=240259&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos11" /> </a> </span> 
+       <div class="d_cont_bx" id="byl14240671" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl14240671" name="112774747" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J14240673" id="J14240673"></a> <a class="blu" onclick="bylInfoDiv('14240673');" href="#AJAX"> <img id="by14240673btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('14240673');" href="#AJAX"> [별지 제11호서식] 소득금액증명서(사업소득용) </a> <a href="flDownload.do?gubun=&amp;flSeq=112774751&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=112774753&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=14240673&amp;lsiSeq=240259&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos12" /> </a> </span> 
+       <div class="d_cont_bx" id="byl14240673" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl14240673" name="112774753" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J14240675" id="J14240675"></a> <a class="blu" onclick="bylInfoDiv('14240675');" href="#AJAX"> <img id="by14240675btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('14240675');" href="#AJAX"> [별지 제12호서식] 진술서 </a> <a href="flDownload.do?gubun=&amp;flSeq=112774757&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=112774759&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=14240675&amp;lsiSeq=240259&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos13" /> </a> </span> 
+       <div class="d_cont_bx" id="byl14240675" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl14240675" name="112774759" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J14240677" id="J14240677"></a> <a class="blu" onclick="bylInfoDiv('14240677');" href="#AJAX"> <img id="by14240677btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('14240677');" href="#AJAX"> [별지 제13호서식] 사실조사 (보고서, 회보서) </a> <a href="flDownload.do?gubun=&amp;flSeq=112774763&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=112774765&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=14240677&amp;lsiSeq=240259&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos14" /> </a> </span> 
+       <div class="d_cont_bx" id="byl14240677" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl14240677" name="112774765" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J14240679" id="J14240679"></a> <a class="blu" onclick="bylInfoDiv('14240679');" href="#AJAX"> <img id="by14240679btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('14240679');" href="#AJAX"> [별지 제14호서식] 조사결과보고서 </a> <a href="flDownload.do?gubun=&amp;flSeq=112774769&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=112774771&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=14240679&amp;lsiSeq=240259&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos15" /> </a> </span> 
+       <div class="d_cont_bx" id="byl14240679" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl14240679" name="112774771" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J14240681" id="J14240681"></a> <a class="blu" onclick="bylInfoDiv('14240681');" href="#AJAX"> <img id="by14240681btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('14240681');" href="#AJAX"> [별지 제14호의2서식] 조사결과보고서 </a> <a href="flDownload.do?gubun=&amp;flSeq=112774775&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=112774777&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=14240681&amp;lsiSeq=240259&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos16" /> </a> </span> 
+       <div class="d_cont_bx" id="byl14240681" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl14240681" name="112774777" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J14240683" id="J14240683"></a> <a class="blu" onclick="bylInfoDiv('14240683');" href="#AJAX"> <img id="by14240683btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('14240683');" href="#AJAX"> [별지 제15호서식] (요양비, 장례비, 수리비) 사전지급신청서 </a> <a href="flDownload.do?gubun=&amp;flSeq=112774781&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=112774783&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=14240683&amp;lsiSeq=240259&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos17" /> </a> </span> 
+       <div class="d_cont_bx" id="byl14240683" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl14240683" name="112774783" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J14240685" id="J14240685"></a> <a class="blu" onclick="bylInfoDiv('14240685');" href="#AJAX"> <img id="by14240685btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('14240685');" href="#AJAX"> [별지 제15호의2서식] 사전지급조사결과보고서 </a> <a href="flDownload.do?gubun=&amp;flSeq=112774787&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=112774789&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=14240685&amp;lsiSeq=240259&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos18" /> </a> </span> 
+       <div class="d_cont_bx" id="byl14240685" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl14240685" name="112774789" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J14240687" id="J14240687"></a> <a class="blu" onclick="bylInfoDiv('14240687');" href="#AJAX"> <img id="by14240687btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('14240687');" href="#AJAX"> [별지 제15호의3서식] 사전지급결정서 </a> <a href="flDownload.do?gubun=&amp;flSeq=112774793&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=112774795&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=14240687&amp;lsiSeq=240259&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos19" /> </a> </span> 
+       <div class="d_cont_bx" id="byl14240687" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl14240687" name="112774795" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J14240689" id="J14240689"></a> <a class="blu" onclick="bylInfoDiv('14240689');" href="#AJAX"> <img id="by14240689btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('14240689');" href="#AJAX"> [별지 제15호의4서식] 사전지급결정서 </a> <a href="flDownload.do?gubun=&amp;flSeq=112774801&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=112774803&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=14240689&amp;lsiSeq=240259&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos20" /> </a> </span> 
+       <div class="d_cont_bx" id="byl14240689" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl14240689" name="112774803" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J14240691" id="J14240691"></a> <a class="blu" onclick="bylInfoDiv('14240691');" href="#AJAX"> <img id="by14240691btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('14240691');" href="#AJAX"> [별지 제16호서식] (요양비, 장례비, 수리비) 사전지급결정통보 </a> <a href="flDownload.do?gubun=&amp;flSeq=112774809&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=112774811&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=14240691&amp;lsiSeq=240259&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos21" /> </a> </span> 
+       <div class="d_cont_bx" id="byl14240691" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl14240691" name="112774811" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J14240693" id="J14240693"></a> <a class="blu" onclick="bylInfoDiv('14240693');" href="#AJAX"> <img id="by14240693btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('14240693');" href="#AJAX"> [별지 제16호의2서식] 사전지급결정통보 </a> <a href="flDownload.do?gubun=&amp;flSeq=112774815&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=112774817&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=14240693&amp;lsiSeq=240259&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos22" /> </a> </span> 
+       <div class="d_cont_bx" id="byl14240693" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl14240693" name="112774817" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J14240695" id="J14240695"></a> <a class="blu" onclick="bylInfoDiv('14240695');" href="#AJAX"> <img id="by14240695btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('14240695');" href="#AJAX"> [별지 제17호서식] (요양비, 장례비, 수리비) 사전지급결정통지서 </a> <a href="flDownload.do?gubun=&amp;flSeq=112774821&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=112774823&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=14240695&amp;lsiSeq=240259&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos23" /> </a> </span> 
+       <div class="d_cont_bx" id="byl14240695" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl14240695" name="112774823" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J14240697" id="J14240697"></a> <a class="blu" onclick="bylInfoDiv('14240697');" href="#AJAX"> <img id="by14240697btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('14240697');" href="#AJAX"> [별지 제17호의2서식] 사전지급결정통지서 </a> <a href="flDownload.do?gubun=&amp;flSeq=112774827&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=112774829&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=14240697&amp;lsiSeq=240259&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos24" /> </a> </span> 
+       <div class="d_cont_bx" id="byl14240697" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl14240697" name="112774829" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J14240699" id="J14240699"></a> <a class="blu" onclick="bylInfoDiv('14240699');" href="#AJAX"> <img id="by14240699btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('14240699');" href="#AJAX"> [별지 제18호서식] (요양비, 장례비, 수리비) 사전지급청구서, 사전지급청구위임장 </a> <a href="flDownload.do?gubun=&amp;flSeq=112774833&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=112774835&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=14240699&amp;lsiSeq=240259&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos25" /> </a> </span> 
+       <div class="d_cont_bx" id="byl14240699" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl14240699" name="112774835" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J14240701" id="J14240701"></a> <a class="blu" onclick="bylInfoDiv('14240701');" href="#AJAX"> <img id="by14240701btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('14240701');" href="#AJAX"> [별지 제19호서식] 심의결과보고서 </a> <a href="flDownload.do?gubun=&amp;flSeq=112774841&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=112774843&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=14240701&amp;lsiSeq=240259&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos26" /> </a> </span> 
+       <div class="d_cont_bx" id="byl14240701" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl14240701" name="112774843" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J14240703" id="J14240703"></a> <a class="blu" onclick="bylInfoDiv('14240703');" href="#AJAX"> <img id="by14240703btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('14240703');" href="#AJAX"> [별지 제20호서식] 배상결정서 </a> <a href="flDownload.do?gubun=&amp;flSeq=112774849&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=112774851&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=14240703&amp;lsiSeq=240259&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos27" /> </a> </span> 
+       <div class="d_cont_bx" id="byl14240703" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl14240703" name="112774851" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J14240705" id="J14240705"></a> <a class="blu" onclick="bylInfoDiv('14240705');" href="#AJAX"> <img id="by14240705btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('14240705');" href="#AJAX"> [별지 제20호의2서식] 배상결정서 </a> <a href="flDownload.do?gubun=&amp;flSeq=112774857&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=112774859&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=14240705&amp;lsiSeq=240259&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos28" /> </a> </span> 
+       <div class="d_cont_bx" id="byl14240705" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl14240705" name="112774859" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J14240707" id="J14240707"></a> <a class="blu" onclick="bylInfoDiv('14240707');" href="#AJAX"> <img id="by14240707btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('14240707');" href="#AJAX"> [별지 제21호서식] 배상결정통지서 </a> <a href="flDownload.do?gubun=&amp;flSeq=112774865&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=112774867&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=14240707&amp;lsiSeq=240259&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos29" /> </a> </span> 
+       <div class="d_cont_bx" id="byl14240707" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl14240707" name="112774867" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J14240709" id="J14240709"></a> <a class="blu" onclick="bylInfoDiv('14240709');" href="#AJAX"> <img id="by14240709btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('14240709');" href="#AJAX"> [별지 제21호의2서식] 배상결정통지서 </a> <a href="flDownload.do?gubun=&amp;flSeq=112774871&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=112774873&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=14240709&amp;lsiSeq=240259&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos30" /> </a> </span> 
+       <div class="d_cont_bx" id="byl14240709" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl14240709" name="112774873" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J14240711" id="J14240711"></a> <a class="blu" onclick="bylInfoDiv('14240711');" href="#AJAX"> <img id="by14240711btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('14240711');" href="#AJAX"> [별지 제22호서식] 배상결정통보 </a> <a href="flDownload.do?gubun=&amp;flSeq=112774877&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=112774879&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=14240711&amp;lsiSeq=240259&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos31" /> </a> </span> 
+       <div class="d_cont_bx" id="byl14240711" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl14240711" name="112774879" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J14240713" id="J14240713"></a> <a class="blu" onclick="bylInfoDiv('14240713');" href="#AJAX"> <img id="by14240713btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('14240713');" href="#AJAX"> [별지 제22호의2서식] 배상결정통보 </a> <a href="flDownload.do?gubun=&amp;flSeq=112774883&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=112774885&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=14240713&amp;lsiSeq=240259&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos32" /> </a> </span> 
+       <div class="d_cont_bx" id="byl14240713" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl14240713" name="112774885" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J14240715" id="J14240715"></a> <a class="blu" onclick="bylInfoDiv('14240715');" href="#AJAX"> <img id="by14240715btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('14240715');" href="#AJAX"> [별지 제23호서식] 동의 및 청구서, 배상금지급청구위임장 </a> <a href="flDownload.do?gubun=&amp;flSeq=112774889&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=112774891&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=14240715&amp;lsiSeq=240259&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos33" /> </a> </span> 
+       <div class="d_cont_bx" id="byl14240715" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl14240715" name="112774891" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J14240717" id="J14240717"></a> <a class="blu" onclick="bylInfoDiv('14240717');" href="#AJAX"> <img id="by14240717btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('14240717');" href="#AJAX"> [별지 제24호서식] 배상결정에 대한 부동의서 </a> <a href="flDownload.do?gubun=&amp;flSeq=112774897&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=112774899&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=14240717&amp;lsiSeq=240259&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos34" /> </a> </span> 
+       <div class="d_cont_bx" id="byl14240717" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl14240717" name="112774899" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J14240719" id="J14240719"></a> <a class="blu" onclick="bylInfoDiv('14240719');" href="#AJAX"> <img id="by14240719btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('14240719');" href="#AJAX"> [별지 제25호서식] 재심신청서 </a> <a href="flDownload.do?gubun=&amp;flSeq=112774903&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=112774905&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=14240719&amp;lsiSeq=240259&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos35" /> </a> </span> 
+       <div class="d_cont_bx" id="byl14240719" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl14240719" name="112774905" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J14240721" id="J14240721"></a> <a class="blu" onclick="bylInfoDiv('14240721');" href="#AJAX"> <img id="by14240721btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('14240721');" href="#AJAX"> [별지 제25호의2서식] 환송결정서 </a> <a href="flDownload.do?gubun=&amp;flSeq=112774909&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=112774911&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=14240721&amp;lsiSeq=240259&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos36" /> </a> </span> 
+       <div class="d_cont_bx" id="byl14240721" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl14240721" name="112774911" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J14240723" id="J14240723"></a> <a class="blu" onclick="bylInfoDiv('14240723');" href="#AJAX"> <img id="by14240723btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('14240723');" href="#AJAX"> [별지 제25호의3서식] 환송결정통지서 </a> <a href="flDownload.do?gubun=&amp;flSeq=112774915&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=112774917&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=14240723&amp;lsiSeq=240259&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos37" /> </a> </span> 
+       <div class="d_cont_bx" id="byl14240723" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl14240723" name="112774917" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J14240725" id="J14240725"></a> <a class="blu" onclick="bylInfoDiv('14240725');" href="#AJAX"> <img id="by14240725btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('14240725');" href="#AJAX"> [별지 제26호서식] 배상결정서등본송부촉탁서 </a> <a href="flDownload.do?gubun=&amp;flSeq=112774921&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=112774923&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=14240725&amp;lsiSeq=240259&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos38" /> </a> </span> 
+       <div class="d_cont_bx" id="byl14240725" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl14240725" name="112774923" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J14240727" id="J14240727"></a> <a class="blu" onclick="bylInfoDiv('14240727');" href="#AJAX"> <img id="by14240727btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('14240727');" href="#AJAX"> [별지 제27호서식] 집행문부여통지서 </a> <a href="flDownload.do?gubun=&amp;flSeq=112774927&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=112774929&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=14240727&amp;lsiSeq=240259&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos39" /> </a> </span> 
+       <div class="d_cont_bx" id="byl14240727" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl14240727" name="112774929" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J14240729" id="J14240729"></a> <a class="blu" onclick="bylInfoDiv('14240729');" href="#AJAX"> <img id="by14240729btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('14240729');" href="#AJAX"> [별지 제28호서식] 배상신청사건처리대장 </a> <a href="flDownload.do?gubun=&amp;flSeq=112774933&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=112774935&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=14240729&amp;lsiSeq=240259&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos40" /> </a> </span> 
+       <div class="d_cont_bx" id="byl14240729" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl14240729" name="112774935" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J14240731" id="J14240731"></a> <a class="blu" onclick="bylInfoDiv('14240731');" href="#AJAX"> <img id="by14240731btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('14240731');" href="#AJAX"> [별지 제29호서식] 배상심의회회의록 </a> <a href="flDownload.do?gubun=&amp;flSeq=112774939&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=112774941&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=14240731&amp;lsiSeq=240259&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos41" /> </a> </span> 
+       <div class="d_cont_bx" id="byl14240731" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl14240731" name="112774941" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J14240733" id="J14240733"></a> <a class="blu" onclick="bylInfoDiv('14240733');" href="#AJAX"> <img id="by14240733btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('14240733');" href="#AJAX"> [별지 제29호의2서식] 배상심의회회의록 </a> <a href="flDownload.do?gubun=&amp;flSeq=112774945&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=112774947&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=14240733&amp;lsiSeq=240259&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos42" /> </a> </span> 
+       <div class="d_cont_bx" id="byl14240733" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl14240733" name="112774947" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J14240735" id="J14240735"></a> <a class="blu" onclick="bylInfoDiv('14240735');" href="#AJAX"> <img id="by14240735btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('14240735');" href="#AJAX"> [별지 제30호서식] 배상결정사건부 </a> <a href="flDownload.do?gubun=&amp;flSeq=112774951&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=112774953&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=14240735&amp;lsiSeq=240259&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos43" /> </a> </span> 
+       <div class="d_cont_bx" id="byl14240735" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl14240735" name="112774953" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J14240737" id="J14240737"></a> <a class="blu" onclick="bylInfoDiv('14240737');" href="#AJAX"> <img id="by14240737btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('14240737');" href="#AJAX"> [별지 제31호서식] 재심신청사건처리대장 </a> <a href="flDownload.do?gubun=&amp;flSeq=112774957&amp;bylClsCd=110202"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=112774959&amp;bylClsCd=110202"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=14240737&amp;lsiSeq=240259&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos44" /> </a> </span> 
+       <div class="d_cont_bx" id="byl14240737" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl14240737" name="112774959" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+     </ul> 
+     <br /> 
+     <!-- 별표 서식 끝 --> 
+    </div> 
+   </div> 
+  </div> 
+ </body>
+</html>

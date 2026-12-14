@@ -1,0 +1,40 @@
+{
+  "schema": "law-atlas.sitegen.config.v1",
+  "site_title": "법령 지도",
+  "notice": "실험이며 법률 자문이 아님 · 효력은 관보와 국가법령정보센터 원문 · 출처 국가법령정보센터",
+  "jurisdiction": "tools/sitegen/config/jurisdiction.kr.json",
+  "graph_roots": [
+    "data/graph"
+  ],
+  "breadth_roots": [],
+  "breadth_faults": null,
+  "lean_root": "slice/lean",
+  "lean_sources": "slice/lean/sources",
+  "progress_csv": "data/progress.csv",
+  "cases_dir": "site/data/cases",
+  "out_dir": "site",
+  "repo_url": null,
+  "laws": {
+    "000001": {
+      "short": "시험법",
+      "aliases": [
+        "시험법"
+      ],
+      "field": "금융"
+    },
+    "000002": {
+      "short": "시험법 시행령",
+      "aliases": [
+        "시험법 시행령"
+      ],
+      "field": "금융"
+    }
+  },
+  "review_type_labels": {
+    "scope_gap": "범위 빈틈"
+  },
+  "status_labels": {
+    "direct": "직접 옮김",
+    "unlinked": "옮기지 않음"
+  }
+}

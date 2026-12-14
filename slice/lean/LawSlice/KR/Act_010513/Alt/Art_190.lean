@@ -63,11 +63,11 @@ def resolutionUnderScopeAndThresholdsSatisfied (f : MeetingResolutionFacts) (sta
   else
     contractOnlyMatterIssuedUnitsThreshold
 
-def ordinaryMeetingResolutionSatisfied (f : MeetingResolutionFacts) (affirmativeUnitsAtLeastQuarterOfTotalIssuedUnits affirmativeUnitsAtLeastFifthOfTotalIssuedUnits : Bool) : Bool :=
-  resolutionUnderScopeAndThresholdsSatisfied f affirmativeUnitsAtLeastQuarterOfTotalIssuedUnits affirmativeUnitsAtLeastFifthOfTotalIssuedUnits
+def ordinaryMeetingResolutionSatisfied (f : MeetingResolutionFacts) (affirmativeUnitsAtLeastQuarterOfTotalIssuedBeneficiaryCertificateUnits affirmativeUnitsAtLeastFifthOfTotalIssuedBeneficiaryCertificateUnits : Bool) : Bool :=
+  resolutionUnderScopeAndThresholdsSatisfied f affirmativeUnitsAtLeastQuarterOfTotalIssuedBeneficiaryCertificateUnits affirmativeUnitsAtLeastFifthOfTotalIssuedBeneficiaryCertificateUnits
 
-def adjournedMeetingResolutionSatisfied (f : MeetingResolutionFacts) (affirmativeUnitsAtLeastEighthOfTotalIssuedUnits affirmativeUnitsAtLeastTenthOfTotalIssuedUnits : Bool) : Bool :=
-  resolutionUnderScopeAndThresholdsSatisfied f affirmativeUnitsAtLeastEighthOfTotalIssuedUnits affirmativeUnitsAtLeastTenthOfTotalIssuedUnits
+def adjournedMeetingResolutionSatisfied (f : MeetingResolutionFacts) (affirmativeUnitsAtLeastEighthOfTotalIssuedBeneficiaryCertificateUnits affirmativeUnitsAtLeastTenthOfTotalIssuedBeneficiaryCertificateUnits : Bool) : Bool :=
+  resolutionUnderScopeAndThresholdsSatisfied f affirmativeUnitsAtLeastEighthOfTotalIssuedBeneficiaryCertificateUnits affirmativeUnitsAtLeastTenthOfTotalIssuedBeneficiaryCertificateUnits
 
 def rule20PublishedContentSubstitutionSatisfied (f : Rule20PublishedContentFacts) : Bool :=
   f.allRequiredContentOmittedFromMaterialAlreadyPublishedInOfficialGazetteNewspaperEtc &&
@@ -84,16 +84,16 @@ def rule20ReferenceMaterialsSatisfied (f : Rule20ReferenceMaterialsFacts) (chang
         rule20PublishedContentSubstitutionSatisfied mergerPublication) &&
       f.documentsUnderActArt193Para4ItemsSentToBeneficiary))
 
-def rule20DepositoryAndSettlementInstitutionDispatchSatisfied (depositoryAndSettlementInstitution : Bool) (f : Rule20ReferenceMaterialsFacts) (changePublication mergerPublication : Rule20PublishedContentFacts) : Bool :=
-  !depositoryAndSettlementInstitution ||
+def rule20DepositoryAndSettlementInstitutionDispatchSatisfied (depositorySendsVotingFormsUnderDecree220Para3 : Bool) (f : Rule20ReferenceMaterialsFacts) (changePublication mergerPublication : Rule20PublishedContentFacts) : Bool :=
+  !depositorySendsVotingFormsUnderDecree220Para3 ||
   rule20ReferenceMaterialsSatisfied f changePublication mergerPublication
 
-def decree220MeetingNoticeEntrustmentSatisfied (managerOrTrusteeOrFivePercentBeneficiaryConveningUnderAct190Para3Latter meetingConveningNoticeEntrustedToElectronicRegistrationInstitution : Bool) : Bool :=
+def decree220MeetingNoticeEntrustmentSatisfied (managerOrTrusteeOrFivePercentBeneficiaryConveningUnderAct190Para3Latter beneficiaryMeetingConveningNoticeEntrustedToElectronicRegistrationInstitution : Bool) : Bool :=
   !managerOrTrusteeOrFivePercentBeneficiaryConveningUnderAct190Para3Latter ||
-  meetingConveningNoticeEntrustedToElectronicRegistrationInstitution
+  beneficiaryMeetingConveningNoticeEntrustedToElectronicRegistrationInstitution
 
-def meetingNoticeEntrustmentUnderPara9Satisfied (eligibleConvener meetingConveningNoticeEntrustedToElectronicRegistrationInstitution : Bool) : Bool :=
-  decree220MeetingNoticeEntrustmentSatisfied eligibleConvener meetingConveningNoticeEntrustedToElectronicRegistrationInstitution
+def meetingNoticeEntrustmentUnderPara9Satisfied (managerOrTrusteeOrFivePercentBeneficiaryConveningUnderAct190Para3Latter beneficiaryMeetingConveningNoticeEntrustedToElectronicRegistrationInstitution : Bool) : Bool :=
+  decree220MeetingNoticeEntrustmentSatisfied managerOrTrusteeOrFivePercentBeneficiaryConveningUnderAct190Para3Latter beneficiaryMeetingConveningNoticeEntrustedToElectronicRegistrationInstitution
 
 def decree220WrittenFormDispatchSatisfied (f : Decree220WrittenFormDispatchFacts) : Bool :=
   if f.electronicRegistrationInstitution &&
@@ -146,11 +146,11 @@ def writtenVotingByAbsentBeneficiarySatisfied (beneficiaryDoesNotAttendMeeting :
   f.beneficiaryIntendsToExerciseVotingRightsInWritingUnderAct190Para6Main &&
   decree221WrittenVoteSubmissionSatisfied f
 
-def decree221WrittenVoteCountAggregationSatisfied (writtenVotingRightsExercisedCount attendingMeetingVotingRightsExercisedCount combinedVotingRightsExercisedCount : Nat) : Bool :=
-  decide (combinedVotingRightsExercisedCount = writtenVotingRightsExercisedCount + attendingMeetingVotingRightsExercisedCount)
+def decree221WrittenVoteCountAggregationSatisfied (votingRightsExercisedInWritingUnderAct190Para6MainCount votingRightsExercisedAttendingBeneficiaryMeetingCount combinedBeneficiaryMeetingVotingRightsCount : Nat) : Bool :=
+  decide (combinedBeneficiaryMeetingVotingRightsCount = votingRightsExercisedInWritingUnderAct190Para6MainCount + votingRightsExercisedAttendingBeneficiaryMeetingCount)
 
-def writtenVoteCountAggregationUnderPara9Satisfied (writtenVotingRightsExercisedCount attendingMeetingVotingRightsExercisedCount combinedVotingRightsExercisedCount : Nat) : Bool :=
-  decree221WrittenVoteCountAggregationSatisfied writtenVotingRightsExercisedCount attendingMeetingVotingRightsExercisedCount combinedVotingRightsExercisedCount
+def writtenVoteCountAggregationUnderPara9Satisfied (votingRightsExercisedInWritingUnderAct190Para6MainCount votingRightsExercisedAttendingBeneficiaryMeetingCount combinedBeneficiaryMeetingVotingRightsCount : Nat) : Bool :=
+  decree221WrittenVoteCountAggregationSatisfied votingRightsExercisedInWritingUnderAct190Para6MainCount votingRightsExercisedAttendingBeneficiaryMeetingCount combinedBeneficiaryMeetingVotingRightsCount
 
 def decree221WrittenMaterialsRetentionSatisfied (collectiveInvestmentManager writtenVotingFormsSubmittedByBeneficiariesUnderPara1AndVotingReferenceMaterialsKeptAtHeadOfficeForSixMonthsFromMeetingDate : Bool) : Bool :=
   collectiveInvestmentManager &&
@@ -185,15 +185,15 @@ def decree221VotingNoticeMethodSatisfied (f : Decree221VotingNoticeMethodFacts) 
 def decree221DeemedVotingResultProvisionSatisfied (deemedVotingResultsUnderAct190Para6ProvisoProvidedToBeneficiariesAsNotifiedByFsc : Bool) : Bool :=
   deemedVotingResultsUnderAct190Para6ProvisoProvidedToBeneficiariesAsNotifiedByFsc
 
-def deemedVotingParticipationThreshold (beneficiaryCertificateUnitsForWhichVotingRightsExercisedAtMeeting totalIssuedBeneficiaryCertificateUnits : Nat) : Bool :=
-  decide (totalIssuedBeneficiaryCertificateUnits ≤ 10 * beneficiaryCertificateUnitsForWhichVotingRightsExercisedAtMeeting)
+def deemedVotingParticipationThreshold (beneficiaryCertificateUnitsForWhichVotingRightsExercisedAtBeneficiaryMeeting totalIssuedBeneficiaryCertificateUnits : Nat) : Bool :=
+  decide (totalIssuedBeneficiaryCertificateUnits ≤ 10 * beneficiaryCertificateUnitsForWhichVotingRightsExercisedAtBeneficiaryMeeting)
 
 def deemedVotingRequirementsSatisfied (f : DeemedVotingFacts) (n : Decree221VotingNoticeMethodFacts) : Bool :=
   decree221VotingNoticeMethodSatisfied n &&
   f.votingRightsExerciseNoticeGivenToBeneficiary &&
   f.beneficiaryDidNotExerciseVotingRights &&
   f.deemedVotingMethodRecordedInCollectiveInvestmentAgreement &&
-  f.beneficiaryCertificateUnitsForWhichVotingRightsExercisedAtMeetingAtLeastTenthOfTotalIssuedBeneficiaryCertificateUnits &&
+  f.beneficiaryCertificateUnitsForWhichVotingRightsExercisedAtBeneficiaryMeetingAtLeastTenthOfTotalIssuedBeneficiaryCertificateUnits &&
   decree221DeemedVotingResultProvisionSatisfied f.deemedVotingResultsUnderAct190Para6ProvisoProvidedToBeneficiariesAsNotifiedByFsc
 
 def deemedVotingTreatmentSatisfied (f : DeemedVotingFacts) (n : Decree221VotingNoticeMethodFacts) (treatedAsVotingWithoutAffectingResolutionContentOfTotalUnitsOwnedByAttendingBeneficiaries : Bool) : Bool :=

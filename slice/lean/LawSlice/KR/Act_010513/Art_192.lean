@@ -40,17 +40,17 @@ example : singleBeneficiaryCount 2 = false := by decide
 structure SmallTrustFacts where
   nonPrivateInvestmentTrust : Bool
   canAdditionallyRaiseInvestmentWhileExisting : Bool
-  principalBelowFiftyEokOnApplicableFirstOrSecondAnniversary : Bool
-  principalContinuouslyBelowFiftyEokForOneMonthAfterApplicableFirstOrSecondAnniversary : Bool
+  principalBelowFiftyEokOnFirstAnniversaryOrSecondAnniversaryForDecree81Para3Item1Scheme : Bool
+  principalContinuouslyBelowFiftyEokForOneMonthAfterFirstAnniversaryOrSecondAnniversaryForDecree81Para3Item1Scheme : Bool
 
 def smallTrustAtAnniversary (f : SmallTrustFacts) : Bool :=
-  f.nonPrivateInvestmentTrust && f.canAdditionallyRaiseInvestmentWhileExisting && f.principalBelowFiftyEokOnApplicableFirstOrSecondAnniversary
+  f.nonPrivateInvestmentTrust && f.canAdditionallyRaiseInvestmentWhileExisting && f.principalBelowFiftyEokOnFirstAnniversaryOrSecondAnniversaryForDecree81Para3Item1Scheme
 
 example : smallTrustAtAnniversary ⟨true, true, true, false⟩ = true := by decide
 example : smallTrustAtAnniversary ⟨true, false, true, false⟩ = false := by decide
 
 def smallTrustForContinuousMonth (f : SmallTrustFacts) : Bool :=
-  f.nonPrivateInvestmentTrust && f.canAdditionallyRaiseInvestmentWhileExisting && f.principalContinuouslyBelowFiftyEokForOneMonthAfterApplicableFirstOrSecondAnniversary
+  f.nonPrivateInvestmentTrust && f.canAdditionallyRaiseInvestmentWhileExisting && f.principalContinuouslyBelowFiftyEokForOneMonthAfterFirstAnniversaryOrSecondAnniversaryForDecree81Para3Item1Scheme
 
 example : smallTrustForContinuousMonth ⟨true, true, false, true⟩ = true := by decide
 example : smallTrustForContinuousMonth ⟨true, false, false, true⟩ = false := by decide
@@ -132,19 +132,20 @@ structure MandatoryTerminationFacts where
   reportedThatTerminationToFscWithoutDelay : Bool
 
 def singleBeneficiaryTerminationGround (f : MandatoryTerminationFacts) (e : MandatoryExemptionFacts) (s : SpecialBeneficiaryFacts) : Bool :=
-  f.beneficiaryCountBecameOne && !(f.recognizedUnderAct6_6 || (f.noRiskOfHarmingSoundTradingOrder && decreeMandatoryTerminationExemption e s))
+  f.beneficiaryCountBecameOne && !((f.recognizedUnderAct6_6 || f.noRiskOfHarmingSoundTradingOrder) && decreeMandatoryTerminationExemption e s)
 
 example : singleBeneficiaryTerminationGround ⟨true, false, false, false, false, true, false, false, false, false, false⟩ ⟨false, false, false, false, false⟩ ⟨false, false, false, false, false, false⟩ = true := by decide
-example : singleBeneficiaryTerminationGround ⟨true, false, false, false, false, true, true, false, false, false, false⟩ ⟨false, false, false, false, false⟩ ⟨false, false, false, false, false, false⟩ = false := by decide
+example : singleBeneficiaryTerminationGround ⟨true, false, false, false, false, true, true, false, false, false, false⟩ ⟨true, false, false, false, false⟩ ⟨false, false, false, false, false, false⟩ = false := by decide
+example : singleBeneficiaryTerminationGround ⟨true, false, false, false, false, true, true, true, false, false, false⟩ ⟨false, false, false, false, false⟩ ⟨false, false, false, false, false, false⟩ = true := by decide
 
 def mandatoryTerminationGround (f : MandatoryTerminationFacts) (e : MandatoryExemptionFacts) (s : SpecialBeneficiaryFacts) : Bool :=
-  f.managerEstablishedInvestmentTrust && (f.trustContractPeriodSpecifiedInTrustContractEnded || f.beneficiaryMeetingResolvedInvestmentTrustTermination || f.investmentTrustAbsorbedByMerger || f.investmentTrustRegistrationRevoked || singleBeneficiaryTerminationGround f e s || f.receivedTerminationOrderUnder249_9_1ForGeneralPrivateFundThatIsInvestmentTrust)
+  f.trustContractPeriodSpecifiedInTrustContractEnded || f.beneficiaryMeetingResolvedInvestmentTrustTermination || f.investmentTrustAbsorbedByMerger || f.investmentTrustRegistrationRevoked || singleBeneficiaryTerminationGround f e s || f.receivedTerminationOrderUnder249_9_1ForGeneralPrivateFundThatIsInvestmentTrust
 
-example : mandatoryTerminationGround ⟨true, true, false, false, false, false, false, false, false, false, false⟩ ⟨false, false, false, false, false⟩ ⟨false, false, false, false, false, false⟩ = true := by decide
+example : mandatoryTerminationGround ⟨false, true, false, false, false, false, false, false, false, false, false⟩ ⟨false, false, false, false, false⟩ ⟨false, false, false, false, false, false⟩ = true := by decide
 example : mandatoryTerminationGround ⟨true, false, false, false, false, false, false, false, false, false, false⟩ ⟨false, false, false, false, false⟩ ⟨false, false, false, false, false, false⟩ = false := by decide
 
 def mandatoryTerminationDutySatisfied (f : MandatoryTerminationFacts) (e : MandatoryExemptionFacts) (s : SpecialBeneficiaryFacts) : Bool :=
-  !(mandatoryTerminationGround f e s) || (f.terminatedInvestmentTrustWithoutDelay && f.reportedThatTerminationToFscWithoutDelay)
+  !(f.managerEstablishedInvestmentTrust && mandatoryTerminationGround f e s) || (f.terminatedInvestmentTrustWithoutDelay && f.reportedThatTerminationToFscWithoutDelay)
 
 example : mandatoryTerminationDutySatisfied ⟨true, true, false, false, false, false, false, false, false, true, true⟩ ⟨false, false, false, false, false⟩ ⟨false, false, false, false, false, false⟩ = true := by decide
 example : mandatoryTerminationDutySatisfied ⟨true, true, false, false, false, false, false, false, false, true, false⟩ ⟨false, false, false, false, false⟩ ⟨false, false, false, false, false, false⟩ = false := by decide

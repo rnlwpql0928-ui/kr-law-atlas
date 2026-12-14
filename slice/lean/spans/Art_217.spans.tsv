@@ -1,0 +1,10 @@
+field	node	span
+LimitedPartnerLiabilityFacts.limitedPartnerOfInvestmentLimitedPartnership	KR:act:010513:20261209#217-3	투자합자회사의 유한책임사원
+LimitedPartnerLiabilityFacts.liabilityForInvestmentLimitedPartnershipDebtsLimitedToPaidContributionAmount	KR:act:010513:20261209#217-3	투자합자회사의 채무에 대하여 출자를 이행한 금액을 한도로 하여 책임을 진다
+DifferentiatedProfitDistributionFacts.investmentLimitedPartnership	KR:act:010513:20261209#217-4	투자합자회사
+DifferentiatedProfitDistributionFacts.asPrescribedInArticlesOfIncorporation	KR:act:010513:20261209#217-4	정관이 정하는 바에 따라
+DifferentiatedProfitDistributionFacts.distributesProfits	KR:act:010513:20261209#217-4	이익을 배당함에 있어서
+DifferentiatedProfitDistributionFacts.differentiatesProfitDistributionRateOrOrderEtcBetweenGeneralAndLimitedPartners	KR:act:010513:20261209#217-4	무한책임사원과 유한책임사원의 배당률 또는 배당순서 등을 달리 정할 수 있다
+LossAllocationFacts.investmentLimitedPartnership	KR:act:010513:20261209#217-5	투자합자회사
+LossAllocationFacts.allocatesLosses	KR:act:010513:20261209#217-5	손실을 배분함에 있어서
+LossAllocationFacts.differentiatesLossAllocationRateOrOrderEtcBetweenGeneralAndLimitedPartners	KR:act:010513:20261209#217-5	무한책임사원과 유한책임사원의 배분율 또는 배분순서 등을 달리 하여서는 아니 된다

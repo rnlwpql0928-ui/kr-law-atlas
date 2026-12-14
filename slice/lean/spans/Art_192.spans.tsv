@@ -1,8 +1,8 @@
 field	node	span
 SmallTrustFacts.nonPrivateInvestmentTrust	KR:decree:010817:20261209#223-0-3	사모집합투자기구가 아닌 투자신탁
 SmallTrustFacts.canAdditionallyRaiseInvestmentWhileExisting	KR:decree:010817:20261209#223-0-3	존속하는 동안 투자금을 추가로 모집할 수 있는 투자신탁으로 한정한다
-SmallTrustFacts.principalBelowFiftyEokOnApplicableFirstOrSecondAnniversary	KR:decree:010817:20261209#223-0-3	설정한 후 1년(제81조제3항제1호의 집합투자기구의 경우에는 설정 이후 2년)이 되는 날에 원본액이 50억원 미만인 경우
-SmallTrustFacts.principalContinuouslyBelowFiftyEokForOneMonthAfterApplicableFirstOrSecondAnniversary	KR:decree:010817:20261209#223-0-4	사모집합투자기구가 아닌 투자신탁을 설정하고 1년(제81조제3항제1호의 집합투자기구의 경우에는 설정 이후 2년)이 지난 후 1개월간 계속하여 투자신탁의 원본액이 50억원 미만인 경우
+SmallTrustFacts.principalBelowFiftyEokOnFirstAnniversaryOrSecondAnniversaryForDecree81Para3Item1Scheme	KR:decree:010817:20261209#223-0-3	설정한 후 1년(제81조제3항제1호의 집합투자기구의 경우에는 설정 이후 2년)이 되는 날에 원본액이 50억원 미만인 경우
+SmallTrustFacts.principalContinuouslyBelowFiftyEokForOneMonthAfterFirstAnniversaryOrSecondAnniversaryForDecree81Para3Item1Scheme	KR:decree:010817:20261209#223-0-4	사모집합투자기구가 아닌 투자신탁을 설정하고 1년(제81조제3항제1호의 집합투자기구의 경우에는 설정 이후 2년)이 지난 후 1개월간 계속하여 투자신탁의 원본액이 50억원 미만인 경우
 ApprovalExemptionFacts.allBeneficiariesConsented	KR:decree:010817:20261209#223-0-1	수익자 전원이 동의한 경우
 ApprovalExemptionFacts.receivedRedemptionClaimsForAllBeneficiarySecuritiesOfThatTrustAndIntendsToTerminateTrustContract	KR:decree:010817:20261209#223-0-2	해당 투자신탁의 수익증권 전부에 대한 환매의 청구를 받아 신탁계약을 해지하려는 경우
 ApprovalExemptionFacts.satisfiesFscNotifiedCriteria	KR:decree:010817:20261209#223-0	금융위원회가 정하여 고시하는 기준을 충족

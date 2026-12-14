@@ -262,7 +262,7 @@
   "test_inputs": [],
   "field_spans": [
     {
-      "field": "ResolutionClaimFacts.opposesBeneficiaryMeetingResolutionOnTrustContractChangeUnder188_2OrMergerUnder193_2",
+      "field": "ResolutionClaimFacts.opposesBeneficiaryMeetingResolutionOnTrustContractChangeUnder188_2ChapeauLatterSentenceOrMergerUnder193_2",
       "node": "KR:act:010513:20261209#191-1-1",
       "span": "제188조제2항 각 호 외의 부분 후단에 따른 신탁계약의 변경 또는 제193조제2항에 따른 투자신탁의 합병에 대한 수익자총회의 결의에 반대"
     },
@@ -272,7 +272,7 @@
       "span": "수익자총회 전에 해당 집합투자업자에게 서면으로 그 결의에 반대하는 의사를 통지한 경우"
     },
     {
-      "field": "ResolutionClaimFacts.claimsPurchaseWithinTwentyDaysOfBeneficiaryMeetingResolution",
+      "field": "ResolutionClaimFacts.claimsPurchaseOfBeneficiaryCertificatesWithinTwentyDaysOfBeneficiaryMeetingResolution",
       "node": "KR:act:010513:20261209#191-1-1",
       "span": "그 수익자총회의 결의일부터 20일 이내에 수익증권의 매수를 청구하는 경우"
     },

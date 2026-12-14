@@ -1,0 +1,315 @@
+{
+  "articles": 196492,
+  "as_of": "20261213",
+  "by_basis": {
+    "mechanical": 2525,
+    "proved": 2498
+  },
+  "by_family": {
+    "logic": {
+      "machine": 0,
+      "proof": 0,
+      "total": 0
+    },
+    "numbering": {
+      "machine": 0,
+      "proof": 24,
+      "total": 24
+    },
+    "outdated": {
+      "machine": 426,
+      "proof": 0,
+      "total": 426
+    },
+    "reference": {
+      "machine": 2099,
+      "proof": 2472,
+      "total": 4571
+    },
+    "wording": {
+      "machine": 0,
+      "proof": 2,
+      "total": 2
+    }
+  },
+  "by_kind": {
+    "basisGap": {
+      "family": "reference",
+      "machine": 92,
+      "proof": 0,
+      "total": 92
+    },
+    "danglingRef": {
+      "family": "reference",
+      "machine": 0,
+      "proof": 1312,
+      "total": 1312
+    },
+    "delegationGap": {
+      "family": "reference",
+      "machine": 2007,
+      "proof": 0,
+      "total": 2007
+    },
+    "designationGap": {
+      "family": "numbering",
+      "machine": 0,
+      "proof": 14,
+      "total": 14
+    },
+    "duplicateDesignation": {
+      "family": "numbering",
+      "machine": 0,
+      "proof": 10,
+      "total": 10
+    },
+    "expired": {
+      "family": "outdated",
+      "machine": 358,
+      "proof": 0,
+      "total": 358
+    },
+    "missingList": {
+      "family": "wording",
+      "machine": 0,
+      "proof": 2,
+      "total": 2
+    },
+    "refToInactive": {
+      "family": "reference",
+      "machine": 0,
+      "proof": 557,
+      "total": 557
+    },
+    "staleName": {
+      "family": "outdated",
+      "machine": 68,
+      "proof": 0,
+      "total": 68
+    },
+    "wrongLevel": {
+      "family": "reference",
+      "machine": 0,
+      "proof": 603,
+      "total": 603
+    }
+  },
+  "by_method": {
+    "machine": 2525,
+    "proof": 2498
+  },
+  "by_tier": {
+    "대통령령": {
+      "faults": 1147,
+      "laws": 1994
+    },
+    "법률": {
+      "faults": 2954,
+      "laws": 1731
+    },
+    "부령": {
+      "faults": 833,
+      "laws": 1423
+    },
+    "총리령": {
+      "faults": 89,
+      "laws": 105
+    },
+    "헌법": {
+      "faults": 0,
+      "laws": 1
+    }
+  },
+  "cross_tier_refs": {
+    "tier_unknown": 53346,
+    "total": 357387,
+    "unresolved": 102591
+  },
+  "faults": 5023,
+  "fetched_on": "2026-12-10~2026-12-11",
+  "generated_at": "2026-12-13T00:00:00Z",
+  "grade": "none: every row is a case awaiting review",
+  "laws": 5254,
+  "machine": {
+    "by_rule": {
+      "basisGap": 92,
+      "delegationGap": 2007,
+      "expired": 358,
+      "figureSlip": 0,
+      "missingList": 2,
+      "staleName": 68
+    },
+    "figure_patterns_seen": 6,
+    "staleName_ran": true,
+    "unresolved_by_rule": {
+      "basisGap": {
+        "ambiguous": 18,
+        "missing": 66,
+        "name_unknown": 2,
+        "not_yet": 1,
+        "old_version": 2,
+        "outside_corpus": 124,
+        "quoted": 1
+      },
+      "delegationGap": {
+        "sub_missing": 1392
+      }
+    }
+  },
+  "places": 1030006,
+  "refs_fault": 2514,
+  "refs_ok": 802232,
+  "refs_total": 1009950,
+  "refs_unresolved": 205204,
+  "top_laws": [
+    {
+      "count": 168,
+      "id": "KR:act:011178:20260602",
+      "law_id": "011178",
+      "law_kind": "법률",
+      "law_name": "지방세특례제한법"
+    },
+    {
+      "count": 101,
+      "id": "KR:act:001584:20260918",
+      "law_id": "001584",
+      "law_kind": "법률",
+      "law_name": "조세특례제한법"
+    },
+    {
+      "count": 92,
+      "id": "KR:act:010379:20260828",
+      "law_id": "010379",
+      "law_kind": "법률",
+      "law_name": "해양환경관리법"
+    },
+    {
+      "count": 73,
+      "id": "KR:decree:004920:20261203",
+      "law_id": "004920",
+      "law_kind": "대통령령",
+      "law_name": "조세특례제한법 시행령"
+    },
+    {
+      "count": 54,
+      "id": "KR:act:010162:20261208",
+      "law_id": "010162",
+      "law_kind": "법률",
+      "law_name": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법"
+    },
+    {
+      "count": 49,
+      "id": "KR:decree:011278:20261203",
+      "law_id": "011278",
+      "law_kind": "대통령령",
+      "law_name": "지방세특례제한법 시행령"
+    },
+    {
+      "count": 39,
+      "id": "KR:decree:003956:20261203",
+      "law_id": "003956",
+      "law_kind": "대통령령",
+      "law_name": "소득세법 시행령"
+    },
+    {
+      "count": 33,
+      "id": "KR:decree:005612:20261002",
+      "law_id": "005612",
+      "law_kind": "대통령령",
+      "law_name": "행정권한의 위임 및 위탁에 관한 규정"
+    },
+    {
+      "count": 29,
+      "id": "KR:act:001747:20261203",
+      "law_id": "001747",
+      "law_kind": "법률",
+      "law_name": "자동차관리법"
+    },
+    {
+      "count": 27,
+      "id": "KR:act:001532:20250131",
+      "law_id": "001532",
+      "law_kind": "법률",
+      "law_name": "보험업법"
+    },
+    {
+      "count": 27,
+      "id": "KR:act:009503:20241201",
+      "law_id": "009503",
+      "law_kind": "법률",
+      "law_name": "소방시설 설치 및 관리에 관한 법률"
+    },
+    {
+      "count": 25,
+      "id": "KR:decree:010817:20261209",
+      "law_id": "010817",
+      "law_kind": "대통령령",
+      "law_name": "자본시장과 금융투자업에 관한 법률 시행령"
+    },
+    {
+      "count": 24,
+      "id": "KR:act:001809:20260908",
+      "law_id": "001809",
+      "law_kind": "법률",
+      "law_name": "주택법"
+    },
+    {
+      "count": 24,
+      "id": "KR:act:010513:20261209",
+      "law_id": "010513",
+      "law_kind": "법률",
+      "law_name": "자본시장과 금융투자업에 관한 법률"
+    },
+    {
+      "count": 23,
+      "id": "KR:act:001744:20261203",
+      "law_id": "001744",
+      "law_kind": "법률",
+      "law_name": "관광진흥법"
+    },
+    {
+      "count": 23,
+      "id": "KR:act:015090:20261002",
+      "law_id": "015090",
+      "law_kind": "법률",
+      "law_name": "중대범죄수사청 조직 및 운영에 관한 법률"
+    },
+    {
+      "count": 23,
+      "id": "KR:rule:008218:20260918",
+      "law_id": "008218",
+      "law_kind": "부령",
+      "law_name": "조세특례제한법 시행규칙"
+    },
+    {
+      "count": 21,
+      "id": "KR:act:001455:20251111",
+      "law_id": "001455",
+      "law_kind": "법률",
+      "law_name": "특허법"
+    },
+    {
+      "count": 21,
+      "id": "KR:act:009627:20261001",
+      "law_id": "009627",
+      "law_kind": "법률",
+      "law_name": "인터넷주소자원에 관한 법률"
+    },
+    {
+      "count": 21,
+      "id": "KR:decree:004190:20260102",
+      "law_id": "004190",
+      "law_kind": "대통령령",
+      "law_name": "연안관리법 시행령"
+    }
+  ],
+  "unresolved_by_reason": {
+    "ambiguous": 1622,
+    "law_level": 143106,
+    "name_unknown": 2337,
+    "not_yet": 34,
+    "old_version": 941,
+    "outside_corpus": 54158,
+    "quoted": 3006
+  }
+}

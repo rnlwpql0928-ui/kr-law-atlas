@@ -1,0 +1,299 @@
+{"from":"KR:rule:010820:20261020#10-1","to":"KR:act:010513:20261209#80-3","kind":"reference","evidence":"법 제80조제3항","resolved":true,"target_label":"법 제80조제3항"}
+{"from":"KR:rule:010820:20261020#10-2","to":"KR:act:010513:20261209#238-2","kind":"reference","evidence":"법 제238조제2항","resolved":true,"target_label":"법 제238조제2항"}
+{"from":"KR:rule:010820:20261020#10-3","to":"KR:rule:010820:20261020#10-2","kind":"reference","evidence":"제2항","resolved":true,"target_label":"제2항"}
+{"from":"KR:rule:010820:20261020#10-4","to":"KR:act:010513:20261209#80-3","kind":"reference","evidence":"법 제80조제3항","resolved":true,"target_label":"법 제80조제3항"}
+{"from":"KR:rule:010820:20261020#10-4-2","to":null,"kind":"notice_delegation","evidence":"금융위원회가 정하여 고시","resolved":false,"target_label":"금융위원회"}
+{"from":"KR:rule:010820:20261020#10-4-2","to":"KR:rule:010820:20261020#10-4-1","kind":"reference","evidence":"제1호","resolved":true,"target_label":"제1호"}
+{"from":"KR:rule:010820:20261020#10_2-0","to":"KR:rule:010820:20261020#80-1-2-6","kind":"reference","evidence":"제80조제1항제2호바목","resolved":false,"target_label":"제80조제1항제2호바목"}
+{"from":"KR:rule:010820:20261020#11-0","to":"KR:act:010513:20261209#100-1","kind":"reference","evidence":"법 제100조제1항","resolved":true,"target_label":"법 제100조제1항"}
+{"from":"KR:rule:010820:20261020#11-0-1-1","to":"KR:act:010513:20261209#22-0-1","kind":"reference","evidence":"법 제22조제1호","resolved":false,"target_label":"법 제22조제1호"}
+{"from":"KR:rule:010820:20261020#11-0-1-5","to":"KR:act:010513:20261209#22","kind":"reference","evidence":"법 제22조","resolved":true,"target_label":"법 제22조"}
+{"from":"KR:rule:010820:20261020#11-0-1-6","to":"KR:act:010513:20261209#324-1","kind":"reference","evidence":"법 제324조제1항","resolved":true,"target_label":"법 제324조제1항"}
+{"from":"KR:rule:010820:20261020#11-0-1-7","to":"KR:act:010513:20261209#336","kind":"reference","evidence":"법 제336조","resolved":true,"target_label":"법 제336조"}
+{"from":"KR:rule:010820:20261020#11_2-0-1","to":"KR:act:010513:20261209#117_4-2","kind":"reference","evidence":"법 제117조의4제2항","resolved":true,"target_label":"법 제117조의4제2항"}
+{"from":"KR:rule:010820:20261020#11_2-0-2","to":"KR:act:010513:20261209#117_4-4","kind":"reference","evidence":"법 제117조의4제4항 후단","resolved":true,"target_label":"법 제117조의4제4항 후단"}
+{"from":"KR:rule:010820:20261020#11_2-0-3","to":null,"kind":"notice_delegation","evidence":"금융위원회가 정하여 고시","resolved":false,"target_label":"금융위원회"}
+{"from":"KR:rule:010820:20261020#11_2-0-3","to":"KR:act:010513:20261209#117_4-2-1-2","kind":"reference","evidence":"법 제117조의4제2항제1호나목","resolved":true,"target_label":"법 제117조의4제2항제1호나목"}
+{"from":"KR:rule:010820:20261020#11_2-0-3","to":"KR:rule:010820:20261020#11_2","kind":"reference","evidence":"이 조","resolved":true,"target_label":"이 조"}
+{"from":"KR:rule:010820:20261020#12-1","to":"KR:act:010513:20261209#120-1","kind":"reference","evidence":"법 제120조제1항","resolved":true,"target_label":"법 제120조제1항"}
+{"from":"KR:rule:010820:20261020#12-1-1-2","to":"KR:rule:010820:20261020#362-8","kind":"reference","evidence":"제362조제8항","resolved":false,"target_label":"제362조제8항"}
+{"from":"KR:rule:010820:20261020#12-1-1-3","to":"KR:?:자산유동화에 관한 법률#3","kind":"external_reference","evidence":"「자산유동화에 관한 법률」 제3조","resolved":false,"target_label":"「자산유동화에 관한 법률」 제3조"}
+{"from":"KR:rule:010820:20261020#12-1-1-4","to":"KR:act:010513:20261209#119-2","kind":"reference","evidence":"법 제119조제2항","resolved":true,"target_label":"법 제119조제2항"}
+{"from":"KR:rule:010820:20261020#12-1-2","to":"KR:act:010513:20261209#9-18-2","kind":"reference","evidence":"법 제9조제18항제2호","resolved":true,"target_label":"법 제9조제18항제2호"}
+{"from":"KR:rule:010820:20261020#12-1-3","to":"KR:act:010513:20261209#230-1","kind":"reference","evidence":"법 제230조제1항","resolved":true,"target_label":"법 제230조제1항"}
+{"from":"KR:rule:010820:20261020#12-1-4","to":"KR:rule:010820:20261020#12-1-1","kind":"reference","evidence":"제1호부터 제3호까지","resolved":true,"target_label":"제12조제1항제1호"}
+{"from":"KR:rule:010820:20261020#12-1-4","to":"KR:rule:010820:20261020#12-1-2","kind":"reference","evidence":"제1호부터 제3호까지","resolved":true,"target_label":"제12조제1항제2호"}
+{"from":"KR:rule:010820:20261020#12-1-4","to":"KR:rule:010820:20261020#12-1-3","kind":"reference","evidence":"제1호부터 제3호까지","resolved":true,"target_label":"제12조제1항제3호"}
+{"from":"KR:rule:010820:20261020#12-2","to":"KR:rule:010820:20261020#12-1","kind":"reference","evidence":"제1항","resolved":true,"target_label":"제1항"}
+{"from":"KR:rule:010820:20261020#12-2","to":"KR:rule:010820:20261020#12-1","kind":"reference","evidence":"제1항","resolved":true,"target_label":"제1항"}
+{"from":"KR:rule:010820:20261020#12-2","to":"KR:rule:010820:20261020#12-1","kind":"reference","evidence":"제1항","resolved":true,"target_label":"제1항"}
+{"from":"KR:rule:010820:20261020#12-2-2","to":"KR:act:010513:20261209#182-1","kind":"reference","evidence":"법 제182조제1항","resolved":true,"target_label":"법 제182조제1항"}
+{"from":"KR:rule:010820:20261020#12-3","to":"KR:rule:010820:20261020#12-1","kind":"reference","evidence":"제1항","resolved":true,"target_label":"제1항"}
+{"from":"KR:rule:010820:20261020#12-3","to":"KR:rule:010820:20261020#12-2","kind":"reference","evidence":"제2항","resolved":true,"target_label":"제2항"}
+{"from":"KR:rule:010820:20261020#12-3-2","to":null,"kind":"notice_delegation","evidence":"금융위원회가 정하여 고시","resolved":false,"target_label":"금융위원회"}
+{"from":"KR:rule:010820:20261020#12-3-2","to":"KR:rule:010820:20261020#119-1","kind":"reference","evidence":"제119조제1항","resolved":false,"target_label":"제119조제1항"}
+{"from":"KR:rule:010820:20261020#12-3-3","to":null,"kind":"notice_delegation","evidence":"금융위원회가 정하여 고시","resolved":false,"target_label":"금융위원회"}
+{"from":"KR:rule:010820:20261020#12-4","to":"KR:act:010513:20261209#120-1","kind":"reference","evidence":"법 제120조제1항","resolved":true,"target_label":"법 제120조제1항"}
+{"from":"KR:rule:010820:20261020#12-4","to":"KR:act:010513:20261209#122-1","kind":"reference","evidence":"법 제122조제1항","resolved":true,"target_label":"법 제122조제1항"}
+{"from":"KR:rule:010820:20261020#12-4","to":"KR:act:010513:20261209#122-3","kind":"reference","evidence":"제3항","resolved":true,"target_label":"제3항"}
+{"from":"KR:rule:010820:20261020#12-4","to":"KR:rule:010820:20261020#12-1","kind":"reference","evidence":"제1항","resolved":true,"target_label":"제1항"}
+{"from":"KR:rule:010820:20261020#12-4","to":"KR:rule:010820:20261020#12-1-1-1","kind":"reference","evidence":"제1항제1호가목","resolved":true,"target_label":"제1항제1호가목"}
+{"from":"KR:rule:010820:20261020#12-4","to":"KR:rule:010820:20261020#12-1-1-2","kind":"reference","evidence":"나목","resolved":true,"target_label":"나목"}
+{"from":"KR:rule:010820:20261020#12-4","to":"KR:rule:010820:20261020#12-1-1-4","kind":"reference","evidence":"라목","resolved":true,"target_label":"라목"}
+{"from":"KR:rule:010820:20261020#12-4","to":"KR:rule:010820:20261020#12-2","kind":"reference","evidence":"제2항","resolved":true,"target_label":"제2항"}
+{"from":"KR:rule:010820:20261020#12-4-1","to":"KR:?:주식회사 등의 외부감사에 관한 법률#2-0-7","kind":"external_reference","evidence":"「주식회사 등의 외부감사에 관한 법률」 제2조제7호","resolved":false,"target_label":"「주식회사 등의 외부감사에 관한 법률」 제2조제7호"}
+{"from":"KR:rule:010820:20261020#12-4-2","to":"KR:act:010513:20261209#159-1","kind":"reference","evidence":"법 제159조제1항 본문","resolved":true,"target_label":"법 제159조제1항 본문"}
+{"from":"KR:rule:010820:20261020#12-4-4","to":null,"kind":"notice_delegation","evidence":"금융위원회가 정하여 고시","resolved":false,"target_label":"금융위원회"}
+{"from":"KR:rule:010820:20261020#12-5","to":"KR:rule:010820:20261020#12-1","kind":"reference","evidence":"제1항부터 제4항까지","resolved":true,"target_label":"제12조제1항"}
+{"from":"KR:rule:010820:20261020#12-5","to":"KR:rule:010820:20261020#12-2","kind":"reference","evidence":"제1항부터 제4항까지","resolved":true,"target_label":"제12조제2항"}
+{"from":"KR:rule:010820:20261020#12-5","to":"KR:rule:010820:20261020#12-3","kind":"reference","evidence":"제1항부터 제4항까지","resolved":true,"target_label":"제12조제3항"}
+{"from":"KR:rule:010820:20261020#12-5","to":"KR:rule:010820:20261020#12-4","kind":"reference","evidence":"제1항부터 제4항까지","resolved":true,"target_label":"제12조제4항"}
+{"from":"KR:rule:010820:20261020#12-5","to":"KR:rule:010820:20261020#153-1","kind":"reference","evidence":"제153조제1항","resolved":false,"target_label":"제153조제1항"}
+{"from":"KR:rule:010820:20261020#13-1","to":"KR:act:010513:20261209#123-1","kind":"reference","evidence":"법 제123조제1항","resolved":true,"target_label":"법 제123조제1항"}
+{"from":"KR:rule:010820:20261020#13-1-3","to":"KR:act:010513:20261209#373","kind":"reference","evidence":"법 제373조","resolved":true,"target_label":"법 제373조"}
+{"from":"KR:rule:010820:20261020#14-1","to":"KR:act:010513:20261209#133-1","kind":"reference","evidence":"법 제133조제1항","resolved":true,"target_label":"법 제133조제1항"}
+{"from":"KR:rule:010820:20261020#14-1","to":"KR:act:010513:20261209#133-3","kind":"reference","evidence":"법 제133조제3항","resolved":true,"target_label":"법 제133조제3항"}
+{"from":"KR:rule:010820:20261020#14-1-5-1","to":"KR:rule:010820:20261020#14-1-1","kind":"reference","evidence":"제1호부터 제4호까지","resolved":true,"target_label":"제14조제1항제1호"}
+{"from":"KR:rule:010820:20261020#14-1-5-1","to":"KR:rule:010820:20261020#14-1-1","kind":"reference","evidence":"제1호부터 제4호까지","resolved":true,"target_label":"제14조제1항제1호"}
+{"from":"KR:rule:010820:20261020#14-1-5-1","to":"KR:rule:010820:20261020#14-1-2","kind":"reference","evidence":"제1호부터 제4호까지","resolved":true,"target_label":"제14조제1항제2호"}
+{"from":"KR:rule:010820:20261020#14-1-5-1","to":"KR:rule:010820:20261020#14-1-2","kind":"reference","evidence":"제1호부터 제4호까지","resolved":true,"target_label":"제14조제1항제2호"}
+{"from":"KR:rule:010820:20261020#14-1-5-1","to":"KR:rule:010820:20261020#14-1-3","kind":"reference","evidence":"제1호부터 제4호까지","resolved":true,"target_label":"제14조제1항제3호"}
+{"from":"KR:rule:010820:20261020#14-1-5-1","to":"KR:rule:010820:20261020#14-1-3","kind":"reference","evidence":"제1호부터 제4호까지","resolved":true,"target_label":"제14조제1항제3호"}
+{"from":"KR:rule:010820:20261020#14-1-5-1","to":"KR:rule:010820:20261020#14-1-4","kind":"reference","evidence":"제1호부터 제4호까지","resolved":true,"target_label":"제14조제1항제4호"}
+{"from":"KR:rule:010820:20261020#14-1-5-1","to":"KR:rule:010820:20261020#14-1-4","kind":"reference","evidence":"제1호부터 제4호까지","resolved":true,"target_label":"제14조제1항제4호"}
+{"from":"KR:rule:010820:20261020#14-1-5-1","to":"KR:rule:010820:20261020#14-1-6","kind":"reference","evidence":"제6호","resolved":true,"target_label":"제6호"}
+{"from":"KR:rule:010820:20261020#14-1-5-1","to":"KR:rule:010820:20261020#14-1-6","kind":"reference","evidence":"제6호","resolved":true,"target_label":"제6호"}
+{"from":"KR:rule:010820:20261020#14-1-5-1","to":"KR:rule:010820:20261020#14-1-7","kind":"reference","evidence":"제7호","resolved":true,"target_label":"제7호"}
+{"from":"KR:rule:010820:20261020#14-1-5-1","to":"KR:rule:010820:20261020#14-1-7","kind":"reference","evidence":"제7호","resolved":true,"target_label":"제7호"}
+{"from":"KR:rule:010820:20261020#14-1-5-2","to":"KR:rule:010820:20261020#14-1-1","kind":"reference","evidence":"제1호부터 제4호까지","resolved":true,"target_label":"제14조제1항제1호"}
+{"from":"KR:rule:010820:20261020#14-1-5-2","to":"KR:rule:010820:20261020#14-1-2","kind":"reference","evidence":"제1호부터 제4호까지","resolved":true,"target_label":"제14조제1항제2호"}
+{"from":"KR:rule:010820:20261020#14-1-5-2","to":"KR:rule:010820:20261020#14-1-3","kind":"reference","evidence":"제1호부터 제4호까지","resolved":true,"target_label":"제14조제1항제3호"}
+{"from":"KR:rule:010820:20261020#14-1-5-2","to":"KR:rule:010820:20261020#14-1-4","kind":"reference","evidence":"제1호부터 제4호까지","resolved":true,"target_label":"제14조제1항제4호"}
+{"from":"KR:rule:010820:20261020#14-1-5-2","to":"KR:rule:010820:20261020#14-1-6","kind":"reference","evidence":"제6호","resolved":true,"target_label":"제6호"}
+{"from":"KR:rule:010820:20261020#14-1-5-2","to":"KR:rule:010820:20261020#14-1-7","kind":"reference","evidence":"제7호","resolved":true,"target_label":"제7호"}
+{"from":"KR:rule:010820:20261020#14-1-6-1","to":"KR:rule:010820:20261020#14-1-1","kind":"reference","evidence":"제1호부터 제5호까지","resolved":true,"target_label":"제14조제1항제1호"}
+{"from":"KR:rule:010820:20261020#14-1-6-1","to":"KR:rule:010820:20261020#14-1-1","kind":"reference","evidence":"제1호부터 제5호까지","resolved":true,"target_label":"제14조제1항제1호"}
+{"from":"KR:rule:010820:20261020#14-1-6-1","to":"KR:rule:010820:20261020#14-1-2","kind":"reference","evidence":"제1호부터 제5호까지","resolved":true,"target_label":"제14조제1항제2호"}
+{"from":"KR:rule:010820:20261020#14-1-6-1","to":"KR:rule:010820:20261020#14-1-2","kind":"reference","evidence":"제1호부터 제5호까지","resolved":true,"target_label":"제14조제1항제2호"}
+{"from":"KR:rule:010820:20261020#14-1-6-1","to":"KR:rule:010820:20261020#14-1-3","kind":"reference","evidence":"제1호부터 제5호까지","resolved":true,"target_label":"제14조제1항제3호"}
+{"from":"KR:rule:010820:20261020#14-1-6-1","to":"KR:rule:010820:20261020#14-1-3","kind":"reference","evidence":"제1호부터 제5호까지","resolved":true,"target_label":"제14조제1항제3호"}
+{"from":"KR:rule:010820:20261020#14-1-6-1","to":"KR:rule:010820:20261020#14-1-4","kind":"reference","evidence":"제1호부터 제5호까지","resolved":true,"target_label":"제14조제1항제4호"}
+{"from":"KR:rule:010820:20261020#14-1-6-1","to":"KR:rule:010820:20261020#14-1-4","kind":"reference","evidence":"제1호부터 제5호까지","resolved":true,"target_label":"제14조제1항제4호"}
+{"from":"KR:rule:010820:20261020#14-1-6-1","to":"KR:rule:010820:20261020#14-1-5","kind":"reference","evidence":"제1호부터 제5호까지","resolved":true,"target_label":"제14조제1항제5호"}
+{"from":"KR:rule:010820:20261020#14-1-6-1","to":"KR:rule:010820:20261020#14-1-5","kind":"reference","evidence":"제1호부터 제5호까지","resolved":true,"target_label":"제14조제1항제5호"}
+{"from":"KR:rule:010820:20261020#14-1-6-1","to":"KR:rule:010820:20261020#14-1-7","kind":"reference","evidence":"제7호","resolved":true,"target_label":"제7호"}
+{"from":"KR:rule:010820:20261020#14-1-6-1","to":"KR:rule:010820:20261020#14-1-7","kind":"reference","evidence":"제7호","resolved":true,"target_label":"제7호"}
+{"from":"KR:rule:010820:20261020#14-1-6-2","to":"KR:rule:010820:20261020#14-1-1","kind":"reference","evidence":"제1호부터 제5호까지","resolved":true,"target_label":"제14조제1항제1호"}
+{"from":"KR:rule:010820:20261020#14-1-6-2","to":"KR:rule:010820:20261020#14-1-2","kind":"reference","evidence":"제1호부터 제5호까지","resolved":true,"target_label":"제14조제1항제2호"}
+{"from":"KR:rule:010820:20261020#14-1-6-2","to":"KR:rule:010820:20261020#14-1-3","kind":"reference","evidence":"제1호부터 제5호까지","resolved":true,"target_label":"제14조제1항제3호"}
+{"from":"KR:rule:010820:20261020#14-1-6-2","to":"KR:rule:010820:20261020#14-1-4","kind":"reference","evidence":"제1호부터 제5호까지","resolved":true,"target_label":"제14조제1항제4호"}
+{"from":"KR:rule:010820:20261020#14-1-6-2","to":"KR:rule:010820:20261020#14-1-5","kind":"reference","evidence":"제1호부터 제5호까지","resolved":true,"target_label":"제14조제1항제5호"}
+{"from":"KR:rule:010820:20261020#14-1-6-2","to":"KR:rule:010820:20261020#14-1-7","kind":"reference","evidence":"제7호","resolved":true,"target_label":"제7호"}
+{"from":"KR:rule:010820:20261020#14-1-7","to":"KR:rule:010820:20261020#14-1-1","kind":"reference","evidence":"제1호부터 제6호까지","resolved":true,"target_label":"제14조제1항제1호"}
+{"from":"KR:rule:010820:20261020#14-1-7","to":"KR:rule:010820:20261020#14-1-2","kind":"reference","evidence":"제1호부터 제6호까지","resolved":true,"target_label":"제14조제1항제2호"}
+{"from":"KR:rule:010820:20261020#14-1-7","to":"KR:rule:010820:20261020#14-1-3","kind":"reference","evidence":"제1호부터 제6호까지","resolved":true,"target_label":"제14조제1항제3호"}
+{"from":"KR:rule:010820:20261020#14-1-7","to":"KR:rule:010820:20261020#14-1-4","kind":"reference","evidence":"제1호부터 제6호까지","resolved":true,"target_label":"제14조제1항제4호"}
+{"from":"KR:rule:010820:20261020#14-1-7","to":"KR:rule:010820:20261020#14-1-5","kind":"reference","evidence":"제1호부터 제6호까지","resolved":true,"target_label":"제14조제1항제5호"}
+{"from":"KR:rule:010820:20261020#14-1-7","to":"KR:rule:010820:20261020#14-1-6","kind":"reference","evidence":"제1호부터 제6호까지","resolved":true,"target_label":"제14조제1항제6호"}
+{"from":"KR:rule:010820:20261020#14-2","to":"KR:act:010513:20261209#133-2","kind":"reference","evidence":"법 제133조제2항","resolved":true,"target_label":"법 제133조제2항"}
+{"from":"KR:rule:010820:20261020#14-2","to":"KR:act:010513:20261209#133-3","kind":"reference","evidence":"법 제133조제3항","resolved":true,"target_label":"법 제133조제3항"}
+{"from":"KR:rule:010820:20261020#14-2","to":"KR:act:010513:20261209#133-3","kind":"reference","evidence":"법 제133조제3항","resolved":true,"target_label":"법 제133조제3항"}
+{"from":"KR:rule:010820:20261020#14-2","to":"KR:act:010513:20261209#133-3","kind":"reference","evidence":"법 제133조제3항","resolved":true,"target_label":"법 제133조제3항"}
+{"from":"KR:rule:010820:20261020#14-3","to":"KR:rule:010820:20261020#14-1","kind":"reference","evidence":"제1항","resolved":true,"target_label":"제1항"}
+{"from":"KR:rule:010820:20261020#14-3","to":"KR:rule:010820:20261020#14-2","kind":"reference","evidence":"제2항","resolved":true,"target_label":"제2항"}
+{"from":"KR:rule:010820:20261020#14-3","to":"KR:rule:010820:20261020#14-2","kind":"reference","evidence":"제2항","resolved":true,"target_label":"제2항"}
+{"from":"KR:rule:010820:20261020#15-0-1","to":"KR:act:010513:20261209#134-2","kind":"reference","evidence":"법 제134조제2항","resolved":true,"target_label":"법 제134조제2항"}
+{"from":"KR:rule:010820:20261020#15-0-2","to":"KR:act:010513:20261209#134-2","kind":"reference","evidence":"법 제134조제2항","resolved":true,"target_label":"법 제134조제2항"}
+{"from":"KR:rule:010820:20261020#16-0-1","to":"KR:act:010513:20261209#133-2","kind":"reference","evidence":"법 제133조제2항","resolved":true,"target_label":"법 제133조제2항"}
+{"from":"KR:rule:010820:20261020#17-1","to":"KR:act:010513:20261209#147-1","kind":"reference","evidence":"법 제147조제1항","resolved":true,"target_label":"법 제147조제1항"}
+{"from":"KR:rule:010820:20261020#17-1-5-1","to":"KR:rule:010820:20261020#17-1-1","kind":"reference","evidence":"제1호부터 제4호까지","resolved":true,"target_label":"제17조제1항제1호"}
+{"from":"KR:rule:010820:20261020#17-1-5-1","to":"KR:rule:010820:20261020#17-1-1","kind":"reference","evidence":"제1호부터 제4호까지","resolved":true,"target_label":"제17조제1항제1호"}
+{"from":"KR:rule:010820:20261020#17-1-5-1","to":"KR:rule:010820:20261020#17-1-2","kind":"reference","evidence":"제1호부터 제4호까지","resolved":true,"target_label":"제17조제1항제2호"}
+{"from":"KR:rule:010820:20261020#17-1-5-1","to":"KR:rule:010820:20261020#17-1-2","kind":"reference","evidence":"제1호부터 제4호까지","resolved":true,"target_label":"제17조제1항제2호"}
+{"from":"KR:rule:010820:20261020#17-1-5-1","to":"KR:rule:010820:20261020#17-1-3","kind":"reference","evidence":"제1호부터 제4호까지","resolved":true,"target_label":"제17조제1항제3호"}
+{"from":"KR:rule:010820:20261020#17-1-5-1","to":"KR:rule:010820:20261020#17-1-3","kind":"reference","evidence":"제1호부터 제4호까지","resolved":true,"target_label":"제17조제1항제3호"}
+{"from":"KR:rule:010820:20261020#17-1-5-1","to":"KR:rule:010820:20261020#17-1-4","kind":"reference","evidence":"제1호부터 제4호까지","resolved":true,"target_label":"제17조제1항제4호"}
+{"from":"KR:rule:010820:20261020#17-1-5-1","to":"KR:rule:010820:20261020#17-1-4","kind":"reference","evidence":"제1호부터 제4호까지","resolved":true,"target_label":"제17조제1항제4호"}
+{"from":"KR:rule:010820:20261020#17-1-5-1","to":"KR:rule:010820:20261020#17-1-6","kind":"reference","evidence":"제6호","resolved":true,"target_label":"제6호"}
+{"from":"KR:rule:010820:20261020#17-1-5-1","to":"KR:rule:010820:20261020#17-1-6","kind":"reference","evidence":"제6호","resolved":true,"target_label":"제6호"}
+{"from":"KR:rule:010820:20261020#17-1-5-1","to":"KR:rule:010820:20261020#17-1-7","kind":"reference","evidence":"제7호","resolved":true,"target_label":"제7호"}
+{"from":"KR:rule:010820:20261020#17-1-5-1","to":"KR:rule:010820:20261020#17-1-7","kind":"reference","evidence":"제7호","resolved":true,"target_label":"제7호"}
+{"from":"KR:rule:010820:20261020#17-1-5-2","to":"KR:rule:010820:20261020#17-1-1","kind":"reference","evidence":"제1호부터 제4호까지","resolved":true,"target_label":"제17조제1항제1호"}
+{"from":"KR:rule:010820:20261020#17-1-5-2","to":"KR:rule:010820:20261020#17-1-2","kind":"reference","evidence":"제1호부터 제4호까지","resolved":true,"target_label":"제17조제1항제2호"}
+{"from":"KR:rule:010820:20261020#17-1-5-2","to":"KR:rule:010820:20261020#17-1-3","kind":"reference","evidence":"제1호부터 제4호까지","resolved":true,"target_label":"제17조제1항제3호"}
+{"from":"KR:rule:010820:20261020#17-1-5-2","to":"KR:rule:010820:20261020#17-1-4","kind":"reference","evidence":"제1호부터 제4호까지","resolved":true,"target_label":"제17조제1항제4호"}
+{"from":"KR:rule:010820:20261020#17-1-5-2","to":"KR:rule:010820:20261020#17-1-6","kind":"reference","evidence":"제6호","resolved":true,"target_label":"제6호"}
+{"from":"KR:rule:010820:20261020#17-1-5-2","to":"KR:rule:010820:20261020#17-1-7","kind":"reference","evidence":"제7호","resolved":true,"target_label":"제7호"}
+{"from":"KR:rule:010820:20261020#17-1-6-1","to":"KR:rule:010820:20261020#17-1-1","kind":"reference","evidence":"제1호부터 제5호까지","resolved":true,"target_label":"제17조제1항제1호"}
+{"from":"KR:rule:010820:20261020#17-1-6-1","to":"KR:rule:010820:20261020#17-1-1","kind":"reference","evidence":"제1호부터 제5호까지","resolved":true,"target_label":"제17조제1항제1호"}
+{"from":"KR:rule:010820:20261020#17-1-6-1","to":"KR:rule:010820:20261020#17-1-2","kind":"reference","evidence":"제1호부터 제5호까지","resolved":true,"target_label":"제17조제1항제2호"}
+{"from":"KR:rule:010820:20261020#17-1-6-1","to":"KR:rule:010820:20261020#17-1-2","kind":"reference","evidence":"제1호부터 제5호까지","resolved":true,"target_label":"제17조제1항제2호"}
+{"from":"KR:rule:010820:20261020#17-1-6-1","to":"KR:rule:010820:20261020#17-1-3","kind":"reference","evidence":"제1호부터 제5호까지","resolved":true,"target_label":"제17조제1항제3호"}
+{"from":"KR:rule:010820:20261020#17-1-6-1","to":"KR:rule:010820:20261020#17-1-3","kind":"reference","evidence":"제1호부터 제5호까지","resolved":true,"target_label":"제17조제1항제3호"}
+{"from":"KR:rule:010820:20261020#17-1-6-1","to":"KR:rule:010820:20261020#17-1-4","kind":"reference","evidence":"제1호부터 제5호까지","resolved":true,"target_label":"제17조제1항제4호"}
+{"from":"KR:rule:010820:20261020#17-1-6-1","to":"KR:rule:010820:20261020#17-1-4","kind":"reference","evidence":"제1호부터 제5호까지","resolved":true,"target_label":"제17조제1항제4호"}
+{"from":"KR:rule:010820:20261020#17-1-6-1","to":"KR:rule:010820:20261020#17-1-5","kind":"reference","evidence":"제1호부터 제5호까지","resolved":true,"target_label":"제17조제1항제5호"}
+{"from":"KR:rule:010820:20261020#17-1-6-1","to":"KR:rule:010820:20261020#17-1-5","kind":"reference","evidence":"제1호부터 제5호까지","resolved":true,"target_label":"제17조제1항제5호"}
+{"from":"KR:rule:010820:20261020#17-1-6-1","to":"KR:rule:010820:20261020#17-1-7","kind":"reference","evidence":"제7호","resolved":true,"target_label":"제7호"}
+{"from":"KR:rule:010820:20261020#17-1-6-1","to":"KR:rule:010820:20261020#17-1-7","kind":"reference","evidence":"제7호","resolved":true,"target_label":"제7호"}
+{"from":"KR:rule:010820:20261020#17-1-6-2","to":"KR:rule:010820:20261020#17-1-1","kind":"reference","evidence":"제1호부터 제5호까지","resolved":true,"target_label":"제17조제1항제1호"}
+{"from":"KR:rule:010820:20261020#17-1-6-2","to":"KR:rule:010820:20261020#17-1-2","kind":"reference","evidence":"제1호부터 제5호까지","resolved":true,"target_label":"제17조제1항제2호"}
+{"from":"KR:rule:010820:20261020#17-1-6-2","to":"KR:rule:010820:20261020#17-1-3","kind":"reference","evidence":"제1호부터 제5호까지","resolved":true,"target_label":"제17조제1항제3호"}
+{"from":"KR:rule:010820:20261020#17-1-6-2","to":"KR:rule:010820:20261020#17-1-4","kind":"reference","evidence":"제1호부터 제5호까지","resolved":true,"target_label":"제17조제1항제4호"}
+{"from":"KR:rule:010820:20261020#17-1-6-2","to":"KR:rule:010820:20261020#17-1-5","kind":"reference","evidence":"제1호부터 제5호까지","resolved":true,"target_label":"제17조제1항제5호"}
+{"from":"KR:rule:010820:20261020#17-1-6-2","to":"KR:rule:010820:20261020#17-1-7","kind":"reference","evidence":"제7호","resolved":true,"target_label":"제7호"}
+{"from":"KR:rule:010820:20261020#17-1-7","to":"KR:rule:010820:20261020#17-1-1","kind":"reference","evidence":"제1호부터 제6호까지","resolved":true,"target_label":"제17조제1항제1호"}
+{"from":"KR:rule:010820:20261020#17-1-7","to":"KR:rule:010820:20261020#17-1-2","kind":"reference","evidence":"제1호부터 제6호까지","resolved":true,"target_label":"제17조제1항제2호"}
+{"from":"KR:rule:010820:20261020#17-1-7","to":"KR:rule:010820:20261020#17-1-3","kind":"reference","evidence":"제1호부터 제6호까지","resolved":true,"target_label":"제17조제1항제3호"}
+{"from":"KR:rule:010820:20261020#17-1-7","to":"KR:rule:010820:20261020#17-1-4","kind":"reference","evidence":"제1호부터 제6호까지","resolved":true,"target_label":"제17조제1항제4호"}
+{"from":"KR:rule:010820:20261020#17-1-7","to":"KR:rule:010820:20261020#17-1-5","kind":"reference","evidence":"제1호부터 제6호까지","resolved":true,"target_label":"제17조제1항제5호"}
+{"from":"KR:rule:010820:20261020#17-1-7","to":"KR:rule:010820:20261020#17-1-6","kind":"reference","evidence":"제1호부터 제6호까지","resolved":true,"target_label":"제17조제1항제6호"}
+{"from":"KR:rule:010820:20261020#17-2","to":"KR:act:010513:20261209#147-1","kind":"reference","evidence":"법 제147조제1항","resolved":true,"target_label":"법 제147조제1항"}
+{"from":"KR:rule:010820:20261020#17-2","to":"KR:act:010513:20261209#147-1","kind":"reference","evidence":"법 제147조제1항","resolved":true,"target_label":"법 제147조제1항"}
+{"from":"KR:rule:010820:20261020#17-3","to":"KR:rule:010820:20261020#17-1","kind":"reference","evidence":"제1항","resolved":true,"target_label":"제1항"}
+{"from":"KR:rule:010820:20261020#17-3","to":"KR:rule:010820:20261020#17-2","kind":"reference","evidence":"제2항","resolved":true,"target_label":"제2항"}
+{"from":"KR:rule:010820:20261020#17-3","to":"KR:rule:010820:20261020#17-2","kind":"reference","evidence":"제2항","resolved":true,"target_label":"제2항"}
+{"from":"KR:rule:010820:20261020#18-0-2","to":"KR:act:010513:20261209#365-1","kind":"reference","evidence":"법 제365조제1항","resolved":true,"target_label":"법 제365조제1항"}
+{"from":"KR:rule:010820:20261020#19-0-1","to":"KR:act:010513:20261209#182-2","kind":"reference","evidence":"법 제182조제2항","resolved":true,"target_label":"법 제182조제2항"}
+{"from":"KR:rule:010820:20261020#19-0-2","to":"KR:act:010513:20261209#182-4","kind":"reference","evidence":"법 제182조제4항 후단","resolved":true,"target_label":"법 제182조제4항 후단"}
+{"from":"KR:rule:010820:20261020#1_2-0","to":"KR:rule:010820:20261020#7-1-4","kind":"reference","evidence":"제7조제1항제4호","resolved":false,"target_label":"제7조제1항제4호"}
+{"from":"KR:rule:010820:20261020#2-0","to":"KR:rule:010820:20261020#13-3","kind":"reference","evidence":"제13조제3항","resolved":false,"target_label":"제13조제3항"}
+{"from":"KR:rule:010820:20261020#2-0-1","to":"KR:act:010513:20261209#12-2","kind":"reference","evidence":"법 제12조제2항","resolved":true,"target_label":"법 제12조제2항"}
+{"from":"KR:rule:010820:20261020#2-0-2","to":"KR:act:010513:20261209#13-2","kind":"reference","evidence":"법 제13조제2항 후단","resolved":true,"target_label":"법 제13조제2항 후단"}
+{"from":"KR:rule:010820:20261020#2-0-3","to":null,"kind":"notice_delegation","evidence":"금융위원회가 정하여 고시","resolved":false,"target_label":"금융위원회"}
+{"from":"KR:rule:010820:20261020#2-0-3","to":"KR:act:010513:20261209#12-2-1-2","kind":"reference","evidence":"법 제12조제2항제1호나목","resolved":true,"target_label":"법 제12조제2항제1호나목"}
+{"from":"KR:rule:010820:20261020#2-0-3","to":"KR:act:010513:20261209#12-2-6-1","kind":"reference","evidence":"법 제12조제2항제6호가목","resolved":true,"target_label":"법 제12조제2항제6호가목"}
+{"from":"KR:rule:010820:20261020#20-1","to":"KR:rule:010820:20261020#220-3","kind":"reference","evidence":"제220조제3항","resolved":false,"target_label":"제220조제3항"}
+{"from":"KR:rule:010820:20261020#20-1-2","to":"KR:act:010513:20261209#193-4","kind":"reference","evidence":"법 제193조제4항","resolved":true,"target_label":"법 제193조제4항"}
+{"from":"KR:rule:010820:20261020#20-2","to":"KR:rule:010820:20261020#20-1","kind":"reference","evidence":"제1항","resolved":true,"target_label":"제1항"}
+{"from":"KR:rule:010820:20261020#21-0","to":"KR:act:010513:20261209#203-1","kind":"reference","evidence":"법 제203조제1항","resolved":true,"target_label":"법 제203조제1항"}
+{"from":"KR:rule:010820:20261020#22-0","to":"KR:rule:010820:20261020#250-3","kind":"reference","evidence":"제250조제3항 전단","resolved":false,"target_label":"제250조제3항 전단"}
+{"from":"KR:rule:010820:20261020#23-1","to":"KR:act:010513:20261209#235-2","kind":"reference","evidence":"법 제235조제2항 단서","resolved":true,"target_label":"법 제235조제2항 단서"}
+{"from":"KR:rule:010820:20261020#23-2","to":"KR:act:010513:20261209#235-2","kind":"reference","evidence":"법 제235조제2항","resolved":true,"target_label":"법 제235조제2항"}
+{"from":"KR:rule:010820:20261020#23-2","to":"KR:rule:010820:20261020#23-1","kind":"reference","evidence":"제1항","resolved":true,"target_label":"제1항"}
+{"from":"KR:rule:010820:20261020#24-1","to":"KR:act:010513:20261209#247-1","kind":"reference","evidence":"법 제247조제1항","resolved":true,"target_label":"법 제247조제1항"}
+{"from":"KR:rule:010820:20261020#24-1","to":"KR:act:010513:20261209#247-2","kind":"reference","evidence":"제2항","resolved":true,"target_label":"제2항"}
+{"from":"KR:rule:010820:20261020#24-1","to":"KR:act:010513:20261209#247-5-1","kind":"reference","evidence":"법 제247조제5항제1호부터 제6호까지","resolved":true,"target_label":"법 제247조제5항제1호"}
+{"from":"KR:rule:010820:20261020#24-1","to":"KR:act:010513:20261209#247-5-2","kind":"reference","evidence":"법 제247조제5항제1호부터 제6호까지","resolved":true,"target_label":"법 제247조제5항제2호"}
+{"from":"KR:rule:010820:20261020#24-1","to":"KR:act:010513:20261209#247-5-3","kind":"reference","evidence":"법 제247조제5항제1호부터 제6호까지","resolved":true,"target_label":"법 제247조제5항제3호"}
+{"from":"KR:rule:010820:20261020#24-1","to":"KR:act:010513:20261209#247-5-4","kind":"reference","evidence":"법 제247조제5항제1호부터 제6호까지","resolved":true,"target_label":"법 제247조제5항제4호"}
+{"from":"KR:rule:010820:20261020#24-1","to":"KR:act:010513:20261209#247-5-5","kind":"reference","evidence":"법 제247조제5항제1호부터 제6호까지","resolved":true,"target_label":"법 제247조제5항제5호"}
+{"from":"KR:rule:010820:20261020#24-1","to":"KR:act:010513:20261209#247-5-6","kind":"reference","evidence":"법 제247조제5항제1호부터 제6호까지","resolved":true,"target_label":"법 제247조제5항제6호"}
+{"from":"KR:rule:010820:20261020#24-1","to":"KR:rule:010820:20261020#269-4-1","kind":"reference","evidence":"제269조제4항제1호","resolved":false,"target_label":"제269조제4항제1호"}
+{"from":"KR:rule:010820:20261020#24-1","to":"KR:rule:010820:20261020#269-4-2","kind":"reference","evidence":"제269조제4항제2호","resolved":false,"target_label":"제269조제4항제2호"}
+{"from":"KR:rule:010820:20261020#24-2","to":"KR:act:010513:20261209#182-1","kind":"reference","evidence":"법 제182조제1항","resolved":true,"target_label":"법 제182조제1항"}
+{"from":"KR:rule:010820:20261020#24-2","to":"KR:act:010513:20261209#247-5-5","kind":"reference","evidence":"법 제247조제5항제5호","resolved":true,"target_label":"법 제247조제5항제5호"}
+{"from":"KR:rule:010820:20261020#24-2","to":"KR:act:010513:20261209#9-18-6","kind":"reference","evidence":"법 제9조제18항제6호","resolved":true,"target_label":"법 제9조제18항제6호"}
+{"from":"KR:rule:010820:20261020#24-3","to":"KR:act:010513:20261209#283","kind":"reference","evidence":"법 제283조","resolved":true,"target_label":"법 제283조"}
+{"from":"KR:rule:010820:20261020#24-3","to":"KR:rule:010820:20261020#24-2","kind":"reference","evidence":"제2항","resolved":true,"target_label":"제2항"}
+{"from":"KR:rule:010820:20261020#24-4","to":"KR:rule:010820:20261020#24-3","kind":"reference","evidence":"제3항","resolved":true,"target_label":"제3항"}
+{"from":"KR:rule:010820:20261020#24_2-0-1","to":"KR:act:010513:20261209#249_3-2","kind":"reference","evidence":"법 제249조의3제2항","resolved":true,"target_label":"법 제249조의3제2항"}
+{"from":"KR:rule:010820:20261020#24_2-0-2","to":"KR:act:010513:20261209#249_3-4","kind":"reference","evidence":"법 제249조의3제4항 후단","resolved":true,"target_label":"법 제249조의3제4항 후단"}
+{"from":"KR:rule:010820:20261020#24_2-0-3","to":null,"kind":"notice_delegation","evidence":"금융위원회가 정하여 고시","resolved":false,"target_label":"금융위원회"}
+{"from":"KR:rule:010820:20261020#24_2-0-3","to":"KR:act:010513:20261209#249_3-2-1-2","kind":"reference","evidence":"법 제249조의3제2항제1호 나목","resolved":true,"target_label":"법 제249조의3제2항제1호 나목"}
+{"from":"KR:rule:010820:20261020#24_2-0-3","to":"KR:rule:010820:20261020#24_2","kind":"reference","evidence":"이 조","resolved":true,"target_label":"이 조"}
+{"from":"KR:rule:010820:20261020#24_3-0-1","to":"KR:act:010513:20261209#249_15-1","kind":"reference","evidence":"법 제249조의15제1항","resolved":true,"target_label":"법 제249조의15제1항"}
+{"from":"KR:rule:010820:20261020#24_3-0-2","to":"KR:act:010513:20261209#249_15-3","kind":"reference","evidence":"법 제249조의15제3항 후단","resolved":true,"target_label":"법 제249조의15제3항 후단"}
+{"from":"KR:rule:010820:20261020#25-0-1","to":"KR:act:010513:20261209#254-2","kind":"reference","evidence":"법 제254조제2항","resolved":true,"target_label":"법 제254조제2항"}
+{"from":"KR:rule:010820:20261020#25-0-2","to":"KR:act:010513:20261209#254-4","kind":"reference","evidence":"법 제254조제4항 후단","resolved":true,"target_label":"법 제254조제4항 후단"}
+{"from":"KR:rule:010820:20261020#26-0-1","to":"KR:act:010513:20261209#258-2","kind":"reference","evidence":"법 제258조제2항","resolved":true,"target_label":"법 제258조제2항"}
+{"from":"KR:rule:010820:20261020#26-0-2","to":"KR:act:010513:20261209#258-4","kind":"reference","evidence":"법 제258조제4항 후단","resolved":true,"target_label":"법 제258조제4항 후단"}
+{"from":"KR:rule:010820:20261020#27-0-1","to":"KR:act:010513:20261209#263-2","kind":"reference","evidence":"법 제263조제2항","resolved":true,"target_label":"법 제263조제2항"}
+{"from":"KR:rule:010820:20261020#27-0-2","to":"KR:act:010513:20261209#263-4","kind":"reference","evidence":"법 제263조제4항 후단","resolved":true,"target_label":"법 제263조제4항 후단"}
+{"from":"KR:rule:010820:20261020#28-0","to":"KR:rule:010820:20261020#301-1-2-1","kind":"reference","evidence":"제301조제1항제2호가목","resolved":false,"target_label":"제301조제1항제2호가목"}
+{"from":"KR:rule:010820:20261020#29-0-1","to":"KR:act:010513:20261209#309-3-2","kind":"reference","evidence":"법 제309조제3항제2호","resolved":true,"target_label":"법 제309조제3항제2호"}
+{"from":"KR:rule:010820:20261020#2_2-0-1","to":"KR:act:010513:20261209#12-2","kind":"reference","evidence":"법 제12조제2항","resolved":true,"target_label":"법 제12조제2항"}
+{"from":"KR:rule:010820:20261020#2_2-0-1","to":"KR:act:010513:20261209#12-2-3","kind":"reference","evidence":"같은 항 제3호","resolved":true,"target_label":"같은 항 제3호"}
+{"from":"KR:rule:010820:20261020#2_2-0-1","to":"KR:act:010513:20261209#12-2-6","kind":"reference","evidence":"제6호","resolved":true,"target_label":"제6호"}
+{"from":"KR:rule:010820:20261020#2_2-0-2","to":"KR:act:010513:20261209#16_2-3","kind":"reference","evidence":"법 제16조의2제3항 후단","resolved":true,"target_label":"법 제16조의2제3항 후단"}
+{"from":"KR:rule:010820:20261020#2_2-0-3","to":null,"kind":"notice_delegation","evidence":"금융위원회가 정하여 고시","resolved":false,"target_label":"금융위원회"}
+{"from":"KR:rule:010820:20261020#3-0-1","to":"KR:act:010513:20261209#12-2","kind":"reference","evidence":"법 제12조제2항","resolved":true,"target_label":"법 제12조제2항"}
+{"from":"KR:rule:010820:20261020#3-0-2","to":"KR:act:010513:20261209#14-2","kind":"reference","evidence":"법 제14조제2항 후단","resolved":true,"target_label":"법 제14조제2항 후단"}
+{"from":"KR:rule:010820:20261020#3-0-3","to":null,"kind":"notice_delegation","evidence":"금융위원회가 정하여 고시","resolved":false,"target_label":"금융위원회"}
+{"from":"KR:rule:010820:20261020#31-1","to":"KR:act:010513:20261209#312-3","kind":"reference","evidence":"법 제312조제3항","resolved":true,"target_label":"법 제312조제3항"}
+{"from":"KR:rule:010820:20261020#32-1","to":"KR:act:010513:20261209#318-1","kind":"reference","evidence":"법 제318조제1항","resolved":true,"target_label":"법 제318조제1항"}
+{"from":"KR:rule:010820:20261020#32-2","to":"KR:rule:010820:20261020#32-1","kind":"reference","evidence":"제1항","resolved":true,"target_label":"제1항"}
+{"from":"KR:rule:010820:20261020#32-3","to":"KR:rule:010820:20261020#32-2-4","kind":"reference","evidence":"제2항제4호","resolved":true,"target_label":"제2항제4호"}
+{"from":"KR:rule:010820:20261020#33-0","to":"KR:act:010513:20261209#319-8","kind":"reference","evidence":"법 제319조제8항","resolved":false,"target_label":"법 제319조제8항"}
+{"from":"KR:rule:010820:20261020#33-0","to":"KR:rule:010820:20261020#32","kind":"reference","evidence":"제32조","resolved":true,"target_label":"제32조"}
+{"from":"KR:rule:010820:20261020#34-1-1","to":"KR:act:010513:20261209#294-1","kind":"reference","evidence":"법 제294조제1항","resolved":true,"target_label":"법 제294조제1항"}
+{"from":"KR:rule:010820:20261020#34-1-1","to":"KR:rule:010820:20261020#34","kind":"reference","evidence":"이 조","resolved":true,"target_label":"이 조"}
+{"from":"KR:rule:010820:20261020#34-1-4","to":"KR:rule:010820:20261020#34-1-1","kind":"reference","evidence":"제1호부터 제3호까지","resolved":true,"target_label":"제34조제1항제1호"}
+{"from":"KR:rule:010820:20261020#34-1-4","to":"KR:rule:010820:20261020#34-1-2","kind":"reference","evidence":"제1호부터 제3호까지","resolved":true,"target_label":"제34조제1항제2호"}
+{"from":"KR:rule:010820:20261020#34-1-4","to":"KR:rule:010820:20261020#34-1-3","kind":"reference","evidence":"제1호부터 제3호까지","resolved":true,"target_label":"제34조제1항제3호"}
+{"from":"KR:rule:010820:20261020#34-2-1","to":"KR:act:010513:20261209#323-2","kind":"reference","evidence":"법 제323조제2항","resolved":true,"target_label":"법 제323조제2항"}
+{"from":"KR:rule:010820:20261020#34-2-1","to":"KR:rule:010820:20261020#34-2","kind":"reference","evidence":"이 항","resolved":true,"target_label":"이 항"}
+{"from":"KR:rule:010820:20261020#34-2-3","to":"KR:rule:010820:20261020#34-2-1","kind":"reference","evidence":"제1호","resolved":true,"target_label":"제1호"}
+{"from":"KR:rule:010820:20261020#34-2-3","to":"KR:rule:010820:20261020#34-2-2","kind":"reference","evidence":"제2호","resolved":true,"target_label":"제2호"}
+{"from":"KR:rule:010820:20261020#34_2-0-1","to":"KR:act:010513:20261209#323_3-2","kind":"reference","evidence":"법 제323조의3제2항","resolved":true,"target_label":"법 제323조의3제2항"}
+{"from":"KR:rule:010820:20261020#34_2-0-2","to":"KR:act:010513:20261209#323_4-2","kind":"reference","evidence":"법 제323조의4제2항 후단","resolved":true,"target_label":"법 제323조의4제2항 후단"}
+{"from":"KR:rule:010820:20261020#34_3-0-1","to":"KR:act:010513:20261209#323_3-2","kind":"reference","evidence":"법 제323조의3제2항","resolved":true,"target_label":"법 제323조의3제2항"}
+{"from":"KR:rule:010820:20261020#34_3-0-2","to":"KR:act:010513:20261209#323_5-2","kind":"reference","evidence":"법 제323조의5제2항 후단","resolved":true,"target_label":"법 제323조의5제2항 후단"}
+{"from":"KR:rule:010820:20261020#34_4-0","to":"KR:rule:010820:20261020#318_9-4","kind":"reference","evidence":"제318조의9제4항","resolved":false,"target_label":"제318조의9제4항"}
+{"from":"KR:rule:010820:20261020#34_4-0-1","to":"KR:act:010513:20261209#323_3","kind":"reference","evidence":"법 제323조의3","resolved":true,"target_label":"법 제323조의3"}
+{"from":"KR:rule:010820:20261020#34_4-0-1","to":"KR:act:010513:20261209#9-25","kind":"reference","evidence":"법 제9조제25항","resolved":true,"target_label":"법 제9조제25항"}
+{"from":"KR:rule:010820:20261020#34_4-0-2","to":"KR:act:010513:20261209#323_11","kind":"reference","evidence":"법 제323조의11","resolved":true,"target_label":"법 제323조의11"}
+{"from":"KR:rule:010820:20261020#34_5-0","to":"KR:rule:010820:20261020#318_10-0-4","kind":"reference","evidence":"제318조의10제4호","resolved":false,"target_label":"제318조의10제4호"}
+{"from":"KR:rule:010820:20261020#35-0-1","to":"KR:act:010513:20261209#324-1","kind":"reference","evidence":"법 제324조제1항","resolved":true,"target_label":"법 제324조제1항"}
+{"from":"KR:rule:010820:20261020#35-0-2","to":"KR:act:010513:20261209#324-2","kind":"reference","evidence":"법 제324조제2항","resolved":true,"target_label":"법 제324조제2항"}
+{"from":"KR:rule:010820:20261020#35-0-3","to":"KR:act:010513:20261209#324-4","kind":"reference","evidence":"법 제324조제4항 후단","resolved":true,"target_label":"법 제324조제4항 후단"}
+{"from":"KR:rule:010820:20261020#36_2-0-1","to":"KR:act:010513:20261209#335_3-2","kind":"reference","evidence":"법 제335조의3제2항","resolved":true,"target_label":"법 제335조의3제2항"}
+{"from":"KR:rule:010820:20261020#36_2-0-2","to":"KR:act:010513:20261209#335_4-2","kind":"reference","evidence":"법 제335조의4제2항 후단","resolved":true,"target_label":"법 제335조의4제2항 후단"}
+{"from":"KR:rule:010820:20261020#36_3-0-1","to":"KR:act:010513:20261209#335_3-2","kind":"reference","evidence":"법 제335조의3제2항","resolved":true,"target_label":"법 제335조의3제2항"}
+{"from":"KR:rule:010820:20261020#36_3-0-2","to":"KR:act:010513:20261209#335_5-2","kind":"reference","evidence":"법 제335조의5제2항 후단","resolved":true,"target_label":"법 제335조의5제2항 후단"}
+{"from":"KR:rule:010820:20261020#37-0-1","to":"KR:act:010513:20261209#355-1","kind":"reference","evidence":"법 제355조제1항","resolved":true,"target_label":"법 제355조제1항"}
+{"from":"KR:rule:010820:20261020#37-0-2","to":"KR:act:010513:20261209#355-2","kind":"reference","evidence":"법 제355조제2항","resolved":true,"target_label":"법 제355조제2항"}
+{"from":"KR:rule:010820:20261020#37-0-3","to":"KR:act:010513:20261209#355-4","kind":"reference","evidence":"법 제355조제4항 후단","resolved":true,"target_label":"법 제355조제4항 후단"}
+{"from":"KR:rule:010820:20261020#38-0-1","to":null,"kind":"notice_delegation","evidence":"금융위원회가 정하여 고시","resolved":false,"target_label":"금융위원회"}
+{"from":"KR:rule:010820:20261020#38-0-1","to":"KR:act:010513:20261209#360-1","kind":"reference","evidence":"법 제360조제1항","resolved":true,"target_label":"법 제360조제1항"}
+{"from":"KR:rule:010820:20261020#38-0-2","to":"KR:act:010513:20261209#360-2","kind":"reference","evidence":"법 제360조제2항","resolved":true,"target_label":"법 제360조제2항"}
+{"from":"KR:rule:010820:20261020#38-0-3","to":"KR:act:010513:20261209#360-4","kind":"reference","evidence":"법 제360조제4항 후단","resolved":true,"target_label":"법 제360조제4항 후단"}
+{"from":"KR:rule:010820:20261020#39-0-1","to":"KR:act:010513:20261209#365-2","kind":"reference","evidence":"법 제365조제2항","resolved":true,"target_label":"법 제365조제2항"}
+{"from":"KR:rule:010820:20261020#39-0-2","to":"KR:act:010513:20261209#365-4","kind":"reference","evidence":"법 제365조제4항 후단","resolved":true,"target_label":"법 제365조제4항 후단"}
+{"from":"KR:rule:010820:20261020#4-0-1","to":"KR:act:010513:20261209#18-2","kind":"reference","evidence":"법 제18조제2항","resolved":true,"target_label":"법 제18조제2항"}
+{"from":"KR:rule:010820:20261020#4-0-2","to":"KR:act:010513:20261209#19-2","kind":"reference","evidence":"법 제19조제2항 후단","resolved":true,"target_label":"법 제19조제2항 후단"}
+{"from":"KR:rule:010820:20261020#4-0-3","to":null,"kind":"notice_delegation","evidence":"금융위원회가 정하여 고시","resolved":false,"target_label":"금융위원회"}
+{"from":"KR:rule:010820:20261020#4-0-3","to":"KR:act:010513:20261209#18-2-1","kind":"reference","evidence":"같은 호","resolved":true,"target_label":"같은 호"}
+{"from":"KR:rule:010820:20261020#4-0-3","to":"KR:act:010513:20261209#18-2-1","kind":"reference","evidence":"법 제18조제2항제1호","resolved":true,"target_label":"법 제18조제2항제1호"}
+{"from":"KR:rule:010820:20261020#40-0-1","to":"KR:act:010513:20261209#373_2-2","kind":"reference","evidence":"법 제373조의2제2항","resolved":true,"target_label":"법 제373조의2제2항"}
+{"from":"KR:rule:010820:20261020#40-0-2","to":"KR:act:010513:20261209#373_3-2","kind":"reference","evidence":"법 제373조의3제2항 후단","resolved":true,"target_label":"법 제373조의3제2항 후단"}
+{"from":"KR:rule:010820:20261020#41-0-1","to":"KR:act:010513:20261209#373_2-2","kind":"reference","evidence":"법 제373조의2제2항","resolved":true,"target_label":"법 제373조의2제2항"}
+{"from":"KR:rule:010820:20261020#41-0-2","to":"KR:act:010513:20261209#373_4-2","kind":"reference","evidence":"법 제373조의4제2항 후단","resolved":true,"target_label":"법 제373조의4제2항 후단"}
+{"from":"KR:rule:010820:20261020#5-1-5","to":null,"kind":"notice_delegation","evidence":"금융위원회가 정하여 고시","resolved":false,"target_label":"금융위원회"}
+{"from":"KR:rule:010820:20261020#5-1-5","to":"KR:act:010513:20261209#30-1","kind":"reference","evidence":"법 제30조제1항","resolved":true,"target_label":"법 제30조제1항"}
+{"from":"KR:rule:010820:20261020#5-1-5","to":"KR:rule:010820:20261020#5-1-1","kind":"reference","evidence":"제1호부터 제4호까지","resolved":true,"target_label":"제5조제1항제1호"}
+{"from":"KR:rule:010820:20261020#5-1-5","to":"KR:rule:010820:20261020#5-1-2","kind":"reference","evidence":"제1호부터 제4호까지","resolved":true,"target_label":"제5조제1항제2호"}
+{"from":"KR:rule:010820:20261020#5-1-5","to":"KR:rule:010820:20261020#5-1-3","kind":"reference","evidence":"제1호부터 제4호까지","resolved":true,"target_label":"제5조제1항제3호"}
+{"from":"KR:rule:010820:20261020#5-1-5","to":"KR:rule:010820:20261020#5-1-4","kind":"reference","evidence":"제1호부터 제4호까지","resolved":true,"target_label":"제5조제1항제4호"}
+{"from":"KR:rule:010820:20261020#5-2-5","to":null,"kind":"notice_delegation","evidence":"금융위원회가 정하여 고시","resolved":false,"target_label":"금융위원회"}
+{"from":"KR:rule:010820:20261020#5-2-5","to":"KR:rule:010820:20261020#5-2-1","kind":"reference","evidence":"제1호부터 제4호까지","resolved":true,"target_label":"제5조제2항제1호"}
+{"from":"KR:rule:010820:20261020#5-2-5","to":"KR:rule:010820:20261020#5-2-2","kind":"reference","evidence":"제1호부터 제4호까지","resolved":true,"target_label":"제5조제2항제2호"}
+{"from":"KR:rule:010820:20261020#5-2-5","to":"KR:rule:010820:20261020#5-2-3","kind":"reference","evidence":"제1호부터 제4호까지","resolved":true,"target_label":"제5조제2항제3호"}
+{"from":"KR:rule:010820:20261020#5-2-5","to":"KR:rule:010820:20261020#5-2-4","kind":"reference","evidence":"제1호부터 제4호까지","resolved":true,"target_label":"제5조제2항제4호"}
+{"from":"KR:rule:010820:20261020#6-1","to":"KR:act:010513:20261209#32-1-1","kind":"reference","evidence":"법 제32조제1항제1호","resolved":true,"target_label":"법 제32조제1항제1호"}
+{"from":"KR:rule:010820:20261020#6-1","to":"KR:act:010513:20261209#350","kind":"reference","evidence":"법 제350조","resolved":true,"target_label":"법 제350조"}
+{"from":"KR:rule:010820:20261020#6-1","to":"KR:act:010513:20261209#357-2","kind":"reference","evidence":"법 제357조제2항","resolved":true,"target_label":"법 제357조제2항"}
+{"from":"KR:rule:010820:20261020#6-2-3","to":null,"kind":"notice_delegation","evidence":"금융위원회가 정하여 고시","resolved":false,"target_label":"금융위원회"}
+{"from":"KR:rule:010820:20261020#6-2-3","to":"KR:rule:010820:20261020#6-2-1","kind":"reference","evidence":"제1호","resolved":true,"target_label":"제1호"}
+{"from":"KR:rule:010820:20261020#6-2-3","to":"KR:rule:010820:20261020#6-2-1","kind":"reference","evidence":"제1호","resolved":true,"target_label":"제1호"}
+{"from":"KR:rule:010820:20261020#6-2-3","to":"KR:rule:010820:20261020#6-2-2","kind":"reference","evidence":"제2호","resolved":true,"target_label":"제2호"}
+{"from":"KR:rule:010820:20261020#6-2-3","to":"KR:rule:010820:20261020#6-2-2","kind":"reference","evidence":"제2호","resolved":true,"target_label":"제2호"}
+{"from":"KR:rule:010820:20261020#7-0-1","to":"KR:act:010513:20261209#51-1","kind":"reference","evidence":"법 제51조제1항","resolved":true,"target_label":"법 제51조제1항"}
+{"from":"KR:rule:010820:20261020#7-0-2","to":"KR:act:010513:20261209#51-5","kind":"reference","evidence":"법 제51조제5항 후단","resolved":true,"target_label":"법 제51조제5항 후단"}
+{"from":"KR:rule:010820:20261020#7_2-0","to":"KR:rule:010820:20261020#63-2-4","kind":"reference","evidence":"제63조제2항제4호","resolved":false,"target_label":"제63조제2항제4호"}
+{"from":"KR:rule:010820:20261020#7_3-0","to":"KR:rule:010820:20261020#66_2-1-3","kind":"reference","evidence":"제66조의2제1항제3호","resolved":false,"target_label":"제66조의2제1항제3호"}
+{"from":"KR:rule:010820:20261020#7_3-0-2","to":"KR:rule:010820:20261020#7_3-1-2","kind":"reference","evidence":"제7조의3제1항제2호","resolved":false,"target_label":"제7조의3제1항제2호"}
+{"from":"KR:rule:010820:20261020#7_3-0-3","to":"KR:rule:010820:20261020#7_3-1-2","kind":"reference","evidence":"제7조의3제1항제2호","resolved":false,"target_label":"제7조의3제1항제2호"}
+{"from":"KR:rule:010820:20261020#7_3-0-5","to":"KR:rule:010820:20261020#7_3-1-3","kind":"reference","evidence":"제7조의3제1항제3호","resolved":false,"target_label":"제7조의3제1항제3호"}
+{"from":"KR:rule:010820:20261020#7_4-0","to":"KR:rule:010820:20261020#77_3-5","kind":"reference","evidence":"제77조의3제5항","resolved":false,"target_label":"제77조의3제5항"}
+{"from":"KR:rule:010820:20261020#7_4-0-1","to":"KR:act:010513:20261209#77_2-1","kind":"reference","evidence":"법 제77조의2제1항","resolved":true,"target_label":"법 제77조의2제1항"}
+{"from":"KR:rule:010820:20261020#7_4-0-2","to":"KR:rule:010820:20261020#77_3-4","kind":"reference","evidence":"제77조의3제4항 후단","resolved":false,"target_label":"제77조의3제4항 후단"}
+{"from":"KR:rule:010820:20261020#7_5-0","to":"KR:rule:010820:20261020#77_5-2-2","kind":"reference","evidence":"제77조의5제2항제2호","resolved":false,"target_label":"제77조의5제2항제2호"}
+{"from":"KR:rule:010820:20261020#8-0","to":"KR:rule:010820:20261020#78-6-2","kind":"reference","evidence":"제78조제6항제2호","resolved":false,"target_label":"제78조제6항제2호"}
+{"from":"KR:rule:010820:20261020#8-0-1","to":"KR:rule:010820:20261020#10-2","kind":"reference","evidence":"제10조제2항","resolved":true,"target_label":"제10조제2항"}
+{"from":"KR:rule:010820:20261020#8-0-2","to":"KR:act:010513:20261209#283","kind":"reference","evidence":"법 제283조","resolved":true,"target_label":"법 제283조"}
+{"from":"KR:rule:010820:20261020#8-0-3","to":"KR:act:010513:20261209#294","kind":"reference","evidence":"법 제294조","resolved":true,"target_label":"법 제294조"}
+{"from":"KR:rule:010820:20261020#9-1","to":"KR:act:010513:20261209#80-3","kind":"reference","evidence":"법 제80조제3항 후단","resolved":true,"target_label":"법 제80조제3항 후단"}
+{"from":"KR:rule:010820:20261020#9-1","to":"KR:act:010513:20261209#9-18-1","kind":"reference","evidence":"법 제9조제18항제1호","resolved":true,"target_label":"법 제9조제18항제1호"}
+{"from":"KR:rule:010820:20261020#9-2","to":"KR:act:010513:20261209#28-2","kind":"reference","evidence":"법 제28조제2항","resolved":false,"target_label":"법 제28조제2항"}
+{"from":"KR:rule:010820:20261020#9-2","to":"KR:rule:010820:20261020#9-1","kind":"reference","evidence":"제1항","resolved":true,"target_label":"제1항"}

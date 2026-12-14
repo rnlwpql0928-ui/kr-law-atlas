@@ -1,0 +1,149 @@
+{
+  "schema": 2,
+  "lean_file": "LawSlice/KR/Act_010513/Art_216.lean",
+  "namespace": "KR.Act_010513.Art_216",
+  "sources": [
+    {
+      "law_id": "010513",
+      "mst": "289411",
+      "ef_yd": "20261209",
+      "article": "216",
+      "block_sha256": "f876dfbd0bad2e9e370e932130b609f7692748eaefad05a0bfca0c11dc683e92"
+    }
+  ],
+  "slots": [
+    {
+      "node": "KR:act:010513:20261209#216-1",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_216.IncorporatedArticle195Facts",
+        "KR.Act_010513.Art_216.incorporatedArticle195Satisfied"
+      ],
+      "reason": "준용되는 제195조의 충족 여부를 용어를 바꿔 읽은 뒤 입력으로 받음. 제195조의 Lean 파일은 불러오지 않음."
+    },
+    {
+      "node": "KR:act:010513:20261209#216-2",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_216.IncorporatedArticle208Facts",
+        "KR.Act_010513.Art_216.incorporatedArticle208Satisfied"
+      ],
+      "reason": "준용되는 제208조의 충족 여부를 용어를 바꿔 읽은 뒤 입력으로 받음. 제208조의 Lean 파일은 불러오지 않음."
+    },
+    {
+      "node": "KR:act:010513:20261209#216-3",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_216.IncorporatedArticles202To204Facts",
+        "KR.Act_010513.Art_216.incorporatedArticles202To204Satisfied"
+      ],
+      "reason": "준용되는 제202조(제3항 및 제4항 제외), 제203조(제2항 제외) 및 제204조의 충족 여부를 용어를 바꿔 읽은 뒤 입력으로 받음. 각 조의 Lean 파일은 불러오지 않음."
+    }
+  ],
+  "definitions": [
+    {
+      "lean_name": "KR.Act_010513.Art_216.IncorporatedArticle195Facts",
+      "nodes": [
+        "KR:act:010513:20261209#216-1"
+      ],
+      "quote": "① 제195조는 투자합자회사의 정관변경에 관하여 준용한다. 이 경우 \"투자회사\"는 각각 \"투자합자회사\"로, 같은 조 제1항 중 \"이사회 결의로\"는 \"업무집행사원이\"로, \"제201조제2항 단서\"는 \"제215조제3항\"으로, 같은 조 제1항 중 \"주주총회의 결의\" 및 같은 조 제2항 중 \"이사회 결의 및 주주총회의 결의\"는 각각 \"사원총회의 결의\"로, \"주주\"는 각각 \"사원\"으로 본다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_216.incorporatedArticle195Satisfied",
+      "nodes": [
+        "KR:act:010513:20261209#216-1"
+      ],
+      "quote": "① 제195조는 투자합자회사의 정관변경에 관하여 준용한다. 이 경우 \"투자회사\"는 각각 \"투자합자회사\"로, 같은 조 제1항 중 \"이사회 결의로\"는 \"업무집행사원이\"로, \"제201조제2항 단서\"는 \"제215조제3항\"으로, 같은 조 제1항 중 \"주주총회의 결의\" 및 같은 조 제2항 중 \"이사회 결의 및 주주총회의 결의\"는 각각 \"사원총회의 결의\"로, \"주주\"는 각각 \"사원\"으로 본다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_216.IncorporatedArticle208Facts",
+      "nodes": [
+        "KR:act:010513:20261209#216-2"
+      ],
+      "quote": "② 제208조는 투자합자회사의 지분증권에 관하여 준용한다. 이 경우 \"투자유한회사\"는 각각 \"투자합자회사\"로, \"제209조제1항에 따른 법인이사\" 및 \"법인이사\"는 각각 \"업무집행사원\"으로 보며, 같은 조 제1항 중 \"사원\"은 \"유한책임사원\"으로 본다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_216.incorporatedArticle208Satisfied",
+      "nodes": [
+        "KR:act:010513:20261209#216-2"
+      ],
+      "quote": "② 제208조는 투자합자회사의 지분증권에 관하여 준용한다. 이 경우 \"투자유한회사\"는 각각 \"투자합자회사\"로, \"제209조제1항에 따른 법인이사\" 및 \"법인이사\"는 각각 \"업무집행사원\"으로 보며, 같은 조 제1항 중 \"사원\"은 \"유한책임사원\"으로 본다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_216.IncorporatedArticles202To204Facts",
+      "nodes": [
+        "KR:act:010513:20261209#216-3"
+      ],
+      "quote": "③ 제202조(제3항 및 제4항을 제외한다), 제203조(제2항을 제외한다) 및 제204조는 투자합자회사의 해산ㆍ청산 및 합병에 관하여 준용한다. 이 경우 \"주주\"는 \"사원(업무집행사원은 제외한다)\"으로, \"투자회사\"는 각각 \"투자합자회사\"로, \"주주총회\"는 각각 \"사원총회\"로, \"법인이사\" 및 \"법인이사 및 감독이사\"는 각각 \"업무집행사원\"으로, \"청산인 및 청산감독인\" 및 \"청산인 또는 청산감독인\"은 각각 \"청산인\"으로, \"재산목록과 재무상태표를 작성하여 이를 청산인회에 제출하여 승인을 받은 후 그 등본을\"은 \"재산목록과 재무상태표를 작성하여 그 등본을\"로, \"제201조제2항 단서\"는 \"제215조제3항\"으로, \"주식\"은 각각 \"지분증권\"으로 본다. <개정 2013.5.28, 2021.4.20>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_216.incorporatedArticles202To204Satisfied",
+      "nodes": [
+        "KR:act:010513:20261209#216-3"
+      ],
+      "quote": "③ 제202조(제3항 및 제4항을 제외한다), 제203조(제2항을 제외한다) 및 제204조는 투자합자회사의 해산ㆍ청산 및 합병에 관하여 준용한다. 이 경우 \"주주\"는 \"사원(업무집행사원은 제외한다)\"으로, \"투자회사\"는 각각 \"투자합자회사\"로, \"주주총회\"는 각각 \"사원총회\"로, \"법인이사\" 및 \"법인이사 및 감독이사\"는 각각 \"업무집행사원\"으로, \"청산인 및 청산감독인\" 및 \"청산인 또는 청산감독인\"은 각각 \"청산인\"으로, \"재산목록과 재무상태표를 작성하여 이를 청산인회에 제출하여 승인을 받은 후 그 등본을\"은 \"재산목록과 재무상태표를 작성하여 그 등본을\"로, \"제201조제2항 단서\"는 \"제215조제3항\"으로, \"주식\"은 각각 \"지분증권\"으로 본다. <개정 2013.5.28, 2021.4.20>"
+    }
+  ],
+  "assumptions": [
+    {
+      "lean_name": "KR.Act_010513.Art_216.incorporatedArticle195Satisfied",
+      "node": "KR:act:010513:20261209#216-1",
+      "what": "제195조의 치환 적용 충족 여부를 사실 입력으로 받음(Art_211과 동일 기준)."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_216.incorporatedArticle208Satisfied",
+      "node": "KR:act:010513:20261209#216-2",
+      "what": "제208조의 치환 적용(제1항 사원→유한책임사원 포함) 충족 여부를 사실 입력으로 받음."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_216.incorporatedArticles202To204Satisfied",
+      "node": "KR:act:010513:20261209#216-3",
+      "what": "제202조(제3항·제4항 제외), 제203조(제2항 제외), 제204조의 치환 적용 충족 여부를 각각 사실 입력으로 받음."
+    }
+  ],
+  "numbers_not_from_text": [],
+  "review_queue": [],
+  "test_inputs": [],
+  "field_spans": [
+    {
+      "field": "IncorporatedArticle195Facts.amendmentOfArticlesOfIncorporationOfInvestmentLimitedPartnership",
+      "node": "KR:act:010513:20261209#216-1",
+      "span": "투자합자회사의 정관변경"
+    },
+    {
+      "field": "IncorporatedArticle195Facts.article195SatisfiedForAmendmentOfArticlesOfIncorporationOfInvestmentLimitedPartnershipWithSubstitutedTerms",
+      "node": "KR:act:010513:20261209#216-1",
+      "span": "제195조는 투자합자회사의 정관변경에 관하여 준용한다"
+    },
+    {
+      "field": "IncorporatedArticle208Facts.equitySecuritiesOfInvestmentLimitedPartnership",
+      "node": "KR:act:010513:20261209#216-2",
+      "span": "투자합자회사의 지분증권"
+    },
+    {
+      "field": "IncorporatedArticle208Facts.article208SatisfiedForEquitySecuritiesOfInvestmentLimitedPartnershipWithSubstitutedTerms",
+      "node": "KR:act:010513:20261209#216-2",
+      "span": "제208조는 투자합자회사의 지분증권에 관하여 준용한다"
+    },
+    {
+      "field": "IncorporatedArticles202To204Facts.dissolutionLiquidationOrMergerOfInvestmentLimitedPartnership",
+      "node": "KR:act:010513:20261209#216-3",
+      "span": "투자합자회사의 해산ㆍ청산 및 합병"
+    },
+    {
+      "field": "IncorporatedArticles202To204Facts.article202ExceptParas3And4SatisfiedForDissolutionLiquidationAndMergerOfInvestmentLimitedPartnershipWithSubstitutedTerms",
+      "node": "KR:act:010513:20261209#216-3",
+      "span": "제202조(제3항 및 제4항을 제외한다)"
+    },
+    {
+      "field": "IncorporatedArticles202To204Facts.article203ExceptPara2SatisfiedForDissolutionLiquidationAndMergerOfInvestmentLimitedPartnershipWithSubstitutedTerms",
+      "node": "KR:act:010513:20261209#216-3",
+      "span": "제203조(제2항을 제외한다)"
+    },
+    {
+      "field": "IncorporatedArticles202To204Facts.article204SatisfiedForDissolutionLiquidationAndMergerOfInvestmentLimitedPartnershipWithSubstitutedTerms",
+      "node": "KR:act:010513:20261209#216-3",
+      "span": "제204조는 투자합자회사의 해산ㆍ청산 및 합병에 관하여 준용한다"
+    }
+  ]
+}

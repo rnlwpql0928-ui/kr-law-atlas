@@ -1,0 +1,41 @@
+{
+  "schema": "law-atlas.sitegen.config.v1",
+  "site_title": "법령 지도",
+  "notice": "실험이며 법률 자문이 아님 · 효력은 관보와 국가법령정보센터 원문 · 출처 국가법령정보센터",
+  "jurisdiction": "tools/sitegen/config/jurisdiction.kr.json",
+  "lg_codes_csv": "tools/sitegen/config/lg_codes.csv",
+  "graph_roots": ["data/graph"],
+  "breadth_roots": [],
+  "breadth_summary": "results/summary.json",
+  "breadth_faults": "results/faults.jsonl",
+  "ordinance_summary": "results/ordinances/summary.json",
+  "ordinance_index": "results/ordinances/ordinances.jsonl",
+  "ordinance_faults": "results/ordinances/faults.jsonl",
+  "lean_root": "slice/lean",
+  "lean_entry": "slice/lean/LawSlice.lean",
+  "lean_sources": "slice/lean/sources",
+  "progress_csv": "data/progress.csv",
+  "cases_dir": "site/data/cases",
+  "out_dir": "site",
+  "repo_url": "https://github.com/rnlwpql0928-ui/kr-law-atlas/blob/master",
+  "laws": {
+    "010513": { "short": "자본시장법", "aliases": ["자본시장법"], "field": "금융" },
+    "010817": { "short": "자본시장법 시행령", "aliases": ["자본시장법 시행령"], "field": "금융" },
+    "010820": { "short": "자본시장법 시행규칙", "aliases": ["자본시장법 시행규칙"], "field": "금융" }
+  },
+  "review_type_labels": {
+    "condition_overlap": "조건 겹침",
+    "deadline_mismatch": "기한 어긋남",
+    "scope_gap": "범위 빈틈",
+    "scope_ambiguity": "범위 모호"
+  },
+  "status_labels": {
+    "direct": "직접 옮김",
+    "fact_input": "사실 입력",
+    "computed_input": "계산 입력",
+    "open_predicate": "열린 술어",
+    "value": "값만",
+    "unlinked": "옮기지 않음",
+    "deleted": "삭제"
+  }
+}

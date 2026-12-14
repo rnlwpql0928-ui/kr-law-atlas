@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ko">
+ <head>
+  <script type="text/javascript">
+    $(document).ready(function () {
+        fn_law();
+    });
+</script> 
+ </head>
+ <body>
+  <input type="hidden" id="lsNm" name="lsNm" value="포획심판소및고등포획심판소개설에관한건" /> 
+  <input type="hidden" id="lsId" name="lsId" value="005359" /> 
+  <input type="hidden" id="lsiSeq" name="lsiSeq" value="31205" /> 
+  <input type="hidden" id="ancYd" name="ancYd" value="19521004" /> 
+  <input type="hidden" id="efYd" name="efYd" value="19521004" /> 
+  <input type="hidden" id="ancNo" name="ancNo" value="00707" /> 
+  <input type="hidden" id="lsBdyChrCls" name="lsBdyChrCls" value="010202" /> 
+  <input type="hidden" id="lumIsConOrdin" value="" /> 
+  <input type="hidden" id="nwYnValue" value="Y" /> 
+  <input type="hidden" id="hstLnkDpYn" value="0" /> 
+  <script type="text/javascript">
+$(document).ready(function(){
+	fn_law(); // 구 이미지 치환
+
+	var isEtc = $("#viewWrap").hasClass("casePop");
+
+	// 조 트리 1depth 호출
+	//법령비교 아니고 본문 외 조회가 아닐때
+	if($("#asideLawNm").length > 0 && !isEtc){
+		if(isEng !== "Y"){
+			fSelectJoListAncInfoPTree('liBgcolorSpanJo','999','Y','31205','19521004','','','','');
+		}else{
+			fSelectJoList('liBgcolorSpanJo', '1', 'Y', '31205');
+		}
+	}
+
+});
+
+function fileLayer(temp){
+	var tempStr = $("#hwptext"+temp).attr("value");
+	if(tempStr.length > 32){
+ 		$("#hwptext"+temp).css("width", "80%").css("text-overflow", "ellipsis").css("overflow","hidden").css("white-space","nowrap");
+ 		$("#hwpxtext"+temp).css("width", "80%").css("text-overflow", "ellipsis").css("overflow","hidden").css("white-space","nowrap");
+ 		$("#pdftext"+temp).css("width", "80%").css("text-overflow", "ellipsis").css("overflow","hidden").css("white-space","nowrap");
+ 	}
+
+ 	$(".byl_pop").css("display","none");
+
+ 	//레이어높이값
+ 	var height = $("#fileSaveLayer"+temp).height();
+ 	//본문 제일 하단 위치값 
+	var pagePos = document.querySelector('#center');
+	pagePos = pagePos.getBoundingClientRect().bottom;
+	//레이어버튼위치값
+	var layPos =document.querySelector('#imgPos'+temp);
+	layPos = layPos.getBoundingClientRect().bottom;
+	var lay_pop = $('#fileSaveLayer'+temp);
+	var pos = $('#imgPos'+temp).position();
+	
+	if(pagePos > height+layPos){ //레이어가 잘리지 않을 때 
+		lay_pop.css('top', (pos.top)+25 + 'px');
+		lay_pop.css('left', '250px')
+	}else{ //레이어가 잘릴 때
+		lay_pop.css('top', ((pos.top)-height)+ 'px');
+		lay_pop.css('left', (pos.left)+25+'px');
+	}
+	document.getElementById("fileSaveLayer"+temp).style.display="block";
+}
+
+function copyToClipBoard(temp2){
+	var content = document.getElementById('textarea'+temp2);
+	content.select();
+	document.execCommand('copy');
+	alert("주소가 클립보드에 저장되었습니다.");
+	content.setSelectionRange(0,0);
+}
+
+function delLayer(temp){
+	document.getElementById("fileSaveLayer"+temp).style.display="none";
+}
+var isDark = document.body.classList.contains("dark");
+fn_darkImage(isDark);
+
+new MutationObserver(function(){
+	if (document.body.classList.contains('dark')) return;
+	$('iframe[src*="viewer/skin/"]').each(function (){
+		this.src = this.src.replace('viewer/skin/', 'viewer/skin_light/');
+	});
+}).observe(document.body, {childList:true, subtree:true, attributes:true, attributeFilter:['src']});
+</script> 
+  <div id="contentBody" class="scr_ctrl contentBody"> 
+   <div id="sideCenter" class="cont_area sideCenter" style="width: 1635px; opacity: 1;"> 
+    <!-- 연혁법령 안내문구 --> 
+    <!-- 법령명 --> 
+    <div id="conTop" class="cont_top conTop"> 
+     <a id="top"></a> 
+     <!-- 국민신문고 연결배너 출력 --> 
+     <h2> 포획심판소및고등포획심판소개설에관한건 </h2> 
+     <div class="ct_sub"> 
+      <span> [시행 1952. 10. 4.] [대통령령 제707호, 1952. 10. 4., 제정] </span> 
+     </div> 
+    </div> 
+    <!-- 소관부처 --> 
+    <div id="conScroll" class="scr_area conScroll" style="overflow-y: auto; height: 561px; width: 1635px;"> 
+     <div class="cont_subtit"> 
+      <p> <a title="팝업으로 이동" onclick="cptOfiPop('http://www.moj.go.kr'); return false;" href="#AJAX" target="_blank"> <span title="http://www.moj.go.kr" style="cursor: pointer;"> 법무부 </span> (<span title="" style="cursor: pointer;">국제법무정책과</span>), 02-2110-4540 </a> </p> 
+      <p> <a title="팝업으로 이동" onclick="cptOfiPop('http://www.mnd.go.kr'); return false;" href="#AJAX" target="_blank"> <span title="http://www.mnd.go.kr" style="cursor: pointer;"> 국방부 </span> (<span title="" style="cursor: pointer;">군사법정책담당관</span>), 02-748-6839 </a> </p> 
+     </div> 
+     <!-- 조문정보 --> 
+     <a name="J0:0" id="J0:0"></a> 
+     <div class="pgroup"> 
+      <div class="lawcon"> 
+       <p class="pty1_de2_1"> 포획심판령 제10조의 규정에 의하여 고등포획심판소를 개설하고 포획심판소를 별표와 같이 개설한다</p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <!-- 조문정보 --> 
+     <!-- 부칙 영역 끝 --> 
+     <br /> 
+     <div id="arDivArea"> 
+      <a name="arArea"></a> 
+      <a name="J10373863" id="J10373863"></a> 
+      <div class="pgroup"> 
+       <p class="pty3" style="margin-bottom: -1px;"> <img id="ar10373863btn" style="vertical-align: middle;" alt="부칙<대통령령 제707호, 1952. 10. 4.>조문목록 없음" src="/LSW/assets/images/viewer/ico-dot.svg" /> <input name="arInf" id="chk10373863" style="vertical-align: middle;" type="checkbox" alt="부칙 <대통령령 제707호, 1952. 10. 4.>체크박스 " value="10373863" /> <a class="nun" onclick="arView('ar10373863','<대통령령 제707호, 1952. 10. 4.>'); return false;" href="#AJAX"> <label for="chk10373863"> <span class="bl"> 부      칙</span> </label> <span class="sfon">&lt;대통령령 제707호, 1952. 10. 4.&gt;</span> </a> </p> 
+       <p class="pty3_dep1">본령은 단기4285년 10월 4일부터 시행한다</p> 
+      </div> 
+     </div> 
+     <!-- 부칙 영역 끝 --> 
+     <!-- 별표 서식 시작 --> 
+     <input type="hidden" id="bylLnkDpYn" value="0" /> 
+     <br /> 
+     <a name="byl"></a> 
+     <ul class="pconfile pb30 pcf_sec01"> 
+      <li style="position: relative;"> <span class="pcf_cover "> <a name="J15945975" id="J15945975"></a> <a class="blu" onclick="bylInfoDiv('15945975');" href="#AJAX"> <img id="by15945975btn" style="margin-left: -13px;" alt="별표" src="/LSW/assets/images/viewer/btn-more.svg" /> </a> <a class="blu" onclick="bylInfoDiv('15945975');" href="#AJAX"> [별표 ] 포획심판소 개설 </a> <a href="flDownload.do?gubun=&amp;flSeq=134479343&amp;bylClsCd=110201"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> <a href="flDownload.do?gubun=&amp;flSeq=134479345&amp;bylClsCd=110201"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('lsBylInfoPLinkR.do?bylSeq=15945975&amp;lsiSeq=31205&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="법령별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos0" /> </a> </span> 
+       <div class="d_cont_bx" id="byl15945975" style="display: none;"> 
+       </div> 
+       <div class="d_cont_bx" id="svByl15945975" name="134479345" style="display: none; overflow: auto; width: 926px; height: 470px;"> 
+       </div> </li> 
+     </ul> 
+     <br /> 
+     <!-- 별표 서식 끝 --> 
+    </div> 
+   </div> 
+  </div> 
+ </body>
+</html>

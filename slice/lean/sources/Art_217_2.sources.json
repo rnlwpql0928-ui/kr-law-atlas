@@ -1,0 +1,887 @@
+{
+  "schema": 2,
+  "lean_file": "LawSlice/KR/Act_010513/Art_217_2.lean",
+  "namespace": "KR.Act_010513.Art_217_2",
+  "sources": [
+    {
+      "law_id": "010513",
+      "mst": "289411",
+      "ef_yd": "20261209",
+      "article": "217_2",
+      "block_sha256": "86d2554451279e79419b8872064b06e6391732483999f2c05e04087e27def6df"
+    },
+    {
+      "law_id": "010817",
+      "mst": "292487",
+      "ef_yd": "20261209",
+      "article": "236_2",
+      "block_sha256": "324c9da60b5f88dd8eba823470f3718550de5d826435e5ceeba2ba3c3effee32"
+    }
+  ],
+  "slots": [
+    {
+      "node": "KR:act:010513:20261209#217_2-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_217_2.EstablishmentTrigger",
+        "KR.Act_010513.Art_217_2.appliesManagerEstablishingInvestmentLimitedLiabilityCompany",
+        "KR.Act_010513.Art_217_2.Para1ArticlesFacts",
+        "KR.Act_010513.Art_217_2.articlesRequiredMattersRecorded",
+        "KR.Act_010513.Art_217_2.para1ArticlesPreparationSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#217_2-1-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_217_2.ArticlesOfIncorporationMatters",
+        "KR.Act_010513.Art_217_2.articlesRequiredMattersRecorded",
+        "KR.Act_010513.Art_217_2.para1ArticlesPreparationSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#217_2-1-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_217_2.ArticlesOfIncorporationMatters",
+        "KR.Act_010513.Art_217_2.articlesRequiredMattersRecorded",
+        "KR.Act_010513.Art_217_2.para1ArticlesPreparationSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#217_2-1-3",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_217_2.ArticlesOfIncorporationMatters",
+        "KR.Act_010513.Art_217_2.articlesRequiredMattersRecorded",
+        "KR.Act_010513.Art_217_2.para1ArticlesPreparationSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#217_2-1-4",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_217_2.ArticlesOfIncorporationMatters",
+        "KR.Act_010513.Art_217_2.articlesRequiredMattersRecorded",
+        "KR.Act_010513.Art_217_2.para1ArticlesPreparationSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#217_2-1-5",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_217_2.ArticlesOfIncorporationMatters",
+        "KR.Act_010513.Art_217_2.articlesRequiredMattersRecorded",
+        "KR.Act_010513.Art_217_2.para1ArticlesPreparationSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#217_2-1-6",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_217_2.ArticlesOfIncorporationMatters",
+        "KR.Act_010513.Art_217_2.articlesRequiredMattersRecorded",
+        "KR.Act_010513.Art_217_2.para1ArticlesPreparationSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#217_2-1-7",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_217_2.ArticlesOfIncorporationMatters",
+        "KR.Act_010513.Art_217_2.articlesRequiredMattersRecorded",
+        "KR.Act_010513.Art_217_2.para1ArticlesPreparationSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#217_2-1-8",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_217_2.articlesRequiredMattersRecorded",
+        "KR.Act_010513.Art_217_2.decree236_2RequiredMattersRecorded",
+        "KR.Act_010513.Art_217_2.para1ArticlesPreparationSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#217_2-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_217_2.Para2ContributionFacts",
+        "KR.Act_010513.Art_217_2.para2ContributionPaymentSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#217_2-3",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_217_2.EstablishmentTrigger",
+        "KR.Act_010513.Art_217_2.Para3RegistrationFacts",
+        "KR.Act_010513.Art_217_2.withinTwoWeeks",
+        "KR.Act_010513.Art_217_2.decree236_2RegistrationDocumentsAttached",
+        "KR.Act_010513.Art_217_2.para3EstablishmentRegistrationSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#217_2-3-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_217_2.Para3RegisteredMatters",
+        "KR.Act_010513.Art_217_2.para3RegisteredMattersSatisfied",
+        "KR.Act_010513.Art_217_2.para3EstablishmentRegistrationSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#217_2-3-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_217_2.Para3RegisteredMatters",
+        "KR.Act_010513.Art_217_2.para3RegisteredMattersSatisfied",
+        "KR.Act_010513.Art_217_2.para3EstablishmentRegistrationSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#217_2-4",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_217_2.Para4ContributionObjectFacts",
+        "KR.Act_010513.Art_217_2.para4ContributionObjectSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#217_2-5",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_217_2.Para5MemberJoiningFacts",
+        "KR.Act_010513.Art_217_2.para5PreRegistrationMemberRestrictionSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#236_2-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_217_2.decree236_2RequiredMattersRecorded"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#236_2-1-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_217_2.Decree236_2ArticlesFacts",
+        "KR.Act_010513.Art_217_2.decree236_2RequiredMattersRecorded"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#236_2-1-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_217_2.Decree236_2ArticlesFacts",
+        "KR.Act_010513.Art_217_2.decree236_2RequiredMattersRecorded"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#236_2-1-3",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_217_2.Decree236_2ArticlesFacts",
+        "KR.Act_010513.Art_217_2.decree236_2RequiredMattersRecorded"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#236_2-1-4",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_217_2.Decree236_2ArticlesFacts",
+        "KR.Act_010513.Art_217_2.decree236_2RequiredMattersRecorded"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#236_2-1-5",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_217_2.Decree236_2ArticlesFacts",
+        "KR.Act_010513.Art_217_2.decree236_2RequiredMattersRecorded"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#236_2-1-6",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_217_2.Decree236_2ArticlesFacts",
+        "KR.Act_010513.Art_217_2.decree236_2RequiredMattersRecorded"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#236_2-1-7",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_217_2.Decree236_2ArticlesFacts",
+        "KR.Act_010513.Art_217_2.decree236_2RequiredMattersRecorded"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#236_2-1-8",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_217_2.Decree236_2ArticlesFacts",
+        "KR.Act_010513.Art_217_2.decree236_2RequiredMattersRecorded"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#236_2-1-9",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_217_2.Decree236_2ArticlesFacts",
+        "KR.Act_010513.Art_217_2.decree236_2RequiredMattersRecorded"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#236_2-1-10",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_217_2.Decree236_2ArticlesFacts",
+        "KR.Act_010513.Art_217_2.decree236_2RequiredMattersRecorded"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#236_2-1-11",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_217_2.Decree236_2ArticlesFacts",
+        "KR.Act_010513.Art_217_2.decree236_2RequiredMattersRecorded"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#236_2-1-12",
+      "status": "unlinked",
+      "lean": [],
+      "reason": "사원을 보호하기 위하여 금융위원회가 정하여 고시하는 사항의 구체 내용이 범위 사본에 없음. 기재 여부는 사실 입력으로 받음."
+    },
+    {
+      "node": "KR:decree:010817:20261209#236_2-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_217_2.decree236_2RegistrationDocumentsAttached"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#236_2-2-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_217_2.Decree236_2RegistrationDocuments",
+        "KR.Act_010513.Art_217_2.decree236_2RegistrationDocumentsAttached"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#236_2-2-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_217_2.Decree236_2RegistrationDocuments",
+        "KR.Act_010513.Art_217_2.decree236_2RegistrationDocumentsAttached"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#236_2-3",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_217_2.decree236_2EquitySecurityMattersStated"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#236_2-3-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_217_2.Decree236_2EquitySecurityStatementFacts",
+        "KR.Act_010513.Art_217_2.decree236_2EquitySecurityMattersStated"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#236_2-3-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_217_2.Decree236_2EquitySecurityStatementFacts",
+        "KR.Act_010513.Art_217_2.decree236_2EquitySecurityMattersStated"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#236_2-3-3",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_217_2.Decree236_2EquitySecurityStatementFacts",
+        "KR.Act_010513.Art_217_2.decree236_2RedemptionConditionStated",
+        "KR.Act_010513.Art_217_2.decree236_2EquitySecurityMattersStated"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#236_2-3-4",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_217_2.Decree236_2EquitySecurityStatementFacts",
+        "KR.Act_010513.Art_217_2.decree236_2DurationStated",
+        "KR.Act_010513.Art_217_2.decree236_2EquitySecurityMattersStated"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#236_2-3-5",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_217_2.Decree236_2EquitySecurityStatementFacts",
+        "KR.Act_010513.Art_217_2.decree236_2EquitySecurityMattersStated"
+      ],
+      "reason": ""
+    }
+  ],
+  "definitions": [
+    {
+      "lean_name": "KR.Act_010513.Art_217_2.EstablishmentTrigger",
+      "nodes": [
+        "KR:act:010513:20261209#217_2-1",
+        "KR:act:010513:20261209#217_2-3"
+      ],
+      "quote": "① 집합투자업자는 투자유한책임회사를 설립하는 경우 다음 각 호의 사항을 기재한 정관을 작성하여 사원 1인이 기명날인 또는 서명하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_217_2.appliesManagerEstablishingInvestmentLimitedLiabilityCompany",
+      "nodes": [
+        "KR:act:010513:20261209#217_2-1",
+        "KR:act:010513:20261209#217_2-3"
+      ],
+      "quote": "① 집합투자업자는 투자유한책임회사를 설립하는 경우 다음 각 호의 사항을 기재한 정관을 작성하여 사원 1인이 기명날인 또는 서명하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_217_2.Decree236_2ArticlesFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#236_2-1-1",
+        "KR:decree:010817:20261209#236_2-1-2",
+        "KR:decree:010817:20261209#236_2-1-3",
+        "KR:decree:010817:20261209#236_2-1-4",
+        "KR:decree:010817:20261209#236_2-1-5",
+        "KR:decree:010817:20261209#236_2-1-6",
+        "KR:decree:010817:20261209#236_2-1-7",
+        "KR:decree:010817:20261209#236_2-1-8",
+        "KR:decree:010817:20261209#236_2-1-9",
+        "KR:decree:010817:20261209#236_2-1-10",
+        "KR:decree:010817:20261209#236_2-1-11",
+        "KR:decree:010817:20261209#236_2-1-12"
+      ],
+      "quote": "1. 투자유한책임회사의 종류(법 제229조의 구분에 따른 종류를 말한다)"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_217_2.decree236_2RequiredMattersRecorded",
+      "nodes": [
+        "KR:decree:010817:20261209#236_2-1",
+        "KR:decree:010817:20261209#236_2-1-1",
+        "KR:decree:010817:20261209#236_2-1-2",
+        "KR:decree:010817:20261209#236_2-1-3",
+        "KR:decree:010817:20261209#236_2-1-4",
+        "KR:decree:010817:20261209#236_2-1-5",
+        "KR:decree:010817:20261209#236_2-1-6",
+        "KR:decree:010817:20261209#236_2-1-7",
+        "KR:decree:010817:20261209#236_2-1-8",
+        "KR:decree:010817:20261209#236_2-1-9",
+        "KR:decree:010817:20261209#236_2-1-10",
+        "KR:decree:010817:20261209#236_2-1-11",
+        "KR:decree:010817:20261209#236_2-1-12",
+        "KR:act:010513:20261209#217_2-1-8"
+      ],
+      "quote": "① 법 제217조의2제1항제8호에서 \"대통령령으로 정하는 사항\"이란 다음 각 호의 사항을 말한다. <개정 2020.3.10>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_217_2.ArticlesOfIncorporationMatters",
+      "nodes": [
+        "KR:act:010513:20261209#217_2-1-1",
+        "KR:act:010513:20261209#217_2-1-2",
+        "KR:act:010513:20261209#217_2-1-3",
+        "KR:act:010513:20261209#217_2-1-4",
+        "KR:act:010513:20261209#217_2-1-5",
+        "KR:act:010513:20261209#217_2-1-6",
+        "KR:act:010513:20261209#217_2-1-7",
+        "KR:act:010513:20261209#217_2-1"
+      ],
+      "quote": "1. 목적"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_217_2.articlesRequiredMattersRecorded",
+      "nodes": [
+        "KR:act:010513:20261209#217_2-1",
+        "KR:act:010513:20261209#217_2-1-1",
+        "KR:act:010513:20261209#217_2-1-2",
+        "KR:act:010513:20261209#217_2-1-3",
+        "KR:act:010513:20261209#217_2-1-4",
+        "KR:act:010513:20261209#217_2-1-5",
+        "KR:act:010513:20261209#217_2-1-6",
+        "KR:act:010513:20261209#217_2-1-7",
+        "KR:act:010513:20261209#217_2-1-8"
+      ],
+      "quote": "① 집합투자업자는 투자유한책임회사를 설립하는 경우 다음 각 호의 사항을 기재한 정관을 작성하여 사원 1인이 기명날인 또는 서명하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_217_2.Para1ArticlesFacts",
+      "nodes": [
+        "KR:act:010513:20261209#217_2-1"
+      ],
+      "quote": "① 집합투자업자는 투자유한책임회사를 설립하는 경우 다음 각 호의 사항을 기재한 정관을 작성하여 사원 1인이 기명날인 또는 서명하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_217_2.para1ArticlesPreparationSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#217_2-1",
+        "KR:act:010513:20261209#217_2-1-1",
+        "KR:act:010513:20261209#217_2-1-2",
+        "KR:act:010513:20261209#217_2-1-3",
+        "KR:act:010513:20261209#217_2-1-4",
+        "KR:act:010513:20261209#217_2-1-5",
+        "KR:act:010513:20261209#217_2-1-6",
+        "KR:act:010513:20261209#217_2-1-7",
+        "KR:act:010513:20261209#217_2-1-8"
+      ],
+      "quote": "① 집합투자업자는 투자유한책임회사를 설립하는 경우 다음 각 호의 사항을 기재한 정관을 작성하여 사원 1인이 기명날인 또는 서명하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_217_2.Para2ContributionFacts",
+      "nodes": [
+        "KR:act:010513:20261209#217_2-2"
+      ],
+      "quote": "② 투자유한책임회사의 사원은 정관을 작성한 후 설립등기를 할 때까지 출자금을 금전으로 납입하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_217_2.para2ContributionPaymentSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#217_2-2"
+      ],
+      "quote": "② 투자유한책임회사의 사원은 정관을 작성한 후 설립등기를 할 때까지 출자금을 금전으로 납입하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_217_2.withinTwoWeeks",
+      "nodes": [
+        "KR:act:010513:20261209#217_2-3"
+      ],
+      "quote": "③ 집합투자업자는 다음 각 호의 사항을 출자금액이 납입된 날부터 2주 이내에 대통령령으로 정하는 서류를 첨부하여 설립등기를 하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_217_2.Para3RegisteredMatters",
+      "nodes": [
+        "KR:act:010513:20261209#217_2-3-1",
+        "KR:act:010513:20261209#217_2-3-2"
+      ],
+      "quote": "2. 정관으로 투자유한책임회사의 존속기간 또는 해산사유를 정한 경우 그 내용"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_217_2.para3RegisteredMattersSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#217_2-3-1",
+        "KR:act:010513:20261209#217_2-3-2"
+      ],
+      "quote": "1. 제1항제1호부터 제4호까지의 사항"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_217_2.Decree236_2RegistrationDocuments",
+      "nodes": [
+        "KR:decree:010817:20261209#236_2-2-1",
+        "KR:decree:010817:20261209#236_2-2-2"
+      ],
+      "quote": "2. 출자금의 납부를 맡은 은행, 그 밖의 금융기관의 출자금의 납부ㆍ보관에 관한 증명서"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_217_2.decree236_2RegistrationDocumentsAttached",
+      "nodes": [
+        "KR:decree:010817:20261209#236_2-2",
+        "KR:decree:010817:20261209#236_2-2-1",
+        "KR:decree:010817:20261209#236_2-2-2"
+      ],
+      "quote": "② 법 제217조의2제3항 각 호 외의 부분에서 \"대통령령으로 정하는 서류\"란 다음 각 호의 서류를 말한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_217_2.Para3RegistrationFacts",
+      "nodes": [
+        "KR:act:010513:20261209#217_2-3"
+      ],
+      "quote": "③ 집합투자업자는 다음 각 호의 사항을 출자금액이 납입된 날부터 2주 이내에 대통령령으로 정하는 서류를 첨부하여 설립등기를 하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_217_2.para3EstablishmentRegistrationSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#217_2-3",
+        "KR:act:010513:20261209#217_2-3-1",
+        "KR:act:010513:20261209#217_2-3-2"
+      ],
+      "quote": "③ 집합투자업자는 다음 각 호의 사항을 출자금액이 납입된 날부터 2주 이내에 대통령령으로 정하는 서류를 첨부하여 설립등기를 하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_217_2.Para4ContributionObjectFacts",
+      "nodes": [
+        "KR:act:010513:20261209#217_2-4"
+      ],
+      "quote": "④ 투자유한책임회사 사원의 출자의 목적은 금전에 한한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_217_2.para4ContributionObjectSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#217_2-4"
+      ],
+      "quote": "④ 투자유한책임회사 사원의 출자의 목적은 금전에 한한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_217_2.Para5MemberJoiningFacts",
+      "nodes": [
+        "KR:act:010513:20261209#217_2-5"
+      ],
+      "quote": "⑤ 투자유한책임회사는 제182조에 따라 등록하기 전에는 제1항에 따른 사원 외의 자를 사원으로 가입시켜서는 아니 된다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_217_2.para5PreRegistrationMemberRestrictionSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#217_2-5"
+      ],
+      "quote": "⑤ 투자유한책임회사는 제182조에 따라 등록하기 전에는 제1항에 따른 사원 외의 자를 사원으로 가입시켜서는 아니 된다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_217_2.Decree236_2EquitySecurityStatementFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#236_2-3-1",
+        "KR:decree:010817:20261209#236_2-3-2",
+        "KR:decree:010817:20261209#236_2-3-3",
+        "KR:decree:010817:20261209#236_2-3-4",
+        "KR:decree:010817:20261209#236_2-3-5"
+      ],
+      "quote": "1. 기호 및 번호"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_217_2.decree236_2RedemptionConditionStated",
+      "nodes": [
+        "KR:decree:010817:20261209#236_2-3-3"
+      ],
+      "quote": "3. 지분증권의 환매조건(환매를 청구할 수 없는 지분증권인 경우에는 환매를 청구할 수 없다는 뜻)"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_217_2.decree236_2DurationStated",
+      "nodes": [
+        "KR:decree:010817:20261209#236_2-3-4"
+      ],
+      "quote": "4. 존속기간을 정하는 경우에는 그 기간"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_217_2.decree236_2EquitySecurityMattersStated",
+      "nodes": [
+        "KR:decree:010817:20261209#236_2-3",
+        "KR:decree:010817:20261209#236_2-3-1",
+        "KR:decree:010817:20261209#236_2-3-2",
+        "KR:decree:010817:20261209#236_2-3-3",
+        "KR:decree:010817:20261209#236_2-3-4",
+        "KR:decree:010817:20261209#236_2-3-5"
+      ],
+      "quote": "③ 법 제217조의3제2항제5호에서 \"대통령령으로 정하는 사항\"이란 다음 각 호의 사항을 말한다."
+    }
+  ],
+  "assumptions": [
+    {
+      "lean_name": "KR.Act_010513.Art_217_2.para2ContributionPaymentSatisfied",
+      "node": "KR:act:010513:20261209#217_2-2",
+      "what": "제2항 주체는 투자유한책임회사의 사원이고 납입 기한은 정관을 작성한 후 설립등기를 할 때까지(선후관계 포함)로 memberPaidContributionAfterArticlesPreparationAndByEstablishmentRegistration에 담아 원문 그대로 옮김."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_217_2.decree236_2EquitySecurityMattersStated",
+      "node": "KR:decree:010817:20261209#236_2-3",
+      "what": "시행령 제236조의2 전체를 Art_217_2에서 완결하기 위해 제3항(법 제217조의3제2항제5호 위임)도 함께 정의하고, Art_217_3은 그 계산 결과를 입력으로 받음(조문별 독립 빌드)."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_217_2.decree236_2RequiredMattersRecorded",
+      "node": "KR:decree:010817:20261209#236_2-1-12",
+      "what": "고시 사항의 구체 내용이 사본에 없어 기재 여부만 입력으로 받음."
+    }
+  ],
+  "numbers_not_from_text": [],
+  "review_queue": [],
+  "test_inputs": [],
+  "field_spans": [
+    {
+      "field": "EstablishmentTrigger.actorIsCollectiveInvestmentManager",
+      "node": "KR:act:010513:20261209#217_2-1",
+      "span": "집합투자업자"
+    },
+    {
+      "field": "EstablishmentTrigger.actorEstablishesInvestmentLimitedLiabilityCompany",
+      "node": "KR:act:010513:20261209#217_2-1",
+      "span": "투자유한책임회사를 설립하는 경우"
+    },
+    {
+      "field": "Decree236_2ArticlesFacts.investmentLimitedLiabilityCompanyKindUnderArt229ClassificationRecorded",
+      "node": "KR:decree:010817:20261209#236_2-1-1",
+      "span": "투자유한책임회사의 종류(법 제229조의 구분에 따른 종류를 말한다)"
+    },
+    {
+      "field": "Decree236_2ArticlesFacts.investmentTargetAssetsRecorded",
+      "node": "KR:decree:010817:20261209#236_2-1-2",
+      "span": "투자대상자산"
+    },
+    {
+      "field": "Decree236_2ArticlesFacts.mixedAssetCollectiveInvestmentSchemeUnderArt229Item4",
+      "node": "KR:decree:010817:20261209#236_2-1-2",
+      "span": "법 제229조제4호에 따른 혼합자산집합투자기구인 경우"
+    },
+    {
+      "field": "Decree236_2ArticlesFacts.principalInvestmentTargetAssetsSeparatelyRecorded",
+      "node": "KR:decree:010817:20261209#236_2-1-2",
+      "span": "주된 투자대상자산을 따로 적어야 한다"
+    },
+    {
+      "field": "Decree236_2ArticlesFacts.equitySecuritiesAdditionalIssuanceAndCancellationMattersRecorded",
+      "node": "KR:decree:010817:20261209#236_2-1-3",
+      "span": "지분증권의 추가발행과 소각에 관한 사항"
+    },
+    {
+      "field": "Decree236_2ArticlesFacts.durationOrDissolutionGroundsFixed",
+      "node": "KR:decree:010817:20261209#236_2-1-4",
+      "span": "존속기간이나 해산사유를 정한 경우"
+    },
+    {
+      "field": "Decree236_2ArticlesFacts.fixedDurationOrDissolutionGroundsContentRecorded",
+      "node": "KR:decree:010817:20261209#236_2-1-4",
+      "span": "그 내용"
+    },
+    {
+      "field": "Decree236_2ArticlesFacts.investmentLimitedLiabilityCompanyPropertyValuationAndBasePriceCalculationMattersRecorded",
+      "node": "KR:decree:010817:20261209#236_2-1-5",
+      "span": "투자유한책임회사재산의 평가와 기준가격의 계산에 관한 사항"
+    },
+    {
+      "field": "Decree236_2ArticlesFacts.distributionOfAssetsEtcOtherThanProfitMattersRecorded",
+      "node": "KR:decree:010817:20261209#236_2-1-6",
+      "span": "이익 외의 자산등의 분배에 관한 사항"
+    },
+    {
+      "field": "Decree236_2ArticlesFacts.outlineOfBusinessEntrustmentContractsToBeConcludedWithManagerTrusteeAndGeneralAdministrationCompanyIncludingRemunerationAndOtherFeesCalculationMethodPaymentMethodAndTimingRecorded",
+      "node": "KR:decree:010817:20261209#236_2-1-7",
+      "span": "집합투자업자ㆍ신탁업자 및 일반사무관리회사와 체결할 업무위탁계약의 개요(보수 및 그 밖의 수수료의 계산방법, 지급방법 및 지급시기에 관한 사항을 포함한다)"
+    },
+    {
+      "field": "Decree236_2ArticlesFacts.managerAndTrusteeChangeMattersIncludingChangeCausesChangeProceduresLossCompensationAndDamagesEtcRecorded",
+      "node": "KR:decree:010817:20261209#236_2-1-8",
+      "span": "집합투자업자 및 신탁업자의 변경에 관한 사항(변경사유, 변경절차, 손실보상, 손해배상 등에 관한 사항을 포함한다)"
+    },
+    {
+      "field": "Decree236_2ArticlesFacts.articlesOfIncorporationChangeMattersRecorded",
+      "node": "KR:decree:010817:20261209#236_2-1-9",
+      "span": "정관의 변경에 관한 사항"
+    },
+    {
+      "field": "Decree236_2ArticlesFacts.investmentLimitedLiabilityCompanyAccountingPeriodRecorded",
+      "node": "KR:decree:010817:20261209#236_2-1-10",
+      "span": "투자유한책임회사의 회계기간"
+    },
+    {
+      "field": "Decree236_2ArticlesFacts.articlesOfIncorporationPreparationDateRecorded",
+      "node": "KR:decree:010817:20261209#236_2-1-11",
+      "span": "정관 작성연월일"
+    },
+    {
+      "field": "Decree236_2ArticlesFacts.fscNotifiedMemberProtectionMattersRecorded",
+      "node": "KR:decree:010817:20261209#236_2-1-12",
+      "span": "그 밖에 사원을 보호하기 위하여 필요한 사항으로서 금융위원회가 정하여 고시하는 사항"
+    },
+    {
+      "field": "ArticlesOfIncorporationMatters.purposeRecorded",
+      "node": "KR:act:010513:20261209#217_2-1-1",
+      "span": "목적"
+    },
+    {
+      "field": "ArticlesOfIncorporationMatters.tradeNameRecorded",
+      "node": "KR:act:010513:20261209#217_2-1-2",
+      "span": "상호"
+    },
+    {
+      "field": "ArticlesOfIncorporationMatters.executiveOfficerUnderArt217_4Para1TradeNameAndBusinessRegistrationNumberRecorded",
+      "node": "KR:act:010513:20261209#217_2-1-3",
+      "span": "제217조의4제1항에 따른 업무집행자의 상호ㆍ사업자등록번호"
+    },
+    {
+      "field": "ArticlesOfIncorporationMatters.companyLocationRecorded",
+      "node": "KR:act:010513:20261209#217_2-1-4",
+      "span": "회사의 소재지"
+    },
+    {
+      "field": "ArticlesOfIncorporationMatters.investmentLimitedLiabilityCompanyPropertyOperationAndManagementMattersRecorded",
+      "node": "KR:act:010513:20261209#217_2-1-5",
+      "span": "투자유한책임회사재산의 운용 및 관리에 관한 사항"
+    },
+    {
+      "field": "ArticlesOfIncorporationMatters.profitDistributionAndRedemptionMattersRecorded",
+      "node": "KR:act:010513:20261209#217_2-1-6",
+      "span": "이익분배 및 환매에 관한 사항"
+    },
+    {
+      "field": "ArticlesOfIncorporationMatters.disclosureAndReportsMattersRecorded",
+      "node": "KR:act:010513:20261209#217_2-1-7",
+      "span": "공시 및 보고서에 관한 사항"
+    },
+    {
+      "field": "Para1ArticlesFacts.managerPreparedArticlesOfIncorporation",
+      "node": "KR:act:010513:20261209#217_2-1",
+      "span": "정관을 작성하여"
+    },
+    {
+      "field": "Para1ArticlesFacts.oneMemberAffixedNameAndSealToArticles",
+      "node": "KR:act:010513:20261209#217_2-1",
+      "span": "사원 1인이 기명날인"
+    },
+    {
+      "field": "Para1ArticlesFacts.oneMemberSignedArticles",
+      "node": "KR:act:010513:20261209#217_2-1",
+      "span": "서명하여야 한다"
+    },
+    {
+      "field": "Para2ContributionFacts.actorIsMemberOfInvestmentLimitedLiabilityCompany",
+      "node": "KR:act:010513:20261209#217_2-2",
+      "span": "투자유한책임회사의 사원"
+    },
+    {
+      "field": "Para2ContributionFacts.articlesOfIncorporationPrepared",
+      "node": "KR:act:010513:20261209#217_2-2",
+      "span": "정관을 작성한 후"
+    },
+    {
+      "field": "Para2ContributionFacts.memberPaidContributionAfterArticlesPreparationAndByEstablishmentRegistration",
+      "node": "KR:act:010513:20261209#217_2-2",
+      "span": "정관을 작성한 후 설립등기를 할 때까지 출자금을"
+    },
+    {
+      "field": "Para2ContributionFacts.contributionPaidInMoney",
+      "node": "KR:act:010513:20261209#217_2-2",
+      "span": "금전으로 납입하여야 한다"
+    },
+    {
+      "field": "Para3RegisteredMatters.para1Items1To4PurposeTradeNameExecutiveOfficerTradeNameAndBusinessRegistrationNumberAndCompanyLocationRegistered",
+      "node": "KR:act:010513:20261209#217_2-3-1",
+      "span": "제1항제1호부터 제4호까지의 사항"
+    },
+    {
+      "field": "Para3RegisteredMatters.durationOrDissolutionGroundsFixedInArticles",
+      "node": "KR:act:010513:20261209#217_2-3-2",
+      "span": "정관으로 투자유한책임회사의 존속기간 또는 해산사유를 정한 경우"
+    },
+    {
+      "field": "Para3RegisteredMatters.fixedDurationOrDissolutionGroundsContentRegistered",
+      "node": "KR:act:010513:20261209#217_2-3-2",
+      "span": "그 내용"
+    },
+    {
+      "field": "Decree236_2RegistrationDocuments.articlesOfIncorporationAttached",
+      "node": "KR:decree:010817:20261209#236_2-2-1",
+      "span": "정관"
+    },
+    {
+      "field": "Decree236_2RegistrationDocuments.certificateOfPaymentAndCustodyOfContributionFromBankOrFinancialInstitutionEntrustedWithPaymentAttached",
+      "node": "KR:decree:010817:20261209#236_2-2-2",
+      "span": "출자금의 납부를 맡은 은행, 그 밖의 금융기관의 출자금의 납부ㆍ보관에 관한 증명서"
+    },
+    {
+      "field": "Para3RegistrationFacts.establishmentRegistrationMade",
+      "node": "KR:act:010513:20261209#217_2-3",
+      "span": "설립등기를 하여야 한다"
+    },
+    {
+      "field": "Para3RegistrationFacts.registrationMadeWithinTwoWeeksFromDateContributionAmountPaid",
+      "node": "KR:act:010513:20261209#217_2-3",
+      "span": "출자금액이 납입된 날부터 2주 이내에"
+    },
+    {
+      "field": "Para4ContributionObjectFacts.contributionMadeByInvestmentLimitedLiabilityCompanyMember",
+      "node": "KR:act:010513:20261209#217_2-4",
+      "span": "투자유한책임회사 사원의 출자"
+    },
+    {
+      "field": "Para4ContributionObjectFacts.contributionObjectIsMoney",
+      "node": "KR:act:010513:20261209#217_2-4",
+      "span": "출자의 목적은 금전에 한한다"
+    },
+    {
+      "field": "Para5MemberJoiningFacts.actorIsInvestmentLimitedLiabilityCompany",
+      "node": "KR:act:010513:20261209#217_2-5",
+      "span": "투자유한책임회사"
+    },
+    {
+      "field": "Para5MemberJoiningFacts.beforeRegistrationUnderActArt182",
+      "node": "KR:act:010513:20261209#217_2-5",
+      "span": "제182조에 따라 등록하기 전"
+    },
+    {
+      "field": "Para5MemberJoiningFacts.personOtherThanMemberUnderPara1JoinedAsMember",
+      "node": "KR:act:010513:20261209#217_2-5",
+      "span": "제1항에 따른 사원 외의 자를 사원으로 가입시켜서는 아니 된다"
+    },
+    {
+      "field": "Decree236_2EquitySecurityStatementFacts.symbolAndNumberStated",
+      "node": "KR:decree:010817:20261209#236_2-3-1",
+      "span": "기호 및 번호"
+    },
+    {
+      "field": "Decree236_2EquitySecurityStatementFacts.timeOfDistributionOfProfitsEtcStated",
+      "node": "KR:decree:010817:20261209#236_2-3-2",
+      "span": "이익 등의 분배의 시기"
+    },
+    {
+      "field": "Decree236_2EquitySecurityStatementFacts.nonRedeemableEquitySecurity",
+      "node": "KR:decree:010817:20261209#236_2-3-3",
+      "span": "환매를 청구할 수 없는 지분증권인 경우"
+    },
+    {
+      "field": "Decree236_2EquitySecurityStatementFacts.redemptionConditionsOfEquitySecurityStated",
+      "node": "KR:decree:010817:20261209#236_2-3-3",
+      "span": "지분증권의 환매조건"
+    },
+    {
+      "field": "Decree236_2EquitySecurityStatementFacts.statementThatRedemptionCannotBeRequestedStated",
+      "node": "KR:decree:010817:20261209#236_2-3-3",
+      "span": "환매를 청구할 수 없다는 뜻"
+    },
+    {
+      "field": "Decree236_2EquitySecurityStatementFacts.durationOfExistenceFixed",
+      "node": "KR:decree:010817:20261209#236_2-3-4",
+      "span": "존속기간을 정하는 경우"
+    },
+    {
+      "field": "Decree236_2EquitySecurityStatementFacts.thatDurationOfExistenceStated",
+      "node": "KR:decree:010817:20261209#236_2-3-4",
+      "span": "그 기간"
+    },
+    {
+      "field": "Decree236_2EquitySecurityStatementFacts.nameOfInvestmentDealerOrInvestmentBrokerThatSoldThatEquitySecurityStated",
+      "node": "KR:decree:010817:20261209#236_2-3-5",
+      "span": "그 지분증권을 판매한 투자매매업자 또는 투자중개업자의 명칭"
+    }
+  ]
+}

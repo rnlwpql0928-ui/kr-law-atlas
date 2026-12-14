@@ -1,0 +1,73 @@
+field	node	span
+PromoterQualificationFacts.personNotConformingToArticle5OfActOnCorporateGovernanceOfFinancialCompanies	KR:act:010513:20261209#194-1	「금융회사의 지배구조에 관한 법률」 제5조에 적합하지 아니한 자
+PromoterQualificationFacts.becomesPromoterOfInvestmentCompany	KR:act:010513:20261209#194-1	투자회사의 발기인이 될
+DecreeArticlesMatters.statesTypeOfInvestmentCompanyUnderAct229Classification	KR:decree:010817:20261209#227-1-1	투자회사의 종류(법 제229조의 구분에 따른 종류를 말한다)
+DecreeArticlesMatters.statesInvestmentTargetAssets	KR:decree:010817:20261209#227-1-2	투자대상자산
+DecreeArticlesMatters.isMixedAssetCollectiveInvestmentVehicleUnderAct229Item4	KR:decree:010817:20261209#227-1-2	법 제229조제4호에 따른 혼합자산집합투자기구인 경우
+DecreeArticlesMatters.statesPrincipalInvestmentTargetAssetsSeparately	KR:decree:010817:20261209#227-1-2	주된 투자대상자산을 따로 기재
+DecreeArticlesMatters.statesMattersOnAdditionalIssuanceAndRetirementOfShares	KR:decree:010817:20261209#227-1-3	주식의 추가발행과 소각에 관한 사항
+DecreeArticlesMatters.fixedDurationOrDissolutionGrounds	KR:decree:010817:20261209#227-1-4	존속기간이나 해산사유를 정한 경우
+DecreeArticlesMatters.statesThoseDurationOrDissolutionGroundContents	KR:decree:010817:20261209#227-1-4	그 내용
+DecreeArticlesMatters.statesMattersOnValuationOfInvestmentCompanyPropertyAndCalculationOfBasePrice	KR:decree:010817:20261209#227-1-5	투자회사재산의 평가와 기준가격의 계산에 관한 사항
+DecreeArticlesMatters.statesMattersOnDistributionOfAssetsEtcOtherThanProfits	KR:decree:010817:20261209#227-1-6	이익 외의 자산등의 분배에 관한 사항
+DecreeArticlesMatters.statesOutlineOfBusinessEntrustmentContractsToBeConcludedWithCollectiveInvestmentBusinessEntityTrustBusinessEntityAndGeneralAdministrationCompany	KR:decree:010817:20261209#227-1-7	집합투자업자ㆍ신탁업자 및 일반사무관리회사와 체결할 업무위탁계약의 개요
+DecreeArticlesMatters.outlineIncludesMattersOnCalculationMethodPaymentMethodAndTimingOfRemunerationAndOtherFees	KR:decree:010817:20261209#227-1-7	보수, 그 밖의 수수료의 계산방법, 지급방법 및 시기에 관한 사항을 포함
+DecreeArticlesMatters.statesMattersOnChangeOfCollectiveInvestmentBusinessEntityAndTrustBusinessEntity	KR:decree:010817:20261209#227-1-8	집합투자업자와 신탁업자의 변경에 관한 사항
+DecreeArticlesMatters.changeMattersIncludeChangeGroundsChangeProceduresLossCompensationAndDamagesEtc	KR:decree:010817:20261209#227-1-8	변경사유, 변경절차, 손실보상, 손해배상 등에 관한 사항을 포함
+DecreeArticlesMatters.statesMattersOnAmendmentOfArticlesOfIncorporation	KR:decree:010817:20261209#227-1-9	정관의 변경에 관한 사항
+DecreeArticlesMatters.statesStandardsOnRemunerationOfSupervisoryDirectors	KR:decree:010817:20261209#227-1-10	감독이사의 보수에 관한 기준
+DecreeArticlesMatters.statesAccountingPeriodOfInvestmentCompany	KR:decree:010817:20261209#227-1-11	투자회사의 회계기간
+DecreeArticlesMatters.statesDateOfPreparationOfArticlesOfIncorporation	KR:decree:010817:20261209#227-1-12	정관 작성연월일
+DecreeArticlesMatters.statesOtherMattersPrescribedAndNotifiedByFsc	KR:decree:010817:20261209#227-1-13	그 밖에 주주를 보호하기 위하여 필요한 사항으로서 금융위원회가 정하여 고시하는 사항
+ActArticlesMatters.statesPurpose	KR:act:010513:20261209#194-2-1	목적
+ActArticlesMatters.statesTradeName	KR:act:010513:20261209#194-2-2	상호
+ActArticlesMatters.statesTotalNumberOfSharesToBeIssued	KR:act:010513:20261209#194-2-3	발행할 주식의 총수
+ActArticlesMatters.statesTotalNumberAndIssuePriceOfSharesIssuedAtIncorporation	KR:act:010513:20261209#194-2-4	설립시에 발행하는 주식의 총수 및 발행가액
+ActArticlesMatters.statesLocationOfCompany	KR:act:010513:20261209#194-2-5	회사의 소재지
+ActArticlesMatters.statesMattersOnOperationAndManagementOfInvestmentCompanyProperty	KR:act:010513:20261209#194-2-6	투자회사재산의 운용 및 관리에 관한 사항
+ActArticlesMatters.statesMinimumNetAssetAmountToBeMaintainedByThatInvestmentCompany	KR:act:010513:20261209#194-2-7	그 투자회사가 유지하여야 하는 순자산액(자산에서 부채를 뺀 금액을 말한다)의 최저액
+ActArticlesMatters.statesMattersOnProfitDistributionAndRedemption	KR:act:010513:20261209#194-2-8	이익분배 및 환매에 관한 사항
+ActArticlesMatters.statesMattersOnDisclosureAndReports	KR:act:010513:20261209#194-2-9	공시 및 보고서에 관한 사항
+ActArticlesMatters.statesMethodOfPublicNotice	KR:act:010513:20261209#194-2-10	공고방법
+ArticlesPreparationFacts.promoterEstablishesInvestmentCompany	KR:act:010513:20261209#194-2	발기인은 투자회사를 설립하는 경우
+ArticlesPreparationFacts.preparedArticlesOfIncorporation	KR:act:010513:20261209#194-2	다음 각 호의 사항을 기재한 정관을 작성
+ArticlesPreparationFacts.allPromotersAffixedNameAndSealOrSigned	KR:act:010513:20261209#194-2	발기인 전원이 기명날인 또는 서명
+IncorporationShareCountFacts.investmentCompanyDeterminesTotalNumberOfSharesIssuedAtIncorporation	KR:act:010513:20261209#194-4	투자회사가 설립시에 발행하는 주식의 총수
+IncorporationShareCountFacts.determinesItByMethodOfSettingUpperAndLowerLimits	KR:act:010513:20261209#194-4	그 상한과 하한을 두는 방법으로 정할
+ShareSubscriptionFacts.isPromoterOfInvestmentCompany	KR:act:010513:20261209#194-6	투자회사의 발기인
+ShareSubscriptionFacts.subscribedTotalNumberOfSharesIssuedAtIncorporationUnderCommercialActArticle293	KR:act:010513:20261209#194-6	투자회사의 설립시에 발행하는 주식의 총수를 인수(「상법」 제293조에 따른 인수를 말한다. 이하 이 장에서 같다)
+SubscriptionPaymentFacts.promoterSubscribedSharesUnderParagraph6	KR:act:010513:20261209#194-7	제6항에 따라 주식을 인수한 발기인
+SubscriptionPaymentFacts.paidSubscriptionPriceOfSharesInMoney	KR:act:010513:20261209#194-7	주식의 인수가액을 금전으로 납입
+SubscriptionPaymentFacts.paidWithoutDelay	KR:act:010513:20261209#194-7	지체 없이
+DirectorElectionFacts.isPromoter	KR:act:010513:20261209#194-8	발기인
+DirectorElectionFacts.paymentOfSubscriptionPriceOfSharesIssuedAtInvestmentCompanyIncorporationCompleted	KR:act:010513:20261209#194-8	투자회사 설립시에 발행하는 주식의 인수가액의 납입이 완료된 경우
+DirectorElectionFacts.electedDirectors	KR:act:010513:20261209#194-8	이사를 선임
+DirectorElectionFacts.electedWithoutDelay	KR:act:010513:20261209#194-8	지체 없이
+DirectorElectionFacts.electedByConsentOfMajorityOfVotingRights	KR:act:010513:20261209#194-8	의결권 과반수의 찬성으로
+DirectorInvestigationFacts.isDirectorElectedUnderParagraph8	KR:act:010513:20261209#194-8	선임된 이사
+DirectorInvestigationFacts.investigatedWhetherAnyViolationOfLawsOrArticlesOfInvestmentCompanyConcerningEstablishment	KR:act:010513:20261209#194-8	투자회사의 설립에 관하여 법령이나 투자회사의 정관을 위반한 사항이 있는지를 조사
+DirectorInvestigationFacts.reportedInvestigationResultToBoardOfDirectors	KR:act:010513:20261209#194-8	그 결과를 이사회에 보고
+ViolationReportFacts.isDirector	KR:act:010513:20261209#194-9	이사
+ViolationReportFacts.foundViolationOfLawsOrArticlesOfInvestmentCompanyAsParagraph8InvestigationResult	KR:act:010513:20261209#194-9	제8항에 따른 조사결과 법령 또는 투자회사의 정관을 위반한 사항을 발견한 경우
+ViolationReportFacts.reportedThatViolationToPromoters	KR:act:010513:20261209#194-9	이를 발기인에게 보고
+ViolationReportFacts.reportedWithoutDelay	KR:act:010513:20261209#194-9	지체 없이
+RegistrationMatters.registeredParagraph2Items1Through3AndItems5And7And10Matters	KR:act:010513:20261209#194-10-1	제2항제1호부터 제3호까지의 사항 및 같은 항 제5호ㆍ제7호ㆍ제10호의 사항
+RegistrationMatters.articlesFixedDurationOrDissolutionGroundsOfInvestmentCompany	KR:act:010513:20261209#194-10-2	정관으로 투자회사의 존속기간 또는 해산사유를 정한 경우
+RegistrationMatters.registeredThoseDurationOrDissolutionGroundContents	KR:act:010513:20261209#194-10-2	그 내용
+RegistrationMatters.registeredNameAndResidentRegistrationNumberOfDirectors	KR:act:010513:20261209#194-10-3	이사의 성명ㆍ주민등록번호
+RegistrationMatters.someDirectorIsCorporation	KR:act:010513:20261209#194-10-3	법인인 경우
+RegistrationMatters.registeredTradeNameAndBusinessRegistrationNumberForCorporateDirectors	KR:act:010513:20261209#194-10-3	법인인 경우에는 상호ㆍ사업자등록번호
+DecreeRegistrationDocuments.attachedArticlesOfIncorporation	KR:decree:010817:20261209#228-0-1	정관
+DecreeRegistrationDocuments.attachedDocumentProvingSubscriptionOfSharesUnderCommercialActArticle293	KR:decree:010817:20261209#228-0-2	주식의 인수(「상법」 제293조에 따른 인수를 말한다)를 증명하는 서면
+DecreeRegistrationDocuments.attachedInvestigationReportOfDirectors	KR:decree:010817:20261209#228-0-3	이사의 조사보고서
+DecreeRegistrationDocuments.attachedDocumentProvingDirectorsAcceptanceOfOffice	KR:decree:010817:20261209#228-0-4	이사의 취임 승낙을 증명하는 서면
+DecreeRegistrationDocuments.attachedDocumentProvingEntrustmentOfShareTransferRegistrationAffairs	KR:decree:010817:20261209#228-0-5	명의개서사무의 위탁을 증명하는 서면
+DecreeRegistrationDocuments.attachedCertificateOnPaymentAndCustodyOfShareMoneyByBankOrOtherFinancialInstitutionInChargeOfShareMoneyPayment	KR:decree:010817:20261209#228-0-6	주식대금의 납부를 맡은 은행, 그 밖의 금융기관의 주식대금의 납부ㆍ보관에 관한 증명서
+IncorporationRegistrationFacts.isPromoterOfInvestmentCompany	KR:act:010513:20261209#194-10	투자회사의 발기인
+IncorporationRegistrationFacts.reportUnderParagraph8Ended	KR:act:010513:20261209#194-10	제8항에 따른 보고를 종료한
+IncorporationRegistrationFacts.madeIncorporationRegistration	KR:act:010513:20261209#194-10	설립등기
+IncorporationRegistrationFacts.registeredWithinTwoWeeksFromParagraph8ReportEndDay	KR:act:010513:20261209#194-10	제8항에 따른 보고를 종료한 날부터 2주 이내
+ShipInvestmentFacts.isPromoterOfInvestmentCompany	KR:act:010513:20261209#194-11	투자회사의 발기인
+ShipInvestmentFacts.establishesInvestmentCompanyInvestingInvestmentCompanyPropertyInShips	KR:act:010513:20261209#194-11	투자회사재산을 선박에 투자하는 투자회사를 설립
+ShipInvestmentFacts.isInvestmentCompanyAfterEstablishment	KR:act:010513:20261209#194-11	투자회사는 설립 후에도
+ShipInvestmentFacts.amendsItsArticlesSoAsToFallUnderInvestmentCompanyInvestingInvestmentCompanyPropertyInShips	KR:act:010513:20261209#194-11	투자회사재산을 선박에 투자하는 투자회사에 해당하도록 그 투자회사의 정관을 변경

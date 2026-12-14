@@ -1,7 +1,7 @@
 field	node	span
-ResolutionClaimFacts.opposesBeneficiaryMeetingResolutionOnTrustContractChangeUnder188_2OrMergerUnder193_2	KR:act:010513:20261209#191-1-1	제188조제2항 각 호 외의 부분 후단에 따른 신탁계약의 변경 또는 제193조제2항에 따른 투자신탁의 합병에 대한 수익자총회의 결의에 반대
+ResolutionClaimFacts.opposesBeneficiaryMeetingResolutionOnTrustContractChangeUnder188_2ChapeauLatterSentenceOrMergerUnder193_2	KR:act:010513:20261209#191-1-1	제188조제2항 각 호 외의 부분 후단에 따른 신탁계약의 변경 또는 제193조제2항에 따른 투자신탁의 합병에 대한 수익자총회의 결의에 반대
 ResolutionClaimFacts.gaveWrittenNoticeOfOppositionToRelevantManagerBeforeBeneficiaryMeeting	KR:act:010513:20261209#191-1-1	수익자총회 전에 해당 집합투자업자에게 서면으로 그 결의에 반대하는 의사를 통지한 경우
-ResolutionClaimFacts.claimsPurchaseWithinTwentyDaysOfBeneficiaryMeetingResolution	KR:act:010513:20261209#191-1-1	그 수익자총회의 결의일부터 20일 이내에 수익증권의 매수를 청구하는 경우
+ResolutionClaimFacts.claimsPurchaseOfBeneficiaryCertificatesWithinTwentyDaysOfBeneficiaryMeetingResolution	KR:act:010513:20261209#191-1-1	그 수익자총회의 결의일부터 20일 이내에 수익증권의 매수를 청구하는 경우
 SpecialMergerOppositionFacts.opposesMergerUnder193_2Proviso	KR:act:010513:20261209#191-1-2	제193조제2항 각 호 외의 부분 단서에 따른 투자신탁의 합병에 반대하는 수익자
 SpecialMergerOppositionFacts.gaveWrittenMergerOppositionNoticeToThatManager	KR:decree:010817:20261209#222-1	그 집합투자업자에게 서면으로 합병에 반대하는 의사를 통지하는 것
 SpecialMergerOppositionFacts.noticeWithinTwentyDaysOfManagerNoticeUnder225_2_2	KR:decree:010817:20261209#222-1	집합투자업자가 제225조의2제2항에 따른 통지를 한 날부터 20일 이내에

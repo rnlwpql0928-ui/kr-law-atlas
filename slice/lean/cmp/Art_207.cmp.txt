@@ -1,0 +1,12 @@
+CMP appliesManagerEstablishingInvestmentLlc inputs=4 diff=0 exhaustive=true
+CMP decree234RequiredMattersRecorded inputs=32768 diff=0 exhaustive=true
+CMP articlesRequiredMattersRecorded inputs=508 diff=0 exhaustive=false
+CMP para1ArticlesPreparationSatisfied inputs=758 diff=0 exhaustive=false
+CMP para2ContributionPaymentSatisfied inputs=16 diff=0 exhaustive=true
+CMP withinTwoWeeks inputs=4 diff=0 exhaustive=false
+CMP para3RegisteredMattersSatisfied inputs=8 diff=0 exhaustive=true
+CMP decree234RegistrationDocumentsAttached inputs=4 diff=0 exhaustive=true
+CMP para3EstablishmentRegistrationSatisfied inputs=512 diff=0 exhaustive=true
+CMP para4ContributionObjectSatisfied inputs=4 diff=0 exhaustive=true
+CMP para5PreRegistrationMemberRestrictionSatisfied inputs=8 diff=0 exhaustive=true
+CMP_TOTAL functions=11 compared=11 skipped=0 with_diff=0

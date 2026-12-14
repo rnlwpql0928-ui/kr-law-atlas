@@ -1,0 +1,227 @@
+{
+  "schema": 2,
+  "lean_file": "LawSlice/KR/Act_010513/Art_217_3.lean",
+  "namespace": "KR.Act_010513.Art_217_3",
+  "sources": [
+    {
+      "law_id": "010513",
+      "mst": "289411",
+      "ef_yd": "20261209",
+      "article": "217_3",
+      "block_sha256": "9d49eae44e616cf0e6f8fbded1b28e3fd373961697e9f5aedbb14619225751c3"
+    }
+  ],
+  "slots": [
+    {
+      "node": "KR:act:010513:20261209#217_3-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_217_3.MemberRightsFacts",
+        "KR.Act_010513.Art_217_3.memberEqualRightsSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#217_3-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_217_3.EquitySecurityStatementFacts",
+        "KR.Act_010513.Art_217_3.equitySecurityStatementAndSignatureSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#217_3-2-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_217_3.EquitySecurityStatementFacts",
+        "KR.Act_010513.Art_217_3.equitySecurityStatementAndSignatureSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#217_3-2-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_217_3.EquitySecurityStatementFacts",
+        "KR.Act_010513.Art_217_3.equitySecurityStatementAndSignatureSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#217_3-2-3",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_217_3.EquitySecurityStatementFacts",
+        "KR.Act_010513.Art_217_3.equitySecurityStatementAndSignatureSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#217_3-2-4",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_217_3.EquitySecurityStatementFacts",
+        "KR.Act_010513.Art_217_3.memberNameItemStated",
+        "KR.Act_010513.Art_217_3.equitySecurityStatementAndSignatureSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#217_3-2-5",
+      "status": "computed_input",
+      "lean": [
+        "KR.Act_010513.Art_217_3.EquitySecurityStatementFacts",
+        "KR.Act_010513.Art_217_3.equitySecurityStatementAndSignatureSatisfied"
+      ],
+      "reason": "위임 대상인 시행령 제236조의2제3항은 Art_217_2.decree236_2EquitySecurityMattersStated에서 계산하며 여기서는 계산 결과를 입력 칸으로 받음(조문별 독립 빌드)."
+    },
+    {
+      "node": "KR:act:010513:20261209#217_3-3",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_217_3.IncorporatedArticle196Facts",
+        "KR.Act_010513.Art_217_3.incorporatedArticle196Satisfied"
+      ],
+      "reason": "준용되는 제196조(제2항 제외)의 충족 여부를 용어를 바꿔 읽은 뒤 입력으로 받음. 제196조의 Lean 파일은 불러오지 않음."
+    }
+  ],
+  "definitions": [
+    {
+      "lean_name": "KR.Act_010513.Art_217_3.MemberRightsFacts",
+      "nodes": [
+        "KR:act:010513:20261209#217_3-1"
+      ],
+      "quote": "① 투자유한책임회사의 사원은 출자금액의 반환 및 이익의 분배 등에 관하여 지분증권의 수에 따라 균등한 권리를 가진다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_217_3.memberEqualRightsSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#217_3-1"
+      ],
+      "quote": "① 투자유한책임회사의 사원은 출자금액의 반환 및 이익의 분배 등에 관하여 지분증권의 수에 따라 균등한 권리를 가진다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_217_3.EquitySecurityStatementFacts",
+      "nodes": [
+        "KR:act:010513:20261209#217_3-2",
+        "KR:act:010513:20261209#217_3-2-1",
+        "KR:act:010513:20261209#217_3-2-2",
+        "KR:act:010513:20261209#217_3-2-3",
+        "KR:act:010513:20261209#217_3-2-4",
+        "KR:act:010513:20261209#217_3-2-5"
+      ],
+      "quote": "② 투자유한책임회사의 지분증권에는 다음 각 호의 사항을 기재하고, 제217조의4제1항에 따른 업무집행자가 기명날인 또는 서명하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_217_3.memberNameItemStated",
+      "nodes": [
+        "KR:act:010513:20261209#217_3-2-4"
+      ],
+      "quote": "4. 사원의 성명(법인인 경우에는 상호)"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_217_3.equitySecurityStatementAndSignatureSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#217_3-2",
+        "KR:act:010513:20261209#217_3-2-1",
+        "KR:act:010513:20261209#217_3-2-2",
+        "KR:act:010513:20261209#217_3-2-3",
+        "KR:act:010513:20261209#217_3-2-4",
+        "KR:act:010513:20261209#217_3-2-5"
+      ],
+      "quote": "② 투자유한책임회사의 지분증권에는 다음 각 호의 사항을 기재하고, 제217조의4제1항에 따른 업무집행자가 기명날인 또는 서명하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_217_3.IncorporatedArticle196Facts",
+      "nodes": [
+        "KR:act:010513:20261209#217_3-3"
+      ],
+      "quote": "③ 제196조(제2항은 제외한다)는 투자유한책임회사의 지분증권에 관하여 준용한다. 이 경우 \"투자회사\"는 각각 \"투자유한책임회사\"로, \"주식\"은 각각 \"지분증권\"으로, \"신주\"는 각각 \"새 지분증권\"으로, \"이사회\"는 각각 \"업무집행자\"로, \"주주\"는 각각 \"사원\"으로, \"주금\"은 각각 \"지분증권 대금\"으로 본다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_217_3.incorporatedArticle196Satisfied",
+      "nodes": [
+        "KR:act:010513:20261209#217_3-3"
+      ],
+      "quote": "③ 제196조(제2항은 제외한다)는 투자유한책임회사의 지분증권에 관하여 준용한다. 이 경우 \"투자회사\"는 각각 \"투자유한책임회사\"로, \"주식\"은 각각 \"지분증권\"으로, \"신주\"는 각각 \"새 지분증권\"으로, \"이사회\"는 각각 \"업무집행자\"로, \"주주\"는 각각 \"사원\"으로, \"주금\"은 각각 \"지분증권 대금\"으로 본다."
+    }
+  ],
+  "assumptions": [
+    {
+      "lean_name": "KR.Act_010513.Art_217_3.equitySecurityStatementAndSignatureSatisfied",
+      "node": "KR:act:010513:20261209#217_3-2-5",
+      "what": "시행령 제236조의2제3항 기재 충족 여부는 Art_217_2.decree236_2EquitySecurityMattersStated 계산 결과를 decree236_2Para3MattersForMemberProtectionStated로 입력받음."
+    }
+  ],
+  "numbers_not_from_text": [],
+  "review_queue": [],
+  "test_inputs": [],
+  "field_spans": [
+    {
+      "field": "MemberRightsFacts.memberOfInvestmentLimitedLiabilityCompany",
+      "node": "KR:act:010513:20261209#217_3-1",
+      "span": "투자유한책임회사의 사원"
+    },
+    {
+      "field": "MemberRightsFacts.rightsEqualAccordingToNumberOfEquitySecuritiesForReturnOfContributionAmountAndProfitDistributionEtc",
+      "node": "KR:act:010513:20261209#217_3-1",
+      "span": "출자금액의 반환 및 이익의 분배 등에 관하여 지분증권의 수에 따라 균등한 권리를 가진다"
+    },
+    {
+      "field": "EquitySecurityStatementFacts.equitySecurityOfInvestmentLimitedLiabilityCompany",
+      "node": "KR:act:010513:20261209#217_3-2",
+      "span": "투자유한책임회사의 지분증권"
+    },
+    {
+      "field": "EquitySecurityStatementFacts.tradeNameOfCompanyStated",
+      "node": "KR:act:010513:20261209#217_3-2-1",
+      "span": "회사의 상호"
+    },
+    {
+      "field": "EquitySecurityStatementFacts.dateOfEstablishmentOfCompanyStated",
+      "node": "KR:act:010513:20261209#217_3-2-2",
+      "span": "회사의 성립연월일"
+    },
+    {
+      "field": "EquitySecurityStatementFacts.issueDateOfEquitySecurityStated",
+      "node": "KR:act:010513:20261209#217_3-2-3",
+      "span": "지분증권의 발행일"
+    },
+    {
+      "field": "EquitySecurityStatementFacts.memberIsCorporation",
+      "node": "KR:act:010513:20261209#217_3-2-4",
+      "span": "법인인 경우"
+    },
+    {
+      "field": "EquitySecurityStatementFacts.nameOfInvestmentLimitedLiabilityCompanyMemberStated",
+      "node": "KR:act:010513:20261209#217_3-2-4",
+      "span": "사원의 성명"
+    },
+    {
+      "field": "EquitySecurityStatementFacts.tradeNameOfCorporateInvestmentLimitedLiabilityCompanyMemberStated",
+      "node": "KR:act:010513:20261209#217_3-2-4",
+      "span": "법인인 경우에는 상호"
+    },
+    {
+      "field": "EquitySecurityStatementFacts.decree236_2Para3MattersForMemberProtectionStated",
+      "node": "KR:act:010513:20261209#217_3-2-5",
+      "span": "그 밖에 투자유한책임회사 사원의 보호에 필요한 사항으로서 대통령령으로 정하는 사항"
+    },
+    {
+      "field": "EquitySecurityStatementFacts.executiveOfficerUnderArt217_4Para1AffixedNameAndSealOrSigned",
+      "node": "KR:act:010513:20261209#217_3-2",
+      "span": "제217조의4제1항에 따른 업무집행자가 기명날인 또는 서명하여야 한다"
+    },
+    {
+      "field": "IncorporatedArticle196Facts.equitySecurityOfInvestmentLimitedLiabilityCompany",
+      "node": "KR:act:010513:20261209#217_3-3",
+      "span": "투자유한책임회사의 지분증권"
+    },
+    {
+      "field": "IncorporatedArticle196Facts.article196ExceptPara2SatisfiedForEquitySecuritiesOfInvestmentLimitedLiabilityCompanyWithSubstitutedTerms",
+      "node": "KR:act:010513:20261209#217_3-3",
+      "span": "제196조(제2항은 제외한다)는 투자유한책임회사의 지분증권에 관하여 준용한다"
+    }
+  ]
+}

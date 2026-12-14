@@ -1,0 +1,1287 @@
+{
+  "schema": 2,
+  "lean_file": "LawSlice/KR/Act_010513/Art_202.lean",
+  "namespace": "KR.Act_010513.Art_202",
+  "sources": [
+    {
+      "law_id": "010513",
+      "mst": "289411",
+      "ef_yd": "20261209",
+      "article": "202",
+      "block_sha256": "96a4cd119331022b4657cc0a6f720272740850fb064209a6692387efc9a9814f"
+    },
+    {
+      "law_id": "010817",
+      "mst": "292487",
+      "ef_yd": "20261209",
+      "article": "231_2",
+      "block_sha256": "4f7f75ffca8e9fe753ba734545e14c3fb092d31b0c05c3d7d291261cb94ee538"
+    },
+    {
+      "law_id": "010817",
+      "mst": "292487",
+      "ef_yd": "20261209",
+      "article": "232",
+      "block_sha256": "22b162ac75b4eefb4454db56216853fab77eb0245b126cc21a1fa8f3b83ffd79"
+    }
+  ],
+  "slots": [
+    {
+      "node": "KR:act:010513:20261209#202-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_202.DissolutionGroundFacts",
+        "KR.Act_010513.Art_202.dissolutionGround",
+        "KR.Act_010513.Art_202.withinThirtyDaysFromDissolutionDate",
+        "KR.Act_010513.Art_202.DissolutionReportFacts",
+        "KR.Act_010513.Art_202.liquidatorDissolutionReportSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#202-1-1",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_202.DissolutionGroundFacts",
+        "KR.Act_010513.Art_202.dissolutionGround"
+      ],
+      "reason": "존속기간 만료와 그 밖의 해산사유 발생은 정관과 사실에 달려 입력으로 받음."
+    },
+    {
+      "node": "KR:act:010513:20261209#202-1-2",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_202.DissolutionGroundFacts",
+        "KR.Act_010513.Art_202.dissolutionGround"
+      ],
+      "reason": "주주총회의 해산 결의 여부를 입력으로 받음."
+    },
+    {
+      "node": "KR:act:010513:20261209#202-1-3",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_202.DissolutionGroundFacts",
+        "KR.Act_010513.Art_202.dissolutionGround"
+      ],
+      "reason": "피흡수합병 여부를 입력으로 받음."
+    },
+    {
+      "node": "KR:act:010513:20261209#202-1-4",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_202.DissolutionGroundFacts",
+        "KR.Act_010513.Art_202.dissolutionGround"
+      ],
+      "reason": "파산 여부를 입력으로 받음."
+    },
+    {
+      "node": "KR:act:010513:20261209#202-1-5",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_202.DissolutionGroundFacts",
+        "KR.Act_010513.Art_202.dissolutionGround"
+      ],
+      "reason": "법원의 명령 또는 판결 여부를 입력으로 받음."
+    },
+    {
+      "node": "KR:act:010513:20261209#202-1-6",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_202.DissolutionGroundFacts",
+        "KR.Act_010513.Art_202.dissolutionGround"
+      ],
+      "reason": "투자회사 등록 취소 여부를 입력으로 받음."
+    },
+    {
+      "node": "KR:act:010513:20261209#202-1-7",
+      "status": "open_predicate",
+      "lean": [
+        "KR.Act_010513.Art_202.shareholderTotalExcludingShareholdersThatAreCorporateDirectorsIsOne",
+        "KR.Act_010513.Art_202.DissolutionGroundFacts",
+        "KR.Act_010513.Art_202.soleShareholderDissolutionGround"
+      ],
+      "reason": "단서의 「건전한 거래질서를 해할 우려가 없는 경우」는 원문이 기준을 정하지 않아 열린 입력으로 받고, 시행령 제231조의2 해당 여부(decree231_2SoleShareholderExceptionCase)와 함께 걸어 제외함."
+    },
+    {
+      "node": "KR:act:010513:20261209#202-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_202.LiquidatorRegistrationFacts",
+        "KR.Act_010513.Art_202.withinTwoWeeks",
+        "KR.Act_010513.Art_202.liquidatorRegistrationRequired",
+        "KR.Act_010513.Art_202.liquidatorRegistrationSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#202-2-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_202.liquidatorRegistrationItemsRegistered"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#202-2-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_202.liquidatorRegistrationItemsRegistered"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#202-3",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_202.LiquidationSupervisorRegistrationFacts",
+        "KR.Act_010513.Art_202.withinTwoWeeks",
+        "KR.Act_010513.Art_202.liquidationSupervisorRegistrationRequired",
+        "KR.Act_010513.Art_202.liquidationSupervisorRegistrationSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#202-4",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_202.LiquidationCommitteeFacts",
+        "KR.Act_010513.Art_202.liquidationCommitteeRequired",
+        "KR.Act_010513.Art_202.liquidationCommitteeSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#202-5",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_202.DefaultLiquidatorFacts",
+        "KR.Act_010513.Art_202.corporateDirectorAndSupervisoryDirectorBecomeLiquidatorAndLiquidationSupervisor"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#202-6",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_202.FscAppointmentOnClaimFacts",
+        "KR.Act_010513.Art_202.fscAppointmentOnClaimCase",
+        "KR.Act_010513.Art_202.fscAppointmentOnInterestedPartyClaimSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#202-6-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_202.fscAppointmentOnClaimCase"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#202-6-2",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_202.FscAppointmentOnClaimFacts"
+      ],
+      "reason": "청산인 또는 청산감독인이 없는지를 입력으로 받음."
+    },
+    {
+      "node": "KR:act:010513:20261209#202-6-3",
+      "status": "unlinked",
+      "lean": [],
+      "reason": "「상법」 제193조제1항 원문이 사본에 없어 그 청산 요건을 옮기지 않음. 머리 함수 fscAppointmentOnClaimCase에는 해당 여부만 입력 칸으로 둠."
+    },
+    {
+      "node": "KR:act:010513:20261209#202-7",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_202.FscExOfficioAppointmentFacts",
+        "KR.Act_010513.Art_202.fscExOfficioAppointmentSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#202-8",
+      "status": "open_predicate",
+      "lean": [
+        "KR.Act_010513.Art_202.DismissalFacts",
+        "KR.Act_010513.Art_202.fscDismissalPermitted",
+        "KR.Act_010513.Art_202.fscExOfficioNewAppointmentPermitted"
+      ],
+      "reason": "「현저하게 부적합」과 「중대한 법령 위반사항」은 원문이 기준을 정하지 않아 열린 입력으로 받음."
+    },
+    {
+      "node": "KR:act:010513:20261209#202-9",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_202.FscRegistrationCommissionFacts",
+        "KR.Act_010513.Art_202.fscRegistrationCommissionCase",
+        "KR.Act_010513.Art_202.fscRegistrationCommissionSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#202-9-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_202.fscRegistrationCommissionCase"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#202-9-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_202.DismissalFacts",
+        "KR.Act_010513.Art_202.fscRegistrationCommissionCase"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#231_2-0",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_202.decree231_2SoleShareholderExceptionCase"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#231_2-0-1",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_202.Decree231_2Facts"
+      ],
+      "reason": "법 제6조제6항 각 호 원문이 이 묶음에 없어 해당 여부를 입력으로 받음."
+    },
+    {
+      "node": "KR:decree:010817:20261209#231_2-0-1_2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_202.Decree231_2Facts",
+        "KR.Act_010513.Art_202.decree231_2Item1_2Case"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#231_2-0-1_2-1",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_202.Decree231_2Facts",
+        "KR.Act_010513.Art_202.decree231_2Item1_2Person"
+      ],
+      "reason": "「사립학교법」 원문이 사본에 없어 학교법인 해당 여부를 입력으로 받음."
+    },
+    {
+      "node": "KR:decree:010817:20261209#231_2-0-1_2-2",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_202.Decree231_2Facts",
+        "KR.Act_010513.Art_202.decree231_2Item1_2Person"
+      ],
+      "reason": "「공익법인 설립ㆍ운영에 관한 법률」 원문이 사본에 없어 공익법인 해당 여부를 입력으로 받음."
+    },
+    {
+      "node": "KR:decree:010817:20261209#231_2-0-1_2-3",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_202.Decree231_2Facts",
+        "KR.Act_010513.Art_202.decree231_2Item1_2Person"
+      ],
+      "reason": "「근로복지기본법」 원문이 사본에 없어 사내근로복지기금법인 해당 여부를 입력으로 받음."
+    },
+    {
+      "node": "KR:decree:010817:20261209#231_2-0-1_2-4",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_202.Decree231_2Facts",
+        "KR.Act_010513.Art_202.decree231_2Item1_2Person"
+      ],
+      "reason": "시행령 제10조제3항제13호 원문이 이 묶음에 없어 해당 여부를 입력으로 받음."
+    },
+    {
+      "node": "KR:decree:010817:20261209#231_2-0-1_2-5",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_202.Decree231_2Facts",
+        "KR.Act_010513.Art_202.decree231_2Item1_2Person"
+      ],
+      "reason": "금융위원회 고시가 사본에 없어 고시하는 자 해당 여부를 입력으로 받음."
+    },
+    {
+      "node": "KR:decree:010817:20261209#231_2-0-1_3",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_202.Decree231_2Facts"
+      ],
+      "reason": "주주가 제1호의2에 따른 투자회사인지를 입력으로 받음."
+    },
+    {
+      "node": "KR:decree:010817:20261209#231_2-0-1_4",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_202.Decree231_2Facts"
+      ],
+      "reason": "시행령 제224조의2제1호의2 원문이 이 묶음에 없어 해당 여부를 입력으로 받음."
+    },
+    {
+      "node": "KR:decree:010817:20261209#231_2-0-2",
+      "status": "deleted",
+      "lean": [],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#231_2-0-3",
+      "status": "computed_input",
+      "lean": [
+        "KR.Act_010513.Art_202.Decree231_2Facts"
+      ],
+      "reason": "최초 설립일부터 1개월 경과 여부는 달력 기간 계산 결과를 입력으로 받음."
+    },
+    {
+      "node": "KR:decree:010817:20261209#231_2-0-4",
+      "status": "computed_input",
+      "lean": [
+        "KR.Act_010513.Art_202.Decree231_2Facts"
+      ],
+      "reason": "주주 총수가 1인이 된 날부터 1개월 경과 여부는 달력 기간 계산 결과를 입력으로 받음."
+    },
+    {
+      "node": "KR:decree:010817:20261209#232-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_202.Decree232LiquidatorDocumentFacts",
+        "KR.Act_010513.Art_202.decree232LiquidatorRegistrationDocumentsAttached"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#232-1-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_202.decree232LiquidatorRegistrationDocumentsAttached"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#232-1-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_202.decree232LiquidatorRegistrationDocumentsAttached"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#232-1-3",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_202.decree232LiquidatorRegistrationDocumentsAttached"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#232-1-4",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_202.decree232LiquidatorRegistrationDocumentsAttached"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#232-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_202.Decree232LiquidationSupervisorDocumentFacts",
+        "KR.Act_010513.Art_202.decree232LiquidationSupervisorRegistrationDocumentsAttached"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#232-2-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_202.decree232LiquidationSupervisorRegistrationDocumentsAttached"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#232-2-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_202.decree232LiquidationSupervisorRegistrationDocumentsAttached"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#232-2-3",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_202.decree232LiquidationSupervisorRegistrationDocumentsAttached"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#232-2-4",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_202.decree232LiquidationSupervisorRegistrationDocumentsAttached"
+      ],
+      "reason": ""
+    }
+  ],
+  "definitions": [
+    {
+      "lean_name": "KR.Act_010513.Art_202.Decree231_2Facts",
+      "nodes": [
+        "KR:decree:010817:20261209#231_2-0",
+        "KR:decree:010817:20261209#231_2-0-1",
+        "KR:decree:010817:20261209#231_2-0-1_2",
+        "KR:decree:010817:20261209#231_2-0-1_3",
+        "KR:decree:010817:20261209#231_2-0-1_4",
+        "KR:decree:010817:20261209#231_2-0-3",
+        "KR:decree:010817:20261209#231_2-0-4",
+        "KR:decree:010817:20261209#231_2-0-1_2-1",
+        "KR:decree:010817:20261209#231_2-0-1_2-2",
+        "KR:decree:010817:20261209#231_2-0-1_2-3",
+        "KR:decree:010817:20261209#231_2-0-1_2-4",
+        "KR:decree:010817:20261209#231_2-0-1_2-5"
+      ],
+      "quote": "법 제202조제1항제7호 단서에서 \"대통령령으로 정하는 경우\"란 다음 각 호의 어느 하나에 해당하는 경우를 말한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_202.decree231_2Item1_2Person",
+      "nodes": [
+        "KR:decree:010817:20261209#231_2-0-1_2",
+        "KR:decree:010817:20261209#231_2-0-1_2-1",
+        "KR:decree:010817:20261209#231_2-0-1_2-2",
+        "KR:decree:010817:20261209#231_2-0-1_2-3",
+        "KR:decree:010817:20261209#231_2-0-1_2-4",
+        "KR:decree:010817:20261209#231_2-0-1_2-5"
+      ],
+      "quote": "주주가 다음 각 목의 어느 하나에 해당하는 자로서"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_202.decree231_2Item1_2Case",
+      "nodes": [
+        "KR:decree:010817:20261209#231_2-0-1_2"
+      ],
+      "quote": "1의2. 주주가 다음 각 목의 어느 하나에 해당하는 자로서 자금의 효율적이고 투명한 운용을 위하여 투자구조, 관리주체 등에 관하여 금융위원회가 정하여 고시하는 기준에 따라 설립된 투자회사에 투자하는 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_202.decree231_2SoleShareholderExceptionCase",
+      "nodes": [
+        "KR:decree:010817:20261209#231_2-0",
+        "KR:decree:010817:20261209#231_2-0-1",
+        "KR:decree:010817:20261209#231_2-0-1_2",
+        "KR:decree:010817:20261209#231_2-0-1_3",
+        "KR:decree:010817:20261209#231_2-0-1_4",
+        "KR:decree:010817:20261209#231_2-0-3",
+        "KR:decree:010817:20261209#231_2-0-4"
+      ],
+      "quote": "법 제202조제1항제7호 단서에서 \"대통령령으로 정하는 경우\"란 다음 각 호의 어느 하나에 해당하는 경우를 말한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_202.DissolutionGroundFacts",
+      "nodes": [
+        "KR:act:010513:20261209#202-1",
+        "KR:act:010513:20261209#202-1-1",
+        "KR:act:010513:20261209#202-1-2",
+        "KR:act:010513:20261209#202-1-3",
+        "KR:act:010513:20261209#202-1-4",
+        "KR:act:010513:20261209#202-1-5",
+        "KR:act:010513:20261209#202-1-6",
+        "KR:act:010513:20261209#202-1-7"
+      ],
+      "quote": "① 투자회사는 다음 각 호의 어느 하나에 해당하는 사유로 해산한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_202.shareholderTotalExcludingShareholdersThatAreCorporateDirectorsIsOne",
+      "nodes": [
+        "KR:act:010513:20261209#202-1-7"
+      ],
+      "quote": "7. 주주(법인이사인 주주는 제외한다)의 총수가 1인이 되는 경우. 다만, 건전한 거래질서를 해할 우려가 없는 경우로서 대통령령으로 정하는 경우는 제외한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_202.soleShareholderDissolutionGround",
+      "nodes": [
+        "KR:act:010513:20261209#202-1-7",
+        "KR:decree:010817:20261209#231_2-0"
+      ],
+      "quote": "7. 주주(법인이사인 주주는 제외한다)의 총수가 1인이 되는 경우. 다만, 건전한 거래질서를 해할 우려가 없는 경우로서 대통령령으로 정하는 경우는 제외한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_202.dissolutionGround",
+      "nodes": [
+        "KR:act:010513:20261209#202-1",
+        "KR:act:010513:20261209#202-1-1",
+        "KR:act:010513:20261209#202-1-2",
+        "KR:act:010513:20261209#202-1-3",
+        "KR:act:010513:20261209#202-1-4",
+        "KR:act:010513:20261209#202-1-5",
+        "KR:act:010513:20261209#202-1-6",
+        "KR:act:010513:20261209#202-1-7"
+      ],
+      "quote": "① 투자회사는 다음 각 호의 어느 하나에 해당하는 사유로 해산한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_202.withinThirtyDaysFromDissolutionDate",
+      "nodes": [
+        "KR:act:010513:20261209#202-1"
+      ],
+      "quote": "① 투자회사는 다음 각 호의 어느 하나에 해당하는 사유로 해산한다. 이 경우 청산인은 해산일부터 30일 이내에 해산의 사유 및 연월일, 청산인 및 청산감독인의 성명ㆍ주민등록번호(청산인이 법인이사인 경우에는 상호ㆍ사업자등록번호)를 금융위원회에 보고하여야 한다. <개정 2008.2.29, 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_202.DissolutionReportFacts",
+      "nodes": [
+        "KR:act:010513:20261209#202-1"
+      ],
+      "quote": "① 투자회사는 다음 각 호의 어느 하나에 해당하는 사유로 해산한다. 이 경우 청산인은 해산일부터 30일 이내에 해산의 사유 및 연월일, 청산인 및 청산감독인의 성명ㆍ주민등록번호(청산인이 법인이사인 경우에는 상호ㆍ사업자등록번호)를 금융위원회에 보고하여야 한다. <개정 2008.2.29, 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_202.liquidatorDissolutionReportSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#202-1"
+      ],
+      "quote": "① 투자회사는 다음 각 호의 어느 하나에 해당하는 사유로 해산한다. 이 경우 청산인은 해산일부터 30일 이내에 해산의 사유 및 연월일, 청산인 및 청산감독인의 성명ㆍ주민등록번호(청산인이 법인이사인 경우에는 상호ㆍ사업자등록번호)를 금융위원회에 보고하여야 한다. <개정 2008.2.29, 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_202.Decree232LiquidatorDocumentFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#232-1",
+        "KR:decree:010817:20261209#232-1-1",
+        "KR:decree:010817:20261209#232-1-2",
+        "KR:decree:010817:20261209#232-1-3",
+        "KR:decree:010817:20261209#232-1-4",
+        "KR:act:010513:20261209#202-2"
+      ],
+      "quote": "① 법 제202조제2항 각 호 외의 부분에서 \"대통령령으로 정하는 서류\"란 다음 각 호의 서류를 말한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_202.decree232LiquidatorRegistrationDocumentsAttached",
+      "nodes": [
+        "KR:decree:010817:20261209#232-1",
+        "KR:decree:010817:20261209#232-1-1",
+        "KR:decree:010817:20261209#232-1-2",
+        "KR:decree:010817:20261209#232-1-3",
+        "KR:decree:010817:20261209#232-1-4"
+      ],
+      "quote": "① 법 제202조제2항 각 호 외의 부분에서 \"대통령령으로 정하는 서류\"란 다음 각 호의 서류를 말한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_202.withinTwoWeeks",
+      "nodes": [
+        "KR:act:010513:20261209#202-2",
+        "KR:act:010513:20261209#202-3"
+      ],
+      "quote": "해산일부터 2주 이내에"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_202.LiquidatorRegistrationFacts",
+      "nodes": [
+        "KR:act:010513:20261209#202-2",
+        "KR:act:010513:20261209#202-2-1",
+        "KR:act:010513:20261209#202-2-2"
+      ],
+      "quote": "② 투자회사는 해산한 경우 법인이사가 청산인이 되는 때에는 해산일부터 2주 이내에, 청산인이 선임된 때에는 그 선임일부터 2주 이내에 대통령령으로 정하는 서류를 첨부하여 다음 각 호의 사항을 등기하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_202.liquidatorRegistrationRequired",
+      "nodes": [
+        "KR:act:010513:20261209#202-2"
+      ],
+      "quote": "② 투자회사는 해산한 경우 법인이사가 청산인이 되는 때에는 해산일부터 2주 이내에, 청산인이 선임된 때에는 그 선임일부터 2주 이내에 대통령령으로 정하는 서류를 첨부하여 다음 각 호의 사항을 등기하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_202.liquidatorRegistrationItemsRegistered",
+      "nodes": [
+        "KR:act:010513:20261209#202-2-1",
+        "KR:act:010513:20261209#202-2-2"
+      ],
+      "quote": "1. 청산인의 성명ㆍ주민등록번호(청산인이 법인이사인 경우에는 상호ㆍ사업자등록번호)"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_202.liquidatorRegistrationSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#202-2",
+        "KR:act:010513:20261209#202-2-1",
+        "KR:act:010513:20261209#202-2-2",
+        "KR:decree:010817:20261209#232-1"
+      ],
+      "quote": "② 투자회사는 해산한 경우 법인이사가 청산인이 되는 때에는 해산일부터 2주 이내에, 청산인이 선임된 때에는 그 선임일부터 2주 이내에 대통령령으로 정하는 서류를 첨부하여 다음 각 호의 사항을 등기하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_202.Decree232LiquidationSupervisorDocumentFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#232-2",
+        "KR:decree:010817:20261209#232-2-1",
+        "KR:decree:010817:20261209#232-2-2",
+        "KR:decree:010817:20261209#232-2-3",
+        "KR:decree:010817:20261209#232-2-4",
+        "KR:act:010513:20261209#202-3"
+      ],
+      "quote": "② 법 제202조제3항에서 \"대통령령으로 정하는 서류\"란 다음 각 호의 서류를 말한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_202.decree232LiquidationSupervisorRegistrationDocumentsAttached",
+      "nodes": [
+        "KR:decree:010817:20261209#232-2",
+        "KR:decree:010817:20261209#232-2-1",
+        "KR:decree:010817:20261209#232-2-2",
+        "KR:decree:010817:20261209#232-2-3",
+        "KR:decree:010817:20261209#232-2-4"
+      ],
+      "quote": "② 법 제202조제3항에서 \"대통령령으로 정하는 서류\"란 다음 각 호의 서류를 말한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_202.LiquidationSupervisorRegistrationFacts",
+      "nodes": [
+        "KR:act:010513:20261209#202-3"
+      ],
+      "quote": "③ 투자회사는 해산한 경우 감독이사가 청산감독인이 되는 때에는 해산일부터 2주 이내에, 청산감독인이 선임된 때에는 선임일부터 2주 이내에 대통령령으로 정하는 서류를 첨부하여 청산감독인의 성명 및 주민등록번호를 등기하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_202.liquidationSupervisorRegistrationRequired",
+      "nodes": [
+        "KR:act:010513:20261209#202-3"
+      ],
+      "quote": "③ 투자회사는 해산한 경우 감독이사가 청산감독인이 되는 때에는 해산일부터 2주 이내에, 청산감독인이 선임된 때에는 선임일부터 2주 이내에 대통령령으로 정하는 서류를 첨부하여 청산감독인의 성명 및 주민등록번호를 등기하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_202.liquidationSupervisorRegistrationSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#202-3",
+        "KR:decree:010817:20261209#232-2"
+      ],
+      "quote": "③ 투자회사는 해산한 경우 감독이사가 청산감독인이 되는 때에는 해산일부터 2주 이내에, 청산감독인이 선임된 때에는 선임일부터 2주 이내에 대통령령으로 정하는 서류를 첨부하여 청산감독인의 성명 및 주민등록번호를 등기하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_202.LiquidationCommitteeFacts",
+      "nodes": [
+        "KR:act:010513:20261209#202-4"
+      ],
+      "quote": "④ 투자회사가 해산한 경우(제1항제3호 및 제4호의 사유로 해산한 경우를 제외한다)에는 청산인 및 청산감독인으로 구성되는 청산인회를 둔다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_202.liquidationCommitteeRequired",
+      "nodes": [
+        "KR:act:010513:20261209#202-4"
+      ],
+      "quote": "④ 투자회사가 해산한 경우(제1항제3호 및 제4호의 사유로 해산한 경우를 제외한다)에는 청산인 및 청산감독인으로 구성되는 청산인회를 둔다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_202.liquidationCommitteeSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#202-4"
+      ],
+      "quote": "④ 투자회사가 해산한 경우(제1항제3호 및 제4호의 사유로 해산한 경우를 제외한다)에는 청산인 및 청산감독인으로 구성되는 청산인회를 둔다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_202.DefaultLiquidatorFacts",
+      "nodes": [
+        "KR:act:010513:20261209#202-5"
+      ],
+      "quote": "⑤ 투자회사가 제1항제1호ㆍ제2호 또는 제7호의 사유로 해산한 때에는 정관 또는 주주총회에서 달리 정한 경우 외에는 법인이사 및 감독이사가 각각 청산인 및 청산감독인이 된다. <개정 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_202.corporateDirectorAndSupervisoryDirectorBecomeLiquidatorAndLiquidationSupervisor",
+      "nodes": [
+        "KR:act:010513:20261209#202-5"
+      ],
+      "quote": "⑤ 투자회사가 제1항제1호ㆍ제2호 또는 제7호의 사유로 해산한 때에는 정관 또는 주주총회에서 달리 정한 경우 외에는 법인이사 및 감독이사가 각각 청산인 및 청산감독인이 된다. <개정 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_202.FscAppointmentOnClaimFacts",
+      "nodes": [
+        "KR:act:010513:20261209#202-6",
+        "KR:act:010513:20261209#202-6-2",
+        "KR:act:010513:20261209#202-6-3"
+      ],
+      "quote": "⑥ 투자회사가 다음 각 호의 어느 하나에 해당하는 경우에는 금융위원회가 이해관계인의 청구에 의하여 청산인 및 청산감독인을 선임한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_202.fscAppointmentOnClaimCase",
+      "nodes": [
+        "KR:act:010513:20261209#202-6",
+        "KR:act:010513:20261209#202-6-1",
+        "KR:act:010513:20261209#202-6-2",
+        "KR:act:010513:20261209#202-6-3"
+      ],
+      "quote": "투자회사가 다음 각 호의 어느 하나에 해당하는 경우에는"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_202.fscAppointmentOnInterestedPartyClaimSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#202-6"
+      ],
+      "quote": "⑥ 투자회사가 다음 각 호의 어느 하나에 해당하는 경우에는 금융위원회가 이해관계인의 청구에 의하여 청산인 및 청산감독인을 선임한다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_202.FscExOfficioAppointmentFacts",
+      "nodes": [
+        "KR:act:010513:20261209#202-7"
+      ],
+      "quote": "⑦ 투자회사가 제1항제6호의 사유로 해산한 경우에는 금융위원회가 직권으로 청산인 및 청산감독인을 선임한다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_202.fscExOfficioAppointmentSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#202-7"
+      ],
+      "quote": "⑦ 투자회사가 제1항제6호의 사유로 해산한 경우에는 금융위원회가 직권으로 청산인 및 청산감독인을 선임한다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_202.DismissalFacts",
+      "nodes": [
+        "KR:act:010513:20261209#202-8",
+        "KR:act:010513:20261209#202-9-2"
+      ],
+      "quote": "⑧ 금융위원회는 청산인 또는 청산감독인이 업무를 집행함에 있어서 현저하게 부적합하거나 중대한 법령 위반사항이 있는 경우에는 직권으로 또는 이해관계인의 청구에 의하여 이들을 해임할 수 있다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_202.fscDismissalPermitted",
+      "nodes": [
+        "KR:act:010513:20261209#202-8"
+      ],
+      "quote": "⑧ 금융위원회는 청산인 또는 청산감독인이 업무를 집행함에 있어서 현저하게 부적합하거나 중대한 법령 위반사항이 있는 경우에는 직권으로 또는 이해관계인의 청구에 의하여 이들을 해임할 수 있다. 이 경우 금융위원회는 직권으로 새로운 청산인 또는 청산감독인을 선임할 수 있다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_202.fscExOfficioNewAppointmentPermitted",
+      "nodes": [
+        "KR:act:010513:20261209#202-8"
+      ],
+      "quote": "⑧ 금융위원회는 청산인 또는 청산감독인이 업무를 집행함에 있어서 현저하게 부적합하거나 중대한 법령 위반사항이 있는 경우에는 직권으로 또는 이해관계인의 청구에 의하여 이들을 해임할 수 있다. 이 경우 금융위원회는 직권으로 새로운 청산인 또는 청산감독인을 선임할 수 있다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_202.FscRegistrationCommissionFacts",
+      "nodes": [
+        "KR:act:010513:20261209#202-9"
+      ],
+      "quote": "⑨ 금융위원회는 다음 각 호의 어느 하나에 해당하는 경우에는 등기원인을 증명하는 서면을 첨부하여 투자회사의 소재지를 관할하는 등기소에 해당 등기를 촉탁하여야 한다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_202.fscRegistrationCommissionCase",
+      "nodes": [
+        "KR:act:010513:20261209#202-9",
+        "KR:act:010513:20261209#202-9-1",
+        "KR:act:010513:20261209#202-9-2"
+      ],
+      "quote": "⑨ 금융위원회는 다음 각 호의 어느 하나에 해당하는 경우에는"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_202.fscRegistrationCommissionSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#202-9"
+      ],
+      "quote": "⑨ 금융위원회는 다음 각 호의 어느 하나에 해당하는 경우에는 등기원인을 증명하는 서면을 첨부하여 투자회사의 소재지를 관할하는 등기소에 해당 등기를 촉탁하여야 한다. <개정 2008.2.29>"
+    }
+  ],
+  "assumptions": [
+    {
+      "lean_name": "KR.Act_010513.Art_202.DissolutionGroundFacts",
+      "node": "KR:act:010513:20261209#202-1-1",
+      "what": "「정관에서 정한」은 바로 뒤 「존속기간」에만 걸어 읽고, 「그 밖의 해산사유의 발생」은 따로 칸(otherDissolutionGroundOccurred)으로 둠. 그 밖의 해산사유가 정관에서 정한 것에 한하는지는 칸 이름에 넣지 않음."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_202.soleShareholderDissolutionGround",
+      "node": "KR:act:010513:20261209#202-1-7",
+      "what": "주주 총수가 1인인지는 shareholderTotalExcludingShareholdersThatAreCorporateDirectorsIsOne의 계산 결과를 Bool 칸으로 받음. 해산 사유를 가리는 조건 함수라 && 꼴로 둠."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_202.liquidatorDissolutionReportSatisfied",
+      "node": "KR:act:010513:20261209#202-1",
+      "what": "괄호 「(청산인이 법인이사인 경우에는 상호ㆍ사업자등록번호)」는 청산인의 성명ㆍ주민등록번호에만 걸고 청산감독인에는 걸지 않음. 30일 이내 여부는 withinThirtyDaysFromDissolutionDate의 계산 결과를 Bool 칸으로 받음."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_202.decree232LiquidatorRegistrationDocumentsAttached",
+      "node": "KR:decree:010817:20261209#232-1",
+      "what": "법 제202조제2항 등기 의무 안에서 「서류를 첨부하였는가」를 보는 요건 함수라 경우마다 그 경우의 서류를 요구하는 꼴(경우가 아니면 참)을 &&로 묶음."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_202.decree232LiquidationSupervisorRegistrationDocumentsAttached",
+      "node": "KR:decree:010817:20261209#232-2",
+      "what": "법 제202조제3항 등기 의무 안에서 「서류를 첨부하였는가」를 보는 요건 함수라 경우마다 그 경우의 서류를 요구하는 꼴(경우가 아니면 참)을 &&로 묶음."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_202.liquidatorRegistrationSatisfied",
+      "node": "KR:act:010513:20261209#202-2",
+      "what": "「법인이사가 청산인이 되는 때」는 시행령 제232조제1항제1호 칸(corporateDirectorBecameLiquidator)을 함께 쓰고, 「청산인이 선임된 때」는 따로 입력(liquidatorAppointed)으로 받음. 2주 이내 여부는 withinTwoWeeks의 계산 결과를 Bool 칸으로 받음."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_202.liquidationSupervisorRegistrationSatisfied",
+      "node": "KR:act:010513:20261209#202-3",
+      "what": "「감독이사가 청산감독인이 되는 때」는 시행령 제232조제2항제1호 칸(supervisoryDirectorBecameLiquidationSupervisor)을 함께 쓰고, 「청산감독인이 선임된 때」는 따로 입력으로 받음."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_202.liquidationCommitteeRequired",
+      "node": "KR:act:010513:20261209#202-4",
+      "what": "「제1항제3호 및 제4호의 사유로 해산한 경우를 제외한다」는 제3호 사유 또는 제4호 사유로 해산한 경우를 각각 빼는 뜻으로 읽어 두 칸을 ||로 묶어 부정함."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_202.corporateDirectorAndSupervisoryDirectorBecomeLiquidatorAndLiquidationSupervisor",
+      "node": "KR:act:010513:20261209#202-5",
+      "what": "「~가 된다」를 가리는 간주 요건 함수라 && 꼴로 둠. 제1항제1호는 존속기간 만료와 그 밖의 해산사유 발생 두 칸을 모두 포함함."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_202.fscDismissalPermitted",
+      "node": "KR:act:010513:20261209#202-8",
+      "what": "「업무를 집행함에 있어서」는 「현저하게 부적합」과 「중대한 법령 위반사항」 둘 다에 걸어 읽음. 「~할 수 있다」 허용 요건이라 && 꼴로 둠."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_202.fscRegistrationCommissionCase",
+      "node": "KR:act:010513:20261209#202-9-2",
+      "what": "「금융위원회가 직권으로 … 해임한 경우」는 제8항 칸(fscActingExOfficio, fscDismissedLiquidatorOrLiquidationSupervisor)을 &&로 묶어 씀."
+    }
+  ],
+  "numbers_not_from_text": [
+    {
+      "lean_name": "KR.Act_010513.Art_202.withinTwoWeeks",
+      "value": "7",
+      "why": "원문의 「2주」를 경과 일수와 비교하려고 1주를 7일로 환산함."
+    }
+  ],
+  "test_inputs": [],
+  "review_queue": [
+    {
+      "type": "scope_ambiguity",
+      "status": "검토 대기",
+      "nodes": [
+        "KR:act:010513:20261209#202-2",
+        "KR:decree:010817:20261209#232-1-2"
+      ],
+      "quotes": [
+        "법인이사가 청산인이 되는 때에는 해산일부터 2주 이내에, 청산인이 선임된 때에는 그 선임일부터 2주 이내에",
+        "정관에서 정한 자가 청산인이 된 경우: 정관"
+      ]
+    },
+    {
+      "type": "scope_ambiguity",
+      "status": "검토 대기",
+      "nodes": [
+        "KR:act:010513:20261209#202-3",
+        "KR:decree:010817:20261209#232-2-2"
+      ],
+      "quotes": [
+        "감독이사가 청산감독인이 되는 때에는 해산일부터 2주 이내에, 청산감독인이 선임된 때에는 선임일부터 2주 이내에",
+        "정관에서 정한 자가 청산감독인이 된 경우: 정관"
+      ]
+    },
+    {
+      "type": "scope_gap",
+      "status": "검토 대기",
+      "nodes": [
+        "KR:act:010513:20261209#202-8",
+        "KR:act:010513:20261209#202-9-2"
+      ],
+      "quotes": [
+        "직권으로 또는 이해관계인의 청구에 의하여 이들을 해임할 수 있다",
+        "금융위원회가 직권으로 청산인 또는 청산감독인을 해임한 경우"
+      ]
+    }
+  ],
+  "field_spans": [
+    {
+      "field": "Decree231_2Facts.shareholderIsPersonFallingUnderAnyItemOfActArticle6Para6",
+      "node": "KR:decree:010817:20261209#231_2-0-1",
+      "span": "주주가 법 제6조제6항 각 호의 어느 하나에 해당하는 자인 경우"
+    },
+    {
+      "field": "Decree231_2Facts.shareholderIsSchoolJuridicalPersonUnderPrivateSchoolsActArticle2Item2",
+      "node": "KR:decree:010817:20261209#231_2-0-1_2",
+      "span": "주주가 다음 각 목의 어느 하나에 해당하는 자로서"
+    },
+    {
+      "field": "Decree231_2Facts.shareholderIsSchoolJuridicalPersonUnderPrivateSchoolsActArticle2Item2",
+      "node": "KR:decree:010817:20261209#231_2-0-1_2-1",
+      "span": "「사립학교법」 제2조제2호에 따른 학교법인"
+    },
+    {
+      "field": "Decree231_2Facts.shareholderIsPublicInterestCorporationUnderPublicInterestCorporationsActArticle2",
+      "node": "KR:decree:010817:20261209#231_2-0-1_2",
+      "span": "주주가 다음 각 목의 어느 하나에 해당하는 자로서"
+    },
+    {
+      "field": "Decree231_2Facts.shareholderIsPublicInterestCorporationUnderPublicInterestCorporationsActArticle2",
+      "node": "KR:decree:010817:20261209#231_2-0-1_2-2",
+      "span": "「공익법인 설립ㆍ운영에 관한 법률」 제2조에 따른 공익법인"
+    },
+    {
+      "field": "Decree231_2Facts.shareholderIsInHouseWelfareFundCorporationUnderFrameworkActOnWorkerWelfareArticle52Para2",
+      "node": "KR:decree:010817:20261209#231_2-0-1_2",
+      "span": "주주가 다음 각 목의 어느 하나에 해당하는 자로서"
+    },
+    {
+      "field": "Decree231_2Facts.shareholderIsInHouseWelfareFundCorporationUnderFrameworkActOnWorkerWelfareArticle52Para2",
+      "node": "KR:decree:010817:20261209#231_2-0-1_2-3",
+      "span": "「근로복지기본법」 제52조제2항에 따른 사내근로복지기금법인"
+    },
+    {
+      "field": "Decree231_2Facts.shareholderIsPersonFallingUnderDecreeArticle10Para3Item13",
+      "node": "KR:decree:010817:20261209#231_2-0-1_2",
+      "span": "주주가 다음 각 목의 어느 하나에 해당하는 자로서"
+    },
+    {
+      "field": "Decree231_2Facts.shareholderIsPersonFallingUnderDecreeArticle10Para3Item13",
+      "node": "KR:decree:010817:20261209#231_2-0-1_2-4",
+      "span": "제10조제3항제13호에 해당하는 자"
+    },
+    {
+      "field": "Decree231_2Facts.shareholderIsOtherPersonDesignatedInFscNotice",
+      "node": "KR:decree:010817:20261209#231_2-0-1_2",
+      "span": "주주가 다음 각 목의 어느 하나에 해당하는 자로서"
+    },
+    {
+      "field": "Decree231_2Facts.shareholderIsOtherPersonDesignatedInFscNotice",
+      "node": "KR:decree:010817:20261209#231_2-0-1_2-5",
+      "span": "그 밖에 자금 운용의 공공성 등을 고려하여 금융위원회가 정하여 고시하는 자"
+    },
+    {
+      "field": "Decree231_2Facts.shareholderInvestsInInvestmentCompanyEstablishedUnderFscNoticeStandardsOnInvestmentStructureAndManagementEntitiesEtc",
+      "node": "KR:decree:010817:20261209#231_2-0-1_2",
+      "span": "자금의 효율적이고 투명한 운용을 위하여 투자구조, 관리주체 등에 관하여 금융위원회가 정하여 고시하는 기준에 따라 설립된 투자회사에 투자하는 경우"
+    },
+    {
+      "field": "Decree231_2Facts.shareholderIsInvestmentCompanyUnderItem1_2",
+      "node": "KR:decree:010817:20261209#231_2-0-1_3",
+      "span": "주주가 제1호의2에 따른 투자회사인 경우"
+    },
+    {
+      "field": "Decree231_2Facts.shareholderIsInvestmentTrustEstablishedUnderDecreeArticle224_2Item1_2",
+      "node": "KR:decree:010817:20261209#231_2-0-1_4",
+      "span": "주주가 제224조의2제1호의2에 따라 설정된 투자신탁인 경우"
+    },
+    {
+      "field": "Decree231_2Facts.oneMonthNotElapsedSinceInvestmentCompanyInitialIncorporationDate",
+      "node": "KR:decree:010817:20261209#231_2-0-3",
+      "span": "투자회사의 최초 설립일부터 1개월이 지나지 아니한 경우"
+    },
+    {
+      "field": "Decree231_2Facts.oneMonthNotElapsedSinceDateInvestmentCompanyShareholderTotalBecameOne",
+      "node": "KR:decree:010817:20261209#231_2-0-4",
+      "span": "투자회사의 주주 총수가 1인이 된 날부터 1개월이 경과하지 않은 경우"
+    },
+    {
+      "field": "DissolutionGroundFacts.durationPrescribedInArticlesOfIncorporationExpired",
+      "node": "KR:act:010513:20261209#202-1-1",
+      "span": "정관에서 정한 존속기간의 만료"
+    },
+    {
+      "field": "DissolutionGroundFacts.otherDissolutionGroundOccurred",
+      "node": "KR:act:010513:20261209#202-1-1",
+      "span": "그 밖의 해산사유의 발생"
+    },
+    {
+      "field": "DissolutionGroundFacts.dissolutionResolvedAtShareholdersMeeting",
+      "node": "KR:act:010513:20261209#202-1-2",
+      "span": "주주총회의 해산 결의"
+    },
+    {
+      "field": "DissolutionGroundFacts.investmentCompanyAbsorbedInMerger",
+      "node": "KR:act:010513:20261209#202-1-3",
+      "span": "투자회사의 피흡수합병"
+    },
+    {
+      "field": "DissolutionGroundFacts.investmentCompanyBankrupt",
+      "node": "KR:act:010513:20261209#202-1-4",
+      "span": "투자회사의 파산"
+    },
+    {
+      "field": "DissolutionGroundFacts.courtOrderOrJudgment",
+      "node": "KR:act:010513:20261209#202-1-5",
+      "span": "법원의 명령 또는 판결"
+    },
+    {
+      "field": "DissolutionGroundFacts.investmentCompanyRegistrationCancelled",
+      "node": "KR:act:010513:20261209#202-1-6",
+      "span": "투자회사 등록의 취소"
+    },
+    {
+      "field": "DissolutionGroundFacts.shareholderTotalExcludingShareholdersThatAreCorporateDirectorsBecameOne",
+      "node": "KR:act:010513:20261209#202-1-7",
+      "span": "주주(법인이사인 주주는 제외한다)의 총수가 1인이 되는 경우"
+    },
+    {
+      "field": "DissolutionGroundFacts.noConcernOfHarmingSoundTradingOrder",
+      "node": "KR:act:010513:20261209#202-1-7",
+      "span": "건전한 거래질서를 해할 우려가 없는 경우"
+    },
+    {
+      "field": "DissolutionReportFacts.liquidatorOfDissolvedInvestmentCompany",
+      "node": "KR:act:010513:20261209#202-1",
+      "span": "투자회사는 다음 각 호의 어느 하나에 해당하는 사유로 해산한다. 이 경우 청산인"
+    },
+    {
+      "field": "DissolutionReportFacts.liquidatorIsCorporateDirector",
+      "node": "KR:act:010513:20261209#202-1",
+      "span": "청산인이 법인이사인 경우"
+    },
+    {
+      "field": "DissolutionReportFacts.reportedDissolutionReasonAndDateToFsc",
+      "node": "KR:act:010513:20261209#202-1",
+      "span": "해산의 사유 및 연월일"
+    },
+    {
+      "field": "DissolutionReportFacts.reportedLiquidatorNameAndResidentRegistrationNumberToFsc",
+      "node": "KR:act:010513:20261209#202-1",
+      "span": "청산인 및 청산감독인의 성명ㆍ주민등록번호"
+    },
+    {
+      "field": "DissolutionReportFacts.reportedCorporateDirectorLiquidatorTradeNameAndBusinessRegistrationNumberToFsc",
+      "node": "KR:act:010513:20261209#202-1",
+      "span": "청산인이 법인이사인 경우에는 상호ㆍ사업자등록번호"
+    },
+    {
+      "field": "DissolutionReportFacts.reportedLiquidationSupervisorNameAndResidentRegistrationNumberToFsc",
+      "node": "KR:act:010513:20261209#202-1",
+      "span": "청산인 및 청산감독인의 성명ㆍ주민등록번호"
+    },
+    {
+      "field": "DissolutionReportFacts.reportedToFscWithinThirtyDaysFromDissolutionDate",
+      "node": "KR:act:010513:20261209#202-1",
+      "span": "해산일부터 30일 이내에"
+    },
+    {
+      "field": "Decree232LiquidatorDocumentFacts.corporateDirectorBecameLiquidator",
+      "node": "KR:decree:010817:20261209#232-1-1",
+      "span": "법인이사가 청산인이 된 경우"
+    },
+    {
+      "field": "Decree232LiquidatorDocumentFacts.corporateDirectorBecameLiquidator",
+      "node": "KR:act:010513:20261209#202-2",
+      "span": "법인이사가 청산인이 되는 때"
+    },
+    {
+      "field": "Decree232LiquidatorDocumentFacts.personPrescribedInArticlesOfIncorporationBecameLiquidator",
+      "node": "KR:decree:010817:20261209#232-1-2",
+      "span": "정관에서 정한 자가 청산인이 된 경우"
+    },
+    {
+      "field": "Decree232LiquidatorDocumentFacts.liquidatorAppointedAtShareholdersMeeting",
+      "node": "KR:decree:010817:20261209#232-1-3",
+      "span": "주주총회에서 청산인을 선임한 경우"
+    },
+    {
+      "field": "Decree232LiquidatorDocumentFacts.liquidatorAppointedByFsc",
+      "node": "KR:decree:010817:20261209#232-1-4",
+      "span": "금융위원회가 청산인을 선임한 경우"
+    },
+    {
+      "field": "Decree232LiquidatorDocumentFacts.articlesOfIncorporationAttached",
+      "node": "KR:decree:010817:20261209#232-1-1",
+      "span": "정관"
+    },
+    {
+      "field": "Decree232LiquidatorDocumentFacts.articlesOfIncorporationAttached",
+      "node": "KR:decree:010817:20261209#232-1-2",
+      "span": "정관"
+    },
+    {
+      "field": "Decree232LiquidatorDocumentFacts.copyOfShareholdersMeetingMinutesAndWrittenProofOfAcceptanceOfOfficeAttached",
+      "node": "KR:decree:010817:20261209#232-1-3",
+      "span": "주주총회 의사록 사본과 취임승낙을 증명하는 서면"
+    },
+    {
+      "field": "Decree232LiquidatorDocumentFacts.writtenProofOfFscLiquidatorAppointmentAttached",
+      "node": "KR:decree:010817:20261209#232-1-4",
+      "span": "그 선임을 증명하는 서면"
+    },
+    {
+      "field": "LiquidatorRegistrationFacts.investmentCompanyDissolved",
+      "node": "KR:act:010513:20261209#202-2",
+      "span": "투자회사는 해산한 경우"
+    },
+    {
+      "field": "LiquidatorRegistrationFacts.liquidatorAppointed",
+      "node": "KR:act:010513:20261209#202-2",
+      "span": "청산인이 선임된 때"
+    },
+    {
+      "field": "LiquidatorRegistrationFacts.registeredWithinTwoWeeksFromDissolutionDate",
+      "node": "KR:act:010513:20261209#202-2",
+      "span": "해산일부터 2주 이내에"
+    },
+    {
+      "field": "LiquidatorRegistrationFacts.registeredWithinTwoWeeksFromLiquidatorAppointmentDate",
+      "node": "KR:act:010513:20261209#202-2",
+      "span": "그 선임일부터 2주 이내에"
+    },
+    {
+      "field": "LiquidatorRegistrationFacts.liquidatorIsCorporateDirector",
+      "node": "KR:act:010513:20261209#202-2-1",
+      "span": "청산인이 법인이사인 경우"
+    },
+    {
+      "field": "LiquidatorRegistrationFacts.registeredLiquidatorNameAndResidentRegistrationNumber",
+      "node": "KR:act:010513:20261209#202-2-1",
+      "span": "청산인의 성명ㆍ주민등록번호"
+    },
+    {
+      "field": "LiquidatorRegistrationFacts.registeredCorporateDirectorLiquidatorTradeNameAndBusinessRegistrationNumber",
+      "node": "KR:act:010513:20261209#202-2-1",
+      "span": "청산인이 법인이사인 경우에는 상호ㆍ사업자등록번호"
+    },
+    {
+      "field": "LiquidatorRegistrationFacts.representativeLiquidatorAmongLiquidatorsOrJointRepresentationOfInvestmentCompanyByTwoOrMoreLiquidatorsDetermined",
+      "node": "KR:act:010513:20261209#202-2-2",
+      "span": "청산인 중에서 대표청산인을 정하도록 하거나 2인 이상의 청산인이 공동으로 투자회사를 대표할 것을 정한 경우"
+    },
+    {
+      "field": "LiquidatorRegistrationFacts.registeredContentOfRepresentativeLiquidatorOrJointRepresentationDetermination",
+      "node": "KR:act:010513:20261209#202-2-2",
+      "span": "그 내용"
+    },
+    {
+      "field": "Decree232LiquidationSupervisorDocumentFacts.supervisoryDirectorBecameLiquidationSupervisor",
+      "node": "KR:decree:010817:20261209#232-2-1",
+      "span": "감독이사가 청산감독인이 된 경우"
+    },
+    {
+      "field": "Decree232LiquidationSupervisorDocumentFacts.supervisoryDirectorBecameLiquidationSupervisor",
+      "node": "KR:act:010513:20261209#202-3",
+      "span": "감독이사가 청산감독인이 되는 때"
+    },
+    {
+      "field": "Decree232LiquidationSupervisorDocumentFacts.personPrescribedInArticlesOfIncorporationBecameLiquidationSupervisor",
+      "node": "KR:decree:010817:20261209#232-2-2",
+      "span": "정관에서 정한 자가 청산감독인이 된 경우"
+    },
+    {
+      "field": "Decree232LiquidationSupervisorDocumentFacts.liquidationSupervisorAppointedAtShareholdersMeeting",
+      "node": "KR:decree:010817:20261209#232-2-3",
+      "span": "주주총회에서 청산감독인을 선임한 경우"
+    },
+    {
+      "field": "Decree232LiquidationSupervisorDocumentFacts.liquidationSupervisorAppointedByFsc",
+      "node": "KR:decree:010817:20261209#232-2-4",
+      "span": "금융위원회가 청산감독인을 선임한 경우"
+    },
+    {
+      "field": "Decree232LiquidationSupervisorDocumentFacts.articlesOfIncorporationAttached",
+      "node": "KR:decree:010817:20261209#232-2-1",
+      "span": "정관"
+    },
+    {
+      "field": "Decree232LiquidationSupervisorDocumentFacts.articlesOfIncorporationAttached",
+      "node": "KR:decree:010817:20261209#232-2-2",
+      "span": "정관"
+    },
+    {
+      "field": "Decree232LiquidationSupervisorDocumentFacts.copyOfShareholdersMeetingMinutesAndWrittenProofOfAcceptanceOfOfficeAttached",
+      "node": "KR:decree:010817:20261209#232-2-3",
+      "span": "주주총회 의사록 사본 및 취임승낙을 증명하는 서면"
+    },
+    {
+      "field": "Decree232LiquidationSupervisorDocumentFacts.writtenProofOfFscLiquidationSupervisorAppointmentAttached",
+      "node": "KR:decree:010817:20261209#232-2-4",
+      "span": "그 선임을 증명하는 서면"
+    },
+    {
+      "field": "LiquidationSupervisorRegistrationFacts.investmentCompanyDissolved",
+      "node": "KR:act:010513:20261209#202-3",
+      "span": "투자회사는 해산한 경우"
+    },
+    {
+      "field": "LiquidationSupervisorRegistrationFacts.liquidationSupervisorAppointed",
+      "node": "KR:act:010513:20261209#202-3",
+      "span": "청산감독인이 선임된 때"
+    },
+    {
+      "field": "LiquidationSupervisorRegistrationFacts.registeredWithinTwoWeeksFromDissolutionDate",
+      "node": "KR:act:010513:20261209#202-3",
+      "span": "해산일부터 2주 이내에"
+    },
+    {
+      "field": "LiquidationSupervisorRegistrationFacts.registeredWithinTwoWeeksFromLiquidationSupervisorAppointmentDate",
+      "node": "KR:act:010513:20261209#202-3",
+      "span": "선임일부터 2주 이내에"
+    },
+    {
+      "field": "LiquidationSupervisorRegistrationFacts.registeredLiquidationSupervisorNameAndResidentRegistrationNumber",
+      "node": "KR:act:010513:20261209#202-3",
+      "span": "청산감독인의 성명 및 주민등록번호를 등기"
+    },
+    {
+      "field": "LiquidationCommitteeFacts.investmentCompanyDissolved",
+      "node": "KR:act:010513:20261209#202-4",
+      "span": "투자회사가 해산한 경우(제1항제3호 및 제4호의 사유로 해산한 경우를 제외한다)"
+    },
+    {
+      "field": "LiquidationCommitteeFacts.liquidationCommitteeComposedOfLiquidatorsAndLiquidationSupervisorsEstablished",
+      "node": "KR:act:010513:20261209#202-4",
+      "span": "청산인 및 청산감독인으로 구성되는 청산인회를 둔다"
+    },
+    {
+      "field": "DefaultLiquidatorFacts.otherwiseProvidedInArticlesOfIncorporationOrByShareholdersMeeting",
+      "node": "KR:act:010513:20261209#202-5",
+      "span": "정관 또는 주주총회에서 달리 정한 경우"
+    },
+    {
+      "field": "FscAppointmentOnClaimFacts.liquidatorOrLiquidationSupervisorAbsent",
+      "node": "KR:act:010513:20261209#202-6-2",
+      "span": "청산인 또는 청산감독인이 없는 경우"
+    },
+    {
+      "field": "FscAppointmentOnClaimFacts.liquidatingUnderCommercialActArticle193Para1",
+      "node": "KR:act:010513:20261209#202-6-3",
+      "span": "「상법」 제193조제1항에 따라 청산하는 경우"
+    },
+    {
+      "field": "FscAppointmentOnClaimFacts.interestedPartyClaimedAppointmentOfLiquidatorAndLiquidationSupervisor",
+      "node": "KR:act:010513:20261209#202-6",
+      "span": "이해관계인의 청구에 의하여 청산인 및 청산감독인을 선임"
+    },
+    {
+      "field": "FscAppointmentOnClaimFacts.fscAppointedLiquidatorAndLiquidationSupervisor",
+      "node": "KR:act:010513:20261209#202-6",
+      "span": "금융위원회가 이해관계인의 청구에 의하여 청산인 및 청산감독인을 선임한다"
+    },
+    {
+      "field": "FscExOfficioAppointmentFacts.fscAppointedLiquidatorAndLiquidationSupervisorExOfficio",
+      "node": "KR:act:010513:20261209#202-7",
+      "span": "금융위원회가 직권으로 청산인 및 청산감독인을 선임한다"
+    },
+    {
+      "field": "DismissalFacts.liquidatorOrLiquidationSupervisorMarkedlyUnfitInExecutingDuties",
+      "node": "KR:act:010513:20261209#202-8",
+      "span": "청산인 또는 청산감독인이 업무를 집행함에 있어서 현저하게 부적합"
+    },
+    {
+      "field": "DismissalFacts.liquidatorOrLiquidationSupervisorHasSeriousViolationOfLawsInExecutingDuties",
+      "node": "KR:act:010513:20261209#202-8",
+      "span": "청산인 또는 청산감독인이 업무를 집행함에 있어서"
+    },
+    {
+      "field": "DismissalFacts.liquidatorOrLiquidationSupervisorHasSeriousViolationOfLawsInExecutingDuties",
+      "node": "KR:act:010513:20261209#202-8",
+      "span": "중대한 법령 위반사항이 있는 경우"
+    },
+    {
+      "field": "DismissalFacts.fscActingExOfficio",
+      "node": "KR:act:010513:20261209#202-8",
+      "span": "직권으로"
+    },
+    {
+      "field": "DismissalFacts.interestedPartyClaimedDismissal",
+      "node": "KR:act:010513:20261209#202-8",
+      "span": "이해관계인의 청구에 의하여 이들을 해임"
+    },
+    {
+      "field": "DismissalFacts.fscDismissedLiquidatorOrLiquidationSupervisor",
+      "node": "KR:act:010513:20261209#202-8",
+      "span": "이들을 해임할 수 있다"
+    },
+    {
+      "field": "DismissalFacts.fscDismissedLiquidatorOrLiquidationSupervisor",
+      "node": "KR:act:010513:20261209#202-9-2",
+      "span": "금융위원회가 직권으로 청산인 또는 청산감독인을 해임한 경우"
+    },
+    {
+      "field": "FscRegistrationCommissionFacts.writtenProofOfRegistrationCauseAttached",
+      "node": "KR:act:010513:20261209#202-9",
+      "span": "등기원인을 증명하는 서면을 첨부"
+    },
+    {
+      "field": "FscRegistrationCommissionFacts.relevantRegistrationCommissionedToRegistryOfficeWithJurisdictionOverInvestmentCompanyLocation",
+      "node": "KR:act:010513:20261209#202-9",
+      "span": "투자회사의 소재지를 관할하는 등기소에 해당 등기를 촉탁"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+field	node	span
+MeetingCompositionAndScopeFacts.investmentLimitedPartnership	KR:act:010513:20261209#215-1	투자합자회사
+MeetingCompositionAndScopeFacts.hasGeneralMeetingComposedOfAllMembers	KR:act:010513:20261209#215-1	사원 전원으로 구성되는 사원총회를 두며
+MeetingCompositionAndScopeFacts.matterPrescribedInThisAct	KR:act:010513:20261209#215-1	이 법
+MeetingCompositionAndScopeFacts.matterPrescribedInArticlesOfIncorporation	KR:act:010513:20261209#215-1	정관에서 정한 사항
+MeetingConveningFacts.generalMeetingOfMembersOfInvestmentLimitedPartnershipConvened	KR:act:010513:20261209#215-2	투자합자회사의 사원총회
+MeetingConveningFacts.convenedByManagingPartner	KR:act:010513:20261209#215-2	업무집행사원이 소집한다
+ResolutionFacts.matterPrescribedInThisAct	KR:act:010513:20261209#215-1	이 법
+ResolutionFacts.matterPrescribedInThisAct	KR:act:010513:20261209#215-3	이 법에서 정한 사원총회의 결의사항
+ResolutionFacts.matterForResolutionOfGeneralMeetingOfMembersSetByArticlesOfIncorporationBeyondMattersSetByThisAct	KR:act:010513:20261209#215-3	이 법에서 정한 사원총회의 결의사항 외에 정관으로 정한 사원총회의 결의사항
+ResolutionFacts.affirmativeMajorityOfVotingRightsOfAttendingMembers	KR:act:010513:20261209#215-3	출석한 사원의 의결권의 과반수
+ResolutionFacts.affirmativeAtLeastOneQuarterOfTotalIssuedEquitySecurities	KR:act:010513:20261209#215-3	발행된 지분증권 총수의 4분의 1 이상의 수
+ResolutionFacts.affirmativeAtLeastOneFifthOfTotalIssuedEquitySecurities	KR:act:010513:20261209#215-3	발행된 지분증권총수의 5분의 1 이상의 수
+IncorporatedArticle190Facts.generalMeetingOfMembersOfInvestmentLimitedPartnership	KR:act:010513:20261209#215-4	투자합자회사의 사원총회
+IncorporatedArticle190Facts.article190Paras3And4And6To10SatisfiedForGeneralMeetingOfMembersOfInvestmentLimitedPartnershipWithSubstitutedTerms	KR:act:010513:20261209#215-4	제190조제3항ㆍ제4항 및 제6항부터 제10항까지의 규정은 투자합자회사의 사원총회에 관하여 준용한다

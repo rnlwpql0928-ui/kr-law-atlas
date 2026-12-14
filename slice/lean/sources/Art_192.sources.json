@@ -809,7 +809,7 @@
     {
       "lean_name": "KR.Act_010513.Art_192.singleBeneficiaryTerminationGround",
       "node": "KR:act:010513:20261209#192-2-5",
-      "what": "제6조제6항 인정과 (건전한 거래질서 위해 우려 없음 및 시행령 해당)을 별도 대안으로 둠."
+      "what": "「제6조제6항에 따라 인정되거나 건전한 거래질서를 해할 우려가 없는 경우로서 대통령령으로 정하는 경우」의 「경우로서 대통령령으로 정하는 경우」가 앞 두 갈래 모두에 걸리는 구조로 보고, 법률 요건(recognizedUnderAct6_6 || noRiskOfHarmingSoundTradingOrder)과 시행령 제224조의2(decreeMandatoryTerminationExemption)를 &&로 함께 검사함(2026-12-13 K13_p2 Carbon 재검 및 제192조제1항·제202조제1항제7호와 일관되게 판정)."
     },
     {
       "lean_name": "KR.Act_010513.Art_192.decreeMandatoryTerminationExemption",
@@ -824,7 +824,7 @@
     {
       "lean_name": "KR.Act_010513.Art_192.mandatoryTerminationGround",
       "node": "KR:act:010513:20261209#192-2",
-      "what": "본문 주체 「투자신탁을 설정한 집합투자업자」를 주체 칸(managerEstablishedInvestmentTrust)으로 사유와 함께 검. 따로 옮겨 비교에서 주체 칸을 빼고 사유만 본 나 쪽과 갈렸고, 오케가 원문과 맞대 이 읽기를 유지함(2026-12-10)."
+      "what": "본문 주체 「투자신탁을 설정한 집합투자업자」(managerEstablishedInvestmentTrust)는 해지·보고 의무 함수(mandatoryTerminationDutySatisfied)의 계기 조건에 두고, mandatoryTerminationGround는 각 호의 해지 사유 자체만 판정함(2026-12-13 K13_p3 Carbon 재검 반영)."
     }
   ],
   "numbers_not_from_text": [
@@ -848,12 +848,12 @@
       "span": "존속하는 동안 투자금을 추가로 모집할 수 있는 투자신탁으로 한정한다"
     },
     {
-      "field": "SmallTrustFacts.principalBelowFiftyEokOnApplicableFirstOrSecondAnniversary",
+      "field": "SmallTrustFacts.principalBelowFiftyEokOnFirstAnniversaryOrSecondAnniversaryForDecree81Para3Item1Scheme",
       "node": "KR:decree:010817:20261209#223-0-3",
       "span": "설정한 후 1년(제81조제3항제1호의 집합투자기구의 경우에는 설정 이후 2년)이 되는 날에 원본액이 50억원 미만인 경우"
     },
     {
-      "field": "SmallTrustFacts.principalContinuouslyBelowFiftyEokForOneMonthAfterApplicableFirstOrSecondAnniversary",
+      "field": "SmallTrustFacts.principalContinuouslyBelowFiftyEokForOneMonthAfterFirstAnniversaryOrSecondAnniversaryForDecree81Para3Item1Scheme",
       "node": "KR:decree:010817:20261209#223-0-4",
       "span": "사모집합투자기구가 아닌 투자신탁을 설정하고 1년(제81조제3항제1호의 집합투자기구의 경우에는 설정 이후 2년)이 지난 후 1개월간 계속하여 투자신탁의 원본액이 50억원 미만인 경우"
     },

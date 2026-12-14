@@ -1,0 +1,6 @@
+field	node	span
+ManagingPartnerFacts.investmentLimitedPartnership	KR:act:010513:20261209#214-1	투자합자회사
+ManagingPartnerFacts.noGeneralPartnerOtherThanOneManagingPartner	KR:act:010513:20261209#214-1	업무집행사원 1인 외의 무한책임사원을 둘 수 없다
+ManagingPartnerFacts.managingPartnerIsCollectiveInvestmentBusinessEntity	KR:act:010513:20261209#214-1	업무집행사원은 「상법」 제173조에 불구하고 집합투자업자이어야 한다
+IncorporatedArticle198Facts.managingPartnerOfInvestmentLimitedPartnership	KR:act:010513:20261209#214-2	투자합자회사의 업무집행사원
+IncorporatedArticle198Facts.article198Paras1And4And5SatisfiedForManagingPartnerOfInvestmentLimitedPartnershipWithSubstitutedTerms	KR:act:010513:20261209#214-2	제198조제1항ㆍ제4항 및 제5항은 투자합자회사의 업무집행사원에게 준용한다. 이 경우 "법인이사"는 각각 "업무집행사원"으로, "투자회사"는 각각 "투자합자회사"로 본다.

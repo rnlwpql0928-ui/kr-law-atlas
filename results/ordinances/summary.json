@@ -1,0 +1,36 @@
+{
+  "articles": 46476,
+  "as_of": "20261213",
+  "by_family": {
+    "outdated": 151,
+    "reference": 1249
+  },
+  "by_kind": {
+    "danglingRef": 395,
+    "expired": 48,
+    "refToInactive": 583,
+    "staleName": 103,
+    "wrongLevel": 271
+  },
+  "by_method": {
+    "machine": 151,
+    "proof": 1249
+  },
+  "duplicates_collapsed": 0,
+  "faults": 1400,
+  "grade": "none: every row is a case awaiting review",
+  "lg_unresolved": {},
+  "lg_unresolved_count": 0,
+  "not_yet_ordinances": 20,
+  "ordinances": 1466,
+  "places": 211508,
+  "raw_files_scanned": 1466,
+  "refs_fault_edges": 1253,
+  "refs_ok": 108394,
+  "refs_ok_central": 81629,
+  "refs_ok_internal": 26765,
+  "refs_total": 187495,
+  "refs_unresolved": 77848,
+  "regions_covered": 245,
+  "sample": false
+}

@@ -145,8 +145,8 @@ example : resolutionUnderScopeAndThresholdsSatisfied ⟨false, true, true⟩ fal
 example : resolutionUnderScopeAndThresholdsSatisfied ⟨true, true, true⟩ false true = false := by decide
 
 -- nodes: KR:act:010513:20261209#190-5
-def ordinaryMeetingResolutionSatisfied (f : MeetingResolutionFacts) (affirmativeUnitsAtLeastQuarterOfTotalIssuedUnits affirmativeUnitsAtLeastFifthOfTotalIssuedUnits : Bool) : Bool :=
-  resolutionUnderScopeAndThresholdsSatisfied f affirmativeUnitsAtLeastQuarterOfTotalIssuedUnits affirmativeUnitsAtLeastFifthOfTotalIssuedUnits
+def ordinaryMeetingResolutionSatisfied (f : MeetingResolutionFacts) (affirmativeUnitsAtLeastQuarterOfTotalIssuedBeneficiaryCertificateUnits affirmativeUnitsAtLeastFifthOfTotalIssuedBeneficiaryCertificateUnits : Bool) : Bool :=
+  resolutionUnderScopeAndThresholdsSatisfied f affirmativeUnitsAtLeastQuarterOfTotalIssuedBeneficiaryCertificateUnits affirmativeUnitsAtLeastFifthOfTotalIssuedBeneficiaryCertificateUnits
 
 example : ordinaryMeetingResolutionSatisfied ⟨true, false, true⟩ true false = true := by decide
 example : ordinaryMeetingResolutionSatisfied ⟨true, false, true⟩ false true = false := by decide
@@ -154,8 +154,8 @@ example : ordinaryMeetingResolutionSatisfied ⟨false, true, true⟩ false true 
 example : ordinaryMeetingResolutionSatisfied ⟨false, true, false⟩ true true = false := by decide
 
 -- nodes: KR:act:010513:20261209#190-8
-def adjournedMeetingResolutionSatisfied (f : MeetingResolutionFacts) (affirmativeUnitsAtLeastEighthOfTotalIssuedUnits affirmativeUnitsAtLeastTenthOfTotalIssuedUnits : Bool) : Bool :=
-  resolutionUnderScopeAndThresholdsSatisfied f affirmativeUnitsAtLeastEighthOfTotalIssuedUnits affirmativeUnitsAtLeastTenthOfTotalIssuedUnits
+def adjournedMeetingResolutionSatisfied (f : MeetingResolutionFacts) (affirmativeUnitsAtLeastEighthOfTotalIssuedBeneficiaryCertificateUnits affirmativeUnitsAtLeastTenthOfTotalIssuedBeneficiaryCertificateUnits : Bool) : Bool :=
+  resolutionUnderScopeAndThresholdsSatisfied f affirmativeUnitsAtLeastEighthOfTotalIssuedBeneficiaryCertificateUnits affirmativeUnitsAtLeastTenthOfTotalIssuedBeneficiaryCertificateUnits
 
 example : adjournedMeetingResolutionSatisfied ⟨true, false, true⟩ true false = true := by decide
 example : adjournedMeetingResolutionSatisfied ⟨true, true, true⟩ false true = false := by decide
@@ -199,8 +199,8 @@ example : rule20ReferenceMaterialsSatisfied ⟨false, false, false, true, true, 
 example : rule20ReferenceMaterialsSatisfied ⟨false, false, false, false, false, false, false⟩ ⟨false, false⟩ ⟨false, false⟩ = true := by decide
 
 -- nodes: KR:rule:010820:20261020#20-1
-def rule20DepositoryAndSettlementInstitutionDispatchSatisfied (depositoryAndSettlementInstitution : Bool) (f : Rule20ReferenceMaterialsFacts) (changePublication mergerPublication : Rule20PublishedContentFacts) : Bool :=
-  !depositoryAndSettlementInstitution ||
+def rule20DepositoryAndSettlementInstitutionDispatchSatisfied (depositorySendsVotingFormsUnderDecree220Para3 : Bool) (f : Rule20ReferenceMaterialsFacts) (changePublication mergerPublication : Rule20PublishedContentFacts) : Bool :=
+  !depositorySendsVotingFormsUnderDecree220Para3 ||
   (rule20ReferenceMaterialsSatisfied f changePublication mergerPublication)
 
 example : rule20DepositoryAndSettlementInstitutionDispatchSatisfied true ⟨true, true, true, false, false, false, false⟩ ⟨false, false⟩ ⟨false, false⟩ = true := by decide
@@ -208,17 +208,17 @@ example : rule20DepositoryAndSettlementInstitutionDispatchSatisfied false ⟨tru
 example : rule20DepositoryAndSettlementInstitutionDispatchSatisfied true ⟨true, true, false, true, true, true, true⟩ ⟨true, false⟩ ⟨false, false⟩ = false := by decide
 
 -- nodes: KR:decree:010817:20261209#220-1
-def decree220MeetingNoticeEntrustmentSatisfied (managerOrTrusteeOrFivePercentBeneficiaryConveningUnderAct190Para3Latter meetingConveningNoticeEntrustedToElectronicRegistrationInstitution : Bool) : Bool :=
+def decree220MeetingNoticeEntrustmentSatisfied (managerOrTrusteeOrFivePercentBeneficiaryConveningUnderAct190Para3Latter beneficiaryMeetingConveningNoticeEntrustedToElectronicRegistrationInstitution : Bool) : Bool :=
   !managerOrTrusteeOrFivePercentBeneficiaryConveningUnderAct190Para3Latter ||
-  meetingConveningNoticeEntrustedToElectronicRegistrationInstitution
+  beneficiaryMeetingConveningNoticeEntrustedToElectronicRegistrationInstitution
 
 example : decree220MeetingNoticeEntrustmentSatisfied true true = true := by decide
 example : decree220MeetingNoticeEntrustmentSatisfied true false = false := by decide
 example : decree220MeetingNoticeEntrustmentSatisfied false true = true := by decide
 
 -- nodes: KR:act:010513:20261209#190-9
-def meetingNoticeEntrustmentUnderPara9Satisfied (eligibleConvener meetingConveningNoticeEntrustedToElectronicRegistrationInstitution : Bool) : Bool :=
-  decree220MeetingNoticeEntrustmentSatisfied eligibleConvener meetingConveningNoticeEntrustedToElectronicRegistrationInstitution
+def meetingNoticeEntrustmentUnderPara9Satisfied (managerOrTrusteeOrFivePercentBeneficiaryConveningUnderAct190Para3Latter beneficiaryMeetingConveningNoticeEntrustedToElectronicRegistrationInstitution : Bool) : Bool :=
+  decree220MeetingNoticeEntrustmentSatisfied managerOrTrusteeOrFivePercentBeneficiaryConveningUnderAct190Para3Latter beneficiaryMeetingConveningNoticeEntrustedToElectronicRegistrationInstitution
 
 example : meetingNoticeEntrustmentUnderPara9Satisfied true true = true := by decide
 example : meetingNoticeEntrustmentUnderPara9Satisfied false true = true := by decide
@@ -320,15 +320,15 @@ example : writtenVotingByAbsentBeneficiarySatisfied true ⟨true, true, true⟩ 
 example : writtenVotingByAbsentBeneficiarySatisfied true ⟨true, true, false⟩ = false := by decide
 
 -- nodes: KR:decree:010817:20261209#221-2
-def decree221WrittenVoteCountAggregationSatisfied (writtenVotingRightsExercisedCount attendingMeetingVotingRightsExercisedCount combinedVotingRightsExercisedCount : Nat) : Bool :=
-  decide (combinedVotingRightsExercisedCount = attendingMeetingVotingRightsExercisedCount + writtenVotingRightsExercisedCount)
+def decree221WrittenVoteCountAggregationSatisfied (votingRightsExercisedInWritingUnderAct190Para6MainCount votingRightsExercisedAttendingBeneficiaryMeetingCount combinedBeneficiaryMeetingVotingRightsCount : Nat) : Bool :=
+  decide (combinedBeneficiaryMeetingVotingRightsCount = votingRightsExercisedAttendingBeneficiaryMeetingCount + votingRightsExercisedInWritingUnderAct190Para6MainCount)
 
 example : decree221WrittenVoteCountAggregationSatisfied 15 80 95 = true := by decide
 example : decree221WrittenVoteCountAggregationSatisfied 15 80 80 = false := by decide
 
 -- nodes: KR:act:010513:20261209#190-9 KR:decree:010817:20261209#221-2
-def writtenVoteCountAggregationUnderPara9Satisfied (writtenVotingRightsExercisedCount attendingMeetingVotingRightsExercisedCount combinedVotingRightsExercisedCount : Nat) : Bool :=
-  decree221WrittenVoteCountAggregationSatisfied writtenVotingRightsExercisedCount attendingMeetingVotingRightsExercisedCount combinedVotingRightsExercisedCount
+def writtenVoteCountAggregationUnderPara9Satisfied (votingRightsExercisedInWritingUnderAct190Para6MainCount votingRightsExercisedAttendingBeneficiaryMeetingCount combinedBeneficiaryMeetingVotingRightsCount : Nat) : Bool :=
+  decree221WrittenVoteCountAggregationSatisfied votingRightsExercisedInWritingUnderAct190Para6MainCount votingRightsExercisedAttendingBeneficiaryMeetingCount combinedBeneficiaryMeetingVotingRightsCount
 
 example : writtenVoteCountAggregationUnderPara9Satisfied 10 20 30 = true := by decide
 example : writtenVoteCountAggregationUnderPara9Satisfied 10 20 20 = false := by decide
@@ -402,8 +402,8 @@ example : decree221DeemedVotingResultProvisionSatisfied true = true := by decide
 example : decree221DeemedVotingResultProvisionSatisfied false = false := by decide
 
 -- nodes: KR:act:010513:20261209#190-6-3
-def deemedVotingParticipationThreshold (beneficiaryCertificateUnitsForWhichVotingRightsExercisedAtMeeting totalIssuedBeneficiaryCertificateUnits : Nat) : Bool :=
-  decide (0 < totalIssuedBeneficiaryCertificateUnits ∧ beneficiaryCertificateUnitsForWhichVotingRightsExercisedAtMeeting * 10 ≥ totalIssuedBeneficiaryCertificateUnits)
+def deemedVotingParticipationThreshold (beneficiaryCertificateUnitsForWhichVotingRightsExercisedAtBeneficiaryMeeting totalIssuedBeneficiaryCertificateUnits : Nat) : Bool :=
+  decide (0 < totalIssuedBeneficiaryCertificateUnits ∧ beneficiaryCertificateUnitsForWhichVotingRightsExercisedAtBeneficiaryMeeting * 10 ≥ totalIssuedBeneficiaryCertificateUnits)
 
 example : deemedVotingParticipationThreshold 10 100 = true := by decide
 example : deemedVotingParticipationThreshold 9 100 = false := by decide
@@ -414,14 +414,14 @@ structure DeemedVotingFacts where
   votingRightsExerciseNoticeGivenToBeneficiary : Bool
   beneficiaryDidNotExerciseVotingRights : Bool
   deemedVotingMethodRecordedInCollectiveInvestmentAgreement : Bool
-  beneficiaryCertificateUnitsForWhichVotingRightsExercisedAtMeetingAtLeastTenthOfTotalIssuedBeneficiaryCertificateUnits : Bool
+  beneficiaryCertificateUnitsForWhichVotingRightsExercisedAtBeneficiaryMeetingAtLeastTenthOfTotalIssuedBeneficiaryCertificateUnits : Bool
   deemedVotingResultsUnderAct190Para6ProvisoProvidedToBeneficiariesAsNotifiedByFsc : Bool
 
 -- nodes: KR:act:010513:20261209#190-6 KR:act:010513:20261209#190-6-1 KR:act:010513:20261209#190-6-2 KR:act:010513:20261209#190-6-3 KR:act:010513:20261209#190-6-4
 def deemedVotingRequirementsSatisfied (f : DeemedVotingFacts) (n : Decree221VotingNoticeMethodFacts) : Bool :=
   f.votingRightsExerciseNoticeGivenToBeneficiary && decree221VotingNoticeMethodSatisfied n &&
   f.beneficiaryDidNotExerciseVotingRights && f.deemedVotingMethodRecordedInCollectiveInvestmentAgreement &&
-  f.beneficiaryCertificateUnitsForWhichVotingRightsExercisedAtMeetingAtLeastTenthOfTotalIssuedBeneficiaryCertificateUnits &&
+  f.beneficiaryCertificateUnitsForWhichVotingRightsExercisedAtBeneficiaryMeetingAtLeastTenthOfTotalIssuedBeneficiaryCertificateUnits &&
   decree221DeemedVotingResultProvisionSatisfied f.deemedVotingResultsUnderAct190Para6ProvisoProvidedToBeneficiariesAsNotifiedByFsc
 
 example : deemedVotingRequirementsSatisfied ⟨true, true, true, true, true⟩ ⟨true, true, false, false, false⟩ = true := by decide

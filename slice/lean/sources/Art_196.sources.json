@@ -1,0 +1,455 @@
+{
+  "schema": 2,
+  "lean_file": "LawSlice/KR/Act_010513/Art_196.lean",
+  "namespace": "KR.Act_010513.Art_196",
+  "sources": [
+    {
+      "law_id": "010513",
+      "mst": "289411",
+      "ef_yd": "20261209",
+      "article": "196",
+      "block_sha256": "351965f628d85859c1ccdac817774ef829f7bb1edccd962bec7aadc9732985e3"
+    },
+    {
+      "law_id": "010817",
+      "mst": "292487",
+      "ef_yd": "20261209",
+      "article": "230",
+      "block_sha256": "b0de8c2203d660e043a53e68489ff2500f496bbedb2072ca2c60e6c0794e5f8b"
+    }
+  ],
+  "slots": [
+    {
+      "node": "KR:act:010513:20261209#196-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_196.ShareFormFacts",
+        "KR.Act_010513.Art_196.shareFormDutySatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#196-2",
+      "status": "open_predicate",
+      "lean": [
+        "KR.Act_010513.Art_196.ShareIssuanceFacts",
+        "KR.Act_010513.Art_196.shareIssuanceDutySatisfied"
+      ],
+      "reason": "「지체 없이」의 판단 기준이 원문에 없음. 「주식ㆍ사채 등의 전자등록에 관한 법률」이 사본에 없어 그 전자등록의 방법으로 발행했는지를 입력으로 받음."
+    },
+    {
+      "node": "KR:act:010513:20261209#196-3",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_196.NewShareTermsFacts",
+        "KR.Act_010513.Art_196.newShareTermsDecisionSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#196-4",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_196.OpenEndCompanyFacts",
+        "KR.Act_010513.Art_196.openEndCompany",
+        "KR.Act_010513.Art_196.OpenEndIssueFacts",
+        "KR.Act_010513.Art_196.openEndBoardDecisionPermitted",
+        "KR.Act_010513.Art_196.dailyIssuePricePostingAndDisclosureDutySatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#196-4-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_196.BoardDecisionMatterFacts",
+        "KR.Act_010513.Art_196.openEndBoardDecisionPermitted"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#196-4-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_196.BoardDecisionMatterFacts",
+        "KR.Act_010513.Art_196.openEndBoardDecisionPermitted"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#196-4-3",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_196.BoardDecisionMatterFacts",
+        "KR.Act_010513.Art_196.openEndBoardDecisionPermitted"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#196-5",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_196.NewShareUniformTermsFacts",
+        "KR.Act_010513.Art_196.newShareUniformTermsDutySatisfied",
+        "KR.Act_010513.Art_196.decreeIssuePriceMethod"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#196-6",
+      "status": "unlinked",
+      "lean": [],
+      "reason": "제194조제7항을 신주 발행 때의 주식인수인에게 준용하는 자리. 제194조제7항은 다른 Lean 파일(Art_194) 쪽 노드라 이 파일의 sources에 없어, 준용 내용을 이 파일에 옮기면 그 원문 노드를 묶을 수 없어 잇지 않음."
+    },
+    {
+      "node": "KR:act:010513:20261209#196-7",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_196.SubscriberRightsFacts",
+        "KR.Act_010513.Art_196.subscriberHasShareholderRightsAndDuties"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#230-0",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_196.DecreeIssuePriceMethodFacts",
+        "KR.Act_010513.Art_196.decreeIssuePriceMethod",
+        "KR.Act_010513.Art_196.newShareUniformTermsDutySatisfied"
+      ],
+      "reason": ""
+    }
+  ],
+  "definitions": [
+    {
+      "lean_name": "KR.Act_010513.Art_196.ShareFormFacts",
+      "nodes": [
+        "KR:act:010513:20261209#196-1"
+      ],
+      "quote": "① 투자회사의 주식은 무액면 기명식으로 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_196.shareFormDutySatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#196-1"
+      ],
+      "quote": "① 투자회사의 주식은 무액면 기명식으로 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_196.ShareIssuanceFacts",
+      "nodes": [
+        "KR:act:010513:20261209#196-2"
+      ],
+      "quote": "② 투자회사는 회사 성립일 또는 신주(新株)의 납입기일에 지체 없이 「주식ㆍ사채 등의 전자등록에 관한 법률」에 따른 전자등록의 방법으로 주식을 발행하여야 한다. <개정 2016.3.22>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_196.shareIssuanceDutySatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#196-2"
+      ],
+      "quote": "② 투자회사는 회사 성립일 또는 신주(新株)의 납입기일에 지체 없이 「주식ㆍ사채 등의 전자등록에 관한 법률」에 따른 전자등록의 방법으로 주식을 발행하여야 한다. <개정 2016.3.22>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_196.NewShareTermsFacts",
+      "nodes": [
+        "KR:act:010513:20261209#196-3"
+      ],
+      "quote": "③ 투자회사가 그 성립 후에 신주를 발행하는 경우 신주의 수, 발행가액 및 납입기일은 이사회가 결정한다. 다만, 정관에서 달리 정하고 있는 경우에는 그에 따른다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_196.newShareTermsDecisionSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#196-3"
+      ],
+      "quote": "③ 투자회사가 그 성립 후에 신주를 발행하는 경우 신주의 수, 발행가액 및 납입기일은 이사회가 결정한다. 다만, 정관에서 달리 정하고 있는 경우에는 그에 따른다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_196.OpenEndCompanyFacts",
+      "nodes": [
+        "KR:act:010513:20261209#196-4"
+      ],
+      "quote": "④ 주주의 청구가 있는 경우 그 주주의 주식을 매수할 수 있는 투자회사(이하 이 조에서 \"개방형투자회사\"라 한다)가 그 성립 후에 신주를 발행하는 경우 이사회는 다음 각 호의 사항을 결정할 수 있다. 이 경우 개방형투자회사는 제3호의 방법에 따라 확정된 매일의 발행가액을 그 투자회사의 주식을 판매하는 투자매매업자 또는 투자중개업자의 지점, 그 밖의 영업소에 게시하고, 인터넷 홈페이지 등을 이용하여 공시하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_196.openEndCompany",
+      "nodes": [
+        "KR:act:010513:20261209#196-4"
+      ],
+      "quote": "④ 주주의 청구가 있는 경우 그 주주의 주식을 매수할 수 있는 투자회사(이하 이 조에서 \"개방형투자회사\"라 한다)가 그 성립 후에 신주를 발행하는 경우 이사회는 다음 각 호의 사항을 결정할 수 있다. 이 경우 개방형투자회사는 제3호의 방법에 따라 확정된 매일의 발행가액을 그 투자회사의 주식을 판매하는 투자매매업자 또는 투자중개업자의 지점, 그 밖의 영업소에 게시하고, 인터넷 홈페이지 등을 이용하여 공시하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_196.BoardDecisionMatterFacts",
+      "nodes": [
+        "KR:act:010513:20261209#196-4-1",
+        "KR:act:010513:20261209#196-4-2",
+        "KR:act:010513:20261209#196-4-3"
+      ],
+      "quote": "1. 신주의 발행기간"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_196.OpenEndIssueFacts",
+      "nodes": [
+        "KR:act:010513:20261209#196-4"
+      ],
+      "quote": "④ 주주의 청구가 있는 경우 그 주주의 주식을 매수할 수 있는 투자회사(이하 이 조에서 \"개방형투자회사\"라 한다)가 그 성립 후에 신주를 발행하는 경우 이사회는 다음 각 호의 사항을 결정할 수 있다. 이 경우 개방형투자회사는 제3호의 방법에 따라 확정된 매일의 발행가액을 그 투자회사의 주식을 판매하는 투자매매업자 또는 투자중개업자의 지점, 그 밖의 영업소에 게시하고, 인터넷 홈페이지 등을 이용하여 공시하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_196.openEndBoardDecisionPermitted",
+      "nodes": [
+        "KR:act:010513:20261209#196-4",
+        "KR:act:010513:20261209#196-4-1",
+        "KR:act:010513:20261209#196-4-2",
+        "KR:act:010513:20261209#196-4-3"
+      ],
+      "quote": "그 성립 후에 신주를 발행하는 경우 이사회는 다음 각 호의 사항을 결정할 수 있다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_196.dailyIssuePricePostingAndDisclosureDutySatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#196-4"
+      ],
+      "quote": "④ 주주의 청구가 있는 경우 그 주주의 주식을 매수할 수 있는 투자회사(이하 이 조에서 \"개방형투자회사\"라 한다)가 그 성립 후에 신주를 발행하는 경우 이사회는 다음 각 호의 사항을 결정할 수 있다. 이 경우 개방형투자회사는 제3호의 방법에 따라 확정된 매일의 발행가액을 그 투자회사의 주식을 판매하는 투자매매업자 또는 투자중개업자의 지점, 그 밖의 영업소에 게시하고, 인터넷 홈페이지 등을 이용하여 공시하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_196.DecreeIssuePriceMethodFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#230-0"
+      ],
+      "quote": "법 제196조제5항 후단에서 \"대통령령으로 정하는 방법\"이란 법 제238조제6항에 따른 기준가격(이하 \"기준가격\"이라 한다)의 계산방법을 말한다. 다만, 환매금지형투자회사는 기준가격의 계산방법에 따라 산정된 금액과 증권시장에서 거래되는 가격을 고려하여 신주의 발행가액을 정할 수 있다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_196.decreeIssuePriceMethod",
+      "nodes": [
+        "KR:decree:010817:20261209#230-0"
+      ],
+      "quote": "법 제196조제5항 후단에서 \"대통령령으로 정하는 방법\"이란 법 제238조제6항에 따른 기준가격(이하 \"기준가격\"이라 한다)의 계산방법을 말한다. 다만, 환매금지형투자회사는 기준가격의 계산방법에 따라 산정된 금액과 증권시장에서 거래되는 가격을 고려하여 신주의 발행가액을 정할 수 있다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_196.NewShareUniformTermsFacts",
+      "nodes": [
+        "KR:act:010513:20261209#196-5"
+      ],
+      "quote": "⑤ 투자회사는 그 성립 후에 신주를 발행하는 경우 같은 날에 발행하는 신주의 발행가액, 그 밖의 발행조건은 균등하게 정하여야 한다. 이 경우 신주의 발행가액은 그 투자회사가 소유하는 자산의 순자산액에 기초하여 대통령령으로 정하는 방법에 따라 산정한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_196.newShareUniformTermsDutySatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#196-5",
+        "KR:decree:010817:20261209#230-0"
+      ],
+      "quote": "⑤ 투자회사는 그 성립 후에 신주를 발행하는 경우 같은 날에 발행하는 신주의 발행가액, 그 밖의 발행조건은 균등하게 정하여야 한다. 이 경우 신주의 발행가액은 그 투자회사가 소유하는 자산의 순자산액에 기초하여 대통령령으로 정하는 방법에 따라 산정한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_196.SubscriberRightsFacts",
+      "nodes": [
+        "KR:act:010513:20261209#196-7"
+      ],
+      "quote": "⑦ 주식인수인은 투자회사가 그 성립 후에 신주를 발행하는 경우 주금의 납입과 동시에 주주의 권리ㆍ의무를 가진다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_196.subscriberHasShareholderRightsAndDuties",
+      "nodes": [
+        "KR:act:010513:20261209#196-7"
+      ],
+      "quote": "⑦ 주식인수인은 투자회사가 그 성립 후에 신주를 발행하는 경우 주금의 납입과 동시에 주주의 권리ㆍ의무를 가진다."
+    }
+  ],
+  "assumptions": [
+    {
+      "lean_name": "KR.Act_010513.Art_196.shareFormDutySatisfied",
+      "node": "KR:act:010513:20261209#196-1",
+      "what": "「무액면 기명식」을 무액면·기명식 두 칸으로 나눠 둘 다 요구함. 계기는 투자회사의 주식인지 여부로 둠."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_196.newShareTermsDecisionSatisfied",
+      "node": "KR:act:010513:20261209#196-3",
+      "what": "단서는 경우 나눔으로 둠: 정관에서 달리 정하고 있으면 정관대로 따랐는지, 아니면 이사회가 결정했는지를 봄."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_196.openEndBoardDecisionPermitted",
+      "node": "KR:act:010513:20261209#196-4",
+      "what": "「~할 수 있다」 허용 요건이라 개방형투자회사·성립 후 신주 발행·각 호 사항을 &&로 검."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_196.dailyIssuePricePostingAndDisclosureDutySatisfied",
+      "node": "KR:act:010513:20261209#196-4",
+      "what": "후단 「이 경우」를 개방형투자회사가 성립 후 신주를 발행하면서 이사회가 각 호 사항을 결정한 경우로 읽어 계기로 둠. 「게시하고 … 공시하여야」는 둘 다 요구함."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_196.decreeIssuePriceMethod",
+      "node": "KR:decree:010817:20261209#230-0",
+      "what": "법 제196조제5항 의무 안에서 「그 방법에 따랐는가」 요건으로 쓰이는 방법 함수라, 단서의 환매금지형투자회사 요건을 &&로 검."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_196.newShareUniformTermsDutySatisfied",
+      "node": "KR:act:010513:20261209#196-5",
+      "what": "「순자산액에 기초하여」는 입력 칸으로 받고, 「대통령령으로 정하는 방법」은 시행령 제230조 함수(decreeIssuePriceMethod)로 이어 둘 다 요구함."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_196.subscriberHasShareholderRightsAndDuties",
+      "node": "KR:act:010513:20261209#196-7",
+      "what": "「주주의 권리ㆍ의무를 가진다」는 효과 요건이라 주식인수인·성립 후 신주 발행·주금 납입을 &&로 검."
+    }
+  ],
+  "numbers_not_from_text": [],
+  "review_queue": [],
+  "test_inputs": [],
+  "field_spans": [
+    {
+      "field": "ShareFormFacts.isShareOfInvestmentCompany",
+      "node": "KR:act:010513:20261209#196-1",
+      "span": "투자회사의 주식"
+    },
+    {
+      "field": "ShareFormFacts.shareIsNoParValue",
+      "node": "KR:act:010513:20261209#196-1",
+      "span": "무액면"
+    },
+    {
+      "field": "ShareFormFacts.shareIsRegistered",
+      "node": "KR:act:010513:20261209#196-1",
+      "span": "기명식"
+    },
+    {
+      "field": "ShareIssuanceFacts.isInvestmentCompany",
+      "node": "KR:act:010513:20261209#196-2",
+      "span": "투자회사"
+    },
+    {
+      "field": "ShareIssuanceFacts.companyIncorporationDateOrNewSharePaymentDateArrived",
+      "node": "KR:act:010513:20261209#196-2",
+      "span": "회사 성립일 또는 신주(新株)의 납입기일"
+    },
+    {
+      "field": "ShareIssuanceFacts.issuedSharesWithoutDelayOnIncorporationDateOrNewSharePaymentDate",
+      "node": "KR:act:010513:20261209#196-2",
+      "span": "회사 성립일 또는 신주(新株)의 납입기일에 지체 없이"
+    },
+    {
+      "field": "ShareIssuanceFacts.issuedSharesByElectronicRegistrationMethodUnderElectronicRegistrationOfSharesBondsEtcAct",
+      "node": "KR:act:010513:20261209#196-2",
+      "span": "「주식ㆍ사채 등의 전자등록에 관한 법률」에 따른 전자등록의 방법으로 주식을 발행"
+    },
+    {
+      "field": "NewShareTermsFacts.isInvestmentCompany",
+      "node": "KR:act:010513:20261209#196-3",
+      "span": "투자회사"
+    },
+    {
+      "field": "NewShareTermsFacts.issuesNewSharesAfterIncorporation",
+      "node": "KR:act:010513:20261209#196-3",
+      "span": "그 성립 후에 신주를 발행하는 경우"
+    },
+    {
+      "field": "NewShareTermsFacts.boardDecidedNumberIssuePriceAndPaymentDateOfNewShares",
+      "node": "KR:act:010513:20261209#196-3",
+      "span": "신주의 수, 발행가액 및 납입기일은 이사회가 결정한다"
+    },
+    {
+      "field": "NewShareTermsFacts.articlesProvideOtherwiseOnThoseMatters",
+      "node": "KR:act:010513:20261209#196-3",
+      "span": "정관에서 달리 정하고 있는 경우"
+    },
+    {
+      "field": "NewShareTermsFacts.followedThatArticlesProvision",
+      "node": "KR:act:010513:20261209#196-3",
+      "span": "그에 따른다"
+    },
+    {
+      "field": "OpenEndCompanyFacts.isInvestmentCompany",
+      "node": "KR:act:010513:20261209#196-4",
+      "span": "투자회사"
+    },
+    {
+      "field": "OpenEndCompanyFacts.canPurchaseThatShareholdersSharesUponShareholderClaim",
+      "node": "KR:act:010513:20261209#196-4",
+      "span": "주주의 청구가 있는 경우 그 주주의 주식을 매수할 수 있는"
+    },
+    {
+      "field": "BoardDecisionMatterFacts.matterIsNewShareIssuePeriod",
+      "node": "KR:act:010513:20261209#196-4-1",
+      "span": "신주의 발행기간"
+    },
+    {
+      "field": "BoardDecisionMatterFacts.matterIsUpperLimitOfNewSharesIssuedWithinThatIssuePeriod",
+      "node": "KR:act:010513:20261209#196-4-2",
+      "span": "제1호의 발행기간 이내에 발행하는 신주수의 상한"
+    },
+    {
+      "field": "BoardDecisionMatterFacts.matterIsMethodToFixDailyIssuePriceAndSharePaymentDateDuringThatIssuePeriod",
+      "node": "KR:act:010513:20261209#196-4-3",
+      "span": "제1호의 발행기간 동안 매일의 발행가액 및 주금납입기일을 정하는 방법"
+    },
+    {
+      "field": "OpenEndIssueFacts.issuesNewSharesAfterIncorporation",
+      "node": "KR:act:010513:20261209#196-4",
+      "span": "그 성립 후에 신주를 발행하는 경우"
+    },
+    {
+      "field": "OpenEndIssueFacts.boardDecidedMattersOfEachItemUnderPara4",
+      "node": "KR:act:010513:20261209#196-4",
+      "span": "이사회는 다음 각 호의 사항을 결정"
+    },
+    {
+      "field": "OpenEndIssueFacts.postedDailyIssuePriceFixedByItem3MethodAtBranchesOrOtherOfficesOfDealerOrBrokerSellingThatCompanysShares",
+      "node": "KR:act:010513:20261209#196-4",
+      "span": "제3호의 방법에 따라 확정된 매일의 발행가액을 그 투자회사의 주식을 판매하는 투자매매업자 또는 투자중개업자의 지점, 그 밖의 영업소에 게시"
+    },
+    {
+      "field": "OpenEndIssueFacts.disclosedThatDailyIssuePriceUsingWebsiteEtc",
+      "node": "KR:act:010513:20261209#196-4",
+      "span": "인터넷 홈페이지 등을 이용하여 공시"
+    },
+    {
+      "field": "DecreeIssuePriceMethodFacts.issuePriceComputedByStandardPriceCalculationMethodUnderAct238_6",
+      "node": "KR:decree:010817:20261209#230-0",
+      "span": "법 제238조제6항에 따른 기준가격(이하 \"기준가격\"이라 한다)의 계산방법"
+    },
+    {
+      "field": "DecreeIssuePriceMethodFacts.isNoRedemptionInvestmentCompany",
+      "node": "KR:decree:010817:20261209#230-0",
+      "span": "환매금지형투자회사"
+    },
+    {
+      "field": "DecreeIssuePriceMethodFacts.newShareIssuePriceSetConsideringAmountByStandardPriceMethodAndPriceTradedOnSecuritiesMarket",
+      "node": "KR:decree:010817:20261209#230-0",
+      "span": "기준가격의 계산방법에 따라 산정된 금액과 증권시장에서 거래되는 가격을 고려하여 신주의 발행가액을 정할"
+    },
+    {
+      "field": "NewShareUniformTermsFacts.isInvestmentCompany",
+      "node": "KR:act:010513:20261209#196-5",
+      "span": "투자회사"
+    },
+    {
+      "field": "NewShareUniformTermsFacts.issuesNewSharesAfterIncorporation",
+      "node": "KR:act:010513:20261209#196-5",
+      "span": "그 성립 후에 신주를 발행하는 경우"
+    },
+    {
+      "field": "NewShareUniformTermsFacts.setIssuePriceAndOtherIssueTermsOfNewSharesIssuedOnSameDayUniformly",
+      "node": "KR:act:010513:20261209#196-5",
+      "span": "같은 날에 발행하는 신주의 발행가액, 그 밖의 발행조건은 균등하게 정하여야"
+    },
+    {
+      "field": "NewShareUniformTermsFacts.newShareIssuePriceComputedBasedOnNetAssetValueOfAssetsOwnedByThatCompany",
+      "node": "KR:act:010513:20261209#196-5",
+      "span": "신주의 발행가액은 그 투자회사가 소유하는 자산의 순자산액에 기초하여"
+    },
+    {
+      "field": "SubscriberRightsFacts.isShareSubscriber",
+      "node": "KR:act:010513:20261209#196-7",
+      "span": "주식인수인"
+    },
+    {
+      "field": "SubscriberRightsFacts.investmentCompanyIssuesNewSharesAfterIncorporation",
+      "node": "KR:act:010513:20261209#196-7",
+      "span": "투자회사가 그 성립 후에 신주를 발행하는 경우"
+    },
+    {
+      "field": "SubscriberRightsFacts.paidSharePaymentMoney",
+      "node": "KR:act:010513:20261209#196-7",
+      "span": "주금의 납입"
+    }
+  ]
+}

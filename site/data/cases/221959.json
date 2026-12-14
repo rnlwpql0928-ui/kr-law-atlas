@@ -1,0 +1,12 @@
+{
+  "schema": "law-atlas.case.v1",
+  "prec_id": "221959",
+  "case_no": "2018도13864",
+  "court": "대법원",
+  "decided": "20220526",
+  "case_name": "자본시장과금융투자업에관한법률위반[이른바 스캘핑(scalping) 행위가 자본시장법위반죄로 기소된 사건]",
+  "ref_articles_text": "[1] 자본시장과 금융투자업에 관한 법률 제178조 제1항 제1호, 제443조 제1항 제8호 / [2] 자본시장과 금융투자업에 관한 법률 제178조 제2항, 제443조 제1항 제9호 / [3] 자본시장과 금융투자업에 관한 법률 제178조 제1항 제1호, 제2항, 제443조 제1항 제8호, 제9호",
+  "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=221959",
+  "fetched_on": "2026-12-11",
+  "fetched_via": "법제처 MCP get_precedent"
+}

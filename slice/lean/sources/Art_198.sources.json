@@ -1,0 +1,358 @@
+{
+  "schema": 2,
+  "lean_file": "LawSlice/KR/Act_010513/Art_198.lean",
+  "namespace": "KR.Act_010513.Art_198",
+  "sources": [
+    {
+      "law_id": "010513",
+      "mst": "289411",
+      "ef_yd": "20261209",
+      "article": "198",
+      "block_sha256": "f37e5ce57f21050f6071372b2abac86fab898f1a2dc16c60c34e811746448fad"
+    }
+  ],
+  "slots": [
+    {
+      "node": "KR:act:010513:20261209#198-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_198.RepresentationFacts",
+        "KR.Act_010513.Art_198.representationAndExecutionSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#198-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_198.BoardResolutionDutyFacts",
+        "KR.Act_010513.Art_198.boardResolutionRequiredBusiness",
+        "KR.Act_010513.Art_198.boardResolutionDutySatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#198-2-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_198.BoardResolutionBusinessFacts",
+        "KR.Act_010513.Art_198.boardResolutionRequiredBusiness"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#198-2-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_198.BoardResolutionBusinessFacts",
+        "KR.Act_010513.Art_198.boardResolutionRequiredBusiness"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#198-2-3",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_198.BoardResolutionBusinessFacts",
+        "KR.Act_010513.Art_198.boardResolutionRequiredBusiness"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#198-2-4",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_198.BoardResolutionBusinessFacts",
+        "KR.Act_010513.Art_198.boardResolutionRequiredBusiness"
+      ],
+      "reason": "정관이 정하는 사항이라 원문만으로 정해지지 않아 해당 여부를 입력으로 받음."
+    },
+    {
+      "node": "KR:act:010513:20261209#198-3",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_198.atLeastOnceEveryThreeMonths",
+        "KR.Act_010513.Art_198.PeriodicBoardReportFacts",
+        "KR.Act_010513.Art_198.periodicBoardReportDutySatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#198-4",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_198.DutyPerformerFacts",
+        "KR.Act_010513.Art_198.dutyPerformerAppointmentPermitted",
+        "KR.Act_010513.Art_198.dutyPerformerNoticeDutySatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#198-5",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_198.DeemedActFacts",
+        "KR.Act_010513.Art_198.deemedCorporateDirectorAct"
+      ],
+      "reason": ""
+    }
+  ],
+  "definitions": [
+    {
+      "lean_name": "KR.Act_010513.Art_198.RepresentationFacts",
+      "nodes": [
+        "KR:act:010513:20261209#198-1"
+      ],
+      "quote": "① 법인이사는 투자회사를 대표하고 투자회사의 업무를 집행한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_198.representationAndExecutionSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#198-1"
+      ],
+      "quote": "① 법인이사는 투자회사를 대표하고 투자회사의 업무를 집행한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_198.BoardResolutionBusinessFacts",
+      "nodes": [
+        "KR:act:010513:20261209#198-2-1",
+        "KR:act:010513:20261209#198-2-2",
+        "KR:act:010513:20261209#198-2-3",
+        "KR:act:010513:20261209#198-2-4"
+      ],
+      "quote": "1. 집합투자업자ㆍ신탁업자ㆍ투자매매업자ㆍ투자중개업자 및 일반사무관리회사와의 업무위탁계약(변경계약을 포함한다)의 체결"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_198.boardResolutionRequiredBusiness",
+      "nodes": [
+        "KR:act:010513:20261209#198-2",
+        "KR:act:010513:20261209#198-2-1",
+        "KR:act:010513:20261209#198-2-2",
+        "KR:act:010513:20261209#198-2-3",
+        "KR:act:010513:20261209#198-2-4"
+      ],
+      "quote": "② 법인이사는 다음 각 호의 어느 하나에 해당하는 업무를 집행하고자 하는 경우에는 이사회 결의를 거쳐야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_198.BoardResolutionDutyFacts",
+      "nodes": [
+        "KR:act:010513:20261209#198-2"
+      ],
+      "quote": "② 법인이사는 다음 각 호의 어느 하나에 해당하는 업무를 집행하고자 하는 경우에는 이사회 결의를 거쳐야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_198.boardResolutionDutySatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#198-2",
+        "KR:act:010513:20261209#198-2-1",
+        "KR:act:010513:20261209#198-2-2",
+        "KR:act:010513:20261209#198-2-3",
+        "KR:act:010513:20261209#198-2-4"
+      ],
+      "quote": "② 법인이사는 다음 각 호의 어느 하나에 해당하는 업무를 집행하고자 하는 경우에는 이사회 결의를 거쳐야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_198.atLeastOnceEveryThreeMonths",
+      "nodes": [
+        "KR:act:010513:20261209#198-3"
+      ],
+      "quote": "③ 법인이사는 3개월마다 1회 이상 그 업무의 집행상황 및 자산의 운용 내용을 이사회에 보고하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_198.PeriodicBoardReportFacts",
+      "nodes": [
+        "KR:act:010513:20261209#198-3"
+      ],
+      "quote": "③ 법인이사는 3개월마다 1회 이상 그 업무의 집행상황 및 자산의 운용 내용을 이사회에 보고하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_198.periodicBoardReportDutySatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#198-3"
+      ],
+      "quote": "③ 법인이사는 3개월마다 1회 이상 그 업무의 집행상황 및 자산의 운용 내용을 이사회에 보고하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_198.DutyPerformerFacts",
+      "nodes": [
+        "KR:act:010513:20261209#198-4"
+      ],
+      "quote": "④ 법인이사는 법인이사의 직무를 정하여 그 직무를 수행할 자를 그 임직원 중에서 선임할 수 있다. 이 경우 집합투자업자는 이를 투자회사에 서면으로 통보하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_198.dutyPerformerAppointmentPermitted",
+      "nodes": [
+        "KR:act:010513:20261209#198-4"
+      ],
+      "quote": "④ 법인이사는 법인이사의 직무를 정하여 그 직무를 수행할 자를 그 임직원 중에서 선임할 수 있다. 이 경우 집합투자업자는 이를 투자회사에 서면으로 통보하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_198.dutyPerformerNoticeDutySatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#198-4"
+      ],
+      "quote": "④ 법인이사는 법인이사의 직무를 정하여 그 직무를 수행할 자를 그 임직원 중에서 선임할 수 있다. 이 경우 집합투자업자는 이를 투자회사에 서면으로 통보하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_198.DeemedActFacts",
+      "nodes": [
+        "KR:act:010513:20261209#198-5"
+      ],
+      "quote": "⑤ 제4항에 의하여 투자회사에 통보된 자가 그 직무 범위에서 행한 행위는 법인이사의 행위로 본다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_198.deemedCorporateDirectorAct",
+      "nodes": [
+        "KR:act:010513:20261209#198-5"
+      ],
+      "quote": "⑤ 제4항에 의하여 투자회사에 통보된 자가 그 직무 범위에서 행한 행위는 법인이사의 행위로 본다."
+    }
+  ],
+  "assumptions": [
+    {
+      "lean_name": "KR.Act_010513.Art_198.representationAndExecutionSatisfied",
+      "node": "KR:act:010513:20261209#198-1",
+      "what": "「대표하고 … 집행한다」를 주체가 정해진 「~한다」로 보아 !(주체) || (의무) 꼴로 옮김."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_198.boardResolutionRequiredBusiness",
+      "node": "KR:act:010513:20261209#198-2",
+      "what": "「다음 각 호의 어느 하나」라 호 넷을 ||로 잇는 경우 나눔 함수로 둠."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_198.atLeastOnceEveryThreeMonths",
+      "node": "KR:act:010513:20261209#198-3",
+      "what": "3개월 기간마다 이사회에 한 보고 횟수의 계산 결과를 받음."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_198.dutyPerformerAppointmentPermitted",
+      "node": "KR:act:010513:20261209#198-4",
+      "what": "「선임할 수 있다」 허용 요건이라 &&로 건다. 「그 임직원」은 전단 주체 법인이사의 임직원으로 읽음."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_198.dutyPerformerNoticeDutySatisfied",
+      "node": "KR:act:010513:20261209#198-4",
+      "what": "후단 「이 경우 집합투자업자는」의 집합투자업자를 전단 주체 법인이사(제197조제1항의 집합투자업자인 이사)로 보아 같은 주체 칸 isCorporateDirector를 건다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_198.deemedCorporateDirectorAct",
+      "node": "KR:act:010513:20261209#198-5",
+      "what": "「~로 본다」 간주 요건이라 &&로 건다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_198.dutyPerformerNoticeDutySatisfied",
+      "node": "KR:act:010513:20261209#198-4",
+      "what": "후단 「이 경우」의 계기에 전단 허용 요건(dutyPerformerAppointmentPermitted: 법인이사·직무를 정함·임직원 중에서)과 선임 사실(appointedPersonFromItsOfficersAndEmployeesToPerformThoseDuties)을 함께 걸어, 전단 요건을 충족한 선임에 대해서만 서면 통보 의무를 요구함(2026-12-13 KV #8 재검 반영)."
+    }
+  ],
+  "numbers_not_from_text": [],
+  "review_queue": [],
+  "test_inputs": [],
+  "field_spans": [
+    {
+      "field": "RepresentationFacts.isCorporateDirector",
+      "node": "KR:act:010513:20261209#198-1",
+      "span": "법인이사"
+    },
+    {
+      "field": "RepresentationFacts.representsInvestmentCompany",
+      "node": "KR:act:010513:20261209#198-1",
+      "span": "투자회사를 대표"
+    },
+    {
+      "field": "RepresentationFacts.executesInvestmentCompanyBusiness",
+      "node": "KR:act:010513:20261209#198-1",
+      "span": "투자회사의 업무를 집행"
+    },
+    {
+      "field": "BoardResolutionBusinessFacts.conclusionOfBusinessConsignmentContractIncludingAmendmentWithManagerTrusteeDealerBrokerAndGeneralAdministrator",
+      "node": "KR:act:010513:20261209#198-2-1",
+      "span": "집합투자업자ㆍ신탁업자ㆍ투자매매업자ㆍ투자중개업자 및 일반사무관리회사와의 업무위탁계약(변경계약을 포함한다)의 체결"
+    },
+    {
+      "field": "BoardResolutionBusinessFacts.paymentOfFeesArisingFromAssetManagementOrCustodyEtc",
+      "node": "KR:act:010513:20261209#198-2-2",
+      "span": "자산의 운용 또는 보관 등에 따르는 보수의 지급"
+    },
+    {
+      "field": "BoardResolutionBusinessFacts.matterConcerningDistributionOfMoneyAndDividendOfShares",
+      "node": "KR:act:010513:20261209#198-2-3",
+      "span": "금전의 분배 및 주식의 배당에 관한 사항"
+    },
+    {
+      "field": "BoardResolutionBusinessFacts.matterImportantToInvestmentCompanyOperationSetByArticlesOfIncorporation",
+      "node": "KR:act:010513:20261209#198-2-4",
+      "span": "투자회사의 운영상 중요하다고 인정되는 사항으로서 정관이 정하는 사항"
+    },
+    {
+      "field": "BoardResolutionDutyFacts.isCorporateDirector",
+      "node": "KR:act:010513:20261209#198-2",
+      "span": "법인이사"
+    },
+    {
+      "field": "BoardResolutionDutyFacts.intendsToExecuteThatBusiness",
+      "node": "KR:act:010513:20261209#198-2",
+      "span": "다음 각 호의 어느 하나에 해당하는 업무를 집행하고자 하는 경우"
+    },
+    {
+      "field": "BoardResolutionDutyFacts.wentThroughBoardResolution",
+      "node": "KR:act:010513:20261209#198-2",
+      "span": "이사회 결의를 거쳐야 한다"
+    },
+    {
+      "field": "PeriodicBoardReportFacts.isCorporateDirector",
+      "node": "KR:act:010513:20261209#198-3",
+      "span": "법인이사"
+    },
+    {
+      "field": "PeriodicBoardReportFacts.reportedToBoardAtLeastOnceEveryThreeMonths",
+      "node": "KR:act:010513:20261209#198-3",
+      "span": "3개월마다 1회 이상"
+    },
+    {
+      "field": "PeriodicBoardReportFacts.reportedToBoardAtLeastOnceEveryThreeMonths",
+      "node": "KR:act:010513:20261209#198-3",
+      "span": "이사회에 보고하여야 한다"
+    },
+    {
+      "field": "PeriodicBoardReportFacts.reportCoversItsBusinessExecutionStatusAndAssetManagementDetails",
+      "node": "KR:act:010513:20261209#198-3",
+      "span": "그 업무의 집행상황 및 자산의 운용 내용"
+    },
+    {
+      "field": "DutyPerformerFacts.isCorporateDirector",
+      "node": "KR:act:010513:20261209#198-4",
+      "span": "법인이사"
+    },
+    {
+      "field": "DutyPerformerFacts.specifiedCorporateDirectorDuties",
+      "node": "KR:act:010513:20261209#198-4",
+      "span": "법인이사의 직무를 정하여"
+    },
+    {
+      "field": "DutyPerformerFacts.personToPerformThoseDutiesIsAmongItsOfficersAndEmployees",
+      "node": "KR:act:010513:20261209#198-4",
+      "span": "그 직무를 수행할 자를 그 임직원 중에서"
+    },
+    {
+      "field": "DutyPerformerFacts.appointedPersonFromItsOfficersAndEmployeesToPerformThoseDuties",
+      "node": "KR:act:010513:20261209#198-4",
+      "span": "그 직무를 수행할 자를 그 임직원 중에서 선임"
+    },
+    {
+      "field": "DutyPerformerFacts.collectiveInvestmentBusinessEntityNotifiedInvestmentCompanyInWritingOfThatAppointment",
+      "node": "KR:act:010513:20261209#198-4",
+      "span": "집합투자업자는 이를 투자회사에 서면으로 통보"
+    },
+    {
+      "field": "DeemedActFacts.personNotifiedToInvestmentCompanyUnderParagraph4",
+      "node": "KR:act:010513:20261209#198-5",
+      "span": "제4항에 의하여 투자회사에 통보된 자"
+    },
+    {
+      "field": "DeemedActFacts.actDoneWithinScopeOfThoseDuties",
+      "node": "KR:act:010513:20261209#198-5",
+      "span": "그 직무 범위에서 행한 행위"
+    }
+  ]
+}

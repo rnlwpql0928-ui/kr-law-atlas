@@ -1,0 +1,13 @@
+CMP supervisionDutySatisfied inputs=4 diff=0 exhaustive=true
+CMP businessReportRequestTarget inputs=32 diff=0 exhaustive=true
+CMP businessReportRequestPermitted inputs=256 diff=0 exhaustive=true
+CMP auditReportRequestPermitted inputs=16 diff=0 exhaustive=true
+CMP requestResponseDutySatisfied inputs=8 diff=0 exhaustive=true
+CMP decreePrescribedPerson inputs=32 diff=0 exhaustive=true
+CMP promoterGround inputs=1024 diff=0 exhaustive=true
+CMP interlockingDirectorGround inputs=1024 diff=0 exhaustive=true
+CMP supervisoryDirectorDisqualificationGround inputs=32768 diff=0 exhaustive=true
+CMP supervisoryDirectorAppointmentEligible inputs=32768 diff=0 exhaustive=true
+CMP supervisoryDirectorOfficeLost inputs=65536 diff=0 exhaustive=true
+CMP appliedProvisionSatisfied inputs=4 diff=0 exhaustive=true
+CMP_TOTAL functions=12 compared=12 skipped=0 with_diff=0

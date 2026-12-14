@@ -1,0 +1,64 @@
+{
+  "schema": 2,
+  "lean_file": "Example.lean",
+  "namespace": "Mini",
+  "slots": [
+    {
+      "node": "KR:act:000001:20260101#2-1",
+      "status": "direct",
+      "lean": [
+        "Mini.eligible",
+        "Mini.Facts.ready",
+        "Mini.amount"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:000001:20260101#2-2",
+      "status": "unlinked",
+      "lean": [],
+      "reason": "옮기지 않음"
+    }
+  ],
+  "definitions": [
+    {
+      "lean_name": "Mini.eligible",
+      "nodes": [
+        "KR:act:000001:20260101#2-1"
+      ],
+      "quote": "원문 <script>&\""
+    }
+  ],
+  "assumptions": [
+    {
+      "lean_name": "Mini.Facts.ready",
+      "node": "KR:act:000001:20260101#2-1",
+      "what": "사실 입력"
+    }
+  ],
+  "field_spans": [
+    {
+      "field": "Facts.ready",
+      "node": "KR:act:000001:20260101#2-1",
+      "span": "<script>&\""
+    }
+  ],
+  "review_queue": [
+    {
+      "type": "scope_gap",
+      "status": "검토 대기",
+      "nodes": [
+        "KR:act:000001:20260101#2-1",
+        "KR:decree:000002:20260101#1-1"
+      ],
+      "quotes": [
+        "원문 <script>&\"",
+        "첫 항"
+      ],
+      "lean_names": [
+        "Mini.eligible"
+      ],
+      "found_by": "시험"
+    }
+  ]
+}

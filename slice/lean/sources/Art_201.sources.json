@@ -1,0 +1,252 @@
+{
+  "schema": 2,
+  "lean_file": "LawSlice/KR/Act_010513/Art_201.lean",
+  "namespace": "KR.Act_010513.Art_201",
+  "sources": [
+    {
+      "law_id": "010513",
+      "mst": "289411",
+      "ef_yd": "20261209",
+      "article": "201",
+      "block_sha256": "85248d7195be07153973e07201a586b9d3f450a36fbc056b0d98c7a80802a202"
+    }
+  ],
+  "slots": [
+    {
+      "node": "KR:act:010513:20261209#201-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_201.ShareholdersMeetingConveningFacts",
+        "KR.Act_010513.Art_201.shareholdersMeetingConvenerSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#201-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_201.majorityOfAttendingShareholdersVotingRightsThreshold",
+        "KR.Act_010513.Art_201.quarterOfTotalIssuedSharesThreshold",
+        "KR.Act_010513.Art_201.fifthOfTotalIssuedSharesThreshold",
+        "KR.Act_010513.Art_201.ShareholdersMeetingResolutionFacts",
+        "KR.Act_010513.Art_201.shareholdersMeetingResolutionAdopted"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#201-3",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_201.IncorporatedArticle190Facts",
+        "KR.Act_010513.Art_201.incorporatedArticle190Satisfied"
+      ],
+      "reason": "준용되는 제190조제1항ㆍ제3항ㆍ제6항부터 제9항까지를 낱말 치환 뒤 충족했는지를 입력으로 받음. 제190조 함수는 다른 조문 모듈에 있고 조문 모듈끼리 import하지 않아 직접 부르지 않음."
+    },
+    {
+      "node": "KR:act:010513:20261209#201-4",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_201.IncorporatedArticle191Facts",
+        "KR.Act_010513.Art_201.incorporatedArticle191Satisfied"
+      ],
+      "reason": "준용되는 제191조를 낱말 치환 뒤 충족했는지를 입력으로 받음. 제191조 함수는 다른 조문 모듈에 있고 조문 모듈끼리 import하지 않아 직접 부르지 않음."
+    }
+  ],
+  "definitions": [
+    {
+      "lean_name": "KR.Act_010513.Art_201.ShareholdersMeetingConveningFacts",
+      "nodes": [
+        "KR:act:010513:20261209#201-1"
+      ],
+      "quote": "① 투자회사의 주주총회는 이사회가 소집한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_201.shareholdersMeetingConvenerSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#201-1"
+      ],
+      "quote": "① 투자회사의 주주총회는 이사회가 소집한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_201.majorityOfAttendingShareholdersVotingRightsThreshold",
+      "nodes": [
+        "KR:act:010513:20261209#201-2"
+      ],
+      "quote": "② 주주총회는 출석한 주주의 의결권의 과반수와 발행주식총수의 4분의 1 이상의 수로 결의한다. 다만, 이 법에서 정한 주주총회의 결의사항 외에 집합투자규약으로 정한 주주총회의 결의사항에 대하여는 출석한 주주의 의결권의 과반수와 발행주식총수의 5분의 1 이상의 수로 결의할 수 있다. <개정 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_201.quarterOfTotalIssuedSharesThreshold",
+      "nodes": [
+        "KR:act:010513:20261209#201-2"
+      ],
+      "quote": "② 주주총회는 출석한 주주의 의결권의 과반수와 발행주식총수의 4분의 1 이상의 수로 결의한다. 다만, 이 법에서 정한 주주총회의 결의사항 외에 집합투자규약으로 정한 주주총회의 결의사항에 대하여는 출석한 주주의 의결권의 과반수와 발행주식총수의 5분의 1 이상의 수로 결의할 수 있다. <개정 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_201.fifthOfTotalIssuedSharesThreshold",
+      "nodes": [
+        "KR:act:010513:20261209#201-2"
+      ],
+      "quote": "② 주주총회는 출석한 주주의 의결권의 과반수와 발행주식총수의 4분의 1 이상의 수로 결의한다. 다만, 이 법에서 정한 주주총회의 결의사항 외에 집합투자규약으로 정한 주주총회의 결의사항에 대하여는 출석한 주주의 의결권의 과반수와 발행주식총수의 5분의 1 이상의 수로 결의할 수 있다. <개정 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_201.ShareholdersMeetingResolutionFacts",
+      "nodes": [
+        "KR:act:010513:20261209#201-2"
+      ],
+      "quote": "② 주주총회는 출석한 주주의 의결권의 과반수와 발행주식총수의 4분의 1 이상의 수로 결의한다. 다만, 이 법에서 정한 주주총회의 결의사항 외에 집합투자규약으로 정한 주주총회의 결의사항에 대하여는 출석한 주주의 의결권의 과반수와 발행주식총수의 5분의 1 이상의 수로 결의할 수 있다. <개정 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_201.shareholdersMeetingResolutionAdopted",
+      "nodes": [
+        "KR:act:010513:20261209#201-2"
+      ],
+      "quote": "② 주주총회는 출석한 주주의 의결권의 과반수와 발행주식총수의 4분의 1 이상의 수로 결의한다. 다만, 이 법에서 정한 주주총회의 결의사항 외에 집합투자규약으로 정한 주주총회의 결의사항에 대하여는 출석한 주주의 의결권의 과반수와 발행주식총수의 5분의 1 이상의 수로 결의할 수 있다. <개정 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_201.IncorporatedArticle190Facts",
+      "nodes": [
+        "KR:act:010513:20261209#201-3"
+      ],
+      "quote": "③ 제190조제1항ㆍ제3항 및 제6항부터 제9항까지의 규정은 투자회사의 주주총회에 관하여 준용한다. 이 경우 \"투자신탁\"은 \"투자회사\"로, \"신탁계약\"은 \"정관\"으로, \"투자신탁을 설정한 집합투자업자\"및 \"집합투자업자\"는 각각 \"투자회사의 이사회\"로, \"투자신탁재산\"은 \"투자회사재산\"으로, \"수익증권\"은 각각 \"주식\"으로, \"총좌수\"는 각각 \"총수\"로, \"수익자\"는 각각 \"주주\"로, \"수익자총회\"는 각각 \"주주총회\"로, \"좌수\"는 각각 \"수\"로, 같은 조 제8항 중 \"제5항\"은 \"제2항\"으로 본다. <개정 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_201.incorporatedArticle190Satisfied",
+      "nodes": [
+        "KR:act:010513:20261209#201-3"
+      ],
+      "quote": "③ 제190조제1항ㆍ제3항 및 제6항부터 제9항까지의 규정은 투자회사의 주주총회에 관하여 준용한다. 이 경우 \"투자신탁\"은 \"투자회사\"로, \"신탁계약\"은 \"정관\"으로, \"투자신탁을 설정한 집합투자업자\"및 \"집합투자업자\"는 각각 \"투자회사의 이사회\"로, \"투자신탁재산\"은 \"투자회사재산\"으로, \"수익증권\"은 각각 \"주식\"으로, \"총좌수\"는 각각 \"총수\"로, \"수익자\"는 각각 \"주주\"로, \"수익자총회\"는 각각 \"주주총회\"로, \"좌수\"는 각각 \"수\"로, 같은 조 제8항 중 \"제5항\"은 \"제2항\"으로 본다. <개정 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_201.IncorporatedArticle191Facts",
+      "nodes": [
+        "KR:act:010513:20261209#201-4"
+      ],
+      "quote": "④ 제191조는 투자회사가 제195조제1항 단서에 따른 정관의 변경 또는 제204조제2항에 따른 합병에 반대하는 주주에게 준용한다. 이 경우 \"신탁계약\"은 \"정관\"으로, \"투자신탁\", \"집합투자업자\" 및 \"투자신탁을 설정한 집합투자업자\"는 각각 \"투자회사\"로, \"수익자총회\"는 각각 \"주주총회\"로, \"수익자\"는 각각 \"주주\"로, \"수익증권\"은 각각 \"주식\"으로, \"투자신탁재산\"은 \"투자회사재산\"으로 본다. <개정 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_201.incorporatedArticle191Satisfied",
+      "nodes": [
+        "KR:act:010513:20261209#201-4"
+      ],
+      "quote": "④ 제191조는 투자회사가 제195조제1항 단서에 따른 정관의 변경 또는 제204조제2항에 따른 합병에 반대하는 주주에게 준용한다. 이 경우 \"신탁계약\"은 \"정관\"으로, \"투자신탁\", \"집합투자업자\" 및 \"투자신탁을 설정한 집합투자업자\"는 각각 \"투자회사\"로, \"수익자총회\"는 각각 \"주주총회\"로, \"수익자\"는 각각 \"주주\"로, \"수익증권\"은 각각 \"주식\"으로, \"투자신탁재산\"은 \"투자회사재산\"으로 본다. <개정 2013.5.28>"
+    }
+  ],
+  "assumptions": [
+    {
+      "lean_name": "KR.Act_010513.Art_201.shareholdersMeetingResolutionAdopted",
+      "node": "KR:act:010513:20261209#201-2",
+      "what": "결의가 요건대로 성립했는지 보는 요건 함수라 && 꼴로 둠. 단서의 5분의 1 문턱은 「이 법에서 정한 주주총회의 결의사항 외에」 「집합투자규약으로 정한」 결의사항일 때만 4분의 1 문턱 대신 쓸 수 있는 갈래로 둠."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_201.shareholdersMeetingResolutionAdopted",
+      "node": "KR:act:010513:20261209#201-2",
+      "what": "과반수ㆍ4분의 1ㆍ5분의 1 충족 여부는 majorityOfAttendingShareholdersVotingRightsThreshold, quarterOfTotalIssuedSharesThreshold, fifthOfTotalIssuedSharesThreshold의 계산 결과를 Bool 칸으로 받음."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_201.quarterOfTotalIssuedSharesThreshold",
+      "node": "KR:act:010513:20261209#201-2",
+      "what": "발행주식총수 0에서는 비율이 정해지지 않아 양수 분모 조건을 둠."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_201.fifthOfTotalIssuedSharesThreshold",
+      "node": "KR:act:010513:20261209#201-2",
+      "what": "발행주식총수 0에서는 비율이 정해지지 않아 양수 분모 조건을 둠."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_201.incorporatedArticle190Satisfied",
+      "node": "KR:act:010513:20261209#201-3",
+      "what": "준용 대상 항을 원문이 부른 단위(제1항, 제3항, 제6항부터 제9항까지)로 나누어 칸을 둠. 제8항 중 「제5항」을 「제2항」으로 보는 치환은 마지막 칸 이름에 담음."
+    }
+  ],
+  "numbers_not_from_text": [
+    {
+      "lean_name": "KR.Act_010513.Art_201.majorityOfAttendingShareholdersVotingRightsThreshold",
+      "value": "2",
+      "why": "과반수(절반 초과)를 정수 비교로 쓰려고 찬성 의결권에 2를 곱함."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_201.quarterOfTotalIssuedSharesThreshold",
+      "value": "0",
+      "why": "발행주식총수 0에서는 비율이 정해지지 않아 양수 분모 조건을 둠."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_201.fifthOfTotalIssuedSharesThreshold",
+      "value": "0",
+      "why": "발행주식총수 0에서는 비율이 정해지지 않아 양수 분모 조건을 둠."
+    }
+  ],
+  "test_inputs": [],
+  "review_queue": [],
+  "field_spans": [
+    {
+      "field": "ShareholdersMeetingConveningFacts.investmentCompanyShareholdersMeetingConvened",
+      "node": "KR:act:010513:20261209#201-1",
+      "span": "투자회사의 주주총회"
+    },
+    {
+      "field": "ShareholdersMeetingConveningFacts.convenedByBoardOfDirectors",
+      "node": "KR:act:010513:20261209#201-1",
+      "span": "이사회가 소집한다"
+    },
+    {
+      "field": "ShareholdersMeetingResolutionFacts.resolutionMatterPrescribedInThisAct",
+      "node": "KR:act:010513:20261209#201-2",
+      "span": "이 법에서 정한 주주총회의 결의사항"
+    },
+    {
+      "field": "ShareholdersMeetingResolutionFacts.resolutionMatterPrescribedInCollectiveInvestmentRules",
+      "node": "KR:act:010513:20261209#201-2",
+      "span": "이 법에서 정한 주주총회의 결의사항 외에 집합투자규약으로 정한 주주총회의 결의사항"
+    },
+    {
+      "field": "ShareholdersMeetingResolutionFacts.affirmativeVotesMajorityOfAttendingShareholdersVotingRights",
+      "node": "KR:act:010513:20261209#201-2",
+      "span": "출석한 주주의 의결권의 과반수"
+    },
+    {
+      "field": "ShareholdersMeetingResolutionFacts.affirmativeSharesAtLeastQuarterOfTotalIssuedShares",
+      "node": "KR:act:010513:20261209#201-2",
+      "span": "발행주식총수의 4분의 1 이상의 수"
+    },
+    {
+      "field": "ShareholdersMeetingResolutionFacts.affirmativeSharesAtLeastFifthOfTotalIssuedShares",
+      "node": "KR:act:010513:20261209#201-2",
+      "span": "발행주식총수의 5분의 1 이상의 수"
+    },
+    {
+      "field": "IncorporatedArticle190Facts.investmentCompanyShareholdersMeeting",
+      "node": "KR:act:010513:20261209#201-3",
+      "span": "투자회사의 주주총회"
+    },
+    {
+      "field": "IncorporatedArticle190Facts.article190Para1SatisfiedWithSubstitutedTerms",
+      "node": "KR:act:010513:20261209#201-3",
+      "span": "제190조제1항"
+    },
+    {
+      "field": "IncorporatedArticle190Facts.article190Para3SatisfiedWithSubstitutedTerms",
+      "node": "KR:act:010513:20261209#201-3",
+      "span": "제3항"
+    },
+    {
+      "field": "IncorporatedArticle190Facts.article190Para6To9SatisfiedWithSubstitutedTermsAndPara8Para5ReadAsPara2",
+      "node": "KR:act:010513:20261209#201-3",
+      "span": "제6항부터 제9항까지의 규정"
+    },
+    {
+      "field": "IncorporatedArticle190Facts.article190Para6To9SatisfiedWithSubstitutedTermsAndPara8Para5ReadAsPara2",
+      "node": "KR:act:010513:20261209#201-3",
+      "span": "같은 조 제8항 중 \"제5항\"은 \"제2항\"으로 본다"
+    },
+    {
+      "field": "IncorporatedArticle191Facts.shareholderOpposingInvestmentCompanyArticlesAmendmentUnderArticle195Para1ProvisoOrMergerUnderArticle204Para2",
+      "node": "KR:act:010513:20261209#201-4",
+      "span": "투자회사가 제195조제1항 단서에 따른 정관의 변경 또는 제204조제2항에 따른 합병에 반대하는 주주"
+    },
+    {
+      "field": "IncorporatedArticle191Facts.article191SatisfiedWithSubstitutedTerms",
+      "node": "KR:act:010513:20261209#201-4",
+      "span": "제191조"
+    }
+  ]
+}

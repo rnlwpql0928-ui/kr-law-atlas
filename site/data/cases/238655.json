@@ -1,0 +1,12 @@
+{
+  "schema": "law-atlas.case.v1",
+  "prec_id": "238655",
+  "case_no": "2022다253724",
+  "court": "대법원",
+  "decided": "20230831",
+  "case_name": "단기매매차익반환",
+  "ref_articles_text": "자본시장과 금융투자업에 관한 법률 제172조 제1항, 제6항, 자본시장과 금융투자업에 관한 법률 시행령 제195조 제1항",
+  "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=238655",
+  "fetched_on": "2026-12-11",
+  "fetched_via": "법제처 MCP get_precedent"
+}

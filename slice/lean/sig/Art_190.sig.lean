@@ -75,11 +75,11 @@ def resolutionUnderScopeAndThresholdsSatisfied (f : MeetingResolutionFacts) (sta
   BODY
 
 -- nodes: KR:act:010513:20261209#190-5
-def ordinaryMeetingResolutionSatisfied (f : MeetingResolutionFacts) (affirmativeUnitsAtLeastQuarterOfTotalIssuedUnits affirmativeUnitsAtLeastFifthOfTotalIssuedUnits : Bool) : Bool :=
+def ordinaryMeetingResolutionSatisfied (f : MeetingResolutionFacts) (affirmativeUnitsAtLeastQuarterOfTotalIssuedBeneficiaryCertificateUnits affirmativeUnitsAtLeastFifthOfTotalIssuedBeneficiaryCertificateUnits : Bool) : Bool :=
   BODY
 
 -- nodes: KR:act:010513:20261209#190-8
-def adjournedMeetingResolutionSatisfied (f : MeetingResolutionFacts) (affirmativeUnitsAtLeastEighthOfTotalIssuedUnits affirmativeUnitsAtLeastTenthOfTotalIssuedUnits : Bool) : Bool :=
+def adjournedMeetingResolutionSatisfied (f : MeetingResolutionFacts) (affirmativeUnitsAtLeastEighthOfTotalIssuedBeneficiaryCertificateUnits affirmativeUnitsAtLeastTenthOfTotalIssuedBeneficiaryCertificateUnits : Bool) : Bool :=
   BODY
 
 structure Rule20PublishedContentFacts where
@@ -104,15 +104,15 @@ def rule20ReferenceMaterialsSatisfied (f : Rule20ReferenceMaterialsFacts) (chang
   BODY
 
 -- nodes: KR:rule:010820:20261020#20-1
-def rule20DepositoryAndSettlementInstitutionDispatchSatisfied (depositoryAndSettlementInstitution : Bool) (f : Rule20ReferenceMaterialsFacts) (changePublication mergerPublication : Rule20PublishedContentFacts) : Bool :=
+def rule20DepositoryAndSettlementInstitutionDispatchSatisfied (depositorySendsVotingFormsUnderDecree220Para3 : Bool) (f : Rule20ReferenceMaterialsFacts) (changePublication mergerPublication : Rule20PublishedContentFacts) : Bool :=
   BODY
 
 -- nodes: KR:decree:010817:20261209#220-1
-def decree220MeetingNoticeEntrustmentSatisfied (managerOrTrusteeOrFivePercentBeneficiaryConveningUnderAct190Para3Latter meetingConveningNoticeEntrustedToElectronicRegistrationInstitution : Bool) : Bool :=
+def decree220MeetingNoticeEntrustmentSatisfied (managerOrTrusteeOrFivePercentBeneficiaryConveningUnderAct190Para3Latter beneficiaryMeetingConveningNoticeEntrustedToElectronicRegistrationInstitution : Bool) : Bool :=
   BODY
 
 -- nodes: KR:act:010513:20261209#190-9
-def meetingNoticeEntrustmentUnderPara9Satisfied (eligibleConvener meetingConveningNoticeEntrustedToElectronicRegistrationInstitution : Bool) : Bool :=
+def meetingNoticeEntrustmentUnderPara9Satisfied (managerOrTrusteeOrFivePercentBeneficiaryConveningUnderAct190Para3Latter beneficiaryMeetingConveningNoticeEntrustedToElectronicRegistrationInstitution : Bool) : Bool :=
   BODY
 
 structure Decree220WrittenFormDispatchFacts where
@@ -170,11 +170,11 @@ def writtenVotingByAbsentBeneficiarySatisfied (beneficiaryDoesNotAttendMeeting :
   BODY
 
 -- nodes: KR:decree:010817:20261209#221-2
-def decree221WrittenVoteCountAggregationSatisfied (writtenVotingRightsExercisedCount attendingMeetingVotingRightsExercisedCount combinedVotingRightsExercisedCount : Nat) : Bool :=
+def decree221WrittenVoteCountAggregationSatisfied (votingRightsExercisedInWritingUnderAct190Para6MainCount votingRightsExercisedAttendingBeneficiaryMeetingCount combinedBeneficiaryMeetingVotingRightsCount : Nat) : Bool :=
   BODY
 
 -- nodes: KR:act:010513:20261209#190-9 KR:decree:010817:20261209#221-2
-def writtenVoteCountAggregationUnderPara9Satisfied (writtenVotingRightsExercisedCount attendingMeetingVotingRightsExercisedCount combinedVotingRightsExercisedCount : Nat) : Bool :=
+def writtenVoteCountAggregationUnderPara9Satisfied (votingRightsExercisedInWritingUnderAct190Para6MainCount votingRightsExercisedAttendingBeneficiaryMeetingCount combinedBeneficiaryMeetingVotingRightsCount : Nat) : Bool :=
   BODY
 
 -- nodes: KR:decree:010817:20261209#221-3
@@ -217,14 +217,14 @@ def decree221DeemedVotingResultProvisionSatisfied (deemedVotingResultsUnderAct19
   BODY
 
 -- nodes: KR:act:010513:20261209#190-6-3
-def deemedVotingParticipationThreshold (beneficiaryCertificateUnitsForWhichVotingRightsExercisedAtMeeting totalIssuedBeneficiaryCertificateUnits : Nat) : Bool :=
+def deemedVotingParticipationThreshold (beneficiaryCertificateUnitsForWhichVotingRightsExercisedAtBeneficiaryMeeting totalIssuedBeneficiaryCertificateUnits : Nat) : Bool :=
   BODY
 
 structure DeemedVotingFacts where
   votingRightsExerciseNoticeGivenToBeneficiary : Bool
   beneficiaryDidNotExerciseVotingRights : Bool
   deemedVotingMethodRecordedInCollectiveInvestmentAgreement : Bool
-  beneficiaryCertificateUnitsForWhichVotingRightsExercisedAtMeetingAtLeastTenthOfTotalIssuedBeneficiaryCertificateUnits : Bool
+  beneficiaryCertificateUnitsForWhichVotingRightsExercisedAtBeneficiaryMeetingAtLeastTenthOfTotalIssuedBeneficiaryCertificateUnits : Bool
   deemedVotingResultsUnderAct190Para6ProvisoProvidedToBeneficiariesAsNotifiedByFsc : Bool
 
 -- nodes: KR:act:010513:20261209#190-6 KR:act:010513:20261209#190-6-1 KR:act:010513:20261209#190-6-2 KR:act:010513:20261209#190-6-3 KR:act:010513:20261209#190-6-4

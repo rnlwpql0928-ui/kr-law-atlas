@@ -1,0 +1,19 @@
+CMP meetingConveningSatisfied inputs=4 diff=0 exhaustive=true
+CMP majorityOfVotingRightsOfAttendingMembers inputs=169 diff=0 exhaustive=false
+CMP atLeastOneQuarterOfTotalIssuedEquitySecurities inputs=169 diff=13 exhaustive=false
+DIFF atLeastOneQuarterOfTotalIssuedEquitySecurities A=false B=true input=affirmativeNumber=0, totalIssuedEquitySecurities=0
+DIFF atLeastOneQuarterOfTotalIssuedEquitySecurities A=false B=true input=affirmativeNumber=1, totalIssuedEquitySecurities=0
+DIFF atLeastOneQuarterOfTotalIssuedEquitySecurities A=false B=true input=affirmativeNumber=2, totalIssuedEquitySecurities=0
+DIFF atLeastOneQuarterOfTotalIssuedEquitySecurities A=false B=true input=affirmativeNumber=3, totalIssuedEquitySecurities=0
+DIFF atLeastOneQuarterOfTotalIssuedEquitySecurities A=false B=true input=affirmativeNumber=4, totalIssuedEquitySecurities=0
+CMP atLeastOneFifthOfTotalIssuedEquitySecurities inputs=169 diff=13 exhaustive=false
+DIFF atLeastOneFifthOfTotalIssuedEquitySecurities A=false B=true input=affirmativeNumber=0, totalIssuedEquitySecurities=0
+DIFF atLeastOneFifthOfTotalIssuedEquitySecurities A=false B=true input=affirmativeNumber=1, totalIssuedEquitySecurities=0
+DIFF atLeastOneFifthOfTotalIssuedEquitySecurities A=false B=true input=affirmativeNumber=2, totalIssuedEquitySecurities=0
+DIFF atLeastOneFifthOfTotalIssuedEquitySecurities A=false B=true input=affirmativeNumber=3, totalIssuedEquitySecurities=0
+DIFF atLeastOneFifthOfTotalIssuedEquitySecurities A=false B=true input=affirmativeNumber=4, totalIssuedEquitySecurities=0
+CMP statutoryMatterResolutionAdopted inputs=16 diff=0 exhaustive=true
+CMP articlesMatterResolutionPermitted inputs=16 diff=0 exhaustive=true
+CMP resolutionAdopted inputs=16 diff=0 exhaustive=true
+CMP incorporatedArticle190Satisfied inputs=4 diff=0 exhaustive=true
+CMP_TOTAL functions=8 compared=8 skipped=0 with_diff=2

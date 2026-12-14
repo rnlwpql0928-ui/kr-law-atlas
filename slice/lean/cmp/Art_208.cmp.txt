@@ -1,0 +1,8 @@
+CMP memberEqualRightsSatisfied inputs=4 diff=0 exhaustive=true
+CMP decree235RedemptionConditionStated inputs=256 diff=0 exhaustive=true
+CMP decree235DurationStated inputs=256 diff=0 exhaustive=true
+CMP decree235MattersStated inputs=256 diff=0 exhaustive=true
+CMP memberNameItemStated inputs=256 diff=0 exhaustive=true
+CMP equitySecurityStatementAndSignatureSatisfied inputs=65536 diff=0 exhaustive=true
+CMP incorporatedArticle196Satisfied inputs=4 diff=0 exhaustive=true
+CMP_TOTAL functions=7 compared=7 skipped=0 with_diff=0

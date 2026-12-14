@@ -13,9 +13,9 @@ def specialMergerOppositionWithinTwentyDays (daysSinceManagerNoticeUnder225_2_2 
   decide (daysSinceManagerNoticeUnder225_2_2 ≤ 20)
 
 def resolutionOppositionGround (f : ResolutionClaimFacts) : Bool :=
-  f.opposesBeneficiaryMeetingResolutionOnTrustContractChangeUnder188_2OrMergerUnder193_2 &&
+  f.opposesBeneficiaryMeetingResolutionOnTrustContractChangeUnder188_2ChapeauLatterSentenceOrMergerUnder193_2 &&
   f.gaveWrittenNoticeOfOppositionToRelevantManagerBeforeBeneficiaryMeeting &&
-  f.claimsPurchaseWithinTwentyDaysOfBeneficiaryMeetingResolution
+  f.claimsPurchaseOfBeneficiaryCertificatesWithinTwentyDaysOfBeneficiaryMeetingResolution
 
 def decreeOppositionMethod (f : SpecialMergerOppositionFacts) : Bool :=
   f.noticeWithinTwentyDaysOfManagerNoticeUnder225_2_2 &&

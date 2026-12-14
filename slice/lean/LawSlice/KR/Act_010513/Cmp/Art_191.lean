@@ -53,9 +53,9 @@ def allResolutionClaimFacts : List ResolutionClaimFacts :=
   (allBits 3).map fromBitsResolutionClaimFacts
 
 def renderResolutionClaimFacts (x : ResolutionClaimFacts) : String :=
-  String.intercalate ", " [s!"opposesBeneficiaryMeetingResolutionOnTrustContractChangeUnder188_2OrMergerUnder193_2={x.opposesBeneficiaryMeetingResolutionOnTrustContractChangeUnder188_2OrMergerUnder193_2}",
+  String.intercalate ", " [s!"opposesBeneficiaryMeetingResolutionOnTrustContractChangeUnder188_2ChapeauLatterSentenceOrMergerUnder193_2={x.opposesBeneficiaryMeetingResolutionOnTrustContractChangeUnder188_2ChapeauLatterSentenceOrMergerUnder193_2}",
     s!"gaveWrittenNoticeOfOppositionToRelevantManagerBeforeBeneficiaryMeeting={x.gaveWrittenNoticeOfOppositionToRelevantManagerBeforeBeneficiaryMeeting}",
-    s!"claimsPurchaseWithinTwentyDaysOfBeneficiaryMeetingResolution={x.claimsPurchaseWithinTwentyDaysOfBeneficiaryMeetingResolution}"]
+    s!"claimsPurchaseOfBeneficiaryCertificatesWithinTwentyDaysOfBeneficiaryMeetingResolution={x.claimsPurchaseOfBeneficiaryCertificatesWithinTwentyDaysOfBeneficiaryMeetingResolution}"]
 
 def fromBitsSpecialMergerOppositionFacts (row : List Bool) : SpecialMergerOppositionFacts :=
   ⟨row[0]!, row[1]!, row[2]!⟩

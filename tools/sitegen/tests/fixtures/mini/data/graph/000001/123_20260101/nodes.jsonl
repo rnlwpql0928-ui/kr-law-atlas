@@ -1,0 +1,11 @@
+{"id":"KR:act:000001:20260101","kind":"law","parent":null,"label":"시험에 관한 법률","text":"","title":"","chars":0,"deleted":false}
+{"id":"KR:act:000001:20260101#10","kind":"article","parent":"KR:act:000001:20260101","label":"제10조","text":"","title":"제목 10","chars":0,"deleted":false}
+{"id":"KR:act:000001:20260101#10-1","kind":"paragraph","parent":"KR:act:000001:20260101#10","label":"①","text":"첫 항","title":"","chars":3,"deleted":false}
+{"id":"KR:act:000001:20260101#3","kind":"article","parent":"KR:act:000001:20260101","label":"제3조","text":"","title":"제목 3","chars":0,"deleted":false}
+{"id":"KR:act:000001:20260101#3-1","kind":"paragraph","parent":"KR:act:000001:20260101#3","label":"①","text":"첫 항","title":"","chars":3,"deleted":false}
+{"id":"KR:act:000001:20260101#2_2","kind":"article","parent":"KR:act:000001:20260101","label":"제2조의2","text":"","title":"제목 2_2","chars":0,"deleted":false}
+{"id":"KR:act:000001:20260101#2_2-1","kind":"paragraph","parent":"KR:act:000001:20260101#2_2","label":"①","text":"첫 항","title":"","chars":3,"deleted":false}
+{"id":"KR:act:000001:20260101#2","kind":"article","parent":"KR:act:000001:20260101","label":"제2조","text":"","title":"제목 2","chars":0,"deleted":false}
+{"id":"KR:act:000001:20260101#2-1","kind":"paragraph","parent":"KR:act:000001:20260101#2","label":"①","text":"원문 <script>&\"","title":"","chars":13,"deleted":false}
+{"id":"KR:act:000001:20260101#2-2","kind":"paragraph","parent":"KR:act:000001:20260101#2","label":"②","text":"둘째 항","title":"","chars":4,"deleted":false}
+{"id":"KR:act:000001:20260101#2-2-1","kind":"item","parent":"KR:act:000001:20260101#2-2","label":"1.","text":"항 아래의 호","title":"","chars":7,"deleted":false}

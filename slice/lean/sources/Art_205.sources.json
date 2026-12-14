@@ -1,0 +1,64 @@
+{
+  "schema": 2,
+  "lean_file": "LawSlice/KR/Act_010513/Art_205.lean",
+  "namespace": "KR.Act_010513.Art_205",
+  "sources": [
+    {
+      "law_id": "010513",
+      "mst": "289411",
+      "ef_yd": "20261209",
+      "article": "205",
+      "block_sha256": "e2807ef1d14f2257e89f9e5be63d44140cd756ec6748a9f12d29c7d22e84501f"
+    }
+  ],
+  "slots": [
+    {
+      "node": "KR:act:010513:20261209#205-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_205.Part3Chapter3ApplicationFacts",
+        "KR.Act_010513.Art_205.part3Chapter3ApplicationExcluded"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#205-2",
+      "status": "unlinked",
+      "lean": [],
+      "reason": "준용하는 「금융회사의 지배구조에 관한 법률」 제33조가 사본에 없음. 같은 조 각 항의 비율을 바꿔 읽는 대상 글이 없어 옮기지 않음."
+    }
+  ],
+  "definitions": [
+    {
+      "lean_name": "KR.Act_010513.Art_205.Part3Chapter3ApplicationFacts",
+      "nodes": [
+        "KR:act:010513:20261209#205-1"
+      ],
+      "quote": "① 제3편제3장은 투자회사에는 적용하지 아니한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_205.part3Chapter3ApplicationExcluded",
+      "nodes": [
+        "KR:act:010513:20261209#205-1"
+      ],
+      "quote": "① 제3편제3장은 투자회사에는 적용하지 아니한다."
+    }
+  ],
+  "assumptions": [
+    {
+      "lean_name": "KR.Act_010513.Art_205.part3Chapter3ApplicationExcluded",
+      "node": "KR:act:010513:20261209#205-1",
+      "what": "적용 배제를 가리는 조건 함수로 둠. 투자회사가 아닌 경우 제3편제3장이 적용되는지는 이 조문이 정하지 않으므로 거짓은 「이 조문에 따른 배제가 없음」만 뜻함."
+    }
+  ],
+  "numbers_not_from_text": [],
+  "review_queue": [],
+  "test_inputs": [],
+  "field_spans": [
+    {
+      "field": "Part3Chapter3ApplicationFacts.targetIsInvestmentCompany",
+      "node": "KR:act:010513:20261209#205-1",
+      "span": "투자회사"
+    }
+  ]
+}

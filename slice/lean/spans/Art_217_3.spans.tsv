@@ -1,0 +1,14 @@
+field	node	span
+MemberRightsFacts.memberOfInvestmentLimitedLiabilityCompany	KR:act:010513:20261209#217_3-1	투자유한책임회사의 사원
+MemberRightsFacts.rightsEqualAccordingToNumberOfEquitySecuritiesForReturnOfContributionAmountAndProfitDistributionEtc	KR:act:010513:20261209#217_3-1	출자금액의 반환 및 이익의 분배 등에 관하여 지분증권의 수에 따라 균등한 권리를 가진다
+EquitySecurityStatementFacts.equitySecurityOfInvestmentLimitedLiabilityCompany	KR:act:010513:20261209#217_3-2	투자유한책임회사의 지분증권
+EquitySecurityStatementFacts.tradeNameOfCompanyStated	KR:act:010513:20261209#217_3-2-1	회사의 상호
+EquitySecurityStatementFacts.dateOfEstablishmentOfCompanyStated	KR:act:010513:20261209#217_3-2-2	회사의 성립연월일
+EquitySecurityStatementFacts.issueDateOfEquitySecurityStated	KR:act:010513:20261209#217_3-2-3	지분증권의 발행일
+EquitySecurityStatementFacts.memberIsCorporation	KR:act:010513:20261209#217_3-2-4	법인인 경우
+EquitySecurityStatementFacts.nameOfInvestmentLimitedLiabilityCompanyMemberStated	KR:act:010513:20261209#217_3-2-4	사원의 성명
+EquitySecurityStatementFacts.tradeNameOfCorporateInvestmentLimitedLiabilityCompanyMemberStated	KR:act:010513:20261209#217_3-2-4	법인인 경우에는 상호
+EquitySecurityStatementFacts.decree236_2Para3MattersForMemberProtectionStated	KR:act:010513:20261209#217_3-2-5	그 밖에 투자유한책임회사 사원의 보호에 필요한 사항으로서 대통령령으로 정하는 사항
+EquitySecurityStatementFacts.executiveOfficerUnderArt217_4Para1AffixedNameAndSealOrSigned	KR:act:010513:20261209#217_3-2	제217조의4제1항에 따른 업무집행자가 기명날인 또는 서명하여야 한다
+IncorporatedArticle196Facts.equitySecurityOfInvestmentLimitedLiabilityCompany	KR:act:010513:20261209#217_3-3	투자유한책임회사의 지분증권
+IncorporatedArticle196Facts.article196ExceptPara2SatisfiedForEquitySecuritiesOfInvestmentLimitedLiabilityCompanyWithSubstitutedTerms	KR:act:010513:20261209#217_3-3	제196조(제2항은 제외한다)는 투자유한책임회사의 지분증권에 관하여 준용한다

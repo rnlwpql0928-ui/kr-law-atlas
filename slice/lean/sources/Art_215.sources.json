@@ -1,0 +1,265 @@
+{
+  "schema": 2,
+  "lean_file": "LawSlice/KR/Act_010513/Art_215.lean",
+  "namespace": "KR.Act_010513.Art_215",
+  "sources": [
+    {
+      "law_id": "010513",
+      "mst": "289411",
+      "ef_yd": "20261209",
+      "article": "215",
+      "block_sha256": "4fca2fd6be75b050b20261a950d5400b51586b3527c9651566fd3edb94e4e250"
+    }
+  ],
+  "slots": [
+    {
+      "node": "KR:act:010513:20261209#215-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_215.MeetingCompositionAndScopeFacts",
+        "KR.Act_010513.Art_215.meetingCompositionSatisfied",
+        "KR.Act_010513.Art_215.meetingResolutionMatterPermitted"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#215-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_215.MeetingConveningFacts",
+        "KR.Act_010513.Art_215.meetingConveningSatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#215-3",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_215.majorityOfVotingRightsOfAttendingMembers",
+        "KR.Act_010513.Art_215.atLeastOneQuarterOfTotalIssuedEquitySecurities",
+        "KR.Act_010513.Art_215.atLeastOneFifthOfTotalIssuedEquitySecurities",
+        "KR.Act_010513.Art_215.ResolutionFacts",
+        "KR.Act_010513.Art_215.statutoryMatterResolutionAdopted",
+        "KR.Act_010513.Art_215.articlesMatterResolutionPermitted",
+        "KR.Act_010513.Art_215.resolutionAdopted"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#215-4",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_215.IncorporatedArticle190Facts",
+        "KR.Act_010513.Art_215.incorporatedArticle190Satisfied"
+      ],
+      "reason": "준용되는 제190조제3항ㆍ제4항 및 제6항부터 제10항까지의 충족 여부를 용어를 바꿔 읽은 뒤 입력으로 받음. 제190조의 Lean 파일은 불러오지 않음."
+    }
+  ],
+  "definitions": [
+    {
+      "lean_name": "KR.Act_010513.Art_215.MeetingCompositionAndScopeFacts",
+      "nodes": [
+        "KR:act:010513:20261209#215-1"
+      ],
+      "quote": "① 투자합자회사에 사원 전원으로 구성되는 사원총회를 두며, 사원총회는 이 법 또는 정관에서 정한 사항에 대하여만 결의할 수 있다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_215.meetingCompositionSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#215-1"
+      ],
+      "quote": "① 투자합자회사에 사원 전원으로 구성되는 사원총회를 두며, 사원총회는 이 법 또는 정관에서 정한 사항에 대하여만 결의할 수 있다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_215.meetingResolutionMatterPermitted",
+      "nodes": [
+        "KR:act:010513:20261209#215-1"
+      ],
+      "quote": "① 투자합자회사에 사원 전원으로 구성되는 사원총회를 두며, 사원총회는 이 법 또는 정관에서 정한 사항에 대하여만 결의할 수 있다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_215.MeetingConveningFacts",
+      "nodes": [
+        "KR:act:010513:20261209#215-2"
+      ],
+      "quote": "② 투자합자회사의 사원총회는 업무집행사원이 소집한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_215.meetingConveningSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#215-2"
+      ],
+      "quote": "② 투자합자회사의 사원총회는 업무집행사원이 소집한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_215.majorityOfVotingRightsOfAttendingMembers",
+      "nodes": [
+        "KR:act:010513:20261209#215-3"
+      ],
+      "quote": "③ 투자합자회사의 사원총회는 출석한 사원의 의결권의 과반수와 발행된 지분증권 총수의 4분의 1 이상의 수로 결의한다. 다만, 이 법에서 정한 사원총회의 결의사항 외에 정관으로 정한 사원총회의 결의사항에 대하여는 출석한 사원의 의결권의 과반수와 발행된 지분증권총수의 5분의 1 이상의 수로 결의할 수 있다. <개정 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_215.atLeastOneQuarterOfTotalIssuedEquitySecurities",
+      "nodes": [
+        "KR:act:010513:20261209#215-3"
+      ],
+      "quote": "③ 투자합자회사의 사원총회는 출석한 사원의 의결권의 과반수와 발행된 지분증권 총수의 4분의 1 이상의 수로 결의한다. 다만, 이 법에서 정한 사원총회의 결의사항 외에 정관으로 정한 사원총회의 결의사항에 대하여는 출석한 사원의 의결권의 과반수와 발행된 지분증권총수의 5분의 1 이상의 수로 결의할 수 있다. <개정 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_215.atLeastOneFifthOfTotalIssuedEquitySecurities",
+      "nodes": [
+        "KR:act:010513:20261209#215-3"
+      ],
+      "quote": "③ 투자합자회사의 사원총회는 출석한 사원의 의결권의 과반수와 발행된 지분증권 총수의 4분의 1 이상의 수로 결의한다. 다만, 이 법에서 정한 사원총회의 결의사항 외에 정관으로 정한 사원총회의 결의사항에 대하여는 출석한 사원의 의결권의 과반수와 발행된 지분증권총수의 5분의 1 이상의 수로 결의할 수 있다. <개정 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_215.ResolutionFacts",
+      "nodes": [
+        "KR:act:010513:20261209#215-1",
+        "KR:act:010513:20261209#215-3"
+      ],
+      "quote": "③ 투자합자회사의 사원총회는 출석한 사원의 의결권의 과반수와 발행된 지분증권 총수의 4분의 1 이상의 수로 결의한다. 다만, 이 법에서 정한 사원총회의 결의사항 외에 정관으로 정한 사원총회의 결의사항에 대하여는 출석한 사원의 의결권의 과반수와 발행된 지분증권총수의 5분의 1 이상의 수로 결의할 수 있다. <개정 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_215.statutoryMatterResolutionAdopted",
+      "nodes": [
+        "KR:act:010513:20261209#215-1",
+        "KR:act:010513:20261209#215-3"
+      ],
+      "quote": "③ 투자합자회사의 사원총회는 출석한 사원의 의결권의 과반수와 발행된 지분증권 총수의 4분의 1 이상의 수로 결의한다. 다만, 이 법에서 정한 사원총회의 결의사항 외에 정관으로 정한 사원총회의 결의사항에 대하여는 출석한 사원의 의결권의 과반수와 발행된 지분증권총수의 5분의 1 이상의 수로 결의할 수 있다. <개정 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_215.articlesMatterResolutionPermitted",
+      "nodes": [
+        "KR:act:010513:20261209#215-1",
+        "KR:act:010513:20261209#215-3"
+      ],
+      "quote": "③ 투자합자회사의 사원총회는 출석한 사원의 의결권의 과반수와 발행된 지분증권 총수의 4분의 1 이상의 수로 결의한다. 다만, 이 법에서 정한 사원총회의 결의사항 외에 정관으로 정한 사원총회의 결의사항에 대하여는 출석한 사원의 의결권의 과반수와 발행된 지분증권총수의 5분의 1 이상의 수로 결의할 수 있다. <개정 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_215.resolutionAdopted",
+      "nodes": [
+        "KR:act:010513:20261209#215-1",
+        "KR:act:010513:20261209#215-3"
+      ],
+      "quote": "③ 투자합자회사의 사원총회는 출석한 사원의 의결권의 과반수와 발행된 지분증권 총수의 4분의 1 이상의 수로 결의한다. 다만, 이 법에서 정한 사원총회의 결의사항 외에 정관으로 정한 사원총회의 결의사항에 대하여는 출석한 사원의 의결권의 과반수와 발행된 지분증권총수의 5분의 1 이상의 수로 결의할 수 있다. <개정 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_215.IncorporatedArticle190Facts",
+      "nodes": [
+        "KR:act:010513:20261209#215-4"
+      ],
+      "quote": "④ 제190조제3항ㆍ제4항 및 제6항부터 제10항까지의 규정은 투자합자회사의 사원총회에 관하여 준용한다. 이 경우 \"투자신탁을 설정한 집합투자업자\" 및 \"집합투자업자\"는 각각 \"투자합자회사의 업무집행사원\"으로, \"투자신탁재산\"은 \"투자합자회사재산\"으로, \"수익증권\"은 각각 \"지분증권\"으로, \"총좌수\"는 각각 \"총수\"로, \"수익자\"는 각각 \"사원\"으로, \"수익자총회\"는 각각 \"사원총회\"로, \"수익자명부\"는 \"사원명부\"로, \"좌수\"는 각각 \"수\"로 보고, 같은 조 제8항 중 \"제5항\"은 \"제3항\"으로 본다. <개정 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_215.incorporatedArticle190Satisfied",
+      "nodes": [
+        "KR:act:010513:20261209#215-4"
+      ],
+      "quote": "④ 제190조제3항ㆍ제4항 및 제6항부터 제10항까지의 규정은 투자합자회사의 사원총회에 관하여 준용한다. 이 경우 \"투자신탁을 설정한 집합투자업자\" 및 \"집합투자업자\"는 각각 \"투자합자회사의 업무집행사원\"으로, \"투자신탁재산\"은 \"투자합자회사재산\"으로, \"수익증권\"은 각각 \"지분증권\"으로, \"총좌수\"는 각각 \"총수\"로, \"수익자\"는 각각 \"사원\"으로, \"수익자총회\"는 각각 \"사원총회\"로, \"수익자명부\"는 \"사원명부\"로, \"좌수\"는 각각 \"수\"로 보고, 같은 조 제8항 중 \"제5항\"은 \"제3항\"으로 본다. <개정 2013.5.28>"
+    }
+  ],
+  "assumptions": [
+    {
+      "lean_name": "KR.Act_010513.Art_215.resolutionAdopted",
+      "node": "KR:act:010513:20261209#215-3",
+      "what": "제1항 결의범위 제한(이 법 또는 정관에서 정한 사항)을 반영하여 법정 사항(matterPrescribedInThisAct)은 본문 4분의 1 결의, 법정 사항 외 정관 결의사항(!matterPrescribedInThisAct && matterForResolution...)은 단서 5분의 1 결의로 묶어 범위 밖 사항은 false로 판정함."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_215.incorporatedArticle190Satisfied",
+      "node": "KR:act:010513:20261209#215-4",
+      "what": "제190조제3항·제4항 및 제6항~제10항의 치환 적용 충족 여부를 사실 입력으로 받음."
+    }
+  ],
+  "numbers_not_from_text": [
+    {
+      "lean_name": "KR.Act_010513.Art_215.majorityOfVotingRightsOfAttendingMembers",
+      "value": "2",
+      "why": "원문 「과반수」를 정수 교차곱(찬성 * 2 > 출석 의결권)으로 적음."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_215.atLeastOneQuarterOfTotalIssuedEquitySecurities",
+      "value": "0",
+      "why": "분모(발행된 지분증권 총수)가 0일 때 공허한 참을 막기 위해 0 < 총수를 붙임."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_215.atLeastOneFifthOfTotalIssuedEquitySecurities",
+      "value": "0",
+      "why": "분모(발행된 지분증권 총수)가 0일 때 공허한 참을 막기 위해 0 < 총수를 붙임."
+    }
+  ],
+  "review_queue": [],
+  "test_inputs": [],
+  "field_spans": [
+    {
+      "field": "MeetingCompositionAndScopeFacts.investmentLimitedPartnership",
+      "node": "KR:act:010513:20261209#215-1",
+      "span": "투자합자회사"
+    },
+    {
+      "field": "MeetingCompositionAndScopeFacts.hasGeneralMeetingComposedOfAllMembers",
+      "node": "KR:act:010513:20261209#215-1",
+      "span": "사원 전원으로 구성되는 사원총회를 두며"
+    },
+    {
+      "field": "MeetingCompositionAndScopeFacts.matterPrescribedInThisAct",
+      "node": "KR:act:010513:20261209#215-1",
+      "span": "이 법"
+    },
+    {
+      "field": "MeetingCompositionAndScopeFacts.matterPrescribedInArticlesOfIncorporation",
+      "node": "KR:act:010513:20261209#215-1",
+      "span": "정관에서 정한 사항"
+    },
+    {
+      "field": "MeetingConveningFacts.generalMeetingOfMembersOfInvestmentLimitedPartnershipConvened",
+      "node": "KR:act:010513:20261209#215-2",
+      "span": "투자합자회사의 사원총회"
+    },
+    {
+      "field": "MeetingConveningFacts.convenedByManagingPartner",
+      "node": "KR:act:010513:20261209#215-2",
+      "span": "업무집행사원이 소집한다"
+    },
+    {
+      "field": "ResolutionFacts.matterPrescribedInThisAct",
+      "node": "KR:act:010513:20261209#215-1",
+      "span": "이 법"
+    },
+    {
+      "field": "ResolutionFacts.matterPrescribedInThisAct",
+      "node": "KR:act:010513:20261209#215-3",
+      "span": "이 법에서 정한 사원총회의 결의사항"
+    },
+    {
+      "field": "ResolutionFacts.matterForResolutionOfGeneralMeetingOfMembersSetByArticlesOfIncorporationBeyondMattersSetByThisAct",
+      "node": "KR:act:010513:20261209#215-3",
+      "span": "이 법에서 정한 사원총회의 결의사항 외에 정관으로 정한 사원총회의 결의사항"
+    },
+    {
+      "field": "ResolutionFacts.affirmativeMajorityOfVotingRightsOfAttendingMembers",
+      "node": "KR:act:010513:20261209#215-3",
+      "span": "출석한 사원의 의결권의 과반수"
+    },
+    {
+      "field": "ResolutionFacts.affirmativeAtLeastOneQuarterOfTotalIssuedEquitySecurities",
+      "node": "KR:act:010513:20261209#215-3",
+      "span": "발행된 지분증권 총수의 4분의 1 이상의 수"
+    },
+    {
+      "field": "ResolutionFacts.affirmativeAtLeastOneFifthOfTotalIssuedEquitySecurities",
+      "node": "KR:act:010513:20261209#215-3",
+      "span": "발행된 지분증권총수의 5분의 1 이상의 수"
+    },
+    {
+      "field": "IncorporatedArticle190Facts.generalMeetingOfMembersOfInvestmentLimitedPartnership",
+      "node": "KR:act:010513:20261209#215-4",
+      "span": "투자합자회사의 사원총회"
+    },
+    {
+      "field": "IncorporatedArticle190Facts.article190Paras3And4And6To10SatisfiedForGeneralMeetingOfMembersOfInvestmentLimitedPartnershipWithSubstitutedTerms",
+      "node": "KR:act:010513:20261209#215-4",
+      "span": "제190조제3항ㆍ제4항 및 제6항부터 제10항까지의 규정은 투자합자회사의 사원총회에 관하여 준용한다"
+    }
+  ]
+}

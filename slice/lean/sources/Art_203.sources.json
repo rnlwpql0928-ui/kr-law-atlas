@@ -1,0 +1,598 @@
+{
+  "schema": 2,
+  "lean_file": "LawSlice/KR/Act_010513/Art_203.lean",
+  "namespace": "KR.Act_010513.Art_203",
+  "sources": [
+    {
+      "law_id": "010513",
+      "mst": "289411",
+      "ef_yd": "20261209",
+      "article": "203",
+      "block_sha256": "0fa92f7174b2a769a3c5a4594f655efd0c8fe79ae293a5c5714eed9c4632d333"
+    },
+    {
+      "law_id": "010817",
+      "mst": "292487",
+      "ef_yd": "20261209",
+      "article": "233",
+      "block_sha256": "4a065d0d1eb9b652e0c6e8234f823114561ebd670f9fad1977386b80a7806ee5"
+    },
+    {
+      "law_id": "010820",
+      "mst": "291415",
+      "ef_yd": "20261020",
+      "article": "21",
+      "block_sha256": "6a2470987e2f9b7bcdc9447a37c6df644b510860d32e0a918af364d84ab119d0"
+    }
+  ],
+  "slots": [
+    {
+      "node": "KR:act:010513:20261209#203-1",
+      "status": "open_predicate",
+      "lean": [
+        "KR.Act_010513.Art_203.LiquidatorInventoryFacts",
+        "KR.Act_010513.Art_203.inventoryAndBalanceSheetDutySatisfied",
+        "KR.Act_010513.Art_203.rule21SubmissionWithinFifteenDays"
+      ],
+      "reason": "재산상황 조사와 등본 제출의 「지체 없이」는 원문이 기준을 정하지 않아 입력으로 받는 열린 술어로 둠."
+    },
+    {
+      "node": "KR:act:010513:20261209#203-2",
+      "status": "open_predicate",
+      "lean": [
+        "KR.Act_010513.Art_203.LiquidationSupervisorReportFacts",
+        "KR.Act_010513.Art_203.liquidationSupervisorReportRequired",
+        "KR.Act_010513.Art_203.liquidationSupervisorReportDutySatisfied"
+      ],
+      "reason": "「현저하게 손해를 끼칠 우려」는 원문이 기준을 정하지 않아 입력으로 받는 열린 술어로 둠."
+    },
+    {
+      "node": "KR:act:010513:20261209#203-3",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_203.claimFilingDemandNoticeAtLeastTwice",
+        "KR.Act_010513.Art_203.CreditorClaimDemandFacts",
+        "KR.Act_010513.Art_203.creditorClaimDemandSatisfied",
+        "KR.Act_010513.Art_203.creditorDemandDutySatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#203-4",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_203.CreditorDemandOmissionFacts",
+        "KR.Act_010513.Art_203.creditorDemandOmissionPermitted",
+        "KR.Act_010513.Art_203.omissionProhibitionSatisfied",
+        "KR.Act_010513.Art_203.creditorDemandDutySatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#203-5",
+      "status": "open_predicate",
+      "lean": [
+        "KR.Act_010513.Art_203.LiquidatorFinalSettlementReportFacts",
+        "KR.Act_010513.Art_203.finalSettlementReportDutySatisfied"
+      ],
+      "reason": "결산보고서 작성의 「지체 없이」는 원문이 기준을 정하지 않아 입력으로 받는 열린 술어로 둠."
+    },
+    {
+      "node": "KR:act:010513:20261209#203-6",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_203.RemunerationFacts",
+        "KR.Act_010513.Art_203.remunerationReceiptPermitted"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#203-7",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_203.LiquidatorApprovedInventoryKeepingFacts",
+        "KR.Act_010513.Art_203.approvedInventoryKeepingDutySatisfied"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#233-1",
+      "status": "open_predicate",
+      "lean": [
+        "KR.Act_010513.Art_203.decree233NewspaperNoticeAtLeastTwice",
+        "KR.Act_010513.Art_203.DecreeOmissionNoticeFacts",
+        "KR.Act_010513.Art_203.decree233OmissionMethodFollowed",
+        "KR.Act_010513.Art_203.decree233OmissionNoticeDutySatisfied"
+      ],
+      "reason": "금융위원회 보고의 「지체 없이」는 원문이 기준을 정하지 않아 입력으로 받는 열린 술어로 둠."
+    },
+    {
+      "node": "KR:decree:010817:20261209#233-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_203.OmissionProhibitedCaseFacts",
+        "KR.Act_010513.Art_203.decree233OmissionProhibitedCase"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#233-2-1",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_203.OmissionProhibitedCaseFacts",
+        "KR.Act_010513.Art_203.decree233OmissionProhibitedCase"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#233-2-2",
+      "status": "open_predicate",
+      "lean": [
+        "KR.Act_010513.Art_203.OmissionProhibitedCaseFacts",
+        "KR.Act_010513.Art_203.decree233OmissionProhibitedCase"
+      ],
+      "reason": "「중대한 영향을 미칠 수 있는」은 원문이 기준을 정하지 않아 입력으로 받는 열린 술어로 둠."
+    },
+    {
+      "node": "KR:decree:010817:20261209#233-2-3",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_203.OmissionProhibitedCaseFacts",
+        "KR.Act_010513.Art_203.decree233OmissionProhibitedCase"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:rule:010820:20261020#21-0",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_203.rule21SubmissionWithinFifteenDays",
+        "KR.Act_010513.Art_203.inventoryAndBalanceSheetDutySatisfied"
+      ],
+      "reason": ""
+    }
+  ],
+  "definitions": [
+    {
+      "lean_name": "KR.Act_010513.Art_203.rule21SubmissionWithinFifteenDays",
+      "nodes": [
+        "KR:rule:010820:20261020#21-0"
+      ],
+      "quote": "청산인은 법 제203조제1항에 따라 재산목록과 재무상태표를 작성하여 청산인으로 취임한 날부터 15일 이내에 청산인회에 제출해야 한다. <개정 2021.10.22>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_203.LiquidatorInventoryFacts",
+      "nodes": [
+        "KR:act:010513:20261209#203-1"
+      ],
+      "quote": "① 청산인은 취임 후 지체 없이 투자회사의 재산상황을 조사하여 총리령으로 정하는 기간 이내에 재산목록과 재무상태표를 작성하여 이를 청산인회에 제출하여 승인을 받아야 하며, 그 등본을 지체 없이 금융위원회에 제출하여야 한다. <개정 2008.2.29, 2021.4.20>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_203.inventoryAndBalanceSheetDutySatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#203-1",
+        "KR:rule:010820:20261020#21-0"
+      ],
+      "quote": "① 청산인은 취임 후 지체 없이 투자회사의 재산상황을 조사하여 총리령으로 정하는 기간 이내에 재산목록과 재무상태표를 작성하여 이를 청산인회에 제출하여 승인을 받아야 하며, 그 등본을 지체 없이 금융위원회에 제출하여야 한다. <개정 2008.2.29, 2021.4.20>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_203.LiquidationSupervisorReportFacts",
+      "nodes": [
+        "KR:act:010513:20261209#203-2"
+      ],
+      "quote": "② 청산감독인은 청산인이 업무수행과 관련하여 법령이나 정관을 위반하거나, 그 밖에 투자회사에 대하여 현저하게 손해를 끼칠 우려가 있는 사실을 발견한 경우에는 금융위원회에 이를 보고하여야 한다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_203.liquidationSupervisorReportRequired",
+      "nodes": [
+        "KR:act:010513:20261209#203-2"
+      ],
+      "quote": "② 청산감독인은 청산인이 업무수행과 관련하여 법령이나 정관을 위반하거나, 그 밖에 투자회사에 대하여 현저하게 손해를 끼칠 우려가 있는 사실을 발견한 경우에는 금융위원회에 이를 보고하여야 한다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_203.liquidationSupervisorReportDutySatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#203-2"
+      ],
+      "quote": "② 청산감독인은 청산인이 업무수행과 관련하여 법령이나 정관을 위반하거나, 그 밖에 투자회사에 대하여 현저하게 손해를 끼칠 우려가 있는 사실을 발견한 경우에는 금융위원회에 이를 보고하여야 한다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_203.claimFilingDemandNoticeAtLeastTwice",
+      "nodes": [
+        "KR:act:010513:20261209#203-3"
+      ],
+      "quote": "③ 청산인은 취임한 날부터 1개월 이내에 투자회사의 채권자에 대하여 일정 기간 이내에 그 채권을 신고할 것과 그 기간 이내에 신고하지 아니하면 청산에서 제외된다는 뜻을 2회 이상 공고함으로써 최고하여야 한다. 이 경우 그 신고기간은 1개월 이상으로 하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_203.CreditorClaimDemandFacts",
+      "nodes": [
+        "KR:act:010513:20261209#203-3"
+      ],
+      "quote": "③ 청산인은 취임한 날부터 1개월 이내에 투자회사의 채권자에 대하여 일정 기간 이내에 그 채권을 신고할 것과 그 기간 이내에 신고하지 아니하면 청산에서 제외된다는 뜻을 2회 이상 공고함으로써 최고하여야 한다. 이 경우 그 신고기간은 1개월 이상으로 하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_203.creditorClaimDemandSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#203-3"
+      ],
+      "quote": "③ 청산인은 취임한 날부터 1개월 이내에 투자회사의 채권자에 대하여 일정 기간 이내에 그 채권을 신고할 것과 그 기간 이내에 신고하지 아니하면 청산에서 제외된다는 뜻을 2회 이상 공고함으로써 최고하여야 한다. 이 경우 그 신고기간은 1개월 이상으로 하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_203.decree233NewspaperNoticeAtLeastTwice",
+      "nodes": [
+        "KR:decree:010817:20261209#233-1"
+      ],
+      "quote": "① 투자회사는 법 제203조제4항 본문에 따라 채권자에 대한 최고절차를 생략하려는 경우에는 그 뜻과 채무내용ㆍ채무이행방법 등 채무와 관련된 사항을 2회 이상 전국을 보급지역으로 하는 일간신문에 공고하여야 하며, 이를 금융위원회에 지체 없이 보고하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_203.DecreeOmissionNoticeFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#233-1"
+      ],
+      "quote": "① 투자회사는 법 제203조제4항 본문에 따라 채권자에 대한 최고절차를 생략하려는 경우에는 그 뜻과 채무내용ㆍ채무이행방법 등 채무와 관련된 사항을 2회 이상 전국을 보급지역으로 하는 일간신문에 공고하여야 하며, 이를 금융위원회에 지체 없이 보고하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_203.decree233OmissionMethodFollowed",
+      "nodes": [
+        "KR:decree:010817:20261209#233-1"
+      ],
+      "quote": "① 투자회사는 법 제203조제4항 본문에 따라 채권자에 대한 최고절차를 생략하려는 경우에는 그 뜻과 채무내용ㆍ채무이행방법 등 채무와 관련된 사항을 2회 이상 전국을 보급지역으로 하는 일간신문에 공고하여야 하며, 이를 금융위원회에 지체 없이 보고하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_203.decree233OmissionNoticeDutySatisfied",
+      "nodes": [
+        "KR:decree:010817:20261209#233-1"
+      ],
+      "quote": "① 투자회사는 법 제203조제4항 본문에 따라 채권자에 대한 최고절차를 생략하려는 경우에는 그 뜻과 채무내용ㆍ채무이행방법 등 채무와 관련된 사항을 2회 이상 전국을 보급지역으로 하는 일간신문에 공고하여야 하며, 이를 금융위원회에 지체 없이 보고하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_203.OmissionProhibitedCaseFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#233-2",
+        "KR:decree:010817:20261209#233-2-1",
+        "KR:decree:010817:20261209#233-2-2",
+        "KR:decree:010817:20261209#233-2-3"
+      ],
+      "quote": "② 법 제203조제4항 단서에서 \"대통령령으로 정하는 경우\"란 다음 각 호의 어느 하나에 해당하는 경우를 말한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_203.decree233OmissionProhibitedCase",
+      "nodes": [
+        "KR:decree:010817:20261209#233-2",
+        "KR:decree:010817:20261209#233-2-1",
+        "KR:decree:010817:20261209#233-2-2",
+        "KR:decree:010817:20261209#233-2-3"
+      ],
+      "quote": "② 법 제203조제4항 단서에서 \"대통령령으로 정하는 경우\"란 다음 각 호의 어느 하나에 해당하는 경우를 말한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_203.CreditorDemandOmissionFacts",
+      "nodes": [
+        "KR:act:010513:20261209#203-4"
+      ],
+      "quote": "④ 청산인은 자금차입ㆍ채무보증 또는 담보제공이 제한되는 투자회사의 경우 제3항에 불구하고 대통령령으로 정하는 방법에 따라 채권자에 대한 최고절차를 생략할 수 있다. 다만, 장내파생상품 매매에 따른 계약이행책임이 있는 경우 등 대통령령으로 정하는 경우에는 그 절차를 생략하여서는 아니 된다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_203.creditorDemandOmissionPermitted",
+      "nodes": [
+        "KR:act:010513:20261209#203-4",
+        "KR:decree:010817:20261209#233-1",
+        "KR:decree:010817:20261209#233-2"
+      ],
+      "quote": "④ 청산인은 자금차입ㆍ채무보증 또는 담보제공이 제한되는 투자회사의 경우 제3항에 불구하고 대통령령으로 정하는 방법에 따라 채권자에 대한 최고절차를 생략할 수 있다. 다만, 장내파생상품 매매에 따른 계약이행책임이 있는 경우 등 대통령령으로 정하는 경우에는 그 절차를 생략하여서는 아니 된다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_203.omissionProhibitionSatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#203-4",
+        "KR:decree:010817:20261209#233-2"
+      ],
+      "quote": "④ 청산인은 자금차입ㆍ채무보증 또는 담보제공이 제한되는 투자회사의 경우 제3항에 불구하고 대통령령으로 정하는 방법에 따라 채권자에 대한 최고절차를 생략할 수 있다. 다만, 장내파생상품 매매에 따른 계약이행책임이 있는 경우 등 대통령령으로 정하는 경우에는 그 절차를 생략하여서는 아니 된다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_203.creditorDemandDutySatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#203-3",
+        "KR:act:010513:20261209#203-4"
+      ],
+      "quote": "③ 청산인은 취임한 날부터 1개월 이내에 투자회사의 채권자에 대하여 일정 기간 이내에 그 채권을 신고할 것과 그 기간 이내에 신고하지 아니하면 청산에서 제외된다는 뜻을 2회 이상 공고함으로써 최고하여야 한다. 이 경우 그 신고기간은 1개월 이상으로 하여야 한다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_203.LiquidatorFinalSettlementReportFacts",
+      "nodes": [
+        "KR:act:010513:20261209#203-5"
+      ],
+      "quote": "⑤ 청산인은 청산사무가 종결된 경우에는 지체 없이 결산보고서를 작성하여 주주총회의 승인을 받아야 한다. 이 경우 그 결산보고서를 공고하고, 이를 금융위원회 및 협회에 제출하여야 한다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_203.finalSettlementReportDutySatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#203-5"
+      ],
+      "quote": "⑤ 청산인은 청산사무가 종결된 경우에는 지체 없이 결산보고서를 작성하여 주주총회의 승인을 받아야 한다. 이 경우 그 결산보고서를 공고하고, 이를 금융위원회 및 협회에 제출하여야 한다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_203.RemunerationFacts",
+      "nodes": [
+        "KR:act:010513:20261209#203-6"
+      ],
+      "quote": "⑥ 청산인 또는 청산감독인은 제202조제5항에 따른 경우에는 정관 또는 주주총회가 정하는 바에 따라, 같은 조 제6항 및 제7항에 따라 선임된 경우에는 금융위원회가 정하는 바에 따라 투자회사로부터 보수를 지급받을 수 있다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_203.remunerationReceiptPermitted",
+      "nodes": [
+        "KR:act:010513:20261209#203-6"
+      ],
+      "quote": "⑥ 청산인 또는 청산감독인은 제202조제5항에 따른 경우에는 정관 또는 주주총회가 정하는 바에 따라, 같은 조 제6항 및 제7항에 따라 선임된 경우에는 금융위원회가 정하는 바에 따라 투자회사로부터 보수를 지급받을 수 있다. <개정 2008.2.29>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_203.LiquidatorApprovedInventoryKeepingFacts",
+      "nodes": [
+        "KR:act:010513:20261209#203-7"
+      ],
+      "quote": "⑦ 청산인은 제1항에 따라 승인을 얻은 재산목록과 재무상태표를 청산종결시까지 투자회사에 비치하여야 하며, 이를 집합투자업자 및 투자매매업자ㆍ투자중개업자에게 송부하여 그 영업소에 비치하도록 하여야 한다. <개정 2021.4.20>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_203.approvedInventoryKeepingDutySatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#203-7"
+      ],
+      "quote": "⑦ 청산인은 제1항에 따라 승인을 얻은 재산목록과 재무상태표를 청산종결시까지 투자회사에 비치하여야 하며, 이를 집합투자업자 및 투자매매업자ㆍ투자중개업자에게 송부하여 그 영업소에 비치하도록 하여야 한다. <개정 2021.4.20>"
+    }
+  ],
+  "assumptions": [
+    {
+      "lean_name": "KR.Act_010513.Art_203.inventoryAndBalanceSheetDutySatisfied",
+      "node": "KR:rule:010820:20261020#21-0",
+      "what": "법 제203조제1항의 「총리령으로 정하는 기간」을 시행규칙 제21조 글대로 청산인회 제출 시점(취임한 날부터 15일 이내)에 걸었음. 일수는 취임한 날부터 센 기간 계산 결과로 받음."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_203.creditorClaimDemandSatisfied",
+      "node": "KR:act:010513:20261209#203-3",
+      "what": "「취임한 날부터 1개월 이내」와 신고기간 「1개월 이상」은 기간 계산 결과를 Bool 칸으로 받음. 공고 횟수만 수로 받아 2회 이상을 판정함."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_203.decree233OmissionMethodFollowed",
+      "node": "KR:decree:010817:20261209#233-1",
+      "what": "법 제203조제4항 본문 「대통령령으로 정하는 방법에 따라」의 요건으로 쓰이는 방법 함수라 계기 없이 && 꼴로 둠. 의무 꼴은 decree233OmissionNoticeDutySatisfied."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_203.creditorDemandOmissionPermitted",
+      "node": "KR:act:010513:20261209#203-4",
+      "what": "「생략할 수 있다」 허용 요건 함수라 && 꼴. 법 제203조제4항은 주체를 청산인, 시행령 제233조제1항은 투자회사로 적어 두 입력 구조를 따로 받음."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_203.creditorDemandDutySatisfied",
+      "node": "KR:act:010513:20261209#203-4",
+      "what": "「제3항에 불구하고」에 따라 제4항으로 허용되는 생략을 한 경우에도 제3항 최고 의무가 채워진 것으로 둠."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_203.decree233OmissionProhibitedCase",
+      "node": "KR:decree:010817:20261209#233-2-3",
+      "what": "법 제83조제1항 단서에 따른 금전차입 등에 해당하는지는 이 조문 묶음에 그 조문이 없어 입력으로 받음."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_203.remunerationReceiptPermitted",
+      "node": "KR:act:010513:20261209#203-6",
+      "what": "「~할 수 있다」 허용 요건이라 && 꼴. 제202조제5항ㆍ제6항ㆍ제7항 해당 여부와 금융위원회가 정하는 바의 내용은 이 묶음에 없어 입력으로 받음. 「같은 조 제6항 및 제7항에 따라 선임된」은 원문 이음말대로 한 칸으로 둠."
+    }
+  ],
+  "numbers_not_from_text": [],
+  "review_queue": [
+    {
+      "type": "scope_ambiguity",
+      "status": "검토 대기",
+      "nodes": [
+        "KR:act:010513:20261209#203-1",
+        "KR:rule:010820:20261020#21-0"
+      ],
+      "quotes": [
+        "① 청산인은 취임 후 지체 없이 투자회사의 재산상황을 조사하여 총리령으로 정하는 기간 이내에 재산목록과 재무상태표를 작성하여 이를 청산인회에 제출하여 승인을 받아야 하며, 그 등본을 지체 없이 금융위원회에 제출하여야 한다. <개정 2008.2.29, 2021.4.20>",
+        "청산인은 법 제203조제1항에 따라 재산목록과 재무상태표를 작성하여 청산인으로 취임한 날부터 15일 이내에 청산인회에 제출해야 한다. <개정 2021.10.22>"
+      ]
+    }
+  ],
+  "test_inputs": [],
+  "field_spans": [
+    {
+      "field": "LiquidatorInventoryFacts.liquidatorTookOffice",
+      "node": "KR:act:010513:20261209#203-1",
+      "span": "청산인은 취임 후"
+    },
+    {
+      "field": "LiquidatorInventoryFacts.investigatedInvestmentCompanyPropertyStatusWithoutDelayAfterTakingOffice",
+      "node": "KR:act:010513:20261209#203-1",
+      "span": "취임 후 지체 없이 투자회사의 재산상황을 조사하여"
+    },
+    {
+      "field": "LiquidatorInventoryFacts.preparedPropertyInventoryAndBalanceSheet",
+      "node": "KR:act:010513:20261209#203-1",
+      "span": "재산목록과 재무상태표를 작성하여"
+    },
+    {
+      "field": "LiquidatorInventoryFacts.submittedThemToLiquidatorsMeetingAndObtainedItsApproval",
+      "node": "KR:act:010513:20261209#203-1",
+      "span": "이를 청산인회에 제출하여 승인을 받아야"
+    },
+    {
+      "field": "LiquidatorInventoryFacts.submittedCertifiedCopyOfThemToFscWithoutDelay",
+      "node": "KR:act:010513:20261209#203-1",
+      "span": "그 등본을 지체 없이 금융위원회에 제출하여야"
+    },
+    {
+      "field": "LiquidationSupervisorReportFacts.liquidationSupervisorFoundLiquidatorViolatedStatutesOrArticlesOfIncorporationInConnectionWithPerformingDuties",
+      "node": "KR:act:010513:20261209#203-2",
+      "span": "청산인이 업무수행과 관련하여 법령이나 정관을 위반하거나"
+    },
+    {
+      "field": "LiquidationSupervisorReportFacts.liquidationSupervisorFoundLiquidatorViolatedStatutesOrArticlesOfIncorporationInConnectionWithPerformingDuties",
+      "node": "KR:act:010513:20261209#203-2",
+      "span": "사실을 발견한 경우"
+    },
+    {
+      "field": "LiquidationSupervisorReportFacts.liquidationSupervisorFoundOtherFactInConnectionWithLiquidatorPerformingDutiesThatMaySignificantlyCauseLossToInvestmentCompany",
+      "node": "KR:act:010513:20261209#203-2",
+      "span": "그 밖에 투자회사에 대하여 현저하게 손해를 끼칠 우려가 있는 사실을 발견한 경우"
+    },
+    {
+      "field": "LiquidationSupervisorReportFacts.liquidationSupervisorReportedItToFsc",
+      "node": "KR:act:010513:20261209#203-2",
+      "span": "금융위원회에 이를 보고하여야"
+    },
+    {
+      "field": "CreditorClaimDemandFacts.liquidatorTookOffice",
+      "node": "KR:act:010513:20261209#203-3",
+      "span": "청산인은 취임한 날부터"
+    },
+    {
+      "field": "CreditorClaimDemandFacts.demandedByPublicNoticeWithinOneMonthFromLiquidatorTakingOfficeDay",
+      "node": "KR:act:010513:20261209#203-3",
+      "span": "취임한 날부터 1개월 이내에"
+    },
+    {
+      "field": "CreditorClaimDemandFacts.demandedByPublicNoticeWithinOneMonthFromLiquidatorTakingOfficeDay",
+      "node": "KR:act:010513:20261209#203-3",
+      "span": "공고함으로써 최고하여야"
+    },
+    {
+      "field": "CreditorClaimDemandFacts.noticeToldInvestmentCompanyCreditorsToFileClaimsWithinFixedPeriod",
+      "node": "KR:act:010513:20261209#203-3",
+      "span": "투자회사의 채권자에 대하여 일정 기간 이내에 그 채권을 신고할 것"
+    },
+    {
+      "field": "CreditorClaimDemandFacts.noticeToldThemUnfiledClaimsWithinThatPeriodAreExcludedFromLiquidation",
+      "node": "KR:act:010513:20261209#203-3",
+      "span": "그 기간 이내에 신고하지 아니하면 청산에서 제외된다는 뜻"
+    },
+    {
+      "field": "CreditorClaimDemandFacts.claimFilingPeriodAtLeastOneMonth",
+      "node": "KR:act:010513:20261209#203-3",
+      "span": "그 신고기간은 1개월 이상으로 하여야"
+    },
+    {
+      "field": "DecreeOmissionNoticeFacts.investmentCompanyIntendsToOmitCreditorDemandUnderAct203Paragraph4MainText",
+      "node": "KR:decree:010817:20261209#233-1",
+      "span": "투자회사는 법 제203조제4항 본문에 따라 채권자에 대한 최고절차를 생략하려는 경우"
+    },
+    {
+      "field": "DecreeOmissionNoticeFacts.noticeContainsThatIntentAndDebtRelatedMattersSuchAsDebtContentsAndPerformanceMethod",
+      "node": "KR:decree:010817:20261209#233-1",
+      "span": "그 뜻과 채무내용ㆍ채무이행방법 등 채무와 관련된 사항"
+    },
+    {
+      "field": "DecreeOmissionNoticeFacts.publishedInDailyNewspaperWithNationwideDistributionArea",
+      "node": "KR:decree:010817:20261209#233-1",
+      "span": "전국을 보급지역으로 하는 일간신문에 공고하여야"
+    },
+    {
+      "field": "DecreeOmissionNoticeFacts.reportedItToFscWithoutDelay",
+      "node": "KR:decree:010817:20261209#233-1",
+      "span": "이를 금융위원회에 지체 없이 보고하여야"
+    },
+    {
+      "field": "OmissionProhibitedCaseFacts.hasContractPerformanceLiabilityFromTradingExchangeTradedOrOverTheCounterDerivatives",
+      "node": "KR:decree:010817:20261209#233-2-1",
+      "span": "장내파생상품 또는 장외파생상품의 매매에 따른 계약이행책임이 있는 경우"
+    },
+    {
+      "field": "OmissionProhibitedCaseFacts.lawsuitThatMaySignificantlyAffectInvestmentCompanyPropertyIsPending",
+      "node": "KR:decree:010817:20261209#233-2-2",
+      "span": "투자회사재산에 중대한 영향을 미칠 수 있는 소송이 계류 중인 경우"
+    },
+    {
+      "field": "OmissionProhibitedCaseFacts.hasRemainingDebtDueToMoneyBorrowingEtcUnderAct83Paragraph1Proviso",
+      "node": "KR:decree:010817:20261209#233-2-3",
+      "span": "법 제83조제1항 단서에 따른 금전차입 등으로 인하여 잔존채무가 있는 경우"
+    },
+    {
+      "field": "CreditorDemandOmissionFacts.investmentCompanyRestrictedInBorrowingFundsOrGuaranteeingDebtsOrProvidingCollateral",
+      "node": "KR:act:010513:20261209#203-4",
+      "span": "자금차입ㆍ채무보증 또는 담보제공이 제한되는 투자회사"
+    },
+    {
+      "field": "CreditorDemandOmissionFacts.liquidatorOmittedCreditorDemandProcedure",
+      "node": "KR:act:010513:20261209#203-4",
+      "span": "채권자에 대한 최고절차를 생략"
+    },
+    {
+      "field": "CreditorDemandOmissionFacts.liquidatorOmittedCreditorDemandProcedure",
+      "node": "KR:act:010513:20261209#203-4",
+      "span": "그 절차를 생략하여서는"
+    },
+    {
+      "field": "LiquidatorFinalSettlementReportFacts.liquidationAffairsConcluded",
+      "node": "KR:act:010513:20261209#203-5",
+      "span": "청산사무가 종결된 경우"
+    },
+    {
+      "field": "LiquidatorFinalSettlementReportFacts.preparedFinalSettlementReportWithoutDelay",
+      "node": "KR:act:010513:20261209#203-5",
+      "span": "지체 없이 결산보고서를 작성하여"
+    },
+    {
+      "field": "LiquidatorFinalSettlementReportFacts.obtainedShareholdersMeetingApprovalOfIt",
+      "node": "KR:act:010513:20261209#203-5",
+      "span": "주주총회의 승인을 받아야"
+    },
+    {
+      "field": "LiquidatorFinalSettlementReportFacts.publiclyNoticedThatFinalSettlementReport",
+      "node": "KR:act:010513:20261209#203-5",
+      "span": "그 결산보고서를 공고하고"
+    },
+    {
+      "field": "LiquidatorFinalSettlementReportFacts.submittedItToFscAndAssociation",
+      "node": "KR:act:010513:20261209#203-5",
+      "span": "이를 금융위원회 및 협회에 제출하여야"
+    },
+    {
+      "field": "RemunerationFacts.recipientIsLiquidatorOrLiquidationSupervisor",
+      "node": "KR:act:010513:20261209#203-6",
+      "span": "청산인 또는 청산감독인"
+    },
+    {
+      "field": "RemunerationFacts.caseUnderArticle202Paragraph5",
+      "node": "KR:act:010513:20261209#203-6",
+      "span": "제202조제5항에 따른 경우"
+    },
+    {
+      "field": "RemunerationFacts.paidAsDeterminedByArticlesOfIncorporationOrShareholdersMeeting",
+      "node": "KR:act:010513:20261209#203-6",
+      "span": "정관 또는 주주총회가 정하는 바에 따라"
+    },
+    {
+      "field": "RemunerationFacts.appointedUnderArticle202Paragraphs6And7",
+      "node": "KR:act:010513:20261209#203-6",
+      "span": "같은 조 제6항 및 제7항에 따라 선임된 경우"
+    },
+    {
+      "field": "RemunerationFacts.paidAsDeterminedByFsc",
+      "node": "KR:act:010513:20261209#203-6",
+      "span": "금융위원회가 정하는 바에 따라"
+    },
+    {
+      "field": "RemunerationFacts.remunerationPaidByInvestmentCompany",
+      "node": "KR:act:010513:20261209#203-6",
+      "span": "투자회사로부터 보수를 지급받을"
+    },
+    {
+      "field": "LiquidatorApprovedInventoryKeepingFacts.propertyInventoryAndBalanceSheetApprovedUnderParagraph1",
+      "node": "KR:act:010513:20261209#203-7",
+      "span": "제1항에 따라 승인을 얻은 재산목록과 재무상태표"
+    },
+    {
+      "field": "LiquidatorApprovedInventoryKeepingFacts.keptThemAtInvestmentCompanyUntilLiquidationConclusion",
+      "node": "KR:act:010513:20261209#203-7",
+      "span": "청산종결시까지 투자회사에 비치하여야"
+    },
+    {
+      "field": "LiquidatorApprovedInventoryKeepingFacts.sentThemToCollectiveInvestmentBusinessEntityAndInvestmentDealerAndInvestmentBroker",
+      "node": "KR:act:010513:20261209#203-7",
+      "span": "집합투자업자 및 투자매매업자ㆍ투자중개업자에게 송부하여"
+    },
+    {
+      "field": "LiquidatorApprovedInventoryKeepingFacts.hadThemKeptAtThoseEntitiesBusinessOffices",
+      "node": "KR:act:010513:20261209#203-7",
+      "span": "그 영업소에 비치하도록 하여야"
+    }
+  ]
+}

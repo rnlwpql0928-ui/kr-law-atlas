@@ -1,0 +1,355 @@
+{
+  "schema": 2,
+  "lean_file": "LawSlice/KR/Act_010513/Art_204.lean",
+  "namespace": "KR.Act_010513.Art_204",
+  "sources": [
+    {
+      "law_id": "010513",
+      "mst": "289411",
+      "ef_yd": "20261209",
+      "article": "204",
+      "block_sha256": "a58e344f4793951ba61019629d59dd7e85d024784de6fb31817649567d7e8a1b"
+    },
+    {
+      "law_id": "010817",
+      "mst": "292487",
+      "ef_yd": "20261209",
+      "article": "233_2",
+      "block_sha256": "908921ed04a79bafa18b84c8209432bd1425a3a8010044dcd93089ed57da9e6a"
+    }
+  ],
+  "slots": [
+    {
+      "node": "KR:act:010513:20261209#204-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_204.MergerMethodFacts",
+        "KR.Act_010513.Art_204.mergerMethodPermitted"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#204-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_204.MergerResolutionFacts",
+        "KR.Act_010513.Art_204.mergerShareholderResolutionDutySatisfied",
+        "KR.Act_010513.Art_204.decree233_2ExemptionRequirements"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:act:010513:20261209#204-3",
+      "status": "unlinked",
+      "lean": [],
+      "reason": "준용하는 법 제193조제4항ㆍ제5항 및 제8항의 글이 이 조문 묶음의 sources에 없음(조문 파일끼리 import하지 않음). 이 자리 글은 바꿔 읽기만 정해 옮길 요건이 없음."
+    },
+    {
+      "node": "KR:decree:010817:20261209#233_2-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_204.SmallMergerExemptionFacts",
+        "KR.Act_010513.Art_204.decree233_2ExemptionGround",
+        "KR.Act_010513.Art_204.decree233_2ConfirmationSatisfied",
+        "KR.Act_010513.Art_204.decree233_2ExemptionRequirements"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#233_2-1-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_204.decree233_2Item1Company",
+        "KR.Act_010513.Art_204.decree233_2ExemptionGround"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#233_2-1-1-1",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_204.MergingInvestmentCompanyFacts",
+        "KR.Act_010513.Art_204.decree233_2SubitemA",
+        "KR.Act_010513.Art_204.shareCapitalBalanceBelowFiftyEok"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#233_2-1-1-2",
+      "status": "direct",
+      "lean": [
+        "KR.Act_010513.Art_204.MergingInvestmentCompanyFacts",
+        "KR.Act_010513.Art_204.decree233_2SubitemB",
+        "KR.Act_010513.Art_204.shareCapitalBalanceBelowFiftyEok"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#233_2-1-2",
+      "status": "fact_input",
+      "lean": [
+        "KR.Act_010513.Art_204.SmallMergerExemptionFacts",
+        "KR.Act_010513.Art_204.decree233_2ExemptionGround"
+      ],
+      "reason": ""
+    },
+    {
+      "node": "KR:decree:010817:20261209#233_2-1-3",
+      "status": "open_predicate",
+      "lean": [
+        "KR.Act_010513.Art_204.SmallMergerExemptionFacts",
+        "KR.Act_010513.Art_204.decree233_2ExemptionGround"
+      ],
+      "reason": "투자대상자산 등이 「유사할 것」은 원문이 판단 기준을 정하지 않아 입력으로 받는 열린 술어로 둠."
+    },
+    {
+      "node": "KR:decree:010817:20261209#233_2-2",
+      "status": "unlinked",
+      "lean": [],
+      "reason": "준용하는 시행령 제225조의2제2항ㆍ제3항의 글이 이 조문 묶음의 sources에 없음(조문 파일끼리 import하지 않음)."
+    }
+  ],
+  "definitions": [
+    {
+      "lean_name": "KR.Act_010513.Art_204.MergerMethodFacts",
+      "nodes": [
+        "KR:act:010513:20261209#204-1"
+      ],
+      "quote": "① 투자회사는 그 투자회사와 법인이사가 같은 다른 투자회사를 흡수하는 방법으로 합병하는 경우가 아니면 다른 회사와 합병할 수 없다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_204.mergerMethodPermitted",
+      "nodes": [
+        "KR:act:010513:20261209#204-1"
+      ],
+      "quote": "① 투자회사는 그 투자회사와 법인이사가 같은 다른 투자회사를 흡수하는 방법으로 합병하는 경우가 아니면 다른 회사와 합병할 수 없다."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_204.shareCapitalBalanceBelowFiftyEok",
+      "nodes": [
+        "KR:decree:010817:20261209#233_2-1-1-1",
+        "KR:decree:010817:20261209#233_2-1-1-2"
+      ],
+      "quote": "가. 사모집합투자기구가 아닌 투자회사(존속하는 동안 투자금을 추가로 모집할 수 있는 투자회사로 한정한다. 이하 이 호에서 같다)로서 설립한 후 1년이 되는 날에 주금(株金)의 잔액이 50억원 미만인 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_204.MergingInvestmentCompanyFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#233_2-1-1-1",
+        "KR:decree:010817:20261209#233_2-1-1-2"
+      ],
+      "quote": "가. 사모집합투자기구가 아닌 투자회사(존속하는 동안 투자금을 추가로 모집할 수 있는 투자회사로 한정한다. 이하 이 호에서 같다)로서 설립한 후 1년이 되는 날에 주금(株金)의 잔액이 50억원 미만인 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_204.decree233_2SubitemA",
+      "nodes": [
+        "KR:decree:010817:20261209#233_2-1-1-1"
+      ],
+      "quote": "가. 사모집합투자기구가 아닌 투자회사(존속하는 동안 투자금을 추가로 모집할 수 있는 투자회사로 한정한다. 이하 이 호에서 같다)로서 설립한 후 1년이 되는 날에 주금(株金)의 잔액이 50억원 미만인 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_204.decree233_2SubitemB",
+      "nodes": [
+        "KR:decree:010817:20261209#233_2-1-1-2",
+        "KR:decree:010817:20261209#233_2-1-1-1"
+      ],
+      "quote": "나. 사모집합투자기구가 아닌 투자회사를 설립하고 1년이 지난 후 1개월간 계속하여 투자회사의 주금의 잔액이 50억원 미만인 경우"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_204.decree233_2Item1Company",
+      "nodes": [
+        "KR:decree:010817:20261209#233_2-1-1"
+      ],
+      "quote": "1. 합병하려는 투자회사 중 하나 이상이 다음 각 목의 어느 하나에 해당할 것"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_204.SmallMergerExemptionFacts",
+      "nodes": [
+        "KR:decree:010817:20261209#233_2-1",
+        "KR:decree:010817:20261209#233_2-1-2",
+        "KR:decree:010817:20261209#233_2-1-3"
+      ],
+      "quote": "① 법 제204조제1항에 따른 합병을 하려는 투자회사가 다음 각 호의 요건을 모두 충족하는 경우에는 같은 조 제2항 단서에 따라 주주총회의 결의를 거치치 아니할 수 있다. 이 경우 합병하려는 투자회사 중 하나 이상이 제1호 각 목의 어느 하나에 해당하지 아니하는 경우에는 합병비율의 적정성, 그 밖에 투자자 보호와 건전한 거래질서의 유지를 위하여 필요한 사항으로서 금융위원회가 정하여 고시하는 사항에 대하여 합병 전까지 금융위원회의 확인을 받아야 한다. <개정 2015.10.23>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_204.decree233_2ExemptionGround",
+      "nodes": [
+        "KR:decree:010817:20261209#233_2-1",
+        "KR:decree:010817:20261209#233_2-1-1",
+        "KR:decree:010817:20261209#233_2-1-2",
+        "KR:decree:010817:20261209#233_2-1-3"
+      ],
+      "quote": "① 법 제204조제1항에 따른 합병을 하려는 투자회사가 다음 각 호의 요건을 모두 충족하는 경우에는 같은 조 제2항 단서에 따라 주주총회의 결의를 거치치 아니할 수 있다. 이 경우 합병하려는 투자회사 중 하나 이상이 제1호 각 목의 어느 하나에 해당하지 아니하는 경우에는 합병비율의 적정성, 그 밖에 투자자 보호와 건전한 거래질서의 유지를 위하여 필요한 사항으로서 금융위원회가 정하여 고시하는 사항에 대하여 합병 전까지 금융위원회의 확인을 받아야 한다. <개정 2015.10.23>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_204.decree233_2ConfirmationSatisfied",
+      "nodes": [
+        "KR:decree:010817:20261209#233_2-1"
+      ],
+      "quote": "① 법 제204조제1항에 따른 합병을 하려는 투자회사가 다음 각 호의 요건을 모두 충족하는 경우에는 같은 조 제2항 단서에 따라 주주총회의 결의를 거치치 아니할 수 있다. 이 경우 합병하려는 투자회사 중 하나 이상이 제1호 각 목의 어느 하나에 해당하지 아니하는 경우에는 합병비율의 적정성, 그 밖에 투자자 보호와 건전한 거래질서의 유지를 위하여 필요한 사항으로서 금융위원회가 정하여 고시하는 사항에 대하여 합병 전까지 금융위원회의 확인을 받아야 한다. <개정 2015.10.23>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_204.decree233_2ExemptionRequirements",
+      "nodes": [
+        "KR:decree:010817:20261209#233_2-1",
+        "KR:act:010513:20261209#204-2"
+      ],
+      "quote": "① 법 제204조제1항에 따른 합병을 하려는 투자회사가 다음 각 호의 요건을 모두 충족하는 경우에는 같은 조 제2항 단서에 따라 주주총회의 결의를 거치치 아니할 수 있다. 이 경우 합병하려는 투자회사 중 하나 이상이 제1호 각 목의 어느 하나에 해당하지 아니하는 경우에는 합병비율의 적정성, 그 밖에 투자자 보호와 건전한 거래질서의 유지를 위하여 필요한 사항으로서 금융위원회가 정하여 고시하는 사항에 대하여 합병 전까지 금융위원회의 확인을 받아야 한다. <개정 2015.10.23>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_204.MergerResolutionFacts",
+      "nodes": [
+        "KR:act:010513:20261209#204-2"
+      ],
+      "quote": "② 투자회사는 제1항에 따라 합병하고자 하는 경우에는 제201조제2항 단서에 따른 주주총회의 결의를 거쳐야 한다. 다만, 건전한 거래질서를 해할 우려가 적은 소규모 투자회사의 합병 등 대통령령으로 정하는 경우는 제외한다. <개정 2013.5.28>"
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_204.mergerShareholderResolutionDutySatisfied",
+      "nodes": [
+        "KR:act:010513:20261209#204-2"
+      ],
+      "quote": "② 투자회사는 제1항에 따라 합병하고자 하는 경우에는 제201조제2항 단서에 따른 주주총회의 결의를 거쳐야 한다. 다만, 건전한 거래질서를 해할 우려가 적은 소규모 투자회사의 합병 등 대통령령으로 정하는 경우는 제외한다. <개정 2013.5.28>"
+    }
+  ],
+  "assumptions": [
+    {
+      "lean_name": "KR.Act_010513.Art_204.mergerMethodPermitted",
+      "node": "KR:act:010513:20261209#204-1",
+      "what": "허용되는 합병 방법을 가리는 조건 함수라 주체와 방법을 && 꼴로 둠."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_204.shareCapitalBalanceBelowFiftyEok",
+      "node": "KR:decree:010817:20261209#233_2-1-1-1",
+      "what": "50억원을 원 단위 5000000000으로 적음. 설립한 후 1년이 되는 날, 1년이 지난 후 1개월간 계속 여부는 기간 계산 결과로 Bool 칸에 받음."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_204.decree233_2SubitemB",
+      "node": "KR:decree:010817:20261209#233_2-1-1-1",
+      "what": "가목 괄호의 「이하 이 호에서 같다」에 따라 추가 모집 가능 투자회사 한정을 나목에도 걸었음."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_204.decree233_2ExemptionGround",
+      "node": "KR:decree:010817:20261209#233_2-1",
+      "what": "「합병하려는 투자회사 중 하나 이상」을 합병하려는 투자회사 목록에 대한 any로 둠. 주주총회 결의를 거치지 아니할 수 있는 요건이라 && 꼴."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_204.decree233_2ConfirmationSatisfied",
+      "node": "KR:decree:010817:20261209#233_2-1",
+      "what": "후단 「이 경우」가 전단(decree233_2ExemptionGround)을 가리키므로 전단 요건과 「하나 이상이 제1호 각 목의 어느 하나에 해당하지 아니하는 경우」를 함께 앞 조건으로 둠(2026-12-13 KV 24번 Carbon 재검 반영). 금융위원회가 정하여 고시하는 사항의 내용은 사본에 없어 확인을 받았는지를 입력으로 받음."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_204.decree233_2ExemptionRequirements",
+      "node": "KR:decree:010817:20261209#233_2-1",
+      "what": "법 제204조제2항 단서의 제외 요건으로 쓰이는 요건 함수라 후단 금융위원회 사전 확인을 전단 각 호 요건에 &&로 묶어 보수적으로 옮김. 면제 성립 요건인지 별도 후속 의무인지의 해석 분기는 review_queue에 검토 대기 건으로 남김."
+    },
+    {
+      "lean_name": "KR.Act_010513.Art_204.mergerShareholderResolutionDutySatisfied",
+      "node": "KR:act:010513:20261209#204-2",
+      "what": "제201조제2항 단서의 결의 요건은 이 묶음에 없어 그 결의를 거쳤는지를 입력으로 받음."
+    }
+  ],
+  "numbers_not_from_text": [
+    {
+      "lean_name": "KR.Act_010513.Art_204.shareCapitalBalanceBelowFiftyEok",
+      "value": "5000000000",
+      "why": "원문 「50억원」을 원 단위 수로 적음."
+    }
+  ],
+  "review_queue": [
+    {
+      "type": "scope_ambiguity",
+      "status": "검토 대기",
+      "nodes": [
+        "KR:act:010513:20261209#204-2",
+        "KR:decree:010817:20261209#233_2-1"
+      ],
+      "quotes": [
+        "② 투자회사는 제1항에 따라 합병하고자 하는 경우에는 제201조제2항 단서에 따른 주주총회의 결의를 거쳐야 한다. 다만, 건전한 거래질서를 해할 우려가 적은 소규모 투자회사의 합병 등 대통령령으로 정하는 경우는 제외한다. <개정 2013.5.28>",
+        "① 법 제204조제1항에 따른 합병을 하려는 투자회사가 다음 각 호의 요건을 모두 충족하는 경우에는 같은 조 제2항 단서에 따라 주주총회의 결의를 거치치 아니할 수 있다. 이 경우 합병하려는 투자회사 중 하나 이상이 제1호 각 목의 어느 하나에 해당하지 아니하는 경우에는 합병비율의 적정성, 그 밖에 투자자 보호와 건전한 거래질서의 유지를 위하여 필요한 사항으로서 금융위원회가 정하여 고시하는 사항에 대하여 합병 전까지 금융위원회의 확인을 받아야 한다. <개정 2015.10.23>"
+      ]
+    }
+  ],
+  "test_inputs": [],
+  "field_spans": [
+    {
+      "field": "MergerMethodFacts.mergingEntityIsInvestmentCompany",
+      "node": "KR:act:010513:20261209#204-1",
+      "span": "투자회사"
+    },
+    {
+      "field": "MergerMethodFacts.mergesByAbsorbingAnotherInvestmentCompanyWithSameCorporateDirectorAsThatInvestmentCompany",
+      "node": "KR:act:010513:20261209#204-1",
+      "span": "그 투자회사와 법인이사가 같은 다른 투자회사를 흡수하는 방법으로 합병하는 경우"
+    },
+    {
+      "field": "MergingInvestmentCompanyFacts.nonPrivateInvestmentCompany",
+      "node": "KR:decree:010817:20261209#233_2-1-1-1",
+      "span": "사모집합투자기구가 아닌 투자회사"
+    },
+    {
+      "field": "MergingInvestmentCompanyFacts.nonPrivateInvestmentCompany",
+      "node": "KR:decree:010817:20261209#233_2-1-1-2",
+      "span": "사모집합투자기구가 아닌 투자회사"
+    },
+    {
+      "field": "MergingInvestmentCompanyFacts.canAdditionallyRaiseInvestmentWhileExisting",
+      "node": "KR:decree:010817:20261209#233_2-1-1-1",
+      "span": "존속하는 동안 투자금을 추가로 모집할 수 있는 투자회사로 한정한다"
+    },
+    {
+      "field": "MergingInvestmentCompanyFacts.shareCapitalBalanceBelowFiftyEokOnDayOneYearAfterIncorporation",
+      "node": "KR:decree:010817:20261209#233_2-1-1-1",
+      "span": "설립한 후 1년이 되는 날에 주금(株金)의 잔액이 50억원 미만인 경우"
+    },
+    {
+      "field": "MergingInvestmentCompanyFacts.shareCapitalBalanceContinuouslyBelowFiftyEokForOneMonthAfterOneYearFromIncorporation",
+      "node": "KR:decree:010817:20261209#233_2-1-1-2",
+      "span": "투자회사를 설립하고 1년이 지난 후 1개월간 계속하여 투자회사의 주금의 잔액이 50억원 미만인 경우"
+    },
+    {
+      "field": "SmallMergerExemptionFacts.investmentCompanyIntendsToMergeUnderAct204Paragraph1",
+      "node": "KR:decree:010817:20261209#233_2-1",
+      "span": "법 제204조제1항에 따른 합병을 하려는 투자회사"
+    },
+    {
+      "field": "SmallMergerExemptionFacts.sameCollectiveInvestmentVehicleTypeUnderAct229AmongThoseInvestmentCompanies",
+      "node": "KR:decree:010817:20261209#233_2-1-2",
+      "span": "그 투자회사 간에 법 제229조에 따른 집합투자기구의 종류가 동일할 것"
+    },
+    {
+      "field": "SmallMergerExemptionFacts.similarInvestmentTargetAssetsEtcUnderCollectiveInvestmentRulesAmongThoseInvestmentCompanies",
+      "node": "KR:decree:010817:20261209#233_2-1-3",
+      "span": "그 투자회사 간에 집합투자규약에 따른 투자대상자산 등이 유사할 것"
+    },
+    {
+      "field": "SmallMergerExemptionFacts.obtainedFscConfirmationBeforeMergerOnMergerRatioAppropriateness",
+      "node": "KR:decree:010817:20261209#233_2-1",
+      "span": "합병비율의 적정성"
+    },
+    {
+      "field": "SmallMergerExemptionFacts.obtainedFscConfirmationBeforeMergerOnMergerRatioAppropriateness",
+      "node": "KR:decree:010817:20261209#233_2-1",
+      "span": "합병 전까지 금융위원회의 확인을 받아야"
+    },
+    {
+      "field": "SmallMergerExemptionFacts.obtainedFscConfirmationBeforeMergerOnOtherFscNotifiedMatters",
+      "node": "KR:decree:010817:20261209#233_2-1",
+      "span": "그 밖에 투자자 보호와 건전한 거래질서의 유지를 위하여 필요한 사항으로서 금융위원회가 정하여 고시하는 사항"
+    },
+    {
+      "field": "SmallMergerExemptionFacts.obtainedFscConfirmationBeforeMergerOnOtherFscNotifiedMatters",
+      "node": "KR:decree:010817:20261209#233_2-1",
+      "span": "합병 전까지 금융위원회의 확인을 받아야"
+    },
+    {
+      "field": "MergerResolutionFacts.investmentCompanyIntendsToMergeUnderParagraph1",
+      "node": "KR:act:010513:20261209#204-2",
+      "span": "투자회사는 제1항에 따라 합병하고자 하는 경우"
+    },
+    {
+      "field": "MergerResolutionFacts.obtainedShareholdersMeetingResolutionUnderArticle201Paragraph2Proviso",
+      "node": "KR:act:010513:20261209#204-2",
+      "span": "제201조제2항 단서에 따른 주주총회의 결의"
+    }
+  ]
+}

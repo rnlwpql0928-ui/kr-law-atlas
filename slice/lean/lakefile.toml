@@ -3,3 +3,6 @@ defaultTargets = ["LawSlice"]
 
 [[lean_lib]]
 name = "LawSlice"
+
+[[lean_lib]]
+name = "LawSlicePending"

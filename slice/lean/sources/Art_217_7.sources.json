@@ -1,0 +1,34 @@
+{
+  "schema": 2,
+  "lean_file": "LawSlice/KR/Act_010513/Art_217_7.lean",
+  "namespace": "KR.Act_010513.Art_217_7",
+  "sources": [
+    {
+      "law_id": "010513",
+      "mst": "289411",
+      "ef_yd": "20261209",
+      "article": "217_7",
+      "block_sha256": "91c338c0f7738d6145a61e199305434df0a687c0cdd115e49dc588800ca13f15"
+    }
+  ],
+  "slots": [
+    {
+      "node": "KR:act:010513:20261209#217_7-1",
+      "status": "unlinked",
+      "lean": [],
+      "reason": "「상법」 제287조의13·제287조의14·제287조의17·제287조의45 원문이 사본에 없어 치환 규칙을 옮기지 않음."
+    },
+    {
+      "node": "KR:act:010513:20261209#217_7-2",
+      "status": "unlinked",
+      "lean": [],
+      "reason": "「상법」 제287조의9 등 원문이 사본에 없어 적용 배제 규칙을 옮기지 않음."
+    }
+  ],
+  "definitions": [],
+  "assumptions": [],
+  "numbers_not_from_text": [],
+  "review_queue": [],
+  "test_inputs": [],
+  "field_spans": []
+}

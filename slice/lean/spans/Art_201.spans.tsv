@@ -1,0 +1,15 @@
+field	node	span
+ShareholdersMeetingConveningFacts.investmentCompanyShareholdersMeetingConvened	KR:act:010513:20261209#201-1	투자회사의 주주총회
+ShareholdersMeetingConveningFacts.convenedByBoardOfDirectors	KR:act:010513:20261209#201-1	이사회가 소집한다
+ShareholdersMeetingResolutionFacts.resolutionMatterPrescribedInThisAct	KR:act:010513:20261209#201-2	이 법에서 정한 주주총회의 결의사항
+ShareholdersMeetingResolutionFacts.resolutionMatterPrescribedInCollectiveInvestmentRules	KR:act:010513:20261209#201-2	이 법에서 정한 주주총회의 결의사항 외에 집합투자규약으로 정한 주주총회의 결의사항
+ShareholdersMeetingResolutionFacts.affirmativeVotesMajorityOfAttendingShareholdersVotingRights	KR:act:010513:20261209#201-2	출석한 주주의 의결권의 과반수
+ShareholdersMeetingResolutionFacts.affirmativeSharesAtLeastQuarterOfTotalIssuedShares	KR:act:010513:20261209#201-2	발행주식총수의 4분의 1 이상의 수
+ShareholdersMeetingResolutionFacts.affirmativeSharesAtLeastFifthOfTotalIssuedShares	KR:act:010513:20261209#201-2	발행주식총수의 5분의 1 이상의 수
+IncorporatedArticle190Facts.investmentCompanyShareholdersMeeting	KR:act:010513:20261209#201-3	투자회사의 주주총회
+IncorporatedArticle190Facts.article190Para1SatisfiedWithSubstitutedTerms	KR:act:010513:20261209#201-3	제190조제1항
+IncorporatedArticle190Facts.article190Para3SatisfiedWithSubstitutedTerms	KR:act:010513:20261209#201-3	제3항
+IncorporatedArticle190Facts.article190Para6To9SatisfiedWithSubstitutedTermsAndPara8Para5ReadAsPara2	KR:act:010513:20261209#201-3	제6항부터 제9항까지의 규정
+IncorporatedArticle190Facts.article190Para6To9SatisfiedWithSubstitutedTermsAndPara8Para5ReadAsPara2	KR:act:010513:20261209#201-3	같은 조 제8항 중 "제5항"은 "제2항"으로 본다
+IncorporatedArticle191Facts.shareholderOpposingInvestmentCompanyArticlesAmendmentUnderArticle195Para1ProvisoOrMergerUnderArticle204Para2	KR:act:010513:20261209#201-4	투자회사가 제195조제1항 단서에 따른 정관의 변경 또는 제204조제2항에 따른 합병에 반대하는 주주
+IncorporatedArticle191Facts.article191SatisfiedWithSubstitutedTerms	KR:act:010513:20261209#201-4	제191조
