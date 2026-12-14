@@ -3,7 +3,7 @@ use crate::{
     config::{Config, LgCodes},
     html::official_source,
 };
-use serde::Deserialize;
+use serde::{Deserialize, Serialize};
 use serde_json::Value;
 use std::{collections::BTreeMap, path::Path};
 
@@ -36,14 +36,14 @@ pub struct BreadthSummary {
     pub top_laws: Vec<TopLaw>,
 }
 
-#[derive(Deserialize)]
+#[derive(Deserialize, Serialize)]
 pub struct FamilyCount {
     pub total: usize,
     pub proof: usize,
     pub machine: usize,
 }
 
-#[derive(Deserialize)]
+#[derive(Deserialize, Serialize)]
 pub struct KindCount {
     pub family: String,
     pub total: usize,
@@ -51,7 +51,7 @@ pub struct KindCount {
     pub machine: usize,
 }
 
-#[derive(Deserialize)]
+#[derive(Deserialize, Serialize)]
 pub struct TierCount {
     pub laws: usize,
     pub faults: usize,

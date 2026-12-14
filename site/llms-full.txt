@@ -1,0 +1,61 @@
+# 법령 지도 — Full AI Agent Index
+
+> 실험이며 법률 자문이 아님 · 효력은 관보와 국가법령정보센터 원문 · 출처 국가법령정보센터
+> Base URL: https://rnlwpql0928-ui.github.io/kr-law-atlas
+> Agent API: `https://rnlwpql0928-ui.github.io/kr-law-atlas/api/v1/manifest.json` | OpenAPI: `https://rnlwpql0928-ui.github.io/kr-law-atlas/openapi.json` | Agent Card: `https://rnlwpql0928-ui.github.io/kr-law-atlas/.well-known/agent-card.json`
+
+## 1. Quick Deep-Link Protocol
+
+- Unified Map Mode: `https://rnlwpql0928-ui.github.io/kr-law-atlas/index.html?mode=map&id=<entity_id>`
+- Education Mode: `https://rnlwpql0928-ui.github.io/kr-law-atlas/index.html?mode=learn&id=<entity_id>`
+- Lean & Error Mode: `https://rnlwpql0928-ui.github.io/kr-law-atlas/index.html?mode=lean&id=<entity_id>`
+- Direct Query: `https://rnlwpql0928-ui.github.io/kr-law-atlas/index.html?q=<keyword>&mode=map`
+
+## 2. Precedents (사건 · 판례)
+
+- **대법원 2014도11280** (`case-178185`): 자본시장과 금융투자업에 관한 법률 제176조 제3항, 구 자본시장과 금융투자업에 관한 법률(2013. 5. 28. 법률 제11845호로 개정되기 전의 것) 제443조 제1항 제6호 — `https://rnlwpql0928-ui.github.io/kr-law-atlas/case/178185.html`
+- **대법원 2017도18164** (`case-214295`): 헌법 제12조 제1항, 형법 제1조 제1항, 자본시장과 금융투자업에 관한 법률 제1조, 제174조 제1항, 제443조 제1항 제1호 — `https://rnlwpql0928-ui.github.io/kr-law-atlas/case/214295.html`
+- **대법원 2018도13864** (`case-221959`): [1] 자본시장과 금융투자업에 관한 법률 제178조 제1항 제1호, 제443조 제1항 제8호 / [2] 자본시장과 금융투자업에 관한 법률 제178조 제2항, 제443조 제1항 제9호 / [3] 자본시장과 금융투자업에 관한 법률 제178조 제1항 제1호, 제2항, 제443조 제1항 제8호, 제9호 — `https://rnlwpql0928-ui.github.io/kr-law-atlas/case/221959.html`
+- **대법원 2022다253724** (`case-238655`): 자본시장과 금융투자업에 관한 법률 제172조 제1항, 제6항, 자본시장과 금융투자업에 관한 법률 시행령 제195조 제1항 — `https://rnlwpql0928-ui.github.io/kr-law-atlas/case/238655.html`
+- **대법원 2023다221144** (`case-238913`): [1] 민법 제269조, 제278조, 제547조 제1항, 제1005조, 제1006조, 제1007조, 제1008조, 제1008조의2, 제1013조 / [2] 민법 제269조, 제278조, 제1005조, 제1006조, 제1007조, 제1008조, 제1008조의2, 제1013조, 자본시장과 금융투자업에 관한 법률 제3조 제1항, 제2항 제1호, 제4조 제2항 제3호, 제5항, 제9조 제18항 제1호, 제21항, 제91조 제1항, 제186조 제2항, 제189조 제1항, 제2항, 제4항, 제190조, 제229조 제5호, 제235조 제1항, 제6항, 자본시장과 금융투자업에 관한 법률 시행령 제241조, 제254조 제2항 제1호 / [3] 자본시장과 금융투자업에 관한 법률 제235조, 제236조 제1항 — `https://rnlwpql0928-ui.github.io/kr-law-atlas/case/238913.html`
+
+## 3. Core 3-Tier Depth Statutes (자본시장법)
+
+- **자본시장과 금융투자업에 관한 법률** (`law-010513`): `https://rnlwpql0928-ui.github.io/kr-law-atlas/law/010513.html`
+- **자본시장과 금융투자업에 관한 법률 시행령** (`law-010817`): `https://rnlwpql0928-ui.github.io/kr-law-atlas/law/010817.html`
+- **자본시장과 금융투자업에 관한 법률 시행규칙** (`law-010820`): `https://rnlwpql0928-ui.github.io/kr-law-atlas/law/010820.html`
+
+## 4. Unified 8 Delegation Domains & 17 Study Scopes (16 Qualification Exams + 1 Reference Scope)
+
+- **세무** (`domain-tax`): 64법령 · 97위임사슬 · 120 Lean 정리 · 601후보 — https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/tax/index.html
+- **관세** (`domain-customs`): 12법령 · 0위임사슬 · 10 Lean 정리 · 30후보 — https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/customs/index.html
+- **건축** (`domain-building`): 15법령 · 293위임사슬 · 140 Lean 정리 · 4후보 — https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/building/index.html
+- **소방** (`domain-fire`): 22법령 · 14위임사슬 · 31 Lean 정리 · 23후보 — https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/fire/index.html
+- **주택·부동산** (`domain-housing`): 36법령 · 110위임사슬 · 104 Lean 정리 · 50후보 — https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/housing/index.html
+- **산업안전** (`domain-osh`): 5법령 · 0위임사슬 · 89 Lean 정리 · 7후보 — https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/osh/index.html
+- **환경·식품·중대재해** (`domain-envfood`): 11법령 · 0위임사슬 · 95 Lean 정리 · 12후보 — https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/envfood/index.html
+- **기초 · 자치법규** (`domain-local`): 0법령 · 514위임사슬 · 800 Lean 정리 · 642후보 — https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/local/index.html
+
+### Top L5 Numeric Bounds
+
+- **주차장법 [0, 4배]** (`chain-001814_9_2`): 지자체 206건(범위 밖 0건) — https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-001814_9_2
+- **국토의 계획 및 이용에 관한 법률 시행령 [0, 70%]** (`chain-009419_84_1_i12`): 지자체 145건(범위 밖 0건) — https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i12
+- **국토의 계획 및 이용에 관한 법률 시행령 [0, 20%]** (`chain-009419_84_1_i14`): 지자체 145건(범위 밖 0건) — https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i14
+- **국토의 계획 및 이용에 관한 법률 시행령 [0, 20%]** (`chain-009419_84_1_i16`): 지자체 145건(범위 밖 0건) — https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i16
+- **국토의 계획 및 이용에 관한 법률 시행령 [0, 60%]** (`chain-009419_84_1_i3`): 지자체 145건(범위 밖 0건) — https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i3
+- **국토의 계획 및 이용에 관한 법률 시행령 [0, 60%]** (`chain-009419_84_1_i4`): 지자체 145건(범위 밖 0건) — https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i4
+- **국토의 계획 및 이용에 관한 법률 시행령 [0, 70%]** (`chain-009419_84_1_i6`): 지자체 145건(범위 밖 0건) — https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i6
+- **국토의 계획 및 이용에 관한 법률 시행령 [0, 80%]** (`chain-009419_84_1_i8`): 지자체 145건(범위 밖 0건) — https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i8
+- **국토의 계획 및 이용에 관한 법률 시행령 [0, 70%]** (`chain-009419_84_1_i13`): 지자체 144건(범위 밖 0건) — https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i13
+- **국토의 계획 및 이용에 관한 법률 시행령 [0, 50%]** (`chain-009419_84_1_i5`): 지자체 144건(범위 밖 0건) — https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i5
+- **국토의 계획 및 이용에 관한 법률 시행령 [0, 50%]** (`chain-009419_84_1_i1`): 지자체 143건(범위 밖 0건) — https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i1
+- **국토의 계획 및 이용에 관한 법률 시행령 [0, 50%]** (`chain-009419_84_1_i2`): 지자체 143건(범위 밖 0건) — https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i2
+- **국토의 계획 및 이용에 관한 법률 시행령 [0, 90%]** (`chain-009419_84_1_i7`): 지자체 143건(범위 밖 0건) — https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i7
+- **국토의 계획 및 이용에 관한 법률 시행령 [0, 70%]** (`chain-009419_84_1_i9`): 지자체 142건(범위 밖 0건) — https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i9
+- **국토의 계획 및 이용에 관한 법률 시행령 [0, 80%]** (`chain-009419_84_1_i10`): 지자체 141건(범위 밖 0건) — https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i10
+- **국토의 계획 및 이용에 관한 법률 시행령 [0, 70%]** (`chain-009419_84_1_i11`): 지자체 140건(범위 밖 0건) — https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i11
+
+## 5. Breadth Audit Ledger
+
+- Central Statutes: 5,254 laws, 5,023 review candidates (`https://rnlwpql0928-ui.github.io/kr-law-atlas/breadth.html`)
+- Municipal Ordinances: 1,466 ordinances across 245 regions, 1,400 review candidates (`https://rnlwpql0928-ui.github.io/kr-law-atlas/breadth.html`)

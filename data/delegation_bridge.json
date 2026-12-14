@@ -1,0 +1,579 @@
+{
+  "schema": "kr-law-atlas.delegation-bridge.v1",
+  "sister_name": "kr-delegation-atlas",
+  "sister_url": "https://rnlwpql0928-ui.github.io/kr-delegation-atlas",
+  "sister_repo": "https://github.com/rnlwpql0928-ui/kr-delegation-atlas",
+  "lean_toolchain": "leanprover/lean4:v4.35.0",
+  "totals": {
+    "domains": 8,
+    "statutes": 165,
+    "exams": 17,
+    "numeric_chains": 84,
+    "numeric_values": 6009,
+    "hwp_files": 21,
+    "hwp_cells": 888,
+    "lean_modules": 165,
+    "lean_theorems": 1389,
+    "lean_kernel_theorems": 2052,
+    "negative_controls": 58,
+    "candidates": 1369,
+    "candidates_model_reviewed": 106,
+    "candidates_human_checked": 0,
+    "numeric_values_outside": 0,
+    "exams_qual": 16,
+    "exams_ref": 1
+  },
+  "domains": [
+    {
+      "slug": "tax",
+      "label": "세무",
+      "summary": "국세·지방세 법률·시행령·시행규칙 세율표와 조례 세율 가감 범위(±50%)",
+      "statutes": 64,
+      "chains": 97,
+      "candidates": 601,
+      "lean_theorems": 120,
+      "exams": [
+        "세무사 제1차",
+        "세무사 제2차"
+      ],
+      "key_laws": [
+        "지방세법",
+        "소득세법",
+        "법인세법",
+        "조세특례제한법"
+      ],
+      "url": "https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/tax/index.html"
+    },
+    {
+      "slug": "customs",
+      "label": "관세",
+      "summary": "관세법·FTA특례법·환급특례법 위임 사슬 및 세율 적용 우선순위",
+      "statutes": 12,
+      "chains": 0,
+      "candidates": 30,
+      "lean_theorems": 10,
+      "exams": [
+        "관세사 제1차",
+        "관세사 제2차"
+      ],
+      "key_laws": [
+        "관세법",
+        "FTA관세법"
+      ],
+      "url": "https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/customs/index.html"
+    },
+    {
+      "slug": "building",
+      "label": "건축",
+      "summary": "건축법·국토계획법 건폐율·용적률 범위와 별표 1 용도 분류",
+      "statutes": 15,
+      "chains": 293,
+      "candidates": 4,
+      "lean_theorems": 140,
+      "exams": [
+        "건축사",
+        "건축기사"
+      ],
+      "key_laws": [
+        "건축법",
+        "국토의 계획 및 이용에 관한 법률"
+      ],
+      "url": "https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/building/index.html"
+    },
+    {
+      "slug": "fire",
+      "label": "소방",
+      "summary": "소방시설법·위험물안전관리법 별표 시설 기준 및 과태료 조례 상한",
+      "statutes": 22,
+      "chains": 14,
+      "candidates": 23,
+      "lean_theorems": 31,
+      "exams": [
+        "소방시설관리사 1차",
+        "소방설비기사"
+      ],
+      "key_laws": [
+        "소방시설 설치 및 관리에 관한 법률",
+        "위험물안전관리법"
+      ],
+      "url": "https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/fire/index.html"
+    },
+    {
+      "slug": "housing",
+      "label": "주택·부동산",
+      "summary": "주택법·임대차·중개보수(16시·도 HWP) 및 부동산공법 6법(수록 4 + 미수록 2)",
+      "statutes": 36,
+      "chains": 110,
+      "candidates": 50,
+      "lean_theorems": 104,
+      "exams": [
+        "공인중개사",
+        "주택관리사보"
+      ],
+      "key_laws": [
+        "주택법",
+        "주택임대차보호법",
+        "공인중개사법",
+        "도시 및 주거환경정비법"
+      ],
+      "url": "https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/housing/index.html"
+    },
+    {
+      "slug": "osh",
+      "label": "산업안전",
+      "summary": "산업안전보건법 5개 법령 별표 기준·의무·과태료 위임 사슬",
+      "statutes": 5,
+      "chains": 0,
+      "candidates": 7,
+      "lean_theorems": 89,
+      "exams": [
+        "산업안전기사",
+        "산업안전산업기사",
+        "산업안전지도사·산업보건지도사"
+      ],
+      "key_laws": [
+        "산업안전보건법"
+      ],
+      "url": "https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/osh/index.html"
+    },
+    {
+      "slug": "envfood",
+      "label": "환경·식품·중대재해",
+      "summary": "대기환경·폐기물·식품위생·중대재해처벌법 11개 법령 기준값·별표",
+      "statutes": 11,
+      "chains": 0,
+      "candidates": 12,
+      "lean_theorems": 95,
+      "exams": [
+        "대기환경기사",
+        "식품기사",
+        "폐기물처리기사",
+        "중대재해 처벌 등에 관한 법률 연계 참고 범위"
+      ],
+      "key_laws": [
+        "대기환경보전법",
+        "폐기물관리법",
+        "식품위생법",
+        "중대재해 처벌 등에 관한 법률"
+      ],
+      "url": "https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/envfood/index.html"
+    },
+    {
+      "slug": "local",
+      "label": "기초 · 자치법규",
+      "summary": "전국 1,466건 자치법규 위임 사슬, L5 숫자 경계 84건 및 6,009개 지자체 수치",
+      "statutes": 0,
+      "chains": 514,
+      "candidates": 642,
+      "lean_theorems": 800,
+      "exams": [],
+      "key_laws": [
+        "지방자치법",
+        "주차장법",
+        "옥외광고물법"
+      ],
+      "url": "https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/local/index.html"
+    }
+  ],
+  "exams": [
+    {
+      "name": "세무사 제1차",
+      "domains": [
+        "tax"
+      ],
+      "statutes": 64,
+      "url": "https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/tax/index.html"
+    },
+    {
+      "name": "세무사 제2차",
+      "domains": [
+        "tax"
+      ],
+      "statutes": 64,
+      "url": "https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/tax/index.html"
+    },
+    {
+      "name": "관세사 제1차",
+      "domains": [
+        "customs"
+      ],
+      "statutes": 12,
+      "url": "https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/customs/index.html"
+    },
+    {
+      "name": "관세사 제2차",
+      "domains": [
+        "customs"
+      ],
+      "statutes": 12,
+      "url": "https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/customs/index.html"
+    },
+    {
+      "name": "건축사",
+      "domains": [
+        "building"
+      ],
+      "statutes": 15,
+      "url": "https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/building/index.html"
+    },
+    {
+      "name": "건축기사",
+      "domains": [
+        "building"
+      ],
+      "statutes": 15,
+      "url": "https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/building/index.html"
+    },
+    {
+      "name": "소방시설관리사 1차",
+      "domains": [
+        "fire"
+      ],
+      "statutes": 22,
+      "url": "https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/fire/index.html"
+    },
+    {
+      "name": "소방설비기사",
+      "domains": [
+        "fire"
+      ],
+      "statutes": 22,
+      "url": "https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/fire/index.html"
+    },
+    {
+      "name": "공인중개사",
+      "domains": [
+        "housing"
+      ],
+      "statutes": 36,
+      "url": "https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/housing/index.html"
+    },
+    {
+      "name": "주택관리사보",
+      "domains": [
+        "housing"
+      ],
+      "statutes": 36,
+      "url": "https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/housing/index.html"
+    },
+    {
+      "name": "산업안전기사",
+      "domains": [
+        "osh"
+      ],
+      "statutes": 5,
+      "url": "https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/osh/index.html"
+    },
+    {
+      "name": "산업안전산업기사",
+      "domains": [
+        "osh"
+      ],
+      "statutes": 5,
+      "url": "https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/osh/index.html"
+    },
+    {
+      "name": "산업안전지도사·산업보건지도사",
+      "domains": [
+        "osh"
+      ],
+      "statutes": 5,
+      "url": "https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/osh/index.html"
+    },
+    {
+      "name": "대기환경기사",
+      "domains": [
+        "envfood"
+      ],
+      "statutes": 11,
+      "url": "https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/envfood/index.html"
+    },
+    {
+      "name": "식품기사",
+      "domains": [
+        "envfood"
+      ],
+      "statutes": 11,
+      "url": "https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/envfood/index.html"
+    },
+    {
+      "name": "폐기물처리기사",
+      "domains": [
+        "envfood"
+      ],
+      "statutes": 11,
+      "url": "https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/envfood/index.html"
+    },
+    {
+      "name": "중대재해 처벌 등에 관한 법률 연계 참고 범위",
+      "domains": [
+        "envfood"
+      ],
+      "statutes": 11,
+      "url": "https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/envfood/index.html"
+    }
+  ],
+  "top_chains": [
+    {
+      "id": "001814_9_2",
+      "law_name": "주차장법",
+      "key_label": "parking_surcharge",
+      "domain": "building",
+      "bound_label": "[0, 4배]",
+      "upper_node_id": "KR:act:001814:20260828#9-3",
+      "quote": "③ 노상주차장관리자는 제8조의2제1항 각 호의 어느 하나에 해당하는 경우 해당 자동차의 운전자 또는 관리책임이 있는 자로부터 제1항에 따른 주차요금 외에 해당 지방자치단체의 조례로 정하는 바에 따라 그 주차요금의 4배 이내의 금액에 해당하는 가산금을 받을 수 있다.",
+      "dots_total": 206,
+      "inside_count": 206,
+      "outside_count": 0,
+      "lean_module": "LawProLocal.Gen.Range.C_001814_9_2",
+      "url": "https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-001814_9_2"
+    },
+    {
+      "id": "009419_84_1_i12",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "key_label": "일반공업지역",
+      "domain": "building",
+      "bound_label": "[0, 70%]",
+      "upper_node_id": "KR:decree:009419:20261203#84-1-12",
+      "quote": "12. 일반공업지역 : 70퍼센트이하",
+      "dots_total": 145,
+      "inside_count": 145,
+      "outside_count": 0,
+      "lean_module": "LawProLocal.Gen.Range.C_009419_84_1_i12",
+      "url": "https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i12"
+    },
+    {
+      "id": "009419_84_1_i14",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "key_label": "보전녹지지역",
+      "domain": "building",
+      "bound_label": "[0, 20%]",
+      "upper_node_id": "KR:decree:009419:20261203#84-1-14",
+      "quote": "14. 보전녹지지역 : 20퍼센트 이하",
+      "dots_total": 145,
+      "inside_count": 145,
+      "outside_count": 0,
+      "lean_module": "LawProLocal.Gen.Range.C_009419_84_1_i14",
+      "url": "https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i14"
+    },
+    {
+      "id": "009419_84_1_i16",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "key_label": "자연녹지지역",
+      "domain": "building",
+      "bound_label": "[0, 20%]",
+      "upper_node_id": "KR:decree:009419:20261203#84-1-16",
+      "quote": "16. 자연녹지지역 : 20퍼센트 이하",
+      "dots_total": 145,
+      "inside_count": 145,
+      "outside_count": 0,
+      "lean_module": "LawProLocal.Gen.Range.C_009419_84_1_i16",
+      "url": "https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i16"
+    },
+    {
+      "id": "009419_84_1_i3",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "key_label": "제1종일반주거지역",
+      "domain": "building",
+      "bound_label": "[0, 60%]",
+      "upper_node_id": "KR:decree:009419:20261203#84-1-3",
+      "quote": "3. 제1종일반주거지역 : 60퍼센트 이하",
+      "dots_total": 145,
+      "inside_count": 145,
+      "outside_count": 0,
+      "lean_module": "LawProLocal.Gen.Range.C_009419_84_1_i3",
+      "url": "https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i3"
+    },
+    {
+      "id": "009419_84_1_i4",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "key_label": "제2종일반주거지역",
+      "domain": "building",
+      "bound_label": "[0, 60%]",
+      "upper_node_id": "KR:decree:009419:20261203#84-1-4",
+      "quote": "4. 제2종일반주거지역 : 60퍼센트 이하",
+      "dots_total": 145,
+      "inside_count": 145,
+      "outside_count": 0,
+      "lean_module": "LawProLocal.Gen.Range.C_009419_84_1_i4",
+      "url": "https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i4"
+    },
+    {
+      "id": "009419_84_1_i6",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "key_label": "준주거지역",
+      "domain": "building",
+      "bound_label": "[0, 70%]",
+      "upper_node_id": "KR:decree:009419:20261203#84-1-6",
+      "quote": "6. 준주거지역 : 70퍼센트 이하",
+      "dots_total": 145,
+      "inside_count": 145,
+      "outside_count": 0,
+      "lean_module": "LawProLocal.Gen.Range.C_009419_84_1_i6",
+      "url": "https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i6"
+    },
+    {
+      "id": "009419_84_1_i8",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "key_label": "일반상업지역",
+      "domain": "building",
+      "bound_label": "[0, 80%]",
+      "upper_node_id": "KR:decree:009419:20261203#84-1-8",
+      "quote": "8. 일반상업지역 : 80퍼센트 이하",
+      "dots_total": 145,
+      "inside_count": 145,
+      "outside_count": 0,
+      "lean_module": "LawProLocal.Gen.Range.C_009419_84_1_i8",
+      "url": "https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i8"
+    },
+    {
+      "id": "009419_84_1_i13",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "key_label": "준공업지역",
+      "domain": "building",
+      "bound_label": "[0, 70%]",
+      "upper_node_id": "KR:decree:009419:20261203#84-1-13",
+      "quote": "13. 준공업지역 : 70퍼센트 이하",
+      "dots_total": 144,
+      "inside_count": 144,
+      "outside_count": 0,
+      "lean_module": "LawProLocal.Gen.Range.C_009419_84_1_i13",
+      "url": "https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i13"
+    },
+    {
+      "id": "009419_84_1_i5",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "key_label": "제3종일반주거지역",
+      "domain": "building",
+      "bound_label": "[0, 50%]",
+      "upper_node_id": "KR:decree:009419:20261203#84-1-5",
+      "quote": "5. 제3종일반주거지역 : 50퍼센트 이하",
+      "dots_total": 144,
+      "inside_count": 144,
+      "outside_count": 0,
+      "lean_module": "LawProLocal.Gen.Range.C_009419_84_1_i5",
+      "url": "https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i5"
+    },
+    {
+      "id": "009419_84_1_i1",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "key_label": "제1종전용주거지역",
+      "domain": "building",
+      "bound_label": "[0, 50%]",
+      "upper_node_id": "KR:decree:009419:20261203#84-1-1",
+      "quote": "1. 제1종전용주거지역 : 50퍼센트 이하",
+      "dots_total": 143,
+      "inside_count": 143,
+      "outside_count": 0,
+      "lean_module": "LawProLocal.Gen.Range.C_009419_84_1_i1",
+      "url": "https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i1"
+    },
+    {
+      "id": "009419_84_1_i2",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "key_label": "제2종전용주거지역",
+      "domain": "building",
+      "bound_label": "[0, 50%]",
+      "upper_node_id": "KR:decree:009419:20261203#84-1-2",
+      "quote": "2. 제2종전용주거지역 : 50퍼센트 이하",
+      "dots_total": 143,
+      "inside_count": 143,
+      "outside_count": 0,
+      "lean_module": "LawProLocal.Gen.Range.C_009419_84_1_i2",
+      "url": "https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i2"
+    },
+    {
+      "id": "009419_84_1_i7",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "key_label": "중심상업지역",
+      "domain": "building",
+      "bound_label": "[0, 90%]",
+      "upper_node_id": "KR:decree:009419:20261203#84-1-7",
+      "quote": "7. 중심상업지역 : 90퍼센트 이하",
+      "dots_total": 143,
+      "inside_count": 143,
+      "outside_count": 0,
+      "lean_module": "LawProLocal.Gen.Range.C_009419_84_1_i7",
+      "url": "https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i7"
+    },
+    {
+      "id": "009419_84_1_i9",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "key_label": "근린상업지역",
+      "domain": "building",
+      "bound_label": "[0, 70%]",
+      "upper_node_id": "KR:decree:009419:20261203#84-1-9",
+      "quote": "9. 근린상업지역 : 70퍼센트 이하",
+      "dots_total": 142,
+      "inside_count": 142,
+      "outside_count": 0,
+      "lean_module": "LawProLocal.Gen.Range.C_009419_84_1_i9",
+      "url": "https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i9"
+    },
+    {
+      "id": "009419_84_1_i10",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "key_label": "유통상업지역",
+      "domain": "building",
+      "bound_label": "[0, 80%]",
+      "upper_node_id": "KR:decree:009419:20261203#84-1-10",
+      "quote": "10. 유통상업지역 : 80퍼센트 이하",
+      "dots_total": 141,
+      "inside_count": 141,
+      "outside_count": 0,
+      "lean_module": "LawProLocal.Gen.Range.C_009419_84_1_i10",
+      "url": "https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i10"
+    },
+    {
+      "id": "009419_84_1_i11",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "key_label": "전용공업지역",
+      "domain": "building",
+      "bound_label": "[0, 70%]",
+      "upper_node_id": "KR:decree:009419:20261203#84-1-11",
+      "quote": "11. 전용공업지역 : 70퍼센트 이하",
+      "dots_total": 140,
+      "inside_count": 140,
+      "outside_count": 0,
+      "lean_module": "LawProLocal.Gen.Range.C_009419_84_1_i11",
+      "url": "https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i11"
+    }
+  ],
+  "lean_libraries": [
+    {
+      "lib": "local",
+      "modules": 97,
+      "theorems": 789
+    },
+    {
+      "lib": "bldfire",
+      "modules": 11,
+      "theorems": 171
+    },
+    {
+      "lib": "taxcus",
+      "modules": 29,
+      "theorems": 130
+    },
+    {
+      "lib": "housing",
+      "modules": 10,
+      "theorems": 104
+    },
+    {
+      "lib": "envfood",
+      "modules": 6,
+      "theorems": 95
+    },
+    {
+      "lib": "osh",
+      "modules": 7,
+      "theorems": 89
+    },
+    {
+      "lib": "common",
+      "modules": 5,
+      "theorems": 11
+    }
+  ]
+}

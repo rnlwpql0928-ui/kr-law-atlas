@@ -14,6 +14,17 @@
 - 검토 대기 건 수: 30
 - 판례 경로 예 수: 5
 
+## AI Agent Discovery & Deep Links
+
+- [Agent Manifest JSON](api/v1/manifest.json)
+- [Unified Search Index JSON](api/v1/search-index.json)
+- [6-Tier Graph JSON](api/v1/graph.json)
+- [Lean & Audit Faults JSON](api/v1/faults.json)
+- [OpenAPI 3.1 Spec](openapi.json)
+- [A2A Agent Card](.well-known/agent-card.json)
+- [Full AI Agent Markdown Index](llms-full.txt)
+- Workspace Deep Links: `index.html?mode=map|learn|lean&id=<entity_id>` or `index.html?q=<keyword>`
+
 - [지도](index.html)
 - [연결 찾기](find.html)
 - [검토 대기 건](review.html)

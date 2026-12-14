@@ -1,5 +1,5 @@
 use crate::{
-    Options, Reader, Result, breadth, cases, config, error, graph, hash, lean,
+    Options, Reader, Result, breadth, bridge, cases, config, error, graph, hash, lean,
     pages::{Outputs, Site, put_json},
     relative,
 };
@@ -108,6 +108,7 @@ pub fn run(options: &Options) -> Result<()> {
     let g = graph::load(&mut reader, &c, &j, &mut warnings)?;
     let lean = lean::load(&mut reader, &c, &g, &mut warnings)?;
     let cases = cases::load(&mut reader, &c, &g, &j, &mut warnings)?;
+    let bridge = bridge::load(&mut reader, &c)?;
     let out = options.out.clone().unwrap_or_else(|| root.join(&c.out_dir));
     let inputs = reader.inputs.values().collect::<Vec<_>>();
     let input_bytes = serde_json::to_vec(&inputs)
@@ -120,6 +121,7 @@ pub fn run(options: &Options) -> Result<()> {
         lean: &lean,
         cases: &cases,
         breadth: &breadth,
+        bridge: bridge.as_ref(),
         base: options.base_url.as_deref(),
     };
     let mut outputs = site.generate();

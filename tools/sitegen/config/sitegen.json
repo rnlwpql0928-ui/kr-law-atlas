@@ -17,6 +17,7 @@
   "progress_csv": "data/progress.csv",
   "cases_dir": "site/data/cases",
   "out_dir": "site",
+  "delegation_bridge": "data/delegation_bridge.json",
   "repo_url": "https://github.com/rnlwpql0928-ui/kr-law-atlas/blob/master",
   "laws": {
     "010513": { "short": "자본시장법", "aliases": ["자본시장법"], "field": "금융" },

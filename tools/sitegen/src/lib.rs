@@ -1,5 +1,8 @@
+pub mod agent_api;
 pub mod breadth;
+pub mod bridge;
 pub mod cases;
+pub mod charts;
 pub mod config;
 pub mod graph;
 pub mod html;

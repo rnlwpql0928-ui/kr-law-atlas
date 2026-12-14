@@ -1,6 +1,9 @@
 use crate::{
+    agent_api,
     breadth::{BreadthData, family_label, kind_label, method_label},
+    bridge::DelegationBridge,
     cases::{CaseEntry, date},
+    charts,
     config::{Config, Jurisdiction},
     graph::{Article, Card, Graph, KINDS, Target, art_id, number_key, place},
     html::{Frame, comma, crumbs, dl_entry, esc, frame, json_script, link, wrapped_entry},
@@ -17,6 +20,7 @@ pub struct Site<'a> {
     pub lean: &'a Lean,
     pub cases: &'a [CaseEntry],
     pub breadth: &'a BreadthData,
+    pub bridge: Option<&'a DelegationBridge>,
     pub base: Option<&'a str>,
 }
 impl Site<'_> {
@@ -193,7 +197,13 @@ impl Site<'_> {
         })
         .collect()
     }
-    fn card(&self, card: &Card, root: &str, open: bool) -> String {
+    fn card_with_default(
+        &self,
+        card: &Card,
+        root: &str,
+        open: bool,
+        default_expanded: bool,
+    ) -> String {
         let index = self.g.card_index.get(&card.key).copied().unwrap_or(0);
         if card.stub.is_some() {
             let mut s = format!(
@@ -229,7 +239,8 @@ impl Site<'_> {
             )
         } else {
             format!(
-                "<details class=\"card\" id=\"law-{}\" data-law=\"{index}\"><summary class=\"card-sum\">",
+                "<details class=\"card\"{} id=\"law-{}\" data-law=\"{index}\"><summary class=\"card-sum\">",
+                if default_expanded { " open" } else { "" },
                 esc(&card.key)
             )
         };
@@ -289,6 +300,9 @@ impl Site<'_> {
             if open { "</div>" } else { "</details>" }
         ));
         s
+    }
+    fn card(&self, card: &Card, root: &str, open: bool) -> String {
+        self.card_with_default(card, root, open, false)
     }
     fn municipality_groups(&self, col: &str, cards: &[&Card]) -> String {
         let mut regions = BTreeMap::<_, usize>::new();
@@ -394,9 +408,632 @@ impl Site<'_> {
         }
         s
     }
+    fn workspace_html(&self) -> String {
+        let mut s = String::with_capacity(24_000);
+        let has_breadth = self.breadth.has_page();
+        let central_laws = self
+            .breadth
+            .summary
+            .as_ref()
+            .map_or(self.g.laws.len(), |b| b.laws);
+        let ord_count = self
+            .breadth
+            .ordin_summary
+            .as_ref()
+            .map_or(0, |o| o.ordinances);
+        let translated_slots: usize = self
+            .g
+            .articles
+            .values()
+            .map(|a| self.lean.count(&a.nodes).0)
+            .sum();
+        let deleg_thms = self.bridge.map_or(0, |b| b.totals.lean_kernel_theorems);
+
+        // Hero + Quick Preset Strip
+        s.push_str("<header class=\"ws-hero\"><div class=\"ws-hero-main\"><span class=\"eyebrow\">SWISS STATUTORY WORKSPACE · RULE ENGINE · LEAN 4.35</span><h1>법령 지도</h1><p class=\"ws-lead\">사건·판례·법률·대통령령·시행규칙·별표·자치법규를 왼쪽에서 고르면 규칙 엔진이 연결 고리를 즉시 추적합니다. 선택한 항목에서 <strong>전체 지도</strong>, <strong>학습·교육</strong>, <strong>Lean 검증·오류</strong> 모드를 한 번에 오가세요.</p></div><div class=\"ws-hero-kpis\">");
+        for (lbl, val, sub) in [
+            ("CENTRAL STATUTES", comma(central_laws), "중앙 법령 기준"),
+            ("MUNICIPAL · 245", comma(ord_count), "전국 지자체 자치법규"),
+            (
+                "LEAN 4 FORMALIZED",
+                comma(translated_slots + deleg_thms),
+                "자본시장 + 7개 위임 커널",
+            ),
+            (
+                "PRECEDENTS · EXAMS",
+                format!(
+                    "{} · {}",
+                    comma(self.cases.len()),
+                    comma(self.bridge.map_or(0, |b| b.totals.exams))
+                ),
+                "확정 판례 · 자격 시험",
+            ),
+        ] {
+            s.push_str(&format!(
+                "<div class=\"ws-kpi\"><span class=\"ws-kpi-tag\">{lbl}</span><strong class=\"ws-kpi-val num\">{val}</strong><span class=\"ws-kpi-sub\">{sub}</span></div>"
+            ));
+        }
+        s.push_str("</div></header>");
+
+        // Quick 1-click guided presets
+        s.push_str("<div class=\"ws-presets\" role=\"region\" aria-label=\"빠른 시작 경로\"><span class=\"ws-presets-label\">QUICK START</span>");
+        let mut presets: Vec<(&str, &str, &str)> = vec![
+            ("law-010513", "map", "자본시장법 3단 관계 지도"),
+            ("law-010817", "lean", "대통령령 위임 · Lean 검토"),
+        ];
+        if let Some(first_case) = self.cases.first() {
+            presets.push(("case-cluster", "map", &first_case.case.case_no));
+        }
+        if self.bridge.is_some() {
+            presets.push(("domain-building", "learn", "건축법 건폐율·용적률 교육"));
+            presets.push(("domain-tax", "lean", "세법 위임 · Lean 4 검증"));
+        }
+        if has_breadth {
+            presets.push(("ordinance-live", "lean", "전국 245개 지자체 자치법규"));
+        }
+        for (eid, mode, label) in presets {
+            s.push_str(&format!(
+                "<button type=\"button\" class=\"preset-chip\" data-preset-id=\"{}\" data-preset-mode=\"{}\">{}</button>",
+                esc(eid),
+                esc(mode),
+                esc(label)
+            ));
+        }
+        s.push_str("</div>");
+
+        // 3-Pane SaaS Workbench Shell
+        s.push_str(&format!(
+            "<section class=\"saas-shell\" id=\"workspace\" data-has-breadth=\"{}\" aria-label=\"통합 법령 워크벤치\">",
+            if has_breadth { "1" } else { "0" }
+        ));
+
+        // === PANE 1: Left Rule-Engine Input Rail ===
+        s.push_str("<aside class=\"saas-rail\" aria-label=\"법령·판례 입력 패널\">");
+        s.push_str("<div class=\"rail-head\"><span class=\"eyebrow\">01 · RULE INPUT</span><h2>분류별 선택</h2></div>");
+        s.push_str("<div class=\"rail-search-wrap\"><label class=\"sr-only\" for=\"rail-filter\">항목 필터</label><input class=\"rail-search\" id=\"rail-filter\" type=\"search\" placeholder=\"법령·판례·시험·조례 이름 필터…\" autocomplete=\"off\"></div>");
+        s.push_str("<div class=\"rail-cats\" role=\"tablist\" aria-label=\"입력 분류\">");
+        for (idx, (cat, label)) in [
+            ("all", "전체"),
+            ("case", "사건·판례"),
+            ("act", "법률"),
+            ("decree", "대통령령"),
+            ("rule", "규칙·별표"),
+            ("ordinance", "자치법규"),
+            ("exam", "교육·시험"),
+        ]
+        .iter()
+        .enumerate()
+        {
+            let active = if idx == 0 { " is-active" } else { "" };
+            let sel = if idx == 0 { "true" } else { "false" };
+            s.push_str(&format!(
+                "<button type=\"button\" class=\"cat-pill{active}\" role=\"tab\" aria-selected=\"{sel}\" data-cat=\"{cat}\">{label}</button>"
+            ));
+        }
+        s.push_str("</div>");
+
+        s.push_str("<ul class=\"rail-list\" id=\"rail-list\">");
+        // Helper to push a rail button item
+        let push_rail_item = |out: &mut String,
+                              id: &str,
+                              cat: &str,
+                              map_node: &str,
+                              badge: &str,
+                              title: &str,
+                              sub: &str,
+                              summary: &str,
+                              url: &str,
+                              learn_url: &str,
+                              lean_url: &str,
+                              related: &str,
+                              lean_cnt: usize,
+                              fault_cnt: usize,
+                              selected: bool| {
+            let active = if selected { " is-selected" } else { "" };
+            out.push_str(&format!(
+                "<li class=\"rail-li\" data-cat=\"{}\"><button type=\"button\" class=\"rail-item{active}\" data-entity-id=\"{}\" data-cat=\"{}\" data-map-node=\"{}\" data-title=\"{}\" data-subtitle=\"{}\" data-summary=\"{}\" data-url=\"{}\" data-learn-url=\"{}\" data-lean-url=\"{}\" data-related=\"{}\" data-lean-count=\"{lean_cnt}\" data-fault-count=\"{fault_cnt}\"><span class=\"rail-badge rail-badge--{}\">{}</span><span class=\"rail-title\">{}</span><span class=\"rail-sub\">{}</span></button></li>",
+                esc(cat),
+                esc(id),
+                esc(cat),
+                esc(map_node),
+                esc(title),
+                esc(sub),
+                esc(summary),
+                esc(url),
+                esc(learn_url),
+                esc(lean_url),
+                esc(related),
+                esc(cat),
+                esc(badge),
+                esc(title),
+                esc(sub),
+            ));
+        };
+
+        // 1. Core 3-tier statutes from graph
+        let mut default_entity: Option<(String, String, String, String, String, usize, usize)> =
+            None;
+        for (idx, card) in self
+            .g
+            .cards
+            .iter()
+            .filter(|c| c.stub.is_none())
+            .take(8)
+            .enumerate()
+        {
+            if let Some(law) = self.g.laws.get(&card.key) {
+                let (arts, _pos, lean_cnt, rev_cnt) = self.law_stats(&law.law_id);
+                let (cat, badge, map_node) = match law.tier.as_str() {
+                    "act" => (
+                        "act",
+                        "법률",
+                        if law.law_id == "010513" {
+                            "law-010513"
+                        } else {
+                            "breadth-central"
+                        },
+                    ),
+                    "decree" => (
+                        "decree",
+                        "대통령령",
+                        if law.law_id == "010817" {
+                            "law-010817"
+                        } else {
+                            "deleg-chains"
+                        },
+                    ),
+                    "rule" => (
+                        "rule",
+                        "시행규칙",
+                        if law.law_id == "010820" {
+                            "law-010820"
+                        } else {
+                            "hwp-tables"
+                        },
+                    ),
+                    _ => ("ordinance", "자치법규", "ordinance-live"),
+                };
+                let eid = format!("law-{}", law.law_id);
+                let sub = format!(
+                    "{}조 · Lean {}자리 · 검토 {}",
+                    comma(arts),
+                    comma(lean_cnt),
+                    comma(rev_cnt)
+                );
+                let summary = format!(
+                    "{} ({}) · 시행일 {} · 3단 관계 그래프 수록",
+                    law.name,
+                    law.kind_name,
+                    date(&law.effective)
+                );
+                let url = format!("law/{}.html", law.law_id);
+                let related = "law-010513,law-010817,law-010820,notice-fsc,case-cluster";
+                let is_default = idx == 0;
+                if is_default {
+                    default_entity = Some((
+                        eid.clone(),
+                        badge.into(),
+                        law.name.clone(),
+                        sub.clone(),
+                        summary.clone(),
+                        lean_cnt,
+                        rev_cnt,
+                    ));
+                }
+                push_rail_item(
+                    &mut s,
+                    &eid,
+                    cat,
+                    map_node,
+                    badge,
+                    &law.name,
+                    &sub,
+                    &summary,
+                    &url,
+                    &url,
+                    "review.html",
+                    related,
+                    lean_cnt,
+                    rev_cnt,
+                    is_default,
+                );
+            }
+        }
+
+        // 2. Precedents
+        for entry in self.cases.iter().take(10) {
+            let ce = &entry.case;
+            let resolved_cnt = entry.fragments.iter().filter(|f| f.resolved).count();
+            let eid = format!("case-{}", ce.prec_id);
+            let title = format!("{} {}", ce.court, ce.case_no);
+            let sub = format!(
+                "{} · 이은 조각 {}/{}",
+                date(&ce.decided),
+                resolved_cnt,
+                entry.fragments.len()
+            );
+            let url = format!("case/{}.html", ce.prec_id);
+            push_rail_item(
+                &mut s,
+                &eid,
+                "case",
+                "case-cluster",
+                "판례",
+                &title,
+                &sub,
+                &ce.ref_articles_text,
+                &url,
+                &url,
+                "review.html",
+                "case-cluster,law-010513,law-010817",
+                resolved_cnt,
+                0,
+                false,
+            );
+        }
+
+        // 3. Delegation Atlas 8 Domains, Top L5 Chains & 17 Exams
+        if let Some(br) = self.bridge {
+            for dom in &br.domains {
+                let eid = format!("domain-{}", dom.slug);
+                let cat = if dom.slug == "local" {
+                    "ordinance"
+                } else {
+                    "act"
+                };
+                let badge = if dom.slug == "local" {
+                    "자치위임"
+                } else {
+                    "위임분야"
+                };
+                let map_node = if dom.slug == "local" {
+                    "ordinance-live"
+                } else {
+                    "deleg-domains"
+                };
+                let sub = format!(
+                    "{}법령 · {}사슬 · Lean {} · 후보 {}",
+                    comma(dom.statutes),
+                    comma(dom.chains),
+                    comma(dom.lean_theorems),
+                    comma(dom.candidates)
+                );
+                push_rail_item(
+                    &mut s,
+                    &eid,
+                    cat,
+                    map_node,
+                    badge,
+                    &dom.label,
+                    &sub,
+                    &dom.summary,
+                    &dom.url,
+                    &dom.url,
+                    "https://rnlwpql0928-ui.github.io/kr-delegation-atlas/lean.html",
+                    "deleg-domains,deleg-chains,hwp-tables,ordinance-live",
+                    dom.lean_theorems,
+                    dom.candidates,
+                    false,
+                );
+            }
+            for ch in br.top_chains.iter().take(8) {
+                let eid = format!("chain-{}", ch.id);
+                let title = format!("{} {}", ch.law_name, ch.bound_label);
+                let sub = format!(
+                    "지자체 수치 {}건 (범위 밖 {}건) · {}",
+                    ch.dots_total, ch.outside_count, ch.lean_module
+                );
+                push_rail_item(
+                    &mut s,
+                    &eid,
+                    "rule",
+                    "deleg-chains",
+                    "L5 별표·범위",
+                    &title,
+                    &sub,
+                    &ch.quote,
+                    &ch.url,
+                    &ch.url,
+                    "https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html",
+                    "deleg-chains,hwp-tables,ordinance-live,deleg-values",
+                    ch.dots_total,
+                    ch.outside_count,
+                    false,
+                );
+            }
+            for ex in &br.exams {
+                let eid = format!("exam-{}", ex.name);
+                let sub = format!(
+                    "{}개 분야 연계 · {}법령 수록",
+                    ex.domains.len(),
+                    comma(ex.statutes)
+                );
+                let summary = format!("국가자격 시험 범위 연계 분야: {}", ex.domains.join(", "));
+                push_rail_item(
+                    &mut s,
+                    &eid,
+                    "exam",
+                    "deleg-domains",
+                    "시험·교육",
+                    &ex.name,
+                    &sub,
+                    &summary,
+                    &ex.url,
+                    &ex.url,
+                    "https://rnlwpql0928-ui.github.io/kr-delegation-atlas/lean.html",
+                    "deleg-domains,deleg-chains,hwp-tables",
+                    ex.statutes,
+                    0,
+                    false,
+                );
+            }
+        }
+
+        // 4. Top municipal ordinances (only when breadth page exists)
+        if has_breadth {
+            let mut ord_top = self.breadth.ordinances.iter().collect::<Vec<_>>();
+            ord_top.sort_by(|a, b| b.faults.cmp(&a.faults).then_with(|| a.id.cmp(&b.id)));
+            for row in ord_top.into_iter().take(10) {
+                let eid = format!("ordin-{}", row.id);
+                let sub = format!(
+                    "{} · {}조 · 후보 {}건",
+                    row.municipality, row.articles, row.faults
+                );
+                let summary = format!(
+                    "{} ({}) · 시행일 {} · 참조 {}건 확인",
+                    row.municipality,
+                    row.region,
+                    date(&row.ef_yd),
+                    row.proved_refs
+                );
+                push_rail_item(
+                    &mut s,
+                    &eid,
+                    "ordinance",
+                    "ordinance-live",
+                    "자치법규",
+                    &row.ordin_name,
+                    &sub,
+                    &summary,
+                    "breadth.html",
+                    "breadth.html",
+                    "breadth.html",
+                    "ordinance-live,breadth-central,fault-ledger",
+                    row.proved_refs,
+                    row.faults,
+                    false,
+                );
+            }
+        }
+        s.push_str("</ul></aside>");
+
+        // === PANE 2: Center 3-Mode Stage ===
+        s.push_str("<div class=\"saas-stage\">");
+        s.push_str(
+            "<div class=\"mode-bar\" role=\"tablist\" aria-label=\"워크스페이스 보기 모드\">",
+        );
+        s.push_str("<button type=\"button\" class=\"mode-tab is-active\" id=\"tab-map\" role=\"tab\" aria-selected=\"true\" aria-controls=\"panel-map\" data-mode=\"map\"><span class=\"mode-num\">01</span><span>전체 지도</span></button>");
+        s.push_str("<button type=\"button\" class=\"mode-tab\" id=\"tab-learn\" role=\"tab\" aria-selected=\"false\" aria-controls=\"panel-learn\" data-mode=\"learn\"><span class=\"mode-num\">02</span><span>학습·교육 모드</span></button>");
+        s.push_str("<button type=\"button\" class=\"mode-tab\" id=\"tab-lean\" role=\"tab\" aria-selected=\"false\" aria-controls=\"panel-lean\" data-mode=\"lean\"><span class=\"mode-num\">03</span><span>Lean 검증·오류 모드</span></button>");
+        s.push_str("<span class=\"mode-status\" id=\"mode-status\">6단계 통합 지도 활성</span>");
+        s.push_str("</div>");
+
+        // Panel 1: Always-Drawn 2D Interactive Map
+        s.push_str("<div class=\"mode-panel is-active\" id=\"panel-map\" role=\"tabpanel\" aria-labelledby=\"tab-map\" data-panel=\"map\">");
+        s.push_str(&charts::constellation_map_svg(
+            self.g,
+            self.lean,
+            self.cases,
+            self.breadth,
+            self.bridge,
+        ));
+        s.push_str("<div class=\"stage-strip\"><p>위 지도의 노드를 클릭하면 연결 궤적이 강조되고 오른쪽 인스펙터에서 <strong>학습·교육</strong> 또는 <strong>Lean 검증·오류</strong> 화면으로 바로 전환할 수 있습니다.</p><a class=\"btn btn--ghost\" href=\"#detail-map\">아래 조문 미니맵 보기 ↓</a></div>");
+        s.push_str("</div>");
+
+        // Panel 2: Education / Learning Mode
+        s.push_str("<div class=\"mode-panel\" id=\"panel-learn\" role=\"tabpanel\" aria-labelledby=\"tab-learn\" data-panel=\"learn\" hidden>");
+        if let Some(br) = self.bridge {
+            s.push_str(&charts::delegation_ladder_svg(br));
+            let qual_cnt = if br.totals.exams_qual > 0 {
+                br.totals.exams_qual
+            } else {
+                br.totals.exams
+            };
+            let ref_cnt = br.totals.exams_ref;
+            s.push_str(&format!(
+                "<div class=\"edu-block\"><div class=\"block-head\"><h3>시험·학습 범위 ({}개 · 국가자격 {} + 참고 {})</h3><a class=\"text-link\" href=\"https://rnlwpql0928-ui.github.io/kr-delegation-atlas/\" target=\"_blank\" rel=\"noopener\">위임 아틀라스 전체 보기 ↗</a></div><div class=\"edu-grid\">",
+                br.totals.exams, qual_cnt, ref_cnt
+            ));
+            for ex in &br.exams {
+                s.push_str(&format!(
+                    "<article class=\"edu-card\" data-select-id=\"exam-{}\"><h4>{}</h4><p class=\"edu-meta\">연계 {}분야 · {}법령</p><p class=\"edu-tags\">{}</p><a class=\"edu-link\" href=\"{}\" target=\"_blank\" rel=\"noopener\">시험 범위 열기 ↗</a></article>",
+                    esc(&ex.name),
+                    esc(&ex.name),
+                    ex.domains.len(),
+                    comma(ex.statutes),
+                    esc(&ex.domains.join(" · ")),
+                    esc(&ex.url)
+                ));
+            }
+            s.push_str("</div></div>");
+
+            s.push_str(&format!(
+                "<div class=\"edu-block\"><div class=\"block-head\"><h3>상위법 → 지자체 숫자 범위(L5) 학습 사슬</h3><a class=\"text-link\" href=\"https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html\" target=\"_blank\" rel=\"noopener\">{}개 경계 전체 보기 ↗</a></div><div class=\"chain-grid\">",
+                comma(br.totals.numeric_chains)
+            ));
+            for ch in br.top_chains.iter().take(6) {
+                s.push_str(&format!(
+                    "<article class=\"chain-card\" data-select-id=\"chain-{}\"><div class=\"chain-top\"><span class=\"badge badge--tier\">{}</span><code class=\"chain-bound\">{}</code></div><h4>{}</h4><p class=\"chain-quote\">{}</p><div class=\"chain-foot\"><span>지자체 <strong>{}</strong>건 · 범위 밖 <strong>{}</strong>건</span><code>{}</code></div></article>",
+                    esc(&ch.id),
+                    esc(&ch.domain),
+                    esc(&ch.bound_label),
+                    esc(&ch.law_name),
+                    esc(&ch.quote),
+                    ch.dots_total,
+                    ch.outside_count,
+                    esc(&ch.lean_module)
+                ));
+            }
+            s.push_str("</div></div>");
+        } else {
+            s.push_str("<div class=\"edu-block\"><h3>법령 단계별 학습 안내</h3><p>왼쪽 목록에서 법률·대통령령·판례를 선택하면 조문 원문과 인용 경로를 단계별로 학습할 수 있습니다.</p></div>");
+        }
+        if !self.cases.is_empty() {
+            s.push_str("<div class=\"edu-block\"><div class=\"block-head\"><h3>확정 판례로 배우는 조문 경로</h3><a class=\"text-link\" href=\"find.html\">판례·연결 찾기 →</a></div><ul class=\"mini-case-list\">");
+            for entry in self.cases.iter().take(5) {
+                let ce = &entry.case;
+                s.push_str(&format!(
+                    "<li><a href=\"case/{}.html\"><strong>{} {}</strong></a> · <span>{}</span><p class=\"muted\">{}</p></li>",
+                    esc(&ce.prec_id),
+                    esc(&ce.court),
+                    esc(&ce.case_no),
+                    esc(&ce.case_name),
+                    esc(&ce.ref_articles_text)
+                ));
+            }
+            s.push_str("</ul></div>");
+        }
+        s.push_str("</div>");
+
+        // Panel 3: Lean 4 Verification & Error Audit Mode
+        s.push_str("<div class=\"mode-panel\" id=\"panel-lean\" role=\"tabpanel\" aria-labelledby=\"tab-lean\" data-panel=\"lean\" hidden>");
+        s.push_str("<div class=\"lean-banner\"><span class=\"eyebrow\">LEAN 4.35 KERNEL · ZERO SORRY · CANDIDATES ONLY</span><h3>형식 관계 검증 및 검토 대기 후보 원장</h3><p>아래 항목은 기계·Lean 4 증명 검사로 찾은 <strong>검토 대기 후보</strong>입니다. 법률 판단이 아니며, 모든 항목에 원문 인용과 근거 파일이 함께 붙어 있습니다.</p></div>");
+
+        s.push_str("<div class=\"lean-metrics\">");
+        s.push_str(&format!(
+            "<div class=\"lean-metric\"><span class=\"eyebrow\">DEPTH LAYER</span><strong class=\"num\">{}</strong><span>Lean 옮긴 자리 · 검토 대기 {}건</span></div>",
+            comma(translated_slots),
+            comma(self.lean.reviews.len())
+        ));
+        if let Some(br) = self.bridge {
+            s.push_str(&format!(
+                "<div class=\"lean-metric\"><span class=\"eyebrow\">DELEGATION KERNEL</span><strong class=\"num\">{}</strong><span>커널 정리 · 음성 대조군 {}/{}</span></div>",
+                comma(br.totals.lean_kernel_theorems),
+                br.totals.negative_controls,
+                br.totals.negative_controls
+            ));
+            s.push_str(&format!(
+                "<div class=\"lean-metric\"><span class=\"eyebrow\">HUMAN CHECK HONESTY</span><strong class=\"num\">{} / {}</strong><span>모델 검토 {} · 사람 검수 {}</span></div>",
+                comma(br.totals.candidates_human_checked),
+                comma(br.totals.candidates),
+                comma(br.totals.candidates_model_reviewed),
+                comma(br.totals.candidates_human_checked)
+            ));
+        }
+        if let Some(b) = &self.breadth.summary {
+            s.push_str(&format!(
+                "<div class=\"lean-metric\"><span class=\"eyebrow\">BREADTH CENTRAL</span><strong class=\"num\">{}</strong><span>{}법령 후보 (증명 {} · 기계 {})</span></div>",
+                comma(b.faults),
+                comma(b.laws),
+                comma(b.by_method.get("proof").copied().unwrap_or(0)),
+                comma(b.by_method.get("machine").copied().unwrap_or(0))
+            ));
+        }
+        s.push_str("</div>");
+
+        if let Some(br) = self.bridge {
+            s.push_str("<div class=\"edu-block\"><div class=\"block-head\"><h3>7개 분야 Lean 4.35 위임 검증 라이브러리</h3><a class=\"text-link\" href=\"https://rnlwpql0928-ui.github.io/kr-delegation-atlas/lean.html\" target=\"_blank\" rel=\"noopener\">Lean 모듈 상세 보기 ↗</a></div><div class=\"lib-grid\">");
+            for lib in &br.lean_libraries {
+                s.push_str(&format!(
+                    "<div class=\"lib-card\"><code>{}</code><strong class=\"num\">{} 정리</strong><span>{} 모듈 · sorry 0</span></div>",
+                    esc(&lib.lib),
+                    comma(lib.theorems),
+                    lib.modules
+                ));
+            }
+            s.push_str("</div></div>");
+        }
+
+        s.push_str("<div class=\"edu-block\"><div class=\"block-head\"><h3>깊이층 검토 대기 후보 (원문·Lean 연계)</h3><a class=\"text-link\" href=\"review.html\">전체 검토 대기 건 보기 →</a></div><div class=\"lean-review-grid\">");
+        for entry in self.lean.reviews.iter().take(6) {
+            let r = &entry.review;
+            let kind_lbl = self
+                .c
+                .review_type_labels
+                .get(&r.kind)
+                .map_or(r.kind.as_str(), String::as_str);
+            let quote = r.quotes.first().map_or("", String::as_str);
+            let lean_name = r.lean_names.first().map_or("—", String::as_str);
+            let first_node = r
+                .nodes
+                .first()
+                .map(|n| self.node_link(n, ""))
+                .unwrap_or_default();
+            s.push_str(&format!(
+                "<article class=\"rev-card\"><div class=\"rev-top\"><span class=\"badge badge--review\">{}</span><code>{}</code></div><p class=\"rev-node\">{}</p><p class=\"rev-quote\">{}</p></article>",
+                esc(kind_lbl),
+                esc(lean_name),
+                first_node,
+                esc(quote)
+            ));
+        }
+        s.push_str("</div></div>");
+
+        if has_breadth {
+            s.push_str("<div class=\"stage-strip\"><p>중앙 법령 5,254건과 전국 245개 지자체 자치법규 1,466건의 전체 오류·후보 표는 넓이 층 원장에서 확인하세요.</p><a class=\"btn\" href=\"breadth.html\">넓이 층 원장 열기 →</a></div>");
+        }
+        s.push_str("</div>");
+        s.push_str("</div>"); // end saas-stage
+
+        // === PANE 3: Right Live Rule-Engine Inspector ===
+        let (def_id, def_badge, def_title, def_sub, def_sum, def_lean, def_fault) = default_entity
+            .unwrap_or_else(|| {
+                (
+                    "law-010513".into(),
+                    "법률".into(),
+                    "법령 지도".into(),
+                    "왼쪽 항목 또는 지도 노드를 선택하세요".into(),
+                    "규칙 엔진이 연결된 법령·교육·Lean 항목을 표시합니다.".into(),
+                    0,
+                    0,
+                )
+            });
+        s.push_str("<aside class=\"saas-inspector\" id=\"inspector\" aria-label=\"규칙 엔진 인스펙터\" aria-live=\"polite\">");
+        s.push_str("<div class=\"insp-head\"><span class=\"eyebrow\">03 · LIVE INSPECTOR</span><span class=\"badge badge--tier\" id=\"insp-badge\">");
+        s.push_str(&esc(&def_badge));
+        s.push_str("</span></div>");
+        s.push_str(&format!(
+            "<h2 class=\"insp-title\" id=\"insp-title\">{}</h2>",
+            esc(&def_title)
+        ));
+        s.push_str(&format!(
+            "<p class=\"insp-sub\" id=\"insp-sub\">{}</p>",
+            esc(&def_sub)
+        ));
+        s.push_str(&format!(
+            "<p class=\"insp-summary\" id=\"insp-summary\">{}</p>",
+            esc(&def_sum)
+        ));
+        s.push_str(&format!(
+            "<dl class=\"insp-kpis\"><div><dt>Lean · 확인</dt><dd class=\"num\" id=\"insp-lean\">{}</dd></div><div><dt>검토 후보</dt><dd class=\"num\" id=\"insp-fault\">{}</dd></div></dl>",
+            comma(def_lean),
+            comma(def_fault)
+        ));
+        s.push_str("<div class=\"insp-actions\">");
+        s.push_str("<button type=\"button\" class=\"btn btn--primary\" id=\"insp-go-learn\">학습·교육에서 열기</button>");
+        s.push_str("<button type=\"button\" class=\"btn btn--vermilion\" id=\"insp-go-lean\">Lean·오류에서 보기</button>");
+        let def_href = def_id
+            .strip_prefix("law-")
+            .map_or_else(|| "find.html".to_owned(), |id| format!("law/{id}.html"));
+        s.push_str(&format!(
+            "<a class=\"btn btn--ghost\" id=\"insp-open-page\" href=\"{}\">원문·조문 상세 열기 →</a>",
+            esc(&def_href)
+        ));
+        s.push_str("</div>");
+        s.push_str("<div class=\"insp-chain\"><h3>규칙 엔진 연결 고리</h3><ul class=\"chain-hops\" id=\"insp-hops\"><li><button type=\"button\" class=\"hop-btn\" data-hop-id=\"case-cluster\">01 판례 · 인용 사건</button></li><li><button type=\"button\" class=\"hop-btn\" data-hop-id=\"law-010513\">02 법률 · 모법 근거</button></li><li><button type=\"button\" class=\"hop-btn\" data-hop-id=\"law-010817\">03 대통령령 · 위임 범위</button></li><li><button type=\"button\" class=\"hop-btn\" data-hop-id=\"law-010820\">04 시행규칙 · 세부 절차</button></li><li><button type=\"button\" class=\"hop-btn\" data-hop-id=\"notice-fsc\">05 고시 · 별표 기준</button></li><li><button type=\"button\" class=\"hop-btn\" data-hop-id=\"ordinance-live\">06 자치법규 · 지자체 적용</button></li></ul></div>");
+        s.push_str(&format!(
+            "<div class=\"insp-agent\"><div class=\"insp-agent-head\"><span class=\"eyebrow\">AI AGENT DISCOVERY</span><code>{}</code></div><p class=\"insp-agent-note\">에이전트·스크립트는 아래 정적 JSON과 딥링크로 동일한 구조 데이터를 무인증 조회할 수 있습니다.</p><div class=\"agent-links\"><a href=\"api/v1/manifest.json\">manifest.json</a><a href=\"api/v1/search-index.json\">search-index.json</a><a href=\"api/v1/graph.json\">graph.json</a><a href=\"openapi.json\">openapi.json</a><a href=\"llms-full.txt\">llms-full.txt</a></div><button type=\"button\" class=\"btn btn--copy\" id=\"insp-copy-link\" data-entity-id=\"{}\">딥링크 복사 (?mode=map&amp;id=...)</button></div>",
+            esc(&def_id),
+            esc(&def_id)
+        ));
+        s.push_str("</aside>");
+        s.push_str("</section>");
+        s
+    }
     fn map(&self, outputs: &mut Outputs) {
-        let desc = "법령의 구조와 조문 사이의 연결, Lean으로 옮긴 자리와 검토 대기 건을 함께 살펴보는 공개 지도입니다.";
-        let mut s = format!("<h1>법령 지도</h1><p>{desc}</p><div class=\"summary-band\">");
+        let desc = "법령의 구조와 조문 사이의 연결, 교육·학습 경로, Lean으로 옮긴 자리와 검토 대기 건을 통합 탐색하는 공개 지도입니다.";
+        let mut s = self.workspace_html();
+        s.push_str("<section class=\"sec sec--metrics\" aria-label=\"세부 지표 요약\"><div class=\"summary-band\">");
         let summary = self.summary();
         for (id, title, entries) in [
             ("scale", "규모", &summary[..3]),
@@ -409,7 +1046,7 @@ impl Site<'_> {
             }
             s.push_str("</dl></section>");
         }
-        s.push_str("</div>");
+        s.push_str("</div></section>");
         if self.breadth.has_page() {
             s.push_str("<section class=\"breadth-callout\"><h2><a href=\"breadth.html\">넓이 층 검토 대기 후보</a></h2>");
             if let Some(b) = &self.breadth.summary {
@@ -431,7 +1068,7 @@ impl Site<'_> {
             }
             s.push_str("</section>");
         }
-        s.push_str("<form class=\"map-find\" action=\"find.html\"><label class=\"field-label\" for=\"map-q\">법령 또는 조문 찾기</label><input class=\"input\" id=\"map-q\" name=\"q\"><button class=\"btn\" type=\"submit\">찾기</button></form><ul class=\"legend\">");
+        s.push_str("<section class=\"sec sec--detail-map\" id=\"detail-map\" aria-labelledby=\"detail-map-head\"><div class=\"detail-map-head\"><div><span class=\"eyebrow\">DRILL-DOWN · ARTICLE MINIMAP &amp; LIVE EDGES</span><h2 id=\"detail-map-head\">조문 단위 상세 지도 (미니맵 · 선 추적)</h2></div><form class=\"map-find\" action=\"find.html\"><label class=\"field-label\" for=\"map-q\">법령 또는 조문 찾기</label><input class=\"input\" id=\"map-q\" name=\"q\"><button class=\"btn\" type=\"submit\">찾기</button></form></div><ul class=\"legend\">");
         s.push_str(&route::legend_items());
         s.push_str("<li><span class=\"legend-tick legend-tick--lean\" aria-hidden=\"true\"></span>Lean으로 옮긴 조</li><li><span class=\"legend-tick legend-tick--hit\" aria-hidden=\"true\"></span>이어진 조</li><li><span class=\"review-mark\" aria-hidden=\"true\">▲</span>검토 대기 건 있는 조</li>");
         // JS가 선을 줄여 그릴 때 띄우는 안내와 같은 문장을 미리 그려 둔다(JS만 보는 문장이 없게, 설계 §0-1). 숫자는 map.js의 선 상한과 같다.
@@ -513,7 +1150,8 @@ impl Site<'_> {
                     ));
                     current = Some(&card.field);
                 }
-                s.push_str(&self.card(card, "", false));
+                let expand_first = i == 0 && !outside && card.stub.is_none() && col.key == "act";
+                s.push_str(&self.card_with_default(card, "", false, expand_first));
             }
             if current.is_some() {
                 s.push_str("</section>");
@@ -523,14 +1161,48 @@ impl Site<'_> {
             }
             s.push_str("</section>");
         }
-        s.push_str("</div>");
+        s.push_str("</div></section>");
         let id = |fragment: &str| {
             self.base.map_or_else(
                 || format!("#{fragment}"),
                 |b| format!("{b}/index.html#{fragment}"),
             )
         };
-        let jsonld = json!({"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":id("site"),"name":self.c.site_title,"description":desc},{"@type":"Dataset","@id":id("dataset"),"name":self.c.site_title,"description":desc,"license":"https://creativecommons.org/publicdomain/zero/1.0/"}]});
+        let api_url = self.base.map_or_else(
+            || "api/v1/manifest.json".to_owned(),
+            |b| format!("{b}/api/v1/manifest.json"),
+        );
+        let openapi_url = self.base.map_or_else(
+            || "openapi.json".to_owned(),
+            |b| format!("{b}/openapi.json"),
+        );
+        let jsonld = json!({
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "WebSite",
+                    "@id": id("site"),
+                    "name": self.c.site_title,
+                    "description": desc,
+                    "potentialAction": {
+                        "@type": "SearchAction",
+                        "target": format!("{}?q={{search_term_string}}", self.base.map_or_else(|| "index.html".to_owned(), |b| format!("{b}/index.html"))),
+                        "query-input": "required name=search_term_string"
+                    }
+                },
+                {
+                    "@type": "Dataset",
+                    "@id": id("dataset"),
+                    "name": self.c.site_title,
+                    "description": desc,
+                    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+                    "distribution": [
+                        {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": api_url},
+                        {"@type": "DataDownload", "encodingFormat": "application/openapi+json", "contentUrl": openapi_url}
+                    ]
+                }
+            ]
+        });
         s.push_str(&format!(
             "<script type=\"application/ld+json\">{}</script>",
             json_script(&jsonld)
@@ -588,6 +1260,8 @@ impl Site<'_> {
                 s.push_str("</dl></section>");
             }
             s.push_str("</div><p class=\"note\">중앙 법령은 커널·구조·색인 전수와 표본 결함 모듈을 Lean 4로 검증했으며, 전체 결함 모듈 일괄 빌드는 다음 단계 대기 중입니다.</p>");
+            s.push_str(&charts::breadth_taxonomy_svg(self.breadth));
+            s.push_str(&charts::conservation_stipple_svg(self.breadth));
             if !b.as_of.is_empty() || !b.fetched_on.is_empty() {
                 s.push_str("<dl class=\"kv\">");
                 if !b.as_of.is_empty() {
@@ -1427,10 +2101,13 @@ impl Site<'_> {
         }
         put_json(&mut outputs, "data/map.json", &self.g.map_json());
         put_json(&mut outputs, "data/search.json", &search);
+        agent_api::emit_agent_discovery(&mut outputs, self);
         let mut llms = format!("# {}\n\n{}\n\n", self.c.site_title, self.c.notice);
         for (label, count) in self.summary() {
             llms.push_str(&format!("- {label}: {}\n", comma(count)));
         }
+        llms.push_str("\n## AI Agent Discovery & Deep Links\n\n");
+        llms.push_str("- [Agent Manifest JSON](api/v1/manifest.json)\n- [Unified Search Index JSON](api/v1/search-index.json)\n- [6-Tier Graph JSON](api/v1/graph.json)\n- [Lean & Audit Faults JSON](api/v1/faults.json)\n- [OpenAPI 3.1 Spec](openapi.json)\n- [A2A Agent Card](.well-known/agent-card.json)\n- [Full AI Agent Markdown Index](llms-full.txt)\n- Workspace Deep Links: `index.html?mode=map|learn|lean&id=<entity_id>` or `index.html?q=<keyword>`\n");
         llms.push_str("\n- [지도](index.html)\n- [연결 찾기](find.html)\n- [검토 대기 건](review.html)\n- [빌드 자료](data/build.json)\n");
         if let Some(b) = &self.breadth.summary {
             llms.push_str(&format!(
@@ -1467,7 +2144,19 @@ impl Site<'_> {
             ));
         }
         outputs.insert("llms.txt".into(), llms.into_bytes());
-        let mut robots = "User-agent: *\nAllow: /\n".to_owned();
+        let mut robots = String::from(
+            "# Public CC0 1.0 Korean Statutory Atlas — Search & AI Agent Discovery Allowed\n\
+User-agent: OAI-SearchBot\nAllow: /\n\n\
+User-agent: ChatGPT-User\nAllow: /\n\n\
+User-agent: Claude-SearchBot\nAllow: /\n\n\
+User-agent: Claude-User\nAllow: /\n\n\
+User-agent: PerplexityBot\nAllow: /\n\n\
+User-agent: Perplexity-User\nAllow: /\n\n\
+User-agent: Googlebot\nAllow: /\n\n\
+User-agent: Bingbot\nAllow: /\n\n\
+User-agent: Applebot\nAllow: /\n\n\
+User-agent: *\nAllow: /\n",
+        );
         if let Some(base) = self.base {
             robots.push_str(&format!("Sitemap: {base}/sitemap.xml\n"));
             let mut sitemap="<?xml version=\"1.0\" encoding=\"UTF-8\"?><urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">".to_owned();

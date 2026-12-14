@@ -27,6 +27,8 @@ pub struct Config {
     pub progress_csv: PathBuf,
     pub cases_dir: PathBuf,
     pub out_dir: PathBuf,
+    #[serde(default)]
+    pub delegation_bridge: Option<PathBuf>,
     pub repo_url: Option<String>,
     pub laws: BTreeMap<String, LawConfig>,
     pub review_type_labels: BTreeMap<String, String>,

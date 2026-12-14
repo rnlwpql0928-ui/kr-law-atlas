@@ -142,22 +142,23 @@ pub fn frame(c: &Config, f: Frame<'_>, body: &str) -> String {
         ));
     }
     let extra = match f.page {
-        "map" => "map.js",
-        "find" => "find.js",
-        _ => "",
+        "map" => vec!["workspace.js", "map.js"],
+        "find" => vec!["find.js"],
+        _ => Vec::new(),
     };
-    let script = if extra.is_empty() {
-        String::new()
-    } else {
-        format!("<script defer src=\"{root}assets/{extra}\"></script>")
-    };
+    let script = extra
+        .into_iter()
+        .map(|file| format!("<script defer src=\"{root}assets/{file}\"></script>"))
+        .collect::<String>();
     let title = if f.title == c.site_title {
         esc(f.title)
     } else {
         format!("{} · {}", esc(f.title), esc(&c.site_title))
     };
+    let font_links = "<link rel=\"preconnect\" href=\"https://cdn.jsdelivr.net\" crossorigin><link rel=\"preconnect\" href=\"https://fonts.googleapis.com\"><link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin><link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css\"><link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap\">";
+    let cmd_action = format!("{root}index.html");
     format!(
-        "<!doctype html><html lang=\"ko\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>{title}</title><meta name=\"description\" content=\"{}\"><meta name=\"robots\" content=\"index, follow, max-snippet:-1\"><link rel=\"icon\" href=\"data:,\"><link rel=\"stylesheet\" href=\"{root}assets/tokens.css\"><link rel=\"stylesheet\" href=\"{root}assets/components.css\"><link rel=\"describedby\" type=\"text/markdown\" href=\"{root}llms.txt\">{canonical}</head><body data-page=\"{}\"><a class=\"skip-link\" href=\"#main\">본문으로 건너뛰기</a><header class=\"site-header\"><a class=\"site-title\" href=\"{root}index.html\">{}</a><nav class=\"site-nav\" aria-label=\"주 메뉴\">{nav}</nav></header><p class=\"notice\">{}</p><main id=\"main\" class=\"page\">{body}</main><footer class=\"site-footer\">출처 <a href=\"https://www.law.go.kr\">국가법령정보센터</a> · 자료 <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0 1.0</a> · <a href=\"{root}styleguide.html\">견본 화면</a> · <a href=\"{root}data/build.json\">build.json</a></footer><script defer src=\"{root}assets/site.js\"></script>{script}</body></html>\n",
+        "<!doctype html><html lang=\"ko\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>{title}</title><meta name=\"description\" content=\"{}\"><meta name=\"robots\" content=\"index, follow, max-snippet:-1\"><link rel=\"icon\" href=\"data:,\">{font_links}<link rel=\"stylesheet\" href=\"{root}assets/tokens.css\"><link rel=\"stylesheet\" href=\"{root}assets/components.css\"><link rel=\"describedby\" type=\"text/markdown\" href=\"{root}llms.txt\"><link rel=\"alternate\" type=\"text/markdown\" title=\"Full AI Agent Index\" href=\"{root}llms-full.txt\"><link rel=\"alternate\" type=\"application/json\" title=\"Agent API Manifest\" href=\"{root}api/v1/manifest.json\">{canonical}</head><body data-page=\"{}\"><a class=\"skip-link\" href=\"#main\">본문으로 건너뛰기</a><header class=\"site-header\"><div class=\"header-inner\"><a class=\"site-title\" href=\"{root}index.html\"><span class=\"brand-mark\" aria-hidden=\"true\"></span><span class=\"brand-text\">{}</span><span class=\"brand-ver\">ATLAS 2.0</span></a><form class=\"cmd-bar\" action=\"{cmd_action}\" method=\"get\" role=\"search\" aria-label=\"통합 명령 검색\"><label class=\"sr-only\" for=\"global-cmd\">사건·판례·법률·시행령·조례·시험 검색</label><input class=\"cmd-input\" id=\"global-cmd\" name=\"q\" type=\"search\" placeholder=\"판례·법률·대통령령·조례·시험 검색…\" autocomplete=\"off\"><kbd class=\"cmd-kbd\" aria-hidden=\"true\">⌘K</kbd></form><nav class=\"site-nav\" aria-label=\"주 메뉴\">{nav}<a class=\"nav-ext\" href=\"{root}api/v1/manifest.json\">Agent API</a><a class=\"nav-ext\" href=\"https://rnlwpql0928-ui.github.io/kr-delegation-atlas/\" target=\"_blank\" rel=\"noopener\">위임 아틀라스 ↗</a></nav></div></header><p class=\"notice\"><span class=\"notice-inner\">{}</span></p><main id=\"main\" class=\"page\">{body}</main><footer class=\"site-footer\"><div class=\"footer-inner\">출처 <a href=\"https://www.law.go.kr\">국가법령정보센터</a> · 자료 <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0 1.0</a> · <a href=\"{root}llms.txt\">llms.txt</a> · <a href=\"{root}llms-full.txt\">llms-full.txt</a> · <a href=\"{root}openapi.json\">openapi.json</a> · <a href=\"{root}.well-known/agent-card.json\">agent-card</a> · <a href=\"{root}styleguide.html\">견본 화면</a> · <a href=\"{root}data/build.json\">build.json</a></div></footer><script defer src=\"{root}assets/site.js\"></script>{script}</body></html>\n",
         esc(f.description),
         esc(f.page),
         esc(&c.site_title),

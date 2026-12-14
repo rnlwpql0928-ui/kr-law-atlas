@@ -2020,3 +2020,45 @@ fn zero_summary_faults_still_warns_on_fault_rows_mismatch() {
         "{warnings}"
     );
 }
+#[test]
+fn unified_workspace_always_drawn_map_and_agent_discovery() {
+    let root = fixture();
+    let out = build(&root);
+    let index = read(&out.join("index.html"));
+    assert!(index.contains("id=\"workspace\""));
+    assert!(index.contains("s1-constellation"));
+    assert!(index.contains("data-mode=\"map\""));
+    assert!(index.contains("data-mode=\"learn\""));
+    assert!(index.contains("data-mode=\"lean\""));
+    assert!(index.contains("assets/workspace.js"));
+
+    for rel in [
+        "api/v1/manifest.json",
+        "api/v1/search-index.json",
+        "api/v1/graph.json",
+        "api/v1/faults.json",
+        "openapi.json",
+        ".well-known/agent-card.json",
+        "llms-full.txt",
+    ] {
+        assert!(out.join(rel).exists(), "missing agent file: {rel}");
+    }
+    let manifest = json_file(&out.join("api/v1/manifest.json"));
+    assert_eq!(manifest["schema"], "kr-law-atlas.agent-manifest.v1");
+    assert_eq!(manifest["neutrality_policy"]["legal_advice"], false);
+    let openapi = json_file(&out.join("openapi.json"));
+    assert_eq!(openapi["openapi"], "3.1.0");
+    let card = json_file(&out.join(".well-known/agent-card.json"));
+    assert_eq!(card["capabilities"]["non_js_html_visible"], true);
+    let robots = read(&out.join("robots.txt"));
+    assert!(robots.contains("User-agent: OAI-SearchBot"));
+    assert!(robots.contains("User-agent: Claude-SearchBot"));
+    assert!(robots.contains("User-agent: PerplexityBot"));
+    // B02 regression: when breadth is absent, no Agent API file leaks breadth.html
+    for rel in ["api/v1/manifest.json", "api/v1/graph.json", "llms-full.txt"] {
+        assert!(
+            !read(&out.join(rel)).contains("breadth.html"),
+            "{rel} leaked breadth.html without breadth data"
+        );
+    }
+}
