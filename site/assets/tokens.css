@@ -9,7 +9,7 @@
   --c-surface: #ffffff;
   --c-surface-2: #eef1f5;
   --c-surface-sunk: #f2f4f7;
-  --c-plate: #f9fafc;
+  --c-plate: #f8f9fb; /* 지도 글자 외곽선(HALO)과 같은 값 */
 
   /* 글 (모두 --c-bg·--c-surface 위에서 4.5:1 이상) */
   --c-ink: #111317;

@@ -1105,7 +1105,7 @@ fn route_central_to_ordinance_multi_hop() {
             .contains("근거 조문")
     );
     let ordinance = read(&out.join("a/2145180/1.html"));
-    assert!(ordinance.contains("<p class=\"art-meta\">견본 조례 · 서울특별시 광진구 · "));
+    assert!(ordinance.contains("<p class=\"art-meta\"><span class=\"meta-i\">견본 조례</span><span class=\"meta-i\">서울특별시 광진구</span>"));
     assert!(read(&out.join("find.html")).contains("<option value=\"서울특별시 광진구\"></option>"));
     assert_code(command("check", &root, &out), 0);
 }
@@ -1737,6 +1737,9 @@ fn ordinance_results_index_and_summary_ingestion() {
     let out = build(&root);
     let index = read(&out.join("index.html"));
     assert!(index.contains("data-col=\"ordinance\" aria-labelledby=\"col-head-ordinance\" data-group-by=\"municipality\""));
+    assert!(
+        index.contains("<section class=\"col col--grouped col--index\" data-col=\"ordinance\"")
+    );
     assert!(index.contains("id=\"region-select-ordinance\""));
     assert!(index.contains("<option value=\"\">전체 지역 (2건)</option>"));
     assert!(index.contains("<option value=\"1100000\">서울특별시 (1건)</option>"));
@@ -2060,5 +2063,201 @@ fn unified_workspace_always_drawn_map_and_agent_discovery() {
             !read(&out.join(rel)).contains("breadth.html"),
             "{rel} leaked breadth.html without breadth data"
         );
+    }
+}
+
+#[test]
+fn constellation_layout_draws_six_lanes_without_overlap() {
+    use sitegen::charts::{MAP_ARCS, MAP_LANES, MAP_W, constellation_layout, lane_y};
+    let nodes = constellation_layout();
+    for lane in 0..MAP_LANES.len() {
+        let mut row = nodes.iter().filter(|n| n.lane == lane).collect::<Vec<_>>();
+        assert!(!row.is_empty(), "lane {lane} must always be drawn");
+        row.sort_by(|a, b| a.x.total_cmp(&b.x));
+        for pair in row.windows(2) {
+            assert!(
+                pair[0].x + pair[0].w + 8.0 <= pair[1].x,
+                "{} overlaps {}",
+                pair[0].id,
+                pair[1].id
+            );
+        }
+        let last = row[row.len() - 1];
+        assert!(
+            last.x + last.w <= MAP_W - 12.0,
+            "{} leaves the plate",
+            last.id
+        );
+    }
+    for pair in (0..MAP_LANES.len()).collect::<Vec<_>>().windows(2) {
+        assert!(lane_y(pair[1]) - lane_y(pair[0]) >= 76.0);
+    }
+    for (from, to, _) in MAP_ARCS {
+        assert!(nodes.iter().any(|n| n.id == from), "arc from {from}");
+        assert!(nodes.iter().any(|n| n.id == to), "arc to {to}");
+    }
+}
+
+#[test]
+fn constellation_arc_paths_use_vertical_tangents_and_stop_short() {
+    use sitegen::charts::arc_path;
+    assert_eq!(
+        arc_path((250.0, 172.0), (330.0, 252.0)),
+        "M250,172 C250,212 330,212 330,245"
+    );
+    // Same lane: dips under the axis and lands beside the dot from below.
+    assert_eq!(
+        arc_path((600.0, 492.0), (800.0, 492.0)),
+        "M600,492 C600,518 800,518 800,499"
+    );
+}
+
+#[test]
+fn review_page_has_kind_tally_matching_total() {
+    let root = fixture();
+    let out = build(&root);
+    let html = read(&out.join("review.html"));
+    assert!(
+        html.contains("class=\"tally\""),
+        "review tally plate missing"
+    );
+    let total: usize = html
+        .split("<span class=\"tally-n num\">")
+        .skip(1)
+        .map(|s| {
+            s.split('<')
+                .next()
+                .unwrap()
+                .replace(',', "")
+                .parse::<usize>()
+                .unwrap()
+        })
+        .sum();
+    let items = html.matches("<article class=\"review-item\">").count();
+    assert!(items > 0);
+    assert_eq!(total, items);
+}
+
+#[test]
+fn constellation_arcs_avoid_estimated_text_boxes() {
+    use sitegen::charts::{MAP_ARCS, constellation_layout, lane_y, node_text_box, route_arc};
+    // 실제 사이트와 같은 길이의 글자(숫자 자리 수 포함)로 상자를 어림한다.
+    let texts = [
+        (
+            "case-cluster",
+            "확정 판례 경로",
+            "5건 연결",
+            "자본시장법 인용 추적",
+        ),
+        (
+            "law-010513",
+            "자본시장법",
+            "599조 · 선 12,435",
+            "Lean 1,020자리 · 검토 30",
+        ),
+        (
+            "breadth-central",
+            "전 중앙법령 넓이층",
+            "5,254법령 · 후보 5,023",
+            "KrLaw 98.5% · FP 3.33%",
+        ),
+        (
+            "deleg-domains",
+            "전문 분야 위임 묶음",
+            "8분야 · 165법령",
+            "17개 시험·학습 범위",
+        ),
+        (
+            "law-010817",
+            "자본시장법 시행령",
+            "557조 · 위임 연결",
+            "대통령령 위임 구체화",
+        ),
+        (
+            "deleg-chains",
+            "상위법 숫자 범위 사슬",
+            "경계 84 · 정리 2,052",
+            "총 514위임 · Lean 4 판정",
+        ),
+        (
+            "law-010820",
+            "자본시장법 시행규칙",
+            "58조 · 하위 기준",
+            "총리령 세부 절차",
+        ),
+        (
+            "fault-ledger",
+            "오류·검토 대기 원장",
+            "증명+기계 6,423",
+            "근거 원문·SHA-256 첨부",
+        ),
+        (
+            "notice-fsc",
+            "금융위·증선위 고시",
+            "고시 위임 853선",
+            "행정규칙 위임 정류장",
+        ),
+        (
+            "hwp-tables",
+            "별표 결정표 실행화",
+            "21파일 · 888셀",
+            "건축·소방·중개보수 표",
+        ),
+        (
+            "ordinance-live",
+            "전국 자치법규",
+            "1,466건 · 후보 1,400",
+            "245개 지자체 · 오탐 0%",
+        ),
+        (
+            "deleg-values",
+            "지자체 조례 수치",
+            "6,009개 추출값",
+            "범위 밖 후보 0건",
+        ),
+    ];
+    let layout = constellation_layout();
+    let boxes = texts
+        .iter()
+        .map(|(id, title, metric, sub)| {
+            let p = layout.iter().find(|p| p.id == *id).unwrap();
+            node_text_box(p.x, lane_y(p.lane), title, metric, sub)
+        })
+        .collect::<Vec<_>>();
+    for b in &boxes {
+        assert!(
+            b.x1 <= sitegen::charts::MAP_W - 4.0,
+            "text leaves plate: {b:?}"
+        );
+    }
+    let dot = |id: &str| {
+        let p = layout.iter().find(|p| p.id == id).unwrap();
+        (p.x, lane_y(p.lane))
+    };
+    for (from, to, _) in MAP_ARCS {
+        let (path, hits) = route_arc(dot(from), dot(to), &boxes);
+        assert!(path.starts_with('M'), "{from}->{to}");
+        assert_eq!(hits, 0, "{from}->{to} crosses a label: {path}");
+    }
+}
+
+#[test]
+fn article_meta_items_carry_no_literal_separators() {
+    let root = fixture();
+    let out = build(&root);
+    let html = read(&out.join("a/000001/2.html"));
+    for class in ["art-meta", "art-nav"] {
+        let start = html.find(&format!("class=\"{class}\"")).unwrap();
+        let tail = &html[start..];
+        let end = tail
+            .find("</p>")
+            .into_iter()
+            .chain(tail.find("</nav>"))
+            .min()
+            .unwrap();
+        let block = &tail[..end];
+        assert!(block.contains("class=\"meta-i\""), "{class}: {block}");
+        // 구분점은 CSS가 그린다 — 줄 끝·줄 머리에 글자 「·」가 남지 않게.
+        assert!(!block.contains(" · "), "{class}: {block}");
     }
 }

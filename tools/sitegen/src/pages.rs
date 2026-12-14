@@ -841,21 +841,32 @@ impl Site<'_> {
             };
             let ref_cnt = br.totals.exams_ref;
             s.push_str(&format!(
-                "<div class=\"edu-block\"><div class=\"block-head\"><h3>시험·학습 범위 ({}개 · 국가자격 {} + 참고 {})</h3><a class=\"text-link\" href=\"https://rnlwpql0928-ui.github.io/kr-delegation-atlas/\" target=\"_blank\" rel=\"noopener\">위임 아틀라스 전체 보기 ↗</a></div><div class=\"edu-grid\">",
+                "<div class=\"edu-block\"><div class=\"block-head\"><h3>시험·학습 범위 ({}개 · 국가자격 {} + 참고 {})</h3><a class=\"text-link\" href=\"https://rnlwpql0928-ui.github.io/kr-delegation-atlas/\" target=\"_blank\" rel=\"noopener\">위임 아틀라스 전체 보기 ↗</a></div><ul class=\"edu-ledger\">",
                 br.totals.exams, qual_cnt, ref_cnt
             ));
             for ex in &br.exams {
+                let fields = ex
+                    .domains
+                    .iter()
+                    .map(|slug| {
+                        br.domains
+                            .iter()
+                            .find(|d| &d.slug == slug)
+                            .map_or(slug.as_str(), |d| d.label.as_str())
+                    })
+                    .collect::<Vec<_>>()
+                    .join(" · ");
                 s.push_str(&format!(
-                    "<article class=\"edu-card\" data-select-id=\"exam-{}\"><h4>{}</h4><p class=\"edu-meta\">연계 {}분야 · {}법령</p><p class=\"edu-tags\">{}</p><a class=\"edu-link\" href=\"{}\" target=\"_blank\" rel=\"noopener\">시험 범위 열기 ↗</a></article>",
+                    "<li class=\"edu-row\" data-select-id=\"exam-{}\"><a class=\"edu-name\" href=\"{}\" target=\"_blank\" rel=\"noopener\">{} <span aria-hidden=\"true\">↗</span></a><span class=\"edu-tags\">{}</span><span class=\"edu-meta num\">{}분야 · {}법령</span></li>",
                     esc(&ex.name),
+                    esc(&ex.url),
                     esc(&ex.name),
+                    esc(&fields),
                     ex.domains.len(),
-                    comma(ex.statutes),
-                    esc(&ex.domains.join(" · ")),
-                    esc(&ex.url)
+                    comma(ex.statutes)
                 ));
             }
-            s.push_str("</div></div>");
+            s.push_str("</ul></div>");
 
             s.push_str(&format!(
                 "<div class=\"edu-block\"><div class=\"block-head\"><h3>상위법 → 지자체 숫자 범위(L5) 학습 사슬</h3><a class=\"text-link\" href=\"https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html\" target=\"_blank\" rel=\"noopener\">{}개 경계 전체 보기 ↗</a></div><div class=\"chain-grid\">",
@@ -865,7 +876,7 @@ impl Site<'_> {
                 s.push_str(&format!(
                     "<article class=\"chain-card\" data-select-id=\"chain-{}\"><div class=\"chain-top\"><span class=\"badge badge--tier\">{}</span><code class=\"chain-bound\">{}</code></div><h4>{}</h4><p class=\"chain-quote\">{}</p><div class=\"chain-foot\"><span>지자체 <strong>{}</strong>건 · 범위 밖 <strong>{}</strong>건</span><code>{}</code></div></article>",
                     esc(&ch.id),
-                    esc(&ch.domain),
+                    esc(br.domains.iter().find(|d| d.slug == ch.domain).map_or(ch.domain.as_str(), |d| d.label.as_str())),
                     esc(&ch.bound_label),
                     esc(&ch.law_name),
                     esc(&ch.quote),
@@ -1097,6 +1108,9 @@ impl Site<'_> {
                 "<section class=\"col{}{}\" data-col=\"{col_key}\" aria-labelledby=\"col-head-{col_key}\"{}><h2 class=\"col-head\" id=\"col-head-{col_key}\">{}</h2>",
                 if is_empty {
                     " col--empty"
+                } else if ordin_index {
+                    // 245개 지자체 목록은 열 안에서 스크롤한다(페이지 높이를 한 열이 끌고 가지 않게).
+                    " col--grouped col--index"
                 } else if grouped {
                     " col--grouped"
                 } else if !outside && cards.iter().all(|c| c.stub.is_some()) {
@@ -1588,6 +1602,37 @@ impl Site<'_> {
             &s,
         );
     }
+    /// Ref 1식 가로 막대 집계: 갈래별 검토 대기 건 수(많은 순, 같으면 이름순).
+    fn review_tally(&self) -> String {
+        let mut counts = BTreeMap::<&str, usize>::new();
+        for entry in &self.lean.reviews {
+            let kind = entry.review.kind.as_str();
+            let label = self
+                .c
+                .review_type_labels
+                .get(kind)
+                .map_or(kind, String::as_str);
+            *counts.entry(label).or_default() += 1;
+        }
+        let mut rows = counts.into_iter().collect::<Vec<_>>();
+        rows.sort_by(|a, b| b.1.cmp(&a.1).then_with(|| a.0.cmp(b.0)));
+        let max = rows.first().map_or(0, |r| r.1);
+        let total = self.lean.reviews.len();
+        let mut s = format!(
+            "<figure class=\"tally\" aria-labelledby=\"tally-cap\"><figcaption id=\"tally-cap\"><span class=\"eyebrow\">PLATE · 갈래별 분포</span><span class=\"tally-total\"><strong class=\"num\">{}</strong>건</span></figcaption><ol class=\"tally-rows\">",
+            comma(total)
+        );
+        for (label, n) in rows {
+            let ratio = if max == 0 { 0.0 } else { n as f64 / max as f64 };
+            s.push_str(&format!(
+                "<li><span class=\"tally-label\">{}</span><span class=\"tally-bar\" style=\"--v:{ratio:.3}\" aria-hidden=\"true\"></span><span class=\"tally-n num\">{}</span></li>",
+                esc(label),
+                comma(n)
+            ));
+        }
+        s.push_str("</ol></figure>");
+        s
+    }
     fn review_item(&self, entry: &ReviewEntry, root: &str) -> String {
         let q = &entry.review;
         let label = self
@@ -1782,9 +1827,11 @@ impl Site<'_> {
             .get(&a.law)
             .and_then(|i| self.g.cards.get(*i))
             .and_then(|card| card.municipality.as_deref())
-            .map_or_else(String::new, |muni| format!(" · {}", esc(muni)));
+            .map_or_else(String::new, |muni| {
+                format!("<span class=\"meta-i\">{}</span>", esc(muni))
+            });
         let mut s = format!(
-            "{}<article class=\"art\" data-law=\"{}\" data-art=\"{}\"><header class=\"art-head\"><h1>{}</h1><p class=\"art-meta\">{}{municipality} · <span class=\"badge badge--tier\">{}</span> · 시행 {} · {}자 · {}</p><nav class=\"art-nav\">{} · {} · <a href=\"../../index.html#a={}/{}\">지도에서 보기</a>",
+            "{}<article class=\"art\" data-law=\"{}\" data-art=\"{}\"><header class=\"art-head\"><h1>{}</h1><p class=\"art-meta\"><span class=\"meta-i\">{}</span>{municipality}<span class=\"meta-i\"><span class=\"badge badge--tier\">{}</span></span><span class=\"meta-i\">시행 {}</span><span class=\"meta-i\">{}자</span><span class=\"meta-i\">{}</span></p><nav class=\"art-nav\"><span class=\"meta-i\">{}</span><span class=\"meta-i\">{}</span><span class=\"meta-i\"><a href=\"../../index.html#a={}/{}\">지도에서 보기</a></span>",
             crumbs(&[
                 ("지도", Some("../../index.html")),
                 (
@@ -1816,11 +1863,12 @@ impl Site<'_> {
                     .and_then(|i| arts.get(i))
                     .and_then(|id| self.g.articles.get(id))
                 {
-                    s.push_str(" · ");
+                    s.push_str("<span class=\"meta-i\">");
                     s.push_str(&link(
                         Some(&format!("{}.html", other.key)),
                         &format!("{label}: {}", self.g.article_name(&other.id)),
                     ));
+                    s.push_str("</span>");
                 }
             }
         }
@@ -1967,7 +2015,7 @@ impl Site<'_> {
     fn find(&self, outputs: &mut Outputs) {
         let desc = "법령 이름과 조문 번호 또는 확정 판례 사건번호로 조문 사이의 연결을 찾습니다.";
         let mut s = format!(
-            "<h1>연결 찾기</h1><p>{desc}</p><form class=\"finder\"><div class=\"finder-box\"><label class=\"field-label\" for=\"find-q\">법령 이름과 조문 또는 사건번호</label><input class=\"input\" id=\"find-q\" name=\"q\" list=\"find-suggest\"></div><button class=\"btn\" type=\"submit\">찾기</button><datalist id=\"find-suggest\">"
+            "<header class=\"page-head\"><span class=\"eyebrow\">ROUTE FINDER · 조문 · 판례 · 자치법규</span><h1>연결 찾기</h1><p class=\"ws-lead\">{desc}</p></header><form class=\"finder\"><div class=\"finder-box\"><label class=\"field-label\" for=\"find-q\">법령 이름과 조문 또는 사건번호</label><input class=\"input\" id=\"find-q\" name=\"q\" list=\"find-suggest\"></div><button class=\"btn\" type=\"submit\">찾기</button><datalist id=\"find-suggest\">"
         );
         let mut options = BTreeSet::new();
         for law in self.g.laws.values() {
@@ -1994,7 +2042,7 @@ impl Site<'_> {
         for o in options {
             s.push_str(&format!("<option value=\"{}\"></option>", esc(&o)));
         }
-        s.push_str(&format!("</datalist></form><section id=\"find-result\" aria-live=\"polite\"></section><section class=\"sec\"><h2>경로 규칙</h2><p class=\"missing-place-note\">그 조는 있으나 그 항·호는 자료에 없음</p>{}</section><noscript><p>JS 없이: 아래 판례나 법령 목록에서 고르세요</p></noscript><p><a href=\"index.html\">법령 목록</a></p><h2>판례 경로 예</h2><ul class=\"case-list\">",route::RULES));
+        s.push_str(&format!("</datalist></form><section id=\"find-result\" aria-live=\"polite\"></section><section class=\"sec\"><h2>경로 규칙</h2><p class=\"missing-place-note\">그 조는 있으나 그 항·호는 자료에 없음</p><details class=\"route-rule\"><summary>선을 따라가는 규칙 펼치기</summary>{}</details></section><noscript><p>JS 없이: 아래 판례나 <a href=\"index.html\">법령 목록</a>에서 고르세요</p></noscript><h2>판례 경로 예</h2><ul class=\"case-list\">",route::RULES));
         let mut cases = self.cases.iter().collect::<Vec<_>>();
         cases.sort_by_key(|entry| (&entry.case.case_no, &entry.case.prec_id));
         for entry in &cases {
@@ -2024,8 +2072,8 @@ impl Site<'_> {
         self.breadth(&mut outputs);
         let desc = "조문 원문과 Lean 옮김 자료에 기록된 검토 대기 건입니다.";
         let mut s = format!(
-            "<h1>검토 대기 건</h1><p>{desc}</p><p>{}건</p><div class=\"review-list\">",
-            comma(self.lean.reviews.len())
+            "<header class=\"page-head\"><span class=\"eyebrow\">LEAN AUDIT · CANDIDATES ONLY</span><h1>검토 대기 건</h1><p class=\"ws-lead\">{desc} 법률 판단이 아니며, 모든 건에 원문 인용이 붙어 있습니다.</p></header>{}<div class=\"review-list\">",
+            self.review_tally()
         );
         for r in &self.lean.reviews {
             s.push_str(&self.review_item(r, ""));
